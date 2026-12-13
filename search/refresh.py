@@ -55,28 +55,32 @@ def collect(pair):
         if getattr(e,'code',None)==429:
             return 'limited'
     time.sleep(1)
+import os, re
+def save(path,obj):
+    tmp=path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':')))
+    tmp.replace(path)
+
+def export():
+    now=int(time.time())
+    data={'google':[], 'youtube':[], 'checked':now}
+    for file in sorted((out/'history').glob('*.sqlite'))[-31:]:
+        db=sqlite3.connect(file)
+        try:
+            for src,at,rows in db.execute("SELECT source,captured_at,rows_json FROM snapshots WHERE market='US' AND captured_at>=? ORDER BY captured_at",(now-2592000,)):
+                data[src].append([at,json.loads(rows)])
+        finally: db.close()
+    if not data['google']: raise ValueError('Missing US Google history')
+    return data
+
 if __name__=='__main__':
-    def persist():
-        for file in sorted(out.glob('??-*.json')):
-            archive(file)
-    persist()
-    cooldown=out/'youtube-retry.json'
-    retry=json.loads(cooldown.read_text()) if cooldown.exists() else {}
-    if time.time()>=retry.get('after',0):
-        markets='US GB CA AU NZ IE VN'.split()
-        start=retry.get('start',0)
-        for i in range(len(markets)):
-            pos=(start+i)%len(markets)
-            if collect((markets[pos],'youtube'))=='limited':
-                cooldown.write_text(json.dumps({'after':int(time.time())+21600,'start':(pos+1)%len(markets)}))
-                break
-    pause=out/'google-retry.json'
-    state=json.loads(pause.read_text()) if pause.exists() else {}
-    markets='US GB CA AU NZ IE VN DE FR IN JP BR ES IT MX KR NL ZA ID PH TH PL TW TR AR CH SE SG MY PT'.split()
-    if time.time()>=state.get('after',0):
-        for i in range(len(markets)):
-            pos=(state.get('start',0)+i)%len(markets)
-            if collect((markets[pos],'google'))=='limited':
-                pause.write_text(json.dumps({'after':int(time.time())+3600,'start':(pos+1)%len(markets)}))
-                break
-    persist()
+    for src in ['google','youtube']:
+        file=out/f'US-{src}.json'
+        if file.exists(): archive(file)
+        retry=out/f'{src}-retry.json'
+        if not retry.exists() or time.time()>=json.loads(retry.read_text()).get('after',0):
+            if collect(('US',src))=='limited':
+                save(retry,{'after':int(time.time())+(3600 if src=='google' else 21600)})
+        if file.exists(): archive(file)
+    data=export()
+    save(out/'US-series.json',data)
