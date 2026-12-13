@@ -1,4 +1,4 @@
-import json, time, pathlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET, email.utils, concurrent.futures
+import json, time, pathlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET, email.utils
 out=pathlib.Path(__file__).parent/'data'
 out.mkdir(exist_ok=True)
 def get(path, **params):
@@ -11,6 +11,11 @@ def api(path,req,**params):
 def collect(pair):
     country,source=pair
     try:
+        path=out/f'{country}-{source}.json'
+        if path.exists():
+            saved=json.loads(path.read_text())
+            if saved.get('rows') and time.time()-saved['at']<(3300 if source=='google' else 20700):
+                return
         rows=[]
         if source=='google':
             for i in ET.fromstring(get('trending/rss',geo=country)).findall('./channel/item'):
@@ -24,9 +29,21 @@ def collect(pair):
         if rows:
             (out/f'{country}-{source}.json').write_text(json.dumps({'at':int(time.time()),'rows':rows},ensure_ascii=False))
         print(country,source,len(rows))
-    except Exception as e:print(country,source,type(e).__name__,getattr(e,'code',''))
+    except Exception as e:
+        print(country,source,type(e).__name__,getattr(e,'code',''))
+        if getattr(e,'code',None)==429:
+            return 'limited'
     time.sleep(1)
-with concurrent.futures.ThreadPoolExecutor(2) as pool:
-    list(pool.map(collect,[(c,'google') for c in 'US GB CA AU NZ IE VN DE FR IN JP BR ES IT MX KR NL ZA ID PH TH PL TW TR AR CH SE SG MY PT'.split()]))
-if time.gmtime().tm_hour%6==0 or not list(out.glob('*-youtube.json')):
-    for c in 'US GB CA AU NZ IE VN'.split():collect((c,'youtube'))
+if __name__=='__main__':
+    cooldown=out/'youtube-retry.json'
+    retry=json.loads(cooldown.read_text()) if cooldown.exists() else {}
+    if time.time()>=retry.get('after',0):
+        markets='US GB CA AU NZ IE VN'.split()
+        start=retry.get('start',0)
+        for i in range(len(markets)):
+            pos=(start+i)%len(markets)
+            if collect((markets[pos],'youtube'))=='limited':
+                cooldown.write_text(json.dumps({'after':int(time.time())+21600,'start':(pos+1)%len(markets)}))
+                break
+    for c in 'US GB CA AU NZ IE VN DE FR IN JP BR ES IT MX KR NL ZA ID PH TH PL TW TR AR CH SE SG MY PT'.split():
+        if collect((c,'google'))=='limited':break
