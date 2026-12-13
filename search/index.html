@@ -66,7 +66,7 @@ async function refresh(force=false){
  const file=geo+'-'+source,k='searchlight:v1:'+file
  const saved=readCache(k),age=Date.now()-saved.checked
  if(!displaySaved(saved,source))show([],'Checking '+current()[1]+'…')
- const ttl=saved.failed?900000:yt?21600000:3600000
+ const ttl=saved.failed?900000:yt?21600000:900000
  if(force||!(age>=0&&age<ttl))await requestFeed(k,file)
  if(id!==seq||imports[key()])return
  if(displaySaved(readCache(k),source))return
