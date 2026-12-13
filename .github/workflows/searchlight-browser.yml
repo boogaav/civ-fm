@@ -1,0 +1,23 @@
+name: Searchlight browser check
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/searchlight-browser.yml']
+permissions: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: npm install --ignore-scripts playwright-core@1.55.0
+      - run: |
+          node <<'JS'
+          const {chromium}=require('playwright-core');(async()=>{
+          let b=await chromium.launch({channel:'chrome',headless:true});try{
+          let p=await b.newPage();let errors=[];p.on('pageerror',e=>errors.push(e.message));for(let i=0;i<6;i++){await p.goto('https://civ.fm/search/?us='+Date.now());if(await p.locator('#times').count())break;await new Promise(resolve=>setTimeout(resolve,10000))}p.setDefaultTimeout(10000);await p.locator('#times').waitFor();console.log('globe',await p.locator('#map canvas').count())
+          console.log((await p.locator('body').innerText()).slice(0,500))
+          for(let name of ['1H','4H','7D','30D','24H','Both','YouTube','Google','Emerging','Problems','Money','Content gaps','Trending','Opportunities','Radar'])await p.getByRole('button',{name,exact:true}).click()
+          await p.locator('[data-save]').first().click();await p.getByText('Watchlist',{exact:true}).click();await p.locator('.topic').first().click();await p.locator('[data-review]').selectOption({label:'1'});await p.getByText('Content gaps',{exact:true}).click();console.log(await p.locator('#rows').innerText())
+          await p.setViewportSize({width:375,height:812});console.log(await p.evaluate(()=>document.body.scrollWidth));if(errors.length)throw Error(errors.join(' '));await p.getByText('YouTube',{exact:true}).click();await p.getByText('Radar',{exact:true}).click();await p.locator('#file').setInputFiles({name:'test.csv',mimeType:'text/csv',buffer:Buffer.from('RISING\\ncalculator,+350%'.replace('\\n','\n'))});await p.locator('.topic').first().waitFor();console.log('CSV passed');try{await p.goto('https://search.civ.fm/');console.log('HTTPS',await p.title())}catch(e){console.log(e.message)}
+          }finally{await b.close()}})()
+          JS
