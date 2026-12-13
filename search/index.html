@@ -20,7 +20,42 @@ function show(data,note){
  $('#note').textContent=note;$('#rows').replaceChildren()
  data.forEach(([q,v],i)=>{let el=document.createElement('a');el.className='row';el.target='_blank';el.rel='noopener';el.href=explore(q);el.title='View 24-hour interest';el.innerHTML='<i></i><span></span><b></b>';[String(i+1).padStart(2,'0'),q,v||'↗'].forEach((x,j)=>el.children[j].textContent=x);$('#rows').append(el)})
 }
-async function refresh(){
+const memory=new Map(), pending=new Map()
+function readCache(k){
+ try{return JSON.parse(localStorage.getItem(k))||memory.get(k)||{}}catch{return memory.get(k)||{}}
+}
+function writeCache(k,v){
+ memory.set(k,v)
+ try{localStorage.setItem(k,JSON.stringify(v))}catch{}
+}
+function requestFeed(k,file){
+ if(pending.has(k))return pending.get(k)
+ const task=(async()=>{
+  try{
+   const r=await fetch('https://raw.githubusercontent.com/boogaav/civ-fm/main/search/data/'+file+'.json',{cache:'no-cache',signal:AbortSignal.timeout(9000)})
+   if(!r.ok)throw Error()
+   const {at,rows}=await r.json()
+   if(!Number.isFinite(at)||!Array.isArray(rows)||!rows.length||!rows.every(x=>Array.isArray(x)&&typeof x[0]==='string'&&Number.isFinite(x[2])))throw Error()
+   const old=readCache(k)
+   if(old.at>at)throw Error()
+   writeCache(k,{at,rows,checked:Date.now()})
+  }catch{
+   writeCache(k,{...readCache(k),failed:true,checked:Date.now()})
+  }
+ })().finally(()=>pending.delete(k))
+ pending.set(k,task)
+ return task
+}
+function displaySaved(saved,source){
+ if(!saved.rows?.length)return false
+ const now=Date.now()/1000
+ const rows=source==='youtube'?saved.rows:saved.rows.filter(x=>now-x[2]<86400&&now>=x[2])
+ const stale=!rows.length||now-saved.at>(source==='youtube'?25200:7200)
+ if(stale)$('#period').textContent='Saved snapshot'
+ show(rows.length?rows:saved.rows,(saved.failed?'Refresh unavailable · Saved ':stale?'Last saved ':'Updated ')+new Date(saved.at*1000).toLocaleString())
+ return true
+}
+async function refresh(force=false){
  $('#embed').replaceChildren()
  const id=++seq,geo=menu.value,source=yt?'youtube':'google'
  $('#g').setAttribute('aria-pressed',!yt);$('#y').setAttribute('aria-pressed',yt)
@@ -28,18 +63,20 @@ async function refresh(){
  $('#source').href=yt?explore():'https://trends.google.com/trending?geo='+geo+'&hours=24'
  $('#help').textContent=yt?'YouTube Search · Countrywide queries start at 7 days. Open any phrase for 24-hour interest.':'Google Search · Approximate traffic. Select a phrase for 24-hour interest.'
  if(imports[key()])return show(imports[key()],'Imported CSV · Refresh to return to the feed.')
- show([],'Checking '+current()[1]+'…')
- try{
- const r=await fetch('https://raw.githubusercontent.com/boogaav/civ-fm/main/search/data/'+geo+'-'+source+'.json',{cache:'no-store',signal:AbortSignal.timeout(9000)})
- if(!r.ok)throw Error()
- const {at,rows}=await r.json();if(id!==seq)return
- let now=Date.now()/1000,items=rows.filter(x=>now-x[2]<86400&&now>=x[2])
- if(!items.length)throw Error()
- show(items,'Updated '+new Date(at*1000).toLocaleString())
- }catch{
- if(id!==seq)return
- show([],yt?'No cached YouTube data. If the Google widget is unavailable, open Trends below.':'No recent snapshot for '+current()[1]+'. Open Google Trends below or import its CSV.')
+ const file=geo+'-'+source,k='searchlight:v1:'+file
+ const saved=readCache(k),age=Date.now()-saved.checked
+ if(!displaySaved(saved,source))show([],'Checking '+current()[1]+'…')
+ const ttl=saved.failed?900000:yt?21600000:3600000
+ if(force||!(age>=0&&age<ttl))await requestFeed(k,file)
+ if(id!==seq||imports[key()])return
+ if(displaySaved(readCache(k),source))return
+ show([],yt?'No saved YouTube results yet. Try the Google Trends widget or import a CSV.':'No recent snapshot for '+current()[1]+'. Open Google Trends below or import its CSV.')
  if(yt&&geo.length===2){
+ const button=document.createElement('button')
+ button.textContent='Load Trends widget'
+ $('#embed').append(button)
+ button.onclick=()=>{
+ button.remove()
  const frame=document.createElement('iframe')
  frame.title='YouTube Search from Google Trends'
  frame.style='border:0;width:100%;height:320px'
@@ -62,7 +99,7 @@ if(!rows.length){$('#help').textContent='Use a CSV under 2 MB with a Trends or Q
 imports[k]=rows;refresh()}
 
 $('#g').onclick=()=>{yt=false;refresh()};$('#y').onclick=()=>{yt=true;refresh()}
-$('#retry').onclick=()=>{delete imports[key()];refresh()}
+$('#retry').onclick=()=>{delete imports[key()];refresh(true)}
 function baseZoom(){let el=$('#map');return Math.log2(Math.min(el.clientWidth,el.clientHeight)*.91*Math.PI/512)}
 function center(reset=false){if(!map)return;let [code,,lat,lon]=current();if(map.getLayer('selected'))map.setFilter('selected',['==','code',code]);map.easeTo({center:[lon,lat],zoom:reset?baseZoom():map.getZoom(),duration:600})}
 menu.onchange=()=>{refresh();center()}
