@@ -1,6 +1,5 @@
 # Implementation tracker
-Owner of approval is Booga. Sprint 0 is at founder review. No Sprint 1 work
-is authorized. IDs map to PRD sections. Automated iterations paused.
+Owner of approval is Booga. Sprint 0 approved by Booga on 2026-12-18 (Vietnam time). Sprint 1 — Discover Earth is authorized. Production deployment and main merge remain prohibited. IDs map to PRD sections.
 
 | Task | Requirement | Sprint | Description | Depends on | Acceptance | Status | Implementation | Test evidence | Commit | Limitation | Next action |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -9,7 +8,7 @@ is authorized. IDs map to PRD sections. Automated iterations paused.
 | F03 | §§12,28 | 0 | Define relational model | F01 | Test valid links, invalid writes and rollback | Done | db/catalog.sql and DATA_MODEL.md | Six rejections and rollback passed | e114ee5, c4b0a2e | Catalog subset executable | Validate source fields after approval |
 | F04 | §§26,29 | 0 | Automate regression checks | F01 | Offline checks pass on GitHub | Done | tests and platform.yml | Five Node passes and CI 50075017822 | 0e3d382, e114ee5 | No mobile journey | Add browser parity in Sprint 1 |
 | F05 | §§16–18,25,28 | 0 | Record delivery and discovery gates | F02,F03,F04 | Cover deployment, SEO, AI and security | Done | DEPLOYMENT.md, SEO_STRATEGY.md, AI_DISCOVERY.md, SECURITY.md | TEST_PLAN.md and rollback rehearsal | 6c5dfde | No staging migration | Review gates |
-| F06 | §§25,31 | 0 | Founder review | F01–F05 | PR and tracker available | Review | SPRINT_0.md and this tracker | See TEST_PLAN.md | PR head | Approval pending | Await Booga |
-| D01 | §§6,13,28 | 1 | Verify Vietnam kite sources and reuse rights | Founder approval | Every fact attributable and dated | Blocked | — | — | — | No verified catalog | Audit sources first |
+| F06 | §§25,31 | 0 | Founder review | F01–F05 | PR and tracker available | Done | SPRINT_0.md and this tracker | See TEST_PLAN.md | PR head | Founder approved Sprint 1 only | Proceed to D01 |
+| D01 | §§6,13,28 | 1 | Verify Vietnam kite sources and reuse rights | Founder approval | Every fact attributable and dated | Ready | — | — | — | No verified catalog | Audit sources first |
 | D02 | §§12,18,28 | 1 | Shared projection and API | D01 | Stable IDs and validated responses | Backlog | — | — | — | Pending source review | Define fixtures |
 | D03 | §§8,16,17,28 | 1 | Globe, static directory and filters | D02 | Mobile, no-JS pages, analytics and parity pass | Backlog | — | — | — | Pending projection | Test shared IDs |
