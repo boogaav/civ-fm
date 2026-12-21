@@ -25,6 +25,8 @@ jobs:
           node build_guide.mjs
           node api/bake.mjs
           node api/build_localities.mjs
+          node discover/build.mjs
+          node --check discover/atlas.js
           git diff --exit-code
           node --test
       - run: bash tests/schema.sh
