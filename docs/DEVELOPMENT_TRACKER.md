@@ -1,5 +1,5 @@
 # Implementation tracker
-Owner of approval is Booga. Sprint 0 approved by Booga on 2026-12-18 (Vietnam time). Sprint 1 — Discover Earth is authorized. Production deployment and main merge remain prohibited. IDs map to PRD sections.
+Owner of approval is Booga. Sprint 0 approved by Booga on 2026-12-18 (Vietnam time). Sprint 1 — Discover Earth is authorized. Booga authorized the current Sprint 1 preview release via PR #1 and the corresponding civfm-api deployment on 2026-12-21. Future merges and deployments require separate approval. IDs map to PRD sections.
 
 | Task | Requirement | Sprint | Description | Depends on | Acceptance | Status | Implementation | Test evidence | Commit | Limitation | Next action |
 |---|---|---|---|---|---|---|---|---|---|---|---|

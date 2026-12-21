@@ -72,6 +72,7 @@ body {
   text-decoration: none; pointer-events: auto;
 }
 .pages a:hover { color: var(--ink); }
+@media (max-width: 380px) { .pages { gap: 9px } }
 
 /* ---------- sub-dial (channel subsections) ---------- */
 #subdial {

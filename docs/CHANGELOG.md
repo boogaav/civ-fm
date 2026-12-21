@@ -4,3 +4,8 @@
 - Added a disposable PostgreSQL catalog contract and rollback checks.
 - Documented future domain ownership, migration gates and founder review.
 - No public application, feed, infrastructure or production data change.
+
+# Sprint 1 · Discovery preview release · 2026-12-21
+- Added Discover to the globe navigation, with two Vietnam town guides and two area guides.
+- Added four discovery reads and their OpenAPI contract to civfm-api.
+- Preview pages remain noindex. School and experience results are empty pending verification.
