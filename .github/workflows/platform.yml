@@ -27,6 +27,8 @@ jobs:
           node api/build_localities.mjs
           node discover/build.mjs
           node --check discover/atlas.js
+          node --check discover/events.js
           git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard -- discover api/v1)"
           node --test
       - run: bash tests/schema.sh

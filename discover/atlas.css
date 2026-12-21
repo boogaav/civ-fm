@@ -8,7 +8,7 @@ main { display: grid; grid-template-columns: 2fr 3fr; align-items: center; gap: 
 h1 { font-size: clamp(52px, 6vw, 80px); letter-spacing: -.065em; line-height: 1; margin: 16px 0 }
 p, small, header span, figcaption { color: #bad2d3 }
 label { margin: 28px 0 0 }
-input { display: block; width: 100%; margin: 7px 0; background: #11282d; border: 1px solid #547378; padding: 13px; border-radius: 10px; color: white; font: 16px system-ui }
+input, select { display: block; width: 100%; margin: 7px 0; background: #11282d; border: 1px solid #547378; padding: 13px; border-radius: 10px; color: white; font: 16px system-ui }
 input::placeholder { color: #abc3c6 }
 ul { list-style: none; padding: 0 }
 li { border-bottom: 1px solid #345055; padding: 6px 0 18px }
@@ -28,4 +28,20 @@ svg a:hover, svg a:focus { fill: #ffdf80 }
 @media (max-width: 760px) {
   main { display: flex; flex-direction: column; align-items: stretch; margin: 24px 0 }
   header span { font-size: 12px }
+}
+nav, dt { font-size: 14px; color: #bad2d3 }
+dd { margin: 3px 0 14px }
+h2 { font-size: 20px; margin: 30px 0 0 }
+.globe { display: inline-block; background: #a7f9cf; color: #08191e; padding: 13px 18px; border-radius: 10px; font-weight: 650; text-decoration: none }
+.globe:hover { background: #d1ffe7; color: #08191e }
+svg a[aria-current] { fill: #ffdf80 }
+.town-link { display: inline-block; padding: 10px 0; font-size: 15px }
+.town-link + small { display: block }
+
+.filters { display: grid; grid-template-columns: minmax(140px, 1fr) minmax(0, 1.25fr); gap: 10px }
+.filters select { height: 48px; padding: 0 8px }
+.filters input { height: 48px }
+@media (max-width: 390px) {
+  .filters { grid-template-columns: 1fr }
+  .filters label { margin-top: 8px }
 }
