@@ -60,3 +60,19 @@ both associate My Hoa with their operations. The [IKO school page](https://www.i
 corroborates the C2Sky name and area. No certification, ownership or inventory
 assertions follow from this review. These remain research leads. Spot-level
 geography and provider field permissions remain unresolved.
+
+## Area guides and coordinate review · 2026-12-21
+
+The two spot previews reuse the reviewed destination associations above.
+The [GeoNames entry for Mui Ne](https://www.geonames.org/7304197/mui-ne.html)
+is a populated place. [Beach photography on Commons](https://commons.wikimedia.org/wiki/File:Vietnam,_Mui_Ne_beach,_Kitesurfing.jpg)
+cannot establish current launch access or a verified entry point. No beach
+or lagoon launch coordinates were established in this review. Keep those
+fields absent. Each globe link explicitly identifies the associated town.
+
+The projection in api/worker/src/publication.js accepts only curated inputs.
+A person must verify supporting material and reuse terms before approving a
+record. A matching status string alone cannot establish rights. The synthetic
+school tests exercise minimum identity, operation, source and field checks.
+No school records have been admitted. Future school intake also needs current
+permission evidence, review renewal and withdrawal handling.

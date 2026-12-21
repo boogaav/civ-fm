@@ -76,3 +76,16 @@ and directory to Phan Rang. Both town guides remained navigable, including
 the Phan Rang link without JavaScript. The globe centered on the town at
 zoom 8. Some tile requests were aborted during navigation or teardown.
 No claim of full tile coverage, deployed API behavior or launch verification.
+
+## Spot previews and publication checks · 2026-12-21
+At 8de9cbe all 20 Node tests, generator parity, syntax checks and temporary
+PostgreSQL rollback passed. T-004 covers synthetic school and spot exclusions.
+T-005 and T-032 check both area pages against source data and structured
+markup. T-006 covers area search by locality and accented name only.
+
+In Chrome at widths 360 and 1280, follow the Phan Rang guide to My Hoa
+Lagoon, the footer link to Mui Ne Beach and the breadcrumb to Mui Ne.
+The local test verified both headings, spot_view, no horizontal overflow,
+and the first area link with scripts disabled. The separate Phan Rang globe
+check reached zoom 8. Some tile requests were interrupted during navigation
+or teardown. No claim of full basemap coverage or deployed route testing.

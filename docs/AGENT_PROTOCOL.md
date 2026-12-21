@@ -36,3 +36,12 @@ for editorial summaries and their dated citations. GeoNames attribution covers
 the locality fields only. Never interpret the resulting geometry as the
 location of a launch, school or lesson. The static collection carries the
 same records without query processing.
+
+### Spot areas · development preview
+GET /v1/spots?country=VN&vertical=kitesurfing&q=My%20Hoa searches town and
+area names. Filter rules follow /v1/localities. The results array carries
+stable IDs, the associated localityId, editorial text, retrieval and review
+dates, and supporting source links. The static equivalent is api/v1/spots.json.
+An empty array means no matching reviewed records. Precision is area only.
+No coordinates, current access, safety, inventory or price are inferred.
+Never substitute the associated town location for a launch point.
