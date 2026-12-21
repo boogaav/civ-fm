@@ -1,0 +1,8498 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-21T17:19:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 327775937,
+  "lat": 51.1362563,
+  "lon": 2.6781456,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 340617390,
+  "lat": 37.5718363,
+  "lon": -122.2786183,
+  "tags": {
+    "leisure": "pitch",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 371238520,
+  "lat": 53.8963561,
+  "lon": 11.4598585,
+  "tags": {
+    "loc_name": "Micha´s Surfcenter",
+    "name": "Surfcenter Wismar",
+    "phone": "+493841213229",
+    "shop": "sports",
+    "sport": "windsurfing;surfing;kitesurfing;skiing;snowboarding",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 454209465,
+  "lat": 41.1969808,
+  "lon": 9.3072726,
+  "tags": {
+    "name": "Porto Liscia",
+    "natural": "bay",
+    "sport": "kitesurfing",
+    "wikidata": "Q49388680"
+  }
+},
+{
+  "type": "node",
+  "id": 458123631,
+  "lat": 45.8044157,
+  "lon": 10.8431397,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kite Club Malcesine",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 741139565,
+  "lat": 29.4524636,
+  "lon": 32.7514693,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Club Mistral",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 881850305,
+  "lat": 36.3495510,
+  "lon": 27.9479887,
+  "tags": {
+    "leisure": "pitch",
+    "name": "Meltemi Kiteboarding",
+    "sport": "kitesurfing",
+    "website": "http://meltemi-kiteboarding.com"
+  }
+},
+{
+  "type": "node",
+  "id": 886005685,
+  "lat": 10.9417594,
+  "lon": 108.1947283,
+  "tags": {
+    "addr:city": "Mui Ne, Phan Thiet",
+    "addr:housenumber": "52a",
+    "addr:postcode": "KP3",
+    "addr:street": "Nguyen Dinh Chieu",
+    "check_date:currency:XBT": "2023-08-08",
+    "currency:XBT": "yes",
+    "leisure": "sports_centre",
+    "name": "Surf Point Vietnam",
+    "phone": "+84 1673422136",
+    "sport": "kitesurfing",
+    "website": "https://www.surfpoint-vietnam.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 896353589,
+  "lat": 41.7130418,
+  "lon": 8.8154150,
+  "tags": {
+    "leisure": "pitch",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 946788601,
+  "lat": 43.3872390,
+  "lon": 4.8514345,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Baie de Carteau",
+    "source": "Bing",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 946788627,
+  "lat": 43.4215723,
+  "lon": 4.7306028,
+  "tags": {
+    "amenity": "training",
+    "leisure": "sports_centre",
+    "name": "Absolute Kite Boarding",
+    "source": "Bing",
+    "sport": "kitesurfing",
+    "training": "sport"
+  }
+},
+{
+  "type": "node",
+  "id": 975731790,
+  "lat": -3.6242372,
+  "lon": -38.7320551,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kiteline",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 988314317,
+  "lat": -3.6252497,
+  "lon": -38.7290871,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Blue Wind",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 1128590012,
+  "lat": 44.5327279,
+  "lon": 6.4312004,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Spot de Boscodon",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 1201912548,
+  "lat": 64.5954902,
+  "lon": 39.7898817,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Спортивный клуб виндсерфинга и кайтинга",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 1203725438,
+  "lat": 44.7546476,
+  "lon": -1.1338093,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "KiteSurf and WindSurf",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 1281833930,
+  "lat": 45.8030969,
+  "lon": 9.0865106,
+  "tags": {
+    "addr:city": "Como",
+    "addr:housenumber": "149",
+    "addr:postcode": "22100",
+    "addr:street": "Via Milano",
+    "contact:instagram": "coreshop",
+    "name": "Coreshop",
+    "shop": "sports",
+    "sport": "kitesurfing;surfing;sup",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1304997236,
+  "lat": 53.8512393,
+  "lon": 10.6940585,
+  "tags": {
+    "addr:city": "Lübeck",
+    "addr:housenumber": "64",
+    "addr:postcode": "23564",
+    "addr:street": "Sankt-Jürgen-Ring",
+    "name": "Surf-Center Lübeck",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00; PH closed",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "phone": "+49 451 796482",
+    "shop": "sports",
+    "sport": "surfing;windsurfing;kitesurfing;wing;wakeboarding;sup;snowboarding",
+    "website": "https://www.surf-center.de/",
+    "wheelchair": "limited",
+    "wheelchair:step_height": "20"
+  }
+},
+{
+  "type": "node",
+  "id": 1388510775,
+  "lat": 53.9962440,
+  "lon": -10.0545125,
+  "tags": {
+    "name": "Pure Magic",
+    "sport": "kitesurfing",
+    "tourism": "hotel",
+    "website": "https://puremagic.ie/"
+  }
+},
+{
+  "type": "node",
+  "id": 1479315974,
+  "lat": 43.5080225,
+  "lon": 16.4347882,
+  "tags": {
+    "addr:city": "Split",
+    "addr:housenumber": "3",
+    "addr:postcode": "21000",
+    "addr:street": "Trumbićeva obala",
+    "clothes": "yes",
+    "contact:instagram": "waveshop.hr",
+    "name": "Wave",
+    "shop": "sports",
+    "sport": "surfing;kitesurfing;snowboard;sup;skateboard",
+    "website": "https://waveshop.hr",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1687084831,
+  "lat": 52.1021052,
+  "lon": 4.2679633,
+  "tags": {
+    "addr:city": "'s-Gravenhage",
+    "addr:country": "NL",
+    "addr:housenumber": "62",
+    "addr:postcode": "2583DL",
+    "addr:street": "Vissershavenweg",
+    "name": "SHAKA",
+    "note": "Snowboards, surfboards",
+    "opening_hours": "Mo 12:00-18:00; Tu-Sa 10:00-18:00; Su 12:00-18:00",
+    "phone": "+31 70 358 4800",
+    "shop": "sports",
+    "source": "BAG",
+    "source:date": "2013-11-26",
+    "sport": "surfing;kitesurfing;snowboarding",
+    "url": "https://www.eurofun.nl",
+    "website": "https://shaka.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 1722894754,
+  "lat": 42.8411453,
+  "lon": 3.0431148,
+  "tags": {
+    "addr:housenumber": "15",
+    "addr:street": "Zone Artisanale",
+    "amenity": "surf_school",
+    "fixme": "ameliorer placement car pas en permanance sur la plage",
+    "name": "Sky Fly",
+    "phone": "+33 6 75 42 26 91;+33 9 54 48 89 83",
+    "sport": "kitesurfing",
+    "website": "https://www.sky-fly.com/",
+    "wheelchair": "yes",
+    "wheelchair:description": "Label Tourisme & Handicap"
+  }
+},
+{
+  "type": "node",
+  "id": 1802084643,
+  "lat": 56.7766687,
+  "lon": 38.8346433,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Cерф-кайт станции «BOARDSOUL»",
+    "sport": "kitesurfing",
+    "url": "http://www.boardsoul.ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 1828415085,
+  "lat": 39.4095484,
+  "lon": -9.2020263,
+  "tags": {
+    "building": "school",
+    "leisure": "sports_centre",
+    "name": "Clube de Vela da Lagoa",
+    "sport": "canoe;sailing;windsurfing;kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 1867118911,
+  "lat": 39.0444327,
+  "lon": 8.5489452,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kite Sardegna",
+    "sport": "kitesurfing",
+    "website": "http://www.kitesardegna.it/index.html",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1909577761,
+  "lat": 54.6274458,
+  "lon": 13.2315786,
+  "tags": {
+    "amenity": "surf_school",
+    "email": "kontakt@ruegen-piraten.de",
+    "leisure": "sports_centre",
+    "name": "Rügen Piraten",
+    "phone": "+4938391 89898",
+    "sport": "surfing;kitesurfing;sailing",
+    "website": "https://www.ruegen-piraten.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 2019998067,
+  "lat": 47.8474565,
+  "lon": 12.4746031,
+  "tags": {
+    "name": "Kitezone",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 2034557394,
+  "lat": 55.4936223,
+  "lon": 21.2454383,
+  "tags": {
+    "addr:city": "Svencelė",
+    "addr:contact": "yes",
+    "addr:housenumber": "49A",
+    "addr:street": "Svencelės g.",
+    "description": "Jėgos aitvarų ir buriavimo centras",
+    "leisure": "sports_centre",
+    "name": "Svencelė - kite and wake spot",
+    "sport": "wakeboarding;kitesurfing;kiteboarding;sup",
+    "tourism": "attraction",
+    "website": "http://www.svencele.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 2449181508,
+  "lat": 43.5449867,
+  "lon": 3.9710289,
+  "tags": {
+    "name": "Axel'Air",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://www.axelair.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 2452689751,
+  "lat": 34.8174488,
+  "lon": 33.5483241,
+  "tags": {
+    "club": "sport",
+    "name": "Kitemed Kitesurfing School",
+    "sport": "surfing;kitesurfing",
+    "website": "https://www.kitemed.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 2470903272,
+  "lat": 43.6574579,
+  "lon": 7.1949749,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Spot de Kitesurf de Saint-Laurent Du Var",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 2470907668,
+  "lat": 43.5351792,
+  "lon": 7.0382870,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Spot de Kitesurf du PalmBeach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 2470911317,
+  "lat": 43.4119345,
+  "lon": 6.7388512,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Spot de Kitesurf de Fréjus",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 2505945076,
+  "lat": 45.8579973,
+  "lon": 9.3692828,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 2615171825,
+  "lat": -30.3221460,
+  "lon": -50.9060349,
+  "tags": {
+    "name": "Kitesurf",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 2657475591,
+  "lat": -20.4630491,
+  "lon": 57.3200007,
+  "tags": {
+    "leisure": "water_sports",
+    "lit": "no",
+    "name": "Kite Lagoon Le Morne",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 2757405215,
+  "lat": 28.7238042,
+  "lon": -13.8684933,
+  "tags": {
+    "addr:city": "Corralejo",
+    "addr:postcode": "35660",
+    "addr:street": "Avenida Pedro Y Guy Vandaele",
+    "name": "Red Shark",
+    "opening_hours": "Mo-Sa 09:00-20:00",
+    "phone": "+34 928 86 75 48",
+    "sport": "kitesurfing",
+    "website": "https://redsharkfuerteventura.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 2810442601,
+  "lat": 43.5311027,
+  "lon": 3.9385249,
+  "tags": {
+    "name": "Moana Shop",
+    "ref:FR:SIRET": "74981600500013",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://www.moanashop.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 2810442602,
+  "lat": 43.5292452,
+  "lon": 3.9244789,
+  "tags": {
+    "name": "Vague et Vent",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://www.moanashop.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 2936737411,
+  "lat": 41.4653876,
+  "lon": 9.0695397,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Eole Figari",
+    "sport": "kitesurfing;windsurfing",
+    "website": "https://eole-figari.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 2954119219,
+  "lat": 43.5058130,
+  "lon": 4.1383153,
+  "tags": {
+    "contact:website": "http://www.club30kite.com/",
+    "leisure": "sports_centre",
+    "name": "Club30kite",
+    "source": "survey2014",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 2966556283,
+  "lat": 52.9807824,
+  "lon": 5.4442418,
+  "tags": {
+    "addr:city": "Workum",
+    "addr:housenumber": "41",
+    "addr:postcode": "8711AB",
+    "addr:street": "Noard",
+    "name": "SoalSurf",
+    "shop": "sports",
+    "source": "BAG",
+    "source:date": "2014-07-16",
+    "sport": "surfing;kitesurfing;windsurfing",
+    "url": "https://soal.surf/nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2968805540,
+  "lat": 53.0536810,
+  "lon": 5.3787008,
+  "tags": {
+    "addr:city": "Makkum",
+    "addr:housenumber": "8",
+    "addr:postcode": "8754HC",
+    "addr:street": "De Holle Poarte",
+    "amenity": "surf_school",
+    "description": "Windsurfschule u. -verleih",
+    "leisure": "sports_centre",
+    "name": "Surf`nSail Makkum",
+    "rental": "yes",
+    "shop": "sports",
+    "source": "BAG",
+    "source:date": "2014-07-18",
+    "sport": "surfing;windsurfing;kitesurfing;stand_up_paddling"
+  }
+},
+{
+  "type": "node",
+  "id": 3075523753,
+  "lat": 39.7828122,
+  "lon": 3.1347350,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kitesurf School",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 3294254061,
+  "lat": 16.1620568,
+  "lon": -22.9092160,
+  "tags": {
+    "name": "Kitekriol",
+    "opening_hours": "10:00-18:00",
+    "rental": "kitesurfing",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 3300486040,
+  "lat": 16.1622854,
+  "lon": -22.9111652,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 3404449364,
+  "lat": 56.0203800,
+  "lon": 8.1285580,
+  "tags": {
+    "amenity": "surf_school",
+    "leisure": "sports_centre",
+    "name": "Westwid Nord",
+    "shop": "water_sports",
+    "sport": "windsurfing;kitesurfing",
+    "standup_paddleboard_rental": "yes",
+    "website": "https://westwind.dk/shop/westwind-hvide-sande-22256p.html"
+  }
+},
+{
+  "type": "node",
+  "id": 3528434403,
+  "lat": 36.1867043,
+  "lon": -6.0262500,
+  "tags": {
+    "name": "Caños de Meca Kitesurf Spot",
+    "sport": "kitesurfing",
+    "website": "https://kitefuntarifa.com/kitesurf-spots-tarifa/kitesurf-spot-canos-de-meca.html"
+  }
+},
+{
+  "type": "node",
+  "id": 3585796131,
+  "lat": 36.0659690,
+  "lon": -5.6815050,
+  "tags": {
+    "email": "tarifa@club-mistral.com",
+    "leisure": "sports_centre",
+    "name": "Club Mistral",
+    "phone": "+34619340913",
+    "sport": "kitesurfing;windsurfing",
+    "website": "http://www.club-mistral.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 3587834913,
+  "lat": -6.2669846,
+  "lon": 39.5361435,
+  "tags": {
+    "club": "sport",
+    "name": "East African Extreme Kite",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 3635757331,
+  "lat": 52.4948780,
+  "lon": 9.3394273,
+  "tags": {
+    "addr:city": "Neustadt am Rübenberge",
+    "addr:housenumber": "19",
+    "addr:postcode": "31536",
+    "addr:street": "Ladenstraße",
+    "amenity": "surf_school",
+    "name": "Surfer’s Paradise",
+    "phone": "+49 5036 988119",
+    "sport": "windsurfing;kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 3655685340,
+  "lat": 43.5667635,
+  "lon": 4.1001072,
+  "tags": {
+    "description": "Water Action Sport School",
+    "leisure": "sports_centre",
+    "name": "FluidW",
+    "sport": "kitesurfing;wakeboarding"
+  }
+},
+{
+  "type": "node",
+  "id": 3700719130,
+  "lat": 53.4184159,
+  "lon": 7.0139556,
+  "tags": {
+    "name": "Kite-/Windsurfschule Windloop Emden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 3704904424,
+  "lat": -4.0320979,
+  "lon": 39.7194934,
+  "tags": {
+    "name": "pepea kite surfing",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 3713592379,
+  "lat": 5.1785345,
+  "lon": -52.6487756,
+  "tags": {
+    "name": "Kite Spot Kourou",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 3801859524,
+  "lat": 44.4977307,
+  "lon": 12.2825172,
+  "tags": {
+    "addr:city": "Ravenna",
+    "addr:housenumber": "25",
+    "addr:postcode": "48123",
+    "addr:street": "Via Teseo Guerra",
+    "check_date": "2026-04-05",
+    "club": "sport",
+    "contact:email": "info@adriaticowindclub.com",
+    "contact:fax": "+39 0544 448233",
+    "contact:phone": "+39 0544 448233",
+    "name": "Adriatico Wind Club",
+    "sport": "sailing;kitesurfing;windsurfing",
+    "website": "https://www.adriaticowindclub.com"
+  }
+},
+{
+  "type": "node",
+  "id": 3923196413,
+  "lat": -6.3355025,
+  "lon": 39.5538631,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Pilipili Uhuru Kite Zanzibar",
+    "sport": "kitesurfing",
+    "website": "https://www.uhurukite-zanzibar.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 3946481974,
+  "lat": 56.1058433,
+  "lon": 8.1698628,
+  "tags": {
+    "lifeguard": "no",
+    "name": "Kloster Surfspot",
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4012887385,
+  "lat": 51.8226899,
+  "lon": 3.9081199,
+  "tags": {
+    "addr:city": "Ouddorp",
+    "addr:housenumber": "26",
+    "addr:postcode": "3253LX",
+    "addr:street": "Westerweg",
+    "description": "surfschool en shop",
+    "name": "Natural High",
+    "opening_hours": "Mo-Su 09:30-18:00",
+    "shop": "sports",
+    "source": "BAG",
+    "source:date": "2016-03-13",
+    "sport": "windsurfing;surfing;kitesurfing",
+    "website": "https://www.natural-high.nl/surfshop/"
+  }
+},
+{
+  "type": "node",
+  "id": 4038341785,
+  "lat": 41.8249926,
+  "lon": 12.2064746,
+  "tags": {
+    "name": "Federazione Sportiva Kitesurf Italia",
+    "phone": "+39 347 577 8528",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4046852258,
+  "lat": 53.3102228,
+  "lon": -6.2329622,
+  "tags": {
+    "club": "sport",
+    "name": "UCD Kitesurf",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4054654772,
+  "lat": 47.9387146,
+  "lon": 7.0258717,
+  "tags": {
+    "description": "Zone de snowkite du Markstein, Plateau du Steinlebach, praticable par vents NE, E, W, NW . Vents dominants NE, SW (perturbé) .",
+    "leisure": "pitch",
+    "name": "Snowkite Markstein",
+    "sport": "kitesurfing",
+    "surface": "ground",
+    "website": "http://lavl.free.fr/site-parapente-vosges/Markstein-Snow-Kite.html"
+  }
+},
+{
+  "type": "node",
+  "id": 4054670024,
+  "lat": 47.9278698,
+  "lon": 7.0148390,
+  "tags": {
+    "description": "Zone de snowkite du Markstein, Dôme du Treh, praticable par toutes orientations du vent . Vents dominants SW, NE .",
+    "leisure": "pitch",
+    "name": "Snowkite Markstein",
+    "sport": "kitesurfing",
+    "surface": "ground",
+    "website": "http://lavl.free.fr/site-parapente-vosges/Markstein-Snow-Kite.html"
+  }
+},
+{
+  "type": "node",
+  "id": 4170335072,
+  "lat": 45.7167982,
+  "lon": -121.5260456,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kite surfing lessons",
+    "source": "visited site",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4190084560,
+  "lat": 40.7998367,
+  "lon": 9.6710701,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4190463345,
+  "lat": 40.5952907,
+  "lon": 9.7547330,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4214520323,
+  "lat": 45.4639586,
+  "lon": -74.0818057,
+  "tags": {
+    "addr:city": "Oka",
+    "addr:housenumber": "55",
+    "addr:province": "QC",
+    "addr:street": "Rue Notre-Dame",
+    "name": "Aerosport",
+    "shop": "sports",
+    "sport": "kitesurfing;surfing;kayaking"
+  }
+},
+{
+  "type": "node",
+  "id": 4215186934,
+  "lat": 46.1189603,
+  "lon": 12.3516921,
+  "tags": {
+    "addr:city": "Farra d'Alpago",
+    "addr:street": "Viale al Lago",
+    "description": "corsi di kite IKO PROGRESSION da maggio a settembre",
+    "leisure": "sports_centre",
+    "name": "SX scuola kite Lago di Santa Croce",
+    "opening_hours": "09:00-18:00",
+    "sport": "kitesurfing",
+    "sport_1": "SUP",
+    "website": "http://www.scuolakitelagosantacroce.it"
+  }
+},
+{
+  "type": "node",
+  "id": 4232292103,
+  "lat": 16.5971535,
+  "lon": -22.9106484,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kook Proof Activity Center",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4236313681,
+  "lat": 47.8960608,
+  "lon": 12.5273848,
+  "tags": {
+    "name": "KBC Kite Boarding Chiemsee e.V.",
+    "sport": "kitesurfing",
+    "website": "https://www.chiemsee-kiten.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 4237988697,
+  "lat": 47.9301427,
+  "lon": 12.4771051,
+  "tags": {
+    "name": "Kiteboarding Chiemsee e.V.",
+    "sport": "kitesurfing",
+    "website": "https://www.chiemsee-kiten.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 4299090272,
+  "lat": 52.9362065,
+  "lon": 5.4023878,
+  "tags": {
+    "name": "Kitesurf Spot Hindeloopen",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4299090273,
+  "lat": 52.8503703,
+  "lon": 5.4822560,
+  "tags": {
+    "name": "Kitesurf Spot Mirnser Klif",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4299104622,
+  "lat": 42.9708981,
+  "lon": 3.0181150,
+  "tags": {
+    "name": "Kitesurf Spot La Palme",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4370386790,
+  "lat": 37.7776269,
+  "lon": -122.4101199,
+  "tags": {
+    "name": "Best Kiteboarding",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://www.bestkiteboarding.com/en-us/imprint/"
+  }
+},
+{
+  "type": "node",
+  "id": 4380827466,
+  "lat": 60.2687423,
+  "lon": 28.9240601,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "кайт спот \"Жёлтая бухта\"",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4390731413,
+  "lat": 44.9072404,
+  "lon": 5.6710912,
+  "tags": {
+    "description": "Ecole de kitesurf et hydrofoil",
+    "leisure": "sports_centre",
+    "name": "Freekite",
+    "phone": "+33 6 26 90 28 15",
+    "sport": "kitesurfing",
+    "website": "http://www.freekiteschool.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4390731420,
+  "lat": 44.9072760,
+  "lon": 5.6710745,
+  "tags": {
+    "addr:city": "Treffort",
+    "addr:postcode": "38650",
+    "addr:street": "Sous Jullières",
+    "description": "Ecole de kitesurf",
+    "leisure": "sports_centre",
+    "name": "Teknikite",
+    "phone": "+33 6 19 41 28 27",
+    "sport": "kitesurfing",
+    "website": "https://www.teknikite.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4403306847,
+  "lat": 54.6338341,
+  "lon": 18.5120195,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "RewaSurf",
+    "sport": "windsurfing;kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4408174136,
+  "lat": 55.4230317,
+  "lon": 8.3843996,
+  "tags": {
+    "contact:website": "https://clubfanoe.dk/",
+    "name": "Kites & Coffee",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "phone": "+45 36 92 56 66",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://clubfanoe.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 4409310492,
+  "lat": 42.0407657,
+  "lon": 3.1932640,
+  "tags": {
+    "name": "eoliskite",
+    "shop": "sports",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4440830690,
+  "lat": -6.2800160,
+  "lon": 39.5370023,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Zanzibar Kite Paradise - Kitesurf Center",
+    "name:en": "Zanzibar Kite Paradise - Kitesurf Center",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4508453364,
+  "lat": 52.4831488,
+  "lon": 4.5777761,
+  "tags": {
+    "name": "Wijk aan Zee Bunker",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4508456414,
+  "lat": 52.4701579,
+  "lon": 4.5669325,
+  "tags": {
+    "name": "Wijk aan zee: Pier",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4508458788,
+  "lat": 52.4576685,
+  "lon": 4.5547375,
+  "tags": {
+    "name": "IJmuiden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4508462925,
+  "lat": 52.6327463,
+  "lon": 5.1208992,
+  "tags": {
+    "name": "Schellinkhout",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4564504589,
+  "lat": 7.7985173,
+  "lon": 98.3362977,
+  "tags": {
+    "addr:street": "Viset Road",
+    "name": "KiteZone Kitesurfing",
+    "name:en": "KiteZone Kitesurfing",
+    "name:th": "KiteZone Kitesurfing",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "surfboard:rental": "yes",
+    "website": "https://kitesurfthailand.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4579195131,
+  "lat": 12.3447896,
+  "lon": 99.9977917,
+  "tags": {
+    "email": "yodakiteschool@gmail.com",
+    "name": "Yoda Kite School",
+    "name:en": "Yoda Kite School",
+    "phone": "+66087176428",
+    "shop": "water_sports",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4739622922,
+  "lat": 10.9445927,
+  "lon": 108.1995992,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kitewell",
+    "name:en": "Kitewell",
+    "name:ru": "Kite Well Кайт станция",
+    "sport": "kitesurfing;surfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4784757521,
+  "lat": 23.1934126,
+  "lon": -81.1210378,
+  "tags": {
+    "addr:city": "Varadero",
+    "addr:housenumber": "Km17",
+    "addr:street": "Autopista Sur",
+    "email": "caribbefinanza@gmail.com",
+    "mobile": "+53 59044875",
+    "name": "Escuela de Kiteboarding Caribbean Riders",
+    "name:en": "Caribbean Riders Kiteboarding school",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "payment:cash": "yes",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://varaderokiteschool.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4804535000,
+  "lat": -20.4545800,
+  "lon": 57.3121315,
+  "tags": {
+    "addr:city": "Le Morne",
+    "contact:email": "info@prydeclub.com",
+    "facebook": "https://www.facebook.com/PrydeClubMauritius/",
+    "leisure": "sports_centre",
+    "name": "Pryde Club",
+    "opening_hours": "8:00 - 18:00",
+    "phone": "+23059891060",
+    "sport": "surfing;kitesurfing",
+    "website": "https://prydeclub.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4805721566,
+  "lat": 28.1357762,
+  "lon": -14.2447665,
+  "tags": {
+    "air_conditioning": "no",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "René Egli Center - Windsurf + Kitesurf + Wing-Foil",
+    "shop": "water_sports",
+    "sport": "kitesurfing",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4846420786,
+  "lat": -31.7724788,
+  "lon": -52.2264665,
+  "tags": {
+    "name": "Pro Wind",
+    "shop": "sports",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 4869124424,
+  "lat": 40.0357752,
+  "lon": 18.0151302,
+  "tags": {
+    "email": "info@kitesurf24.it",
+    "leisure": "pitch",
+    "name": "Salento Coast Ovest Kitesurf",
+    "phone:mobile": "+39 338 8389343",
+    "sport": "kitesurfing",
+    "website": "https://www.kitesurf24.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 4936530696,
+  "lat": 42.8961479,
+  "lon": 10.7835805,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Surf Relax",
+    "opening_hours": "09:00 - 19:00",
+    "sport": "kitesurfing",
+    "website": "https://surfrelax.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 4972864624,
+  "lat": 54.4744537,
+  "lon": 10.0288320,
+  "tags": {
+    "name": "Wassersport Schwedeneck",
+    "shop": "sports",
+    "sport": "windsurfing;kitesurfing",
+    "website": "https://www.wassersport-schwedeneck.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 4993126743,
+  "lat": 34.6760270,
+  "lon": 33.0412410,
+  "tags": {
+    "name": "Kitehouse Cyprus",
+    "name:en": "Kitehouse Cyprus",
+    "name:ru": "Кайт оборудование",
+    "shop": "outdoor",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5032079022,
+  "lat": 10.9424833,
+  "lon": 108.1958841,
+  "tags": {
+    "addr:housenumber": "22",
+    "addr:postcode": "801090",
+    "addr:street": "Nguyễn Đình Chiểu",
+    "email": "info@kitefamily.ru",
+    "leisure": "sports_centre",
+    "name:ru": "KITEPIRATE & KITEFAMILY кайт серф школа",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "operator": "Евгений",
+    "phone": "+84-121-707-44-86",
+    "sport": "kitesurfing",
+    "website": "https://kitefamily.ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 5046352966,
+  "lat": 12.1271743,
+  "lon": -68.8240560,
+  "tags": {
+    "description": "Kiteschool and Kiteshop at the St Joris Bay",
+    "email": "info@awasalu-kiteboarding.com",
+    "leisure": "sports_centre",
+    "name": "Awa Salu kiteboarding, kitesurf school and rental",
+    "phone": "+599 9 510 8264",
+    "reservation": "recommended",
+    "sport": "kitesurfing",
+    "toilets": "no",
+    "website": "https://awasalu-kiteboarding.com/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5059236526,
+  "lat": 38.8470487,
+  "lon": 0.1115382,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kiteschool Costablanca",
+    "name:es": "Costa Blanca Kiteschool",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://www.costablancakiteschool.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5093346833,
+  "lat": 53.5952206,
+  "lon": 6.6589012,
+  "tags": {
+    "amenity": "kite_school",
+    "leisure": "sports_centre",
+    "name": "World of Wind",
+    "rental": "yes",
+    "shop": "sports",
+    "sport": "sailing;land sailing;kite buggy;kite landboard;kitesurfing;windsurfing;wingsurfing;stand_up_paddling",
+    "website": "https://www.worldofwind.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 5132200221,
+  "lat": 45.3319753,
+  "lon": 35.3919761,
+  "tags": {
+    "leisure": "pitch",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5239357494,
+  "lat": -21.3429277,
+  "lon": 55.4659714,
+  "tags": {
+    "name": "Spot de kitesurfing de Saint-Pierre",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5260860438,
+  "lat": -4.5259227,
+  "lon": -37.7032909,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "WindFun",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5305112605,
+  "lat": -6.2736605,
+  "lon": 39.5361977,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Airborne Kite Centre",
+    "sport": "kitesurfing",
+    "website": "http://www.airbornekitecentre.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5305114502,
+  "lat": -6.2732034,
+  "lon": 39.5361331,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kite It Zanzibar",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5305114802,
+  "lat": -6.2733027,
+  "lon": 39.5361388,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Mwananchi Kite Surfing",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5305115003,
+  "lat": -6.2690032,
+  "lon": 39.5363396,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kite Centre Zanzibar",
+    "phone": "+255776531535",
+    "sport": "kitesurfing",
+    "website": "https://www.kitecentrezanzibar.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5315025275,
+  "lat": 51.8436435,
+  "lon": 16.6076035,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "AreaSports.pl",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5516485222,
+  "lat": 47.3668556,
+  "lon": 8.5204733,
+  "tags": {
+    "name": "Supswiss Kiteswiss",
+    "shop": "sports",
+    "sport": "stand_up_paddling;kitesurfing;wingfoil",
+    "website": "https://www.kiteswiss.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 5559949603,
+  "lat": -34.8199851,
+  "lon": -57.9664853,
+  "tags": {
+    "name": "Rotonda de Punta Lara Kite Spot",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5559949614,
+  "lat": -35.0307961,
+  "lon": -57.5021095,
+  "tags": {
+    "name": "ADENAM",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5559949832,
+  "lat": -35.5615497,
+  "lon": -58.0366372,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5559949845,
+  "lat": -35.5668661,
+  "lon": -58.0583247,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5559949846,
+  "lat": -35.6213126,
+  "lon": -58.0258046,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5559949847,
+  "lat": -35.5932234,
+  "lon": -58.0524710,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5559949872,
+  "lat": -36.2958631,
+  "lon": -56.7761878,
+  "tags": {
+    "name": "Punta Rasa kitesurf spot",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5559949885,
+  "lat": -36.3696083,
+  "lon": -56.7114673,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5559949890,
+  "lat": -36.3965806,
+  "lon": -56.7041313,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5623646901,
+  "lat": -19.9903498,
+  "lon": 57.6327533,
+  "tags": {
+    "leisure": "pitch",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5666288076,
+  "lat": 53.6826497,
+  "lon": 7.0081564,
+  "tags": {
+    "leisure": "pitch",
+    "name": "Kite-Surfen",
+    "sport": "Kite-Surfen;windsurfing;kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5735641450,
+  "lat": 54.1513254,
+  "lon": 13.6487243,
+  "tags": {
+    "addr:city": "Lubmin",
+    "addr:country": "DE",
+    "addr:housenumber": "5",
+    "addr:postcode": "17509",
+    "addr:street": "Freesendorfer Weg",
+    "amenity": "surf_school",
+    "contact:phone": "+49 30 440 24213",
+    "contact:website": "https://www.ostsee-kiteschule.com/",
+    "name": "Ostsee Kiteschule",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5745844421,
+  "lat": 27.3348469,
+  "lon": 33.6923186,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/KiteSchoolPlaykite",
+    "contact:instagram": "https://www.instagram.com/playkite/",
+    "contact:telegram": "https://t.me/playkite100000",
+    "contact:vk": "https://vk.com/playkiteegypt",
+    "description": "Kitesurfing school and station offering lessons, kite and board rental, equipment storage and on-site accommodation.",
+    "email": "info@playkite.com",
+    "leisure": "sports_centre",
+    "name": "Playkite Watersports",
+    "name:en": "Playkite Watersports",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "payment:cash": "yes",
+    "phone": "+201205965076",
+    "sport": "kitesurfing",
+    "website": "https://www.playkite.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5775691363,
+  "lat": 45.6653948,
+  "lon": 10.7303265,
+  "tags": {
+    "addr:city": "Brenzone sul Garda",
+    "addr:postcode": "37010",
+    "addr:street": "Via Dante Alighieri",
+    "leisure": "sports_centre",
+    "level": "0",
+    "name": "BeeKite",
+    "sport": "windsurfing;kitesurfing",
+    "website": "https://beekite.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955256,
+  "lat": 60.1216015,
+  "lon": 10.1895377,
+  "tags": {
+    "name": "Røsholmstranda",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955257,
+  "lat": 59.0200830,
+  "lon": 5.5917190,
+  "tags": {
+    "name": "Sande",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955258,
+  "lat": 59.3055539,
+  "lon": 10.6896671,
+  "tags": {
+    "alt_name": "Nesetstranda",
+    "name": "Danmarkstranda",
+    "ref:windeye": "-KPnfw2X-_jtuSQ1n0cM",
+    "sport": "kitesurfing",
+    "wind:from": "155",
+    "wind:to": "231"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955259,
+  "lat": 58.8822970,
+  "lon": 9.6133380,
+  "tags": {
+    "name": "Jomfruland",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955260,
+  "lat": 58.8562500,
+  "lon": 9.5720530,
+  "tags": {
+    "name": "Kubukta",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955261,
+  "lat": 59.0648419,
+  "lon": 10.4441059,
+  "tags": {
+    "name": "Hvasser syd",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/hvasser"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955262,
+  "lat": 59.7472230,
+  "lon": 10.2676360,
+  "tags": {
+    "name": "Gillhusodden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955263,
+  "lat": 62.5108120,
+  "lon": 6.0643670,
+  "tags": {
+    "alt_name": "Giskebrua",
+    "name": "Brusanden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955264,
+  "lat": 59.3376490,
+  "lon": 10.4858547,
+  "tags": {
+    "name": "Feskjær",
+    "ref:windeye": "-KcyDGjOcUsA-rZv2crX",
+    "ref:yr": "/Vestfold/Tønsberg/Feskjær",
+    "source": "WindEye;Strava heatmap",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/feskjaer",
+    "wind:from": "0",
+    "wind:to": "157"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955265,
+  "lat": 59.0358625,
+  "lon": 10.0537477,
+  "tags": {
+    "name": "Hvittensand",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/hvittensand"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955266,
+  "lat": 59.0324981,
+  "lon": 11.0092631,
+  "tags": {
+    "name": "Ørekroken",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955267,
+  "lat": 59.4218288,
+  "lon": 10.6351057,
+  "tags": {
+    "name": "Framnes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955268,
+  "lat": 59.4486507,
+  "lon": 10.6158166,
+  "tags": {
+    "name": "Refsnes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955269,
+  "lat": 59.2982240,
+  "lon": 10.6664962,
+  "tags": {
+    "name": "Store Sletter",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5793955270,
+  "lat": 59.6097784,
+  "lon": 10.4141186,
+  "tags": {
+    "name": "Verket",
+    "ref:windeye": "-KPXIceFDaNLSMEftYhJ",
+    "sport": "kitesurfing",
+    "wind:from": "112",
+    "wind:to": "247"
+  }
+},
+{
+  "type": "node",
+  "id": 5808673765,
+  "lat": 62.5741484,
+  "lon": 6.1186549,
+  "tags": {
+    "name": "Roaldsanden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5808673766,
+  "lat": 58.4563660,
+  "lon": 8.8844850,
+  "tags": {
+    "name": "Bjellandstrand",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5808673767,
+  "lat": 59.0778780,
+  "lon": 10.2617670,
+  "tags": {
+    "name": "Langeby",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/langeby"
+  }
+},
+{
+  "type": "node",
+  "id": 5808673768,
+  "lat": 58.9885075,
+  "lon": 9.8413898,
+  "tags": {
+    "name": "Omlidstranda",
+    "ref:windeye": "-KcyQopMwJwzgGtsi89n",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/omlidstranda"
+  }
+},
+{
+  "type": "node",
+  "id": 5808673769,
+  "lat": 58.9750560,
+  "lon": 9.8660450,
+  "tags": {
+    "name": "Omrestranda",
+    "ref:windeye": "-KcySx3hi7dC-whQm9pv",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/omrestranda"
+  }
+},
+{
+  "type": "node",
+  "id": 5808673770,
+  "lat": 59.9243383,
+  "lon": 11.1317678,
+  "tags": {
+    "name": "Svellet",
+    "piste:type": "snowkite",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5808673771,
+  "lat": 59.2777510,
+  "lon": 10.4962340,
+  "tags": {
+    "name": "Ringshaug",
+    "ref:windeye": "-KPXIsN9MoLhHDqlEGPR",
+    "ref:yr": "/Vestfold/Tønsberg/Ringshaug",
+    "source": "WindEye;Strava heatmap",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/ringshaug",
+    "wind:from": "45",
+    "wind:to": "157"
+  }
+},
+{
+  "type": "node",
+  "id": 5839918891,
+  "lat": 59.6481608,
+  "lon": 10.6340844,
+  "tags": {
+    "name": "Torkilstranda",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5839918892,
+  "lat": 59.6412482,
+  "lon": 10.6057159,
+  "tags": {
+    "name": "Storsand",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5839918893,
+  "lat": 59.3150008,
+  "lon": 10.6814563,
+  "tags": {
+    "name": "Engholmstranda/Langstranda",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5839934961,
+  "lat": 56.3147128,
+  "lon": 12.7632793,
+  "tags": {
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5873182526,
+  "lat": 59.3963000,
+  "lon": 10.4812000,
+  "tags": {
+    "name": "Rørestrand",
+    "ref:windeye": "-Kd9kfYHmhnxcDVObUKv",
+    "ref:yr": "/Vestfold/Horten/Rørestrand",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/rorestrand"
+  }
+},
+{
+  "type": "node",
+  "id": 5891641402,
+  "lat": 52.3519646,
+  "lon": 12.9762965,
+  "tags": {
+    "seamark:notice:category": "kitesurfing_permitted",
+    "seamark:notice:distance_down": "250",
+    "seamark:notice:distance_up": "250",
+    "seamark:notice:function": "information",
+    "seamark:notice:information": "Außerhalb der Betonnung",
+    "seamark:type": "notice",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5893576594,
+  "lat": 54.3123348,
+  "lon": 12.4800112,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5924793878,
+  "lat": 31.4985705,
+  "lon": -9.7603647,
+  "tags": {
+    "addr:city": "Essaouira الصويرة",
+    "addr:housenumber": "29",
+    "addr:street": "Avenue Moulay Ali Cherif",
+    "name": "Ananas Kitesurfing",
+    "sport": "kitesurfing",
+    "tourism": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5940156163,
+  "lat": 59.3317886,
+  "lon": 10.7173829,
+  "tags": {
+    "name": "Sildebaugen",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5940156164,
+  "lat": 59.3893570,
+  "lon": 10.6513019,
+  "tags": {
+    "name": "Fuglevik",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 5983663540,
+  "lat": 59.2908715,
+  "lon": 10.5000173,
+  "tags": {
+    "name": "Skallevold",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6090163446,
+  "lat": 47.0612229,
+  "lon": 7.6206063,
+  "tags": {
+    "addr:city": "Burgdorf",
+    "addr:housenumber": "25",
+    "addr:postcode": "3400",
+    "addr:street": "Kirchbergstrasse",
+    "name": "Radix Burgdorf",
+    "opening_hours": "Tu-Sa 09:30-18:30",
+    "operator": "radixweb.ch",
+    "payment:app": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "phone": "+41344240616",
+    "service:bicycle:bicycle_sales_and_service": "yes",
+    "service:bicycle:clothing": "yes",
+    "service:bicycle:rental": "yes",
+    "service:bicycle:repair": "yes",
+    "service:bicycle:retail": "yes",
+    "service:bicycle:service": "yes",
+    "shop": "sports",
+    "sport": "skiing;snowboarding;kitesurfing;biking",
+    "website": "https://radixweb.ch/shop-burgdorf"
+  }
+},
+{
+  "type": "node",
+  "id": 6108966813,
+  "lat": -19.7401300,
+  "lon": 63.4664640,
+  "tags": {
+    "club": "sport",
+    "name": "Osmosis",
+    "sport": "kitesurfing",
+    "website": "https://www.osmosis-kiteboarding.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6158105982,
+  "lat": 63.3299088,
+  "lon": 10.2142810,
+  "tags": {
+    "name": "Øysand",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6158111698,
+  "lat": 68.1707095,
+  "lon": 14.7010803,
+  "tags": {
+    "fixme": "position",
+    "name": "Skrova",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6158116203,
+  "lat": 62.5649308,
+  "lon": 6.0484671,
+  "tags": {
+    "name": "Blimssanden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6170126511,
+  "lat": 59.8343090,
+  "lon": 8.1030713,
+  "tags": {
+    "name": "Møsvatn",
+    "piste:type": "snowkite",
+    "ref:windeye": "-KzsW-__Q6EZ7y6eRERW",
+    "ref:yr": "/Telemark/Vinje/Møsvatn~67464",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6179478313,
+  "lat": 59.5549488,
+  "lon": 9.2593074,
+  "tags": {
+    "name": "Notodden",
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6335841417,
+  "lat": 28.3940998,
+  "lon": -13.8603424,
+  "tags": {
+    "club": "sport",
+    "name": "Canary Surf Academy",
+    "school": "sport",
+    "sport": "surfing;kitesurfing;windsurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6341182035,
+  "lat": 24.2146309,
+  "lon": 35.4247941,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Wadi Lahami Kitesurfing Center",
+    "shop": "kitesurfing",
+    "sport": "kitesurfing",
+    "website": "https://www.redsea-divingsafari.com/activities/kite-surfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6351517789,
+  "lat": 59.2474308,
+  "lon": 5.1934862,
+  "tags": {
+    "name": "Åkrasanden",
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6351517791,
+  "lat": 63.4334514,
+  "lon": 10.7242656,
+  "tags": {
+    "name": "Storsand",
+    "ref:windeye": "-Kdaz4bO3EiN6i-oDBjY",
+    "ref:yr": "/Sør-Trøndelag/Malvik/Midtsandan",
+    "source": "WindEye",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6351517792,
+  "lat": 63.4917781,
+  "lon": 10.7767081,
+  "tags": {
+    "name": "Vinnesanda",
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6351517793,
+  "lat": 63.4743616,
+  "lon": 10.8066523,
+  "tags": {
+    "name": "Velvang Camping",
+    "ref:windeye": "-Kdaz9tXUa3cGiHYBIdx",
+    "ref:yr": "/Nord-Trøndelag/Stjørdal/Velvangan",
+    "source": "WindEye",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6351517794,
+  "lat": 69.6643954,
+  "lon": 18.9071273,
+  "tags": {
+    "name": "Langnes",
+    "ref:vindsiden": "4047",
+    "ref:windeye": "-KdazUsy7id-lGteMOno",
+    "ref:yr": "/Troms/Tromsø/Langnes",
+    "source": "WindEye;Strava heatmap",
+    "sport": "kitesurfing",
+    "wind:from": "135",
+    "wind:to": "225"
+  }
+},
+{
+  "type": "node",
+  "id": 6351517796,
+  "lat": 69.1127901,
+  "lon": 19.0658064,
+  "tags": {
+    "name": "Takvatnet",
+    "piste:type": "snowkite",
+    "ref:windeye": "-Kdazd7Mhdq3sUdKCLok",
+    "ref:yr": "/Troms/Målselv/Takvatnet",
+    "source": "WindEye",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6351517800,
+  "lat": 63.5836951,
+  "lon": 10.6147782,
+  "tags": {
+    "name": "Frosta-Tautra",
+    "ref:windeye": "-Kztp8ClDLDKKcR4zBsF",
+    "ref:yr": "/Nord-Trøndelag/Frosta/Tautra",
+    "source": "WindEye",
+    "sport": "kitesurfing",
+    "wind:from": "225",
+    "wind:to": "315"
+  }
+},
+{
+  "type": "node",
+  "id": 6360397643,
+  "lat": 28.0417790,
+  "lon": -16.5423381,
+  "tags": {
+    "check_date": "2024-12-12",
+    "kitesurfing:education": "yes",
+    "name": "Duotone Pro Center",
+    "shop": "water_sports",
+    "sport": "kitesurfing;windsurfing",
+    "windsurfing:education": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6360397644,
+  "lat": 28.0415326,
+  "lon": -16.5426892,
+  "tags": {
+    "check_date": "2024-12-12",
+    "kitesurfing:education": "yes",
+    "name": "tws",
+    "shop": "water_sports",
+    "sport": "kitesurfing;windsurfing",
+    "windsurfing:education": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6360397645,
+  "lat": 28.0416036,
+  "lon": -16.5425570,
+  "tags": {
+    "check_date": "2025-12-30",
+    "check_date:opening_hours": "2025-12-30",
+    "kitesurfing:education": "yes",
+    "name": "PKS tenerife",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "shop": "water_sports",
+    "sport": "kitesurfing;windsurfing",
+    "website": "https://www.pkskitesurftenerife.es",
+    "windsurfing:education": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6360505990,
+  "lat": 28.0428781,
+  "lon": -16.5410842,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "Paseo Nuestra Señora de las Mercedes de Roja",
+    "check_date": "2024-12-12",
+    "kitesurfing:education": "yes",
+    "name": "AzulKiteboarding",
+    "shop": "water_sports",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6374566379,
+  "lat": 58.9786226,
+  "lon": 9.9652862,
+  "tags": {
+    "name": "Kjærstranda",
+    "ref:windeye": "-KuNP0rnHwf0YnQDH1rr",
+    "source": "WindEye;Strava heatmap",
+    "sport": "kitesurfing",
+    "wind:from": "112",
+    "wind:to": "160"
+  }
+},
+{
+  "type": "node",
+  "id": 6374566380,
+  "lat": 68.5772011,
+  "lon": 14.7838425,
+  "tags": {
+    "name": "Flatset",
+    "ref:windeye": "-LLQOgFqqv-lYu2yskRM",
+    "ref:yr": "/Nordland/Hadsel/Flatset",
+    "source": "WindEye;Norge i bilder",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6374566381,
+  "lat": 59.0196414,
+  "lon": 5.5917835,
+  "tags": {
+    "name": "Randaberg",
+    "ref:windeye": "-Kd-MgdKXjU0oXntOno2",
+    "ref:yr": "/Rogaland/Randaberg/Randaberg~24778",
+    "source": "WindEye;Strava heatmap",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6374568267,
+  "lat": 59.6047951,
+  "lon": 10.6143326,
+  "tags": {
+    "source": "Strava heatmap",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6440136752,
+  "lat": 16.6257300,
+  "lon": -22.9002023,
+  "tags": {
+    "club": "sport",
+    "contact:facebook": "KiteBeachCaboVerdeSalSantaMaria",
+    "contact:instagram": "kiteschoolcaboverde",
+    "leisure": "sports_centre",
+    "name": "Mitu & Djo Kite School",
+    "phone": "+238-9943349",
+    "sport": "kitesurfing",
+    "website": "https://mitudjokiteschoolcaboverde.com"
+  }
+},
+{
+  "type": "node",
+  "id": 6484346150,
+  "lat": 31.4983227,
+  "lon": -9.7603622,
+  "tags": {
+    "club": "sport",
+    "name": "Ananas KiteSurfing",
+    "shop": "water_sports",
+    "sport": "kitesurfing;surfing",
+    "website": "https://www.ananaskitesurfing.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6620491493,
+  "lat": 46.0633603,
+  "lon": -1.0946846,
+  "tags": {
+    "description": "A partir de 19h en été",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6620579485,
+  "lat": 46.7586468,
+  "lon": -2.0356143,
+  "tags": {
+    "description": "Zone délimitée en été",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6641317345,
+  "lat": 53.7028142,
+  "lon": 8.0284721,
+  "tags": {
+    "addr:city": "Wangerland",
+    "addr:housenumber": "1",
+    "addr:postcode": "26434",
+    "addr:street": "Düne",
+    "amenity": "surf_school",
+    "check_date:opening_hours": "2022-11-19",
+    "name": "Nordsee Academy Schillig, Surfschule / Kitesurfschule / Kitespot",
+    "opening_hours:signed": "no",
+    "operator": "Nordsee Academy",
+    "phone": "+49 163 8460040",
+    "shop": "water_sports",
+    "sport": "surfing;kitesurfing",
+    "website": "https://www.nordsee-surfschule.de/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6648118700,
+  "lat": 54.1129638,
+  "lon": 13.8545948,
+  "tags": {
+    "name": "Surf- und Kitesurfschule Usedom",
+    "shop": "sports",
+    "sport": "kitesurfing;surfing",
+    "website": "https://www.surfschule-usedom.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6677200338,
+  "lat": 36.8862091,
+  "lon": 27.1619381,
+  "tags": {
+    "name": "Kitesurfing Kos",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6681139332,
+  "lat": 47.9386168,
+  "lon": -4.4001795,
+  "tags": {
+    "amenity": "surf_school",
+    "name": "École de Char à Voile Plein Ouest",
+    "phone": "+33 6 15 34 09 92",
+    "sport": "surfing; kitesurfing; land_sailing"
+  }
+},
+{
+  "type": "node",
+  "id": 6697350579,
+  "lat": 46.0523513,
+  "lon": 14.5104048,
+  "tags": {
+    "addr:city": "Ljubljana",
+    "addr:housenumber": "34",
+    "addr:postcode": "1000",
+    "addr:street": "Trubarjeva cesta",
+    "clothes": "yes",
+    "contact:instagram": "obsesen92",
+    "name": "Obsession",
+    "opening_hours": "Mo-Fr 09:30-19:30; Sa 09:30-18:00",
+    "shop": "sports",
+    "sport": "skateboard;bmx;snowboard;mtb;kitesurfing;surfing;windsurfing;sup",
+    "start_date": "1992",
+    "website": "https://www.obsession.si/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6727441690,
+  "lat": -6.2682119,
+  "lon": 39.5363628,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kiteactive",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6731704067,
+  "lat": 47.6388484,
+  "lon": 10.3683611,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6777922409,
+  "lat": 62.5536136,
+  "lon": 6.0899877,
+  "tags": {
+    "name": "Blindheimsvikå",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6777922410,
+  "lat": 62.5345292,
+  "lon": 6.1306178,
+  "tags": {
+    "name": "Olmaneset",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6777922411,
+  "lat": 62.5115900,
+  "lon": 6.0397446,
+  "tags": {
+    "name": "Moloen",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6777922412,
+  "lat": 62.5098320,
+  "lon": 6.0269666,
+  "tags": {
+    "name": "Kvalneset",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6777922413,
+  "lat": 62.4865466,
+  "lon": 5.9666061,
+  "tags": {
+    "name": "Sandvika",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6779118040,
+  "lat": 58.0630722,
+  "lon": 6.7819869,
+  "tags": {
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6779118041,
+  "lat": 58.0728610,
+  "lon": 6.6740226,
+  "tags": {
+    "name": "Kviljosanden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6779118042,
+  "lat": 58.0963514,
+  "lon": 6.5932292,
+  "tags": {
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6779118043,
+  "lat": 58.0999546,
+  "lon": 6.5792334,
+  "tags": {
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6779119174,
+  "lat": 58.6949317,
+  "lon": 5.5452043,
+  "tags": {
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6779119175,
+  "lat": 58.7162148,
+  "lon": 5.5200076,
+  "tags": {
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6779119176,
+  "lat": 58.7518149,
+  "lon": 5.4926732,
+  "tags": {
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6779119177,
+  "lat": 58.8134195,
+  "lon": 5.5454778,
+  "tags": {
+    "name": "Borestranda",
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6779140596,
+  "lat": 58.8654260,
+  "lon": 9.5903349,
+  "tags": {
+    "source": "Strava",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 6789174120,
+  "lat": -41.0401718,
+  "lon": -62.8122834,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Deportes de Viento",
+    "sport": "kitesurfing;kitebuggy;surfing;windsurfing;carriage"
+  }
+},
+{
+  "type": "node",
+  "id": 7051869444,
+  "lat": 38.3391796,
+  "lon": 21.8494018,
+  "tags": {
+    "name": "Kite Surfing",
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7123847711,
+  "lat": 58.1385064,
+  "lon": 7.0310354,
+  "tags": {
+    "name": "Kvavik",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7123847712,
+  "lat": 58.0741971,
+  "lon": 7.8189396,
+  "tags": {
+    "name": "Høllen",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7123877353,
+  "lat": 58.1905575,
+  "lon": 8.0704638,
+  "tags": {
+    "name": "Hamresanden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7154047901,
+  "lat": 51.2116251,
+  "lon": 16.1578802,
+  "tags": {
+    "addr:city": "Legnica",
+    "addr:housenumber": "12",
+    "addr:street": "Księdza Piotra Ściegiennego",
+    "name": "Boardextreme",
+    "service": "snowboard;ski",
+    "shop": "sports",
+    "ski": "yes;rental",
+    "sport": "snowboard;ski;windsurfing;kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7167355028,
+  "lat": 54.0958183,
+  "lon": 13.3745834,
+  "tags": {
+    "addr:city": "Greifswald",
+    "addr:country": "DE",
+    "addr:housenumber": "35",
+    "addr:postcode": "17489",
+    "addr:street": "Lange Straße",
+    "contact:website": "https://www.boardway.org/",
+    "name": "Boardway.org",
+    "opening_hours": "Th,Fr 10:00-18:00; Mo 10:00-14:00; Tu,We 10:00-15:00",
+    "shop": "sports",
+    "sport": "surfing;kitesurfing;wingsurfing",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 7173168603,
+  "lat": 12.2043365,
+  "lon": -72.1506954,
+  "tags": {
+    "addr:city": "Uribia",
+    "addr:postcode": "440029",
+    "addr:street": "Al Pilón de Azùcar y al Faro, Cabo de la Vela",
+    "building": "yes",
+    "description": "Kitesurfing courses, rentals, downwinds and kite trips in La Guajira, Colombia. Yoga Practise and weekly events",
+    "email": "cabokitecenter@gmail.com",
+    "leisure": "sports_centre",
+    "name": "Cabo Kite Center - Kitesurf & Yoga Center",
+    "phone": "+33658033484",
+    "sport": "kitesurfing;yoga",
+    "website": "https://www.cabokitecentercolombia.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7221019055,
+  "lat": 12.1275403,
+  "lon": -68.8246231,
+  "tags": {
+    "contact:facebook": "info@jbay-kiteboarding-curacao.com",
+    "description": "Kiteboarding, kitesurf school",
+    "leisure": "sports_centre",
+    "name": "Nix kitesurf school and rental",
+    "phone": "+599 9 665 2562",
+    "sport": "kitesurfing",
+    "website": "https://www.nixkitecuracao.com/kite-lessons/"
+  }
+},
+{
+  "type": "node",
+  "id": 7241219176,
+  "lat": 16.2319965,
+  "lon": -61.3687597,
+  "tags": {
+    "leisure": "swimming_area",
+    "name": "Spot kitesurf Anse du Belley",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7522558069,
+  "lat": 39.9956336,
+  "lon": 18.0062104,
+  "tags": {
+    "access": "yes",
+    "leisure": "pitch",
+    "lit": "no",
+    "sport": "kitesurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "node",
+  "id": 7545810612,
+  "lat": 45.5573878,
+  "lon": 32.8330439,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Межводненское сельское поселение",
+    "brand": "Кайтшкола номер один",
+    "check_date:currency:XBT": "2023-06-25",
+    "currency:EUR": "yes",
+    "currency:RUB": "yes",
+    "currency:USD": "yes",
+    "currency:XBT": "yes",
+    "description": "Уроки кайт-серфинга на пустом, частном пляже. Команда инструкторов с лицензией международной организации кайтсерфинга IKO. Выдаем официальные лицензии кайтеров. Учим на качественном новом снаряжении. Доступны услуги хранения и проката снаряжения.",
+    "designation": "Kitesurfing",
+    "email": "info@k1.surf",
+    "internet_access": "yes",
+    "internet_access:ssid": "k1surf",
+    "leisure": "sports_centre",
+    "level": "0",
+    "name": "Кайт серф центр IKO K1 - Межводное",
+    "name:en": "Kite surf center IKO K1",
+    "name:ru": "Кайт серф центр IKO K1 - Межводное",
+    "name:uk": "Кайт серф центр IKO K1 - Міжводне",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "operator": "Кайт серф центр IKO K1",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+79112425433",
+    "second_hand": "yes",
+    "shop": "water_sports",
+    "source": "local knowledge",
+    "sport": "kitesurfing;surfing;supsurfing;kiteboarding;kitesurf;swing;kite",
+    "start_date": "2016-04-28",
+    "website": "https://k1.surf/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 7598855673,
+  "lat": 41.3357828,
+  "lon": 16.2457681,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7640628054,
+  "lat": 49.3012043,
+  "lon": -0.0826993,
+  "tags": {
+    "club": "sport",
+    "name": "Houlgate assise Kite",
+    "phone": "+33 6 50 86 25 95",
+    "sport": "kitesurfing",
+    "website": "https://hak.voileslibrespaysdauge.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7707429513,
+  "lat": 60.2081092,
+  "lon": 8.5589075,
+  "tags": {
+    "name": "Sønstevatn",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7739065962,
+  "lat": 35.9518319,
+  "lon": 14.4134931,
+  "tags": {
+    "name": "Free Way",
+    "shop": "sports",
+    "sport": "skateboard;surfing;kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7744365474,
+  "lat": 70.0768700,
+  "lon": 30.0978613,
+  "tags": {
+    "name": "Ekkerøy",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7773683572,
+  "lat": 58.0666518,
+  "lon": 6.7343294,
+  "tags": {
+    "name": "Haviksanden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7786856583,
+  "lat": 59.6030147,
+  "lon": 10.4119729,
+  "tags": {
+    "name": "Trulsestranda",
+    "natural": "beach",
+    "source": "Drammen kommune",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7834258527,
+  "lat": 38.3843353,
+  "lon": 21.8459939,
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "Kitesurf spot",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7834988905,
+  "lat": 51.2488130,
+  "lon": 2.9468988,
+  "tags": {
+    "leisure": "pitch",
+    "name": "Kitesurf spot",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7846967890,
+  "lat": 59.4355549,
+  "lon": 10.4938128,
+  "tags": {
+    "name": "Karljohansvern",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/karljohannsvern"
+  }
+},
+{
+  "type": "node",
+  "id": 7846967891,
+  "lat": 59.0753070,
+  "lon": 10.3049826,
+  "tags": {
+    "name": "Trubervika",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/nordre-truber"
+  }
+},
+{
+  "type": "node",
+  "id": 7865991506,
+  "lat": 54.0120680,
+  "lon": 21.7387292,
+  "tags": {
+    "addr:city": "Wilkasy",
+    "addr:housenumber": "1",
+    "addr:postcode": "11-500",
+    "addr:street": "Niegocińska",
+    "leisure": "sports_centre",
+    "name": "Wioska Surfów",
+    "sport": "kitesurfing;windsurfing;wakeboard",
+    "website": "https://wioskasurfow.pl/"
+  }
+},
+{
+  "type": "node",
+  "id": 7869138330,
+  "lat": 59.0918426,
+  "lon": 10.4482824,
+  "tags": {
+    "name": "Lilleskagen",
+    "sport": "kitesurfing",
+    "website": "https://www.vestfoldkiteklubb.no/lilleskagen"
+  }
+},
+{
+  "type": "node",
+  "id": 7895008089,
+  "lat": 69.7781137,
+  "lon": 18.5384631,
+  "tags": {
+    "name": "Grøtfjord",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7926407164,
+  "lat": 58.6489367,
+  "lon": 9.1395722,
+  "tags": {
+    "name": "Rota",
+    "note:no": "Kitedoktor.no, spot for kiting mens venter på rep., for viderekommende",
+    "sport": "kitesurfing",
+    "website": "http://www.kitedoktor.no/kitespot/"
+  }
+},
+{
+  "type": "node",
+  "id": 7939978547,
+  "lat": 59.8881586,
+  "lon": 10.5928172,
+  "tags": {
+    "name": "Storøyodden",
+    "natural": "peninsula",
+    "sport": "kitesurfing",
+    "wikidata": "Q113499896"
+  }
+},
+{
+  "type": "node",
+  "id": 7961015084,
+  "lat": 62.3627659,
+  "lon": 5.6746637,
+  "tags": {
+    "name": "Remøyholmen",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7961025285,
+  "lat": 62.2538604,
+  "lon": 5.5758190,
+  "tags": {
+    "alt_name": "Sandangersanden",
+    "name": "Gjerdsvika",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7961025286,
+  "lat": 62.3443709,
+  "lon": 5.8261871,
+  "tags": {
+    "name": "Osnessanden",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7973030466,
+  "lat": 59.7961817,
+  "lon": 10.4974687,
+  "tags": {
+    "name": "Sjøstrand",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7973030467,
+  "lat": 59.7431584,
+  "lon": 10.5113518,
+  "tags": {
+    "name": "Ramton",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 7973052541,
+  "lat": 59.8068089,
+  "lon": 10.4949179,
+  "tags": {
+    "name": "Vollen",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 8431319287,
+  "lat": 43.4014913,
+  "lon": 3.6573764,
+  "tags": {
+    "club": "sport",
+    "name": "Triderland - Kitesurf School & Cruise",
+    "shop": "yes",
+    "sport": "kitesurfing",
+    "website": "https://www.triderland.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8496630294,
+  "lat": 45.2571772,
+  "lon": 12.1923688,
+  "tags": {
+    "addr:city": "Codevigo",
+    "addr:housenumber": "35",
+    "addr:postcode": "35020",
+    "addr:street": "Via Valcittadella",
+    "club": "sport",
+    "name": "Antica Boschettona ASD",
+    "sport": "windsurfing;kitesurfing;cycling;canoeing",
+    "website": "http://anticaboschettona.it"
+  }
+},
+{
+  "type": "node",
+  "id": 8528362192,
+  "lat": 55.7231488,
+  "lon": 12.6098469,
+  "tags": {
+    "description": "Kitesurfing spot",
+    "name": "Nordhavnstippen",
+    "place": "locality",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 8739562509,
+  "lat": 46.3241716,
+  "lon": 35.3268278,
+  "tags": {
+    "leisure": "sports_centre",
+    "sport": "windsurfing;kitesurfing;standup_paddleboard"
+  }
+},
+{
+  "type": "node",
+  "id": 8764631255,
+  "lat": 29.1193284,
+  "lon": -13.5472086,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 8805175566,
+  "lat": 39.0673839,
+  "lon": 17.1310158,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Wind Life Sport Center",
+    "sport": "kitesurfing;windsurfing;stand_up_paddling"
+  }
+},
+{
+  "type": "node",
+  "id": 8826960317,
+  "lat": 54.5530047,
+  "lon": 82.6183703,
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 8832194326,
+  "lat": 48.4894645,
+  "lon": -2.7586491,
+  "tags": {
+    "addr:city": "Trégueux",
+    "addr:housenumber": "3",
+    "addr:place": "Zac de Brézillet",
+    "addr:postcode": "22950",
+    "addr:street": "Rue Claude Sautet",
+    "name": "O Rider's",
+    "opening_hours": "Mo-Fr 10:00-13:00,14:30-19:00; Sa 10:00-13:00,14:00-19:00",
+    "phone": "+33296524933",
+    "shop": "sports",
+    "sport": "surfing;kitesurfing",
+    "website": "https://www.o-rider-shop.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8914782891,
+  "lat": 60.1305068,
+  "lon": 29.9378997,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "TakeOffSurf",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "shop": "rental",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 8941093562,
+  "lat": 51.5891737,
+  "lon": 3.6455284,
+  "tags": {
+    "email": "info@windsurfschool.nl",
+    "leisure": "sports_centre",
+    "name": "Surfschool Veerse Dam",
+    "opening_hours": "Jun 19 - Sep 12; Mo-Su 09:30-18:30",
+    "phone": "+31 6 42835747",
+    "sport": "windsurfing;stand_up_paddling;kitesurfing",
+    "website": "https://windsurfschool.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 8951413979,
+  "lat": 43.4196441,
+  "lon": 3.6014155,
+  "tags": {
+    "amenity": "surf_school",
+    "club": "sport",
+    "description": "Ecole de kitesurf",
+    "name": "Fildair",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 8959813552,
+  "lat": 53.6741232,
+  "lon": 7.0000123,
+  "tags": {
+    "amenity": "surf_school",
+    "club": "sport",
+    "name": "Wassersportschule Juist",
+    "rental": "yes",
+    "shop": "sports",
+    "sport": "windsurfing;kitesurfing;sailing;stand_up_paddling",
+    "website": "https://www.wassersportschule-juist.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 9072880277,
+  "lat": 51.0731322,
+  "lon": 11.0410042,
+  "tags": {
+    "alt_name": "Lago di Alpi - aqua-FUN Wassersportcenter",
+    "contact:website": "https://www.lagodialpi.de/",
+    "leisure": "sports_centre",
+    "name": "Lago di Alpi - aqua-FUN® Wassersportcenter",
+    "operator": "Hauschild & Sohn GbR",
+    "sport": "scuba_diving;windsurfing;kitesurfing;stand_up_paddling"
+  }
+},
+{
+  "type": "node",
+  "id": 9105104775,
+  "lat": 46.1254542,
+  "lon": 9.3457226,
+  "tags": {
+    "name": "Jordan'Surf & Kitezoo",
+    "sport": "kitesurfing",
+    "website": "https://www.kitezoo.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 9105104776,
+  "lat": 46.1418828,
+  "lon": 9.3740936,
+  "tags": {
+    "name": "Jordan'Surf & Kitezoo Shop",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://www.kitezoo.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 9391469177,
+  "lat": 27.3130841,
+  "lon": 33.7202391,
+  "tags": {
+    "club": "sport",
+    "name": "Kite Lagoon Golden Beach",
+    "sport": "kitesurfing",
+    "website": "https://kitelagoon.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9400514160,
+  "lat": 27.3054668,
+  "lon": 33.7310580,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/ParadiseKitesurfRedSea/",
+    "contact:instagram": "https://www.instagram.com/paradisekitesurf/",
+    "contact:whatsapp": "+20 106 0119626",
+    "email": "www.paradisekitesurf3@gmail.com",
+    "leisure": "beach_resort",
+    "name": "Paradise Kitesurf",
+    "name:en": "Paradise Kitesurf",
+    "sport": "kitesurfing",
+    "website": "https://www.paradisekite.surf/"
+  }
+},
+{
+  "type": "node",
+  "id": 9461485592,
+  "lat": -6.3366314,
+  "lon": 39.5542487,
+  "tags": {
+    "building": "yes",
+    "description": "Kite school",
+    "leisure": "sports_centre",
+    "name": "Kite School Zanzikite",
+    "sport": "kitesurfing",
+    "website": "https://zanzikite.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9488815337,
+  "lat": -6.2659888,
+  "lon": 39.5366604,
+  "tags": {
+    "check_date": "2026-07-04",
+    "club": "sport",
+    "description": "Welcome to Kite N Surf Zanzibar, one of the world leading operators in watersports.",
+    "name": "Kite N Surf Zanzibar",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "phone": "+255773267309",
+    "sport": "kitesurfing",
+    "website": "https://kitensurfzanzibar.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9496951110,
+  "lat": 12.1240931,
+  "lon": -68.8257013,
+  "tags": {
+    "leisure": "pitch",
+    "name": "JBay Kiteboarding Curacao",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 9497325957,
+  "lat": -6.3337346,
+  "lon": 39.5534387,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Lucky Kite School",
+    "sport": "kitesurfing",
+    "website": "https://www.luckykite.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9497325958,
+  "lat": -6.3329795,
+  "lon": 39.5531855,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Flamingo Kite School",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 9520603542,
+  "lat": -32.9675328,
+  "lon": -60.7688032,
+  "tags": {
+    "alt_name": "Infinite Ride Cable Ski",
+    "amenity": "surf_school",
+    "contact:facebook": "InfiniteRideCableSki",
+    "contact:phone": "+54 9 341 381-9058",
+    "contact:website": "https://infinite-ride.com/",
+    "name": "Infinite Ride",
+    "sport": "surfing;kitesurfing;water_ski;wakeboard"
+  }
+},
+{
+  "type": "node",
+  "id": 9789426140,
+  "lat": 48.7727677,
+  "lon": -122.5329220,
+  "tags": {
+    "description": "Shallow waters, great for learning on twintips. Works best with SW winds, positive but not extremely high tides.",
+    "leisure": "slipway",
+    "name": "Kitesurf launch",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 9789428983,
+  "lat": 48.7610947,
+  "lon": -122.5138380,
+  "tags": {
+    "description": "Good foil spot. Best in SW to W winds. Launch on meadow, walk to opening in riprap. In extreme negative tides, foilers can walk towards S towards deep water channel to access deep. No rocks except right at shore.",
+    "leisure": "slipway",
+    "name": "Kitesurf / foil launch spot",
+    "sport": "kitesurfing;wingsurfing",
+    "surface": "gravel"
+  }
+},
+{
+  "type": "node",
+  "id": 9791690025,
+  "lat": 37.5889667,
+  "lon": -122.3281110,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Kite launch",
+    "sport": "kitesurfing;wingsurfing",
+    "website": "https://www.sfba.org/coyote-point.html"
+  }
+},
+{
+  "type": "node",
+  "id": 9791690027,
+  "lat": 37.5745697,
+  "lon": -122.2839260,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Kite Launch 3rd Ave Upper",
+    "sport": "kitesurfing;wingsurfing;windsurfing",
+    "website": "https://www.sfba.org/3rd-avenue.html"
+  }
+},
+{
+  "type": "node",
+  "id": 9791690028,
+  "lat": 37.5714701,
+  "lon": -122.2788090,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Kite launch 3rd Ave Lower",
+    "sport": "kitesurfing;wingsurfing;windsurfing",
+    "website": "https://www.sfba.org/3rd-avenue.html"
+  }
+},
+{
+  "type": "node",
+  "id": 9792875599,
+  "lat": 37.8066244,
+  "lon": -122.4515130,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Kitesurf launch",
+    "sport": "kitesurfing;windsurfing;wingsurfing",
+    "website": "https://www.sfba.org/crissy-field.html"
+  }
+},
+{
+  "type": "node",
+  "id": 9792875600,
+  "lat": 37.7631431,
+  "lon": -122.2728581,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Kitesurf Launch",
+    "sport": "windsurfing;kitesurfing;wingsurfing",
+    "website": "https://www.sfba.org/alameda.html"
+  }
+},
+{
+  "type": "node",
+  "id": 9792902644,
+  "lat": 45.7172928,
+  "lon": -121.5109741,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Kitesurf launch",
+    "sport": "kitesurfing",
+    "website": "http://www.nwkite.com/guides/hood_river_sandbar/"
+  }
+},
+{
+  "type": "node",
+  "id": 9792945823,
+  "lat": 38.0578235,
+  "lon": -121.7876379,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Kitesurf launch",
+    "sport": "kitesurfing;windsurfing",
+    "website": "https://www.sfba.org/sherman-island-park.html"
+  }
+},
+{
+  "type": "node",
+  "id": 9809627151,
+  "lat": 46.7394010,
+  "lon": 38.2913637,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "Кайтстанция YeiskKite",
+    "sport": "kitesurfing;kiteboardin"
+  }
+},
+{
+  "type": "node",
+  "id": 9809798376,
+  "lat": 46.7396308,
+  "lon": 38.2911994,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "AquaLeto",
+    "sport": "kitesurfing;surfing;windsurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 9856581776,
+  "lat": 46.7096125,
+  "lon": 38.2875715,
+  "tags": {
+    "check_date": "2022-06-29",
+    "leisure": "fitness_centre",
+    "name": "Кайт школа \"Simplekite\"",
+    "phone": "+7 922 420-92-22",
+    "sport": "kitesurfing;kiteboardin"
+  }
+},
+{
+  "type": "node",
+  "id": 9883477914,
+  "lat": 46.4349648,
+  "lon": -1.6584458,
+  "tags": {
+    "club": "sport",
+    "name": "Oceanplayers",
+    "sport": "kitesurfing",
+    "website": "https://oceanplayers.fr"
+  }
+},
+{
+  "type": "node",
+  "id": 9886501949,
+  "lat": 54.3270065,
+  "lon": 8.5900416,
+  "tags": {
+    "addr:street": "Ordinger Strand",
+    "leisure": "sports_centre",
+    "name": "surfvibes Wassersport & Bar",
+    "sport": "kitesurfing;windsurfing;stand-up-paddling",
+    "website": "https://surfvibes.de/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 9938269867,
+  "lat": 41.2650357,
+  "lon": 1.9641935,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Escola Garbi",
+    "sport": "surfing;kitesurfing;windsurfing;paddlesurfing;kayak;sailing",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9955220394,
+  "lat": 54.1507468,
+  "lon": 13.6479441,
+  "tags": {
+    "amenity": "surf_centre",
+    "name": "Ostsee Kiteschule Coronation Industries",
+    "sport": "kitesurfing",
+    "website": "https://ostsee-kiteschule.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9957260050,
+  "lat": 12.1855370,
+  "lon": -83.0473165,
+  "tags": {
+    "club": "sport",
+    "name": "Kitesurf corn Island",
+    "opening_hours": "24/7",
+    "operator": "wingsurf corn island",
+    "phone": "+505 88488580",
+    "sport": "kitesurfing;stand_up_paddling;surfing;windsurfing;snorkeling;wakeboarding",
+    "website": "https://kitesurfnicaragua.org"
+  }
+},
+{
+  "type": "node",
+  "id": 10025848174,
+  "lat": 31.5056060,
+  "lon": -9.7628550,
+  "tags": {
+    "addr:city": "Essaouira",
+    "addr:country": "MA",
+    "addr:postcode": "44000",
+    "addr:street": "Rue Lalla Amina",
+    "building": "school",
+    "description": "Kitesurf and Surf School In Essaouira",
+    "email": "contact@kitesensation-essaouira.com",
+    "fee": "yes",
+    "leisure": "sports_centre",
+    "name": "Kitesensation Essaouira",
+    "note": "Kitesurf & Surf School Watersports Center",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "payment:cash": "yes",
+    "phone": "+212 6 22 40 27 55",
+    "sport": "surfing;kitesurfing;kitesurf;surf",
+    "tourism": "attraction",
+    "website": "https://kitesensation-essaouira.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10114670367,
+  "lat": 46.6793933,
+  "lon": 37.7384816,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "Кайт школа \"HappyKite\"",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10137504905,
+  "lat": 55.5807816,
+  "lon": 12.9414640,
+  "tags": {
+    "addr:city": "Limhamn",
+    "addr:country": "SE",
+    "addr:housenumber": "72",
+    "addr:postcode": "216 15",
+    "addr:street": "Linnégatan",
+    "alt_name": "The Board Shop",
+    "check_date": "2022-10-29",
+    "contact:email": "sportsurf@hotmail.com",
+    "contact:mobile": "+46 70 515 95 59",
+    "contact:phone": "+46 40 15 95 59",
+    "name": "Robban's Sport & Surf",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa-Su 10:00-14:00",
+    "operator": "Robban",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "shop": "sports",
+    "sport": "surfing;windsurfing;kitesurfing;water_ski;wakeboarding",
+    "website": "https://www.sportsurf.se/"
+  }
+},
+{
+  "type": "node",
+  "id": 10177734373,
+  "lat": 59.6987698,
+  "lon": 9.8411858,
+  "tags": {
+    "name": "Fiskumvannet",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10184458936,
+  "lat": 12.2927236,
+  "lon": -82.9773422,
+  "tags": {
+    "club": "sport",
+    "name": "Kitesurf Corn Island",
+    "sport": "kitesurfing",
+    "website": "https://kitesurfnicaragua.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 10202864277,
+  "lat": 53.6040124,
+  "lon": -3.0685267,
+  "tags": {
+    "fixme": "position and sport type",
+    "leisure": "pitch",
+    "name": "Kite zone",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10234470140,
+  "lat": 46.6748602,
+  "lon": 38.2803838,
+  "tags": {
+    "addr:city": "Ейск",
+    "addr:housenumber": "67/1",
+    "addr:street": "Красная улица",
+    "name": "Kite shop",
+    "phone": "+7 967 310-50-06",
+    "shop": "sports",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10240584903,
+  "lat": 31.5128888,
+  "lon": -9.7700064,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Essaouira الصويرة",
+    "addr:country": "MA",
+    "addr:postcode": "44000",
+    "addr:street": "G62Q+G7F, Rue Abdari, Essaouira",
+    "club": "sport",
+    "contact:facebook": "https://www.facebook.com/naneakite",
+    "contact:instagram": "https://www.instagram.com/naneakite/",
+    "description": "NaneaKite is a premier kitesurf camp, kitesurf, and surf school in Essaouira, Morocco, offering professional kitesurf, surf, and wing foil lessons and immersive camp experiences.",
+    "email": "contact@naneakite.com",
+    "image": "https://naneakite.com/wp-content/uploads/2022/11/png-logo_Plan-de-travail-1-copie-1-1024x1024.png",
+    "internet_access": "yes",
+    "name": "NaneaKite - Kitesurf camp & Essaouira kitesurf school",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "operator": "NaneaKite",
+    "phone": "+212 6 01 29 70 87",
+    "sport": "kitesurfing;surfing",
+    "website": "https://naneakite.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10241815448,
+  "lat": 40.7450188,
+  "lon": -8.6780933,
+  "tags": {
+    "lifeguard": "no",
+    "name": "Spot Mama Prada",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "supervised": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10241886121,
+  "lat": 40.7296757,
+  "lon": -8.6498966,
+  "tags": {
+    "leisure": "pitch",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10241950917,
+  "lat": 40.6286818,
+  "lon": -8.7453451,
+  "tags": {
+    "leisure": "pitch",
+    "name:de": "Kitesurf- und Wingsurfspot Costa Nova (West)",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10241968903,
+  "lat": 40.6222000,
+  "lon": -8.7370353,
+  "tags": {
+    "leisure": "pitch",
+    "name:de": "Kitesurf- und Wingsurfspot Costa Nova (Ost)",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10246202676,
+  "lat": 40.6297533,
+  "lon": -8.7504131,
+  "tags": {
+    "leisure": "pitch",
+    "name:de": "Kitesurf- und Wingsurfspot Praia do Barra",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10249206864,
+  "lat": 40.7533593,
+  "lon": -8.7017169,
+  "tags": {
+    "leisure": "pitch",
+    "name:de": "Kitesurfspot Praia do Monte Branco",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10303899902,
+  "lat": -6.2648963,
+  "lon": 39.5363850,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "kite school",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10723153616,
+  "lat": 43.0834365,
+  "lon": 6.1575499,
+  "tags": {
+    "addr:city": "Hyères",
+    "addr:housenumber": "12",
+    "addr:postcode": "83400",
+    "addr:street": "Avenue du Docteur Robin",
+    "club": "sport",
+    "name": "Catakite & Co",
+    "operator": "Catakite & Co",
+    "phone": "+336 63 84 44 84",
+    "ref:FR:NAF": "93.12Z",
+    "ref:FR:SIRET": "84475611400022",
+    "sport": "kitesurfing;wingsurfing;catakite;handikite",
+    "website": "https://catakiteandco.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 10747015430,
+  "lat": 47.2600033,
+  "lon": 11.3641307,
+  "tags": {
+    "addr:city": "Innsbruck",
+    "addr:country": "AT",
+    "addr:housenumber": "153",
+    "addr:postcode": "6020",
+    "addr:street": "Fürstenweg",
+    "email": "office@tirolsail.com",
+    "name": "Tirolsail",
+    "opening_hours": "Mo-Fr 09:00-12:00, 14:30-18:00; Sa 09:00-12:00",
+    "operator": "Tirolsail by Sport Spezial GmbH",
+    "phone": "+43 512 277877",
+    "shop": "sports",
+    "sport": "windsurfing;kitesurfing;surfing;wingsurfing;stand-up_paddeling;sailing;scuba_diving;swimming",
+    "website": "https://www.tirolsail.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10756137332,
+  "lat": 39.8335967,
+  "lon": -5.3617222,
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10809373102,
+  "lat": 26.8171485,
+  "lon": 56.1060710,
+  "tags": {
+    "access": "yes",
+    "club": "sport",
+    "contact:phone": "+989170769003",
+    "contact:website": "https://instagram.com/hamed.barkhordarzade",
+    "ele": "10",
+    "free_flying:ground_handling": "yes",
+    "free_flying:guest-guidelines": "yes",
+    "free_flying:paragliding": "yes",
+    "free_flying:site": "training",
+    "free_flying:site_orientation": "E,SE,S,SW,W",
+    "free_flying:tandem": "yes",
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "کلوپ آسمان قشم",
+    "name:en": "Qeshm Sky Club",
+    "name:fa": "کلوپ آسمان قشم",
+    "opening_hours": "sunrise-sunset",
+    "phone": "+989170769003",
+    "ref": "Naz",
+    "sport": "kitesurfing;windsurfing;paragliding;surfing",
+    "surface": "ground",
+    "website": "https://instagram.com/hamed.barkhordarzade"
+  }
+},
+{
+  "type": "node",
+  "id": 10809374322,
+  "lat": 26.7767672,
+  "lon": 56.0691431,
+  "tags": {
+    "access": "yes",
+    "club": "sport",
+    "contact:phone": "+989170769003",
+    "contact:website": "https://instagram.com/hamed.barkhordarzade",
+    "ele": "10",
+    "free_flying:ground_handling": "yes",
+    "free_flying:guest-guidelines": "yes",
+    "free_flying:paragliding": "yes",
+    "free_flying:site": "training",
+    "free_flying:site_orientation": "E,SE,S,SW,W",
+    "free_flying:tandem": "yes",
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "کلوپ آسمان قشم",
+    "name:en": "Qeshm Sky Club",
+    "name:fa": "کلوپ آسمان قشم",
+    "opening_hours": "sunrise-sunset",
+    "phone": "+989170769003",
+    "ref": "Suza",
+    "sport": "kitesurfing;windsurfing;paragliding;surfing",
+    "surface": "ground",
+    "website": "https://instagram.com/hamed.barkhordarzade"
+  }
+},
+{
+  "type": "node",
+  "id": 10809374348,
+  "lat": 26.7821513,
+  "lon": 55.7669525,
+  "tags": {
+    "access": "yes",
+    "club": "sport",
+    "contact:phone": "+989170769003",
+    "contact:website": "https://instagram.com/hamed.barkhordarzade",
+    "ele": "10",
+    "free_flying:ground_handling": "yes",
+    "free_flying:guest-guidelines": "yes",
+    "free_flying:paragliding": "yes",
+    "free_flying:site": "training",
+    "free_flying:site_orientation": "E,SE,S,SW,W",
+    "free_flying:tandem": "yes",
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "کلوپ آسمان قشم",
+    "name:en": "Qeshm Sky Club",
+    "name:fa": "کلوپ آسمان قشم",
+    "opening_hours": "sunrise-sunset",
+    "phone": "+989170769003",
+    "ref": "Naz",
+    "sport": "kitesurfing;windsurfing;paragliding;surfing",
+    "surface": "ground",
+    "website": "https://instagram.com/hamed.barkhordarzade"
+  }
+},
+{
+  "type": "node",
+  "id": 10855919801,
+  "lat": -6.2656052,
+  "lon": 39.5363793,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Zanzi Kite Junkies",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 10868959956,
+  "lat": 34.6041967,
+  "lon": 33.0060663,
+  "tags": {
+    "lifeguard": "no",
+    "sport": "kitesurfing",
+    "supervised": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10891826405,
+  "lat": 43.0383229,
+  "lon": 6.1191753,
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:postcode": "83400",
+    "addr:street": "Allée des Genêts",
+    "amenity": "surf_school",
+    "name": "Wing & Kite",
+    "phone": "+337 81 12 35 28",
+    "ref:FR:NAF": "85.51Z",
+    "ref:FR:SIRET": "89513822000010",
+    "sport": "kitesurfing",
+    "website": "https://wing-kite.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11026531203,
+  "lat": 12.0444486,
+  "lon": -68.2663762,
+  "tags": {
+    "name": "Kiteboarding Bonaire",
+    "sport": "kitesurfing",
+    "website": "https://kiteboardingbonaire.com"
+  }
+},
+{
+  "type": "node",
+  "id": 11026531204,
+  "lat": 12.0442309,
+  "lon": -68.2663065,
+  "tags": {
+    "name": "Bonaire Kiteschool",
+    "sport": "kitesurfing",
+    "website": "https://www.bonairekiteschool.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11047825855,
+  "lat": 54.0394361,
+  "lon": 11.5809260,
+  "tags": {
+    "addr:street": "Zeltplatz",
+    "name": "Kitesurfing Spot",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 11062578789,
+  "lat": 42.1807255,
+  "lon": 3.1094225,
+  "tags": {
+    "addr:city": "Sant Pere Pescador",
+    "addr:postcode": "17470",
+    "addr:street": "Carretera de la Platja",
+    "contact:email": "info@impulseactivities.com",
+    "contact:instagram": "https://www.instagram.com/impulseactivities/",
+    "contact:mobile": "+34687 77 18 22",
+    "contact:phone": "+34 622 77 96 80",
+    "contact:website": "https://www.impulseactivities.com/",
+    "leisure": "sports_centre",
+    "name": "Impulse - Kitesurf School",
+    "nohousenumber": "yes",
+    "sport": "kitesurfing;windsurfing;wingfoling",
+    "teaching": "yes",
+    "training": "sport"
+  }
+},
+{
+  "type": "node",
+  "id": 11097447208,
+  "lat": 10.9462924,
+  "lon": 108.1994270,
+  "tags": {
+    "addr:housenumber": "44",
+    "addr:street": "Nguyễn Đình Chiểu",
+    "name:en": "Africa Surf Kite Shop",
+    "shop": "sports",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 11098793265,
+  "lat": 47.0517633,
+  "lon": 18.0519926,
+  "tags": {
+    "addr:city": "Balatonfűzfő",
+    "addr:housenumber": "106",
+    "addr:postcode": "8175",
+    "addr:street": "Sirály utca",
+    "club": "sport",
+    "contact:facebook": "https://www.facebook.com/p/Balaton-Surf-Center-100063579517011/",
+    "name": "Balaton Surf Center",
+    "rental": "yes",
+    "sport": "kitesurfing;sup;windsurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 11113351295,
+  "lat": 40.2285779,
+  "lon": -6.1006282,
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 11119124357,
+  "lat": 47.6955332,
+  "lon": -3.3468678,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "You-Kite",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 11202349579,
+  "lat": 45.8094548,
+  "lon": 10.5237356,
+  "tags": {
+    "leisure": "beach_resort",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 11330228936,
+  "lat": 47.9160508,
+  "lon": 16.7684536,
+  "tags": {
+    "addr:city": "Breitenbrunn",
+    "addr:postcode": "7091",
+    "addr:street": "Seebad Breitenbrunn",
+    "check_date": "2023-11-06",
+    "contact:email": "office@westcoastkiters.at",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=100063761403438&ref=ts",
+    "contact:instagram": "https://www.instagram.com/westcoastkiters/",
+    "currency:XBT": "yes",
+    "name": "Westcoastkiters - Kiteschule Breitenbrunn",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
+    "phone": "+43 664 3427963",
+    "shop": "sports",
+    "sport": "surfing;kitesurfing;kiteboarding;snowboarding",
+    "website": "https://westcoastkiters.at/"
+  }
+},
+{
+  "type": "node",
+  "id": 11351623105,
+  "lat": 47.2817154,
+  "lon": -2.4002044,
+  "tags": {
+    "addr:city": "La Baule-Escoublac",
+    "addr:housenumber": "41",
+    "addr:postcode": "44500",
+    "addr:street": "Esplanade François Andre",
+    "name": "Ride-All La Baule",
+    "opening_hours": "Mo-Sa 10:30-19:00",
+    "operator": "Ride-All",
+    "phone": "+332 40 60 18 85",
+    "ref:FR:NAF": "47.64Z",
+    "ref:FR:SIREN": "432594885",
+    "ref:FR:SIRET": "43259488500043",
+    "shop": "sports",
+    "source": "INSEE - 2025-07",
+    "sport": "surfing;kitesurfing;windsurfing;paddle;circus;windfoiling",
+    "website": "https://www.ride-all.com"
+  }
+},
+{
+  "type": "node",
+  "id": 11487160718,
+  "lat": -6.3426017,
+  "lon": 39.5569929,
+  "tags": {
+    "club": "sport",
+    "name": "KiteWorldWide",
+    "sport": "kitesurfing",
+    "website": "https://kiteworldwide.com/kiteholidays/kitesurfing-in-zanzibar-jambiani/"
+  }
+},
+{
+  "type": "node",
+  "id": 11494937904,
+  "lat": 16.6254000,
+  "lon": -22.8998487,
+  "tags": {
+    "access": "yes",
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "Kite beach",
+    "sport": "kitesurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "node",
+  "id": 11801133793,
+  "lat": 16.2510120,
+  "lon": -61.2679382,
+  "tags": {
+    "amenity": "training",
+    "name": "Blue Soley",
+    "sport": "wind-foil;kitesurfing",
+    "training": "wind-foil;kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 11873651917,
+  "lat": 46.7393426,
+  "lon": 38.2909365,
+  "tags": {
+    "leisure": "fitness_centre",
+    "name": "Солнечный ветер",
+    "sport": "kitesurfing;kiteboardin"
+  }
+},
+{
+  "type": "node",
+  "id": 11926099004,
+  "lat": 45.0593513,
+  "lon": 37.1195511,
+  "tags": {
+    "check_date": "2024-05-22",
+    "club": "sport",
+    "description": "Места для парковки автомобилей кайтеров (10-15 мест в роще), детская площадка, лавочки, урны",
+    "internet_access": "no",
+    "name": "Кайтинг-спот \"Лавочка\"",
+    "payment:cards": "no",
+    "payment:cash": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "sport": "kitesurfing;windsurfing",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11926182083,
+  "lat": 45.0704789,
+  "lon": 37.0205317,
+  "tags": {
+    "addr:floor": "0",
+    "internet_access": "wlan",
+    "leisure": "sports_centre",
+    "name": "Kiteworld",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 11945190368,
+  "lat": 43.7069950,
+  "lon": -1.4335514,
+  "tags": {
+    "club": "sport",
+    "contact:city": "Seignosse",
+    "contact:housenumber": "12",
+    "contact:postcode": "40510",
+    "contact:street": "Avenue de la Grande Plage",
+    "name": "Sud Landes Kite",
+    "phone": "+33 6 58 01 35 02",
+    "ref:FR:CRTA": "ASCAQU040V5008K7",
+    "sport": "kitesurfing",
+    "website": "https://www.sudlandeskite.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11961257106,
+  "lat": 54.4675632,
+  "lon": 13.1381986,
+  "tags": {
+    "addr:city": "Ummanz",
+    "addr:housenumber": "4",
+    "addr:postcode": "18569",
+    "addr:street": "Suhrendorf",
+    "addr:suburb": "Haide",
+    "amenity": "surf_school",
+    "contact:email": "kitesurfen@ummaii.de",
+    "contact:facebook": "https://www.facebook.com/ummaiiruegen",
+    "contact:instagram": "https://www.instagram.com/ummaii_ruegen/",
+    "contact:phone": "+4938305565056;+493830555018",
+    "contact:website": "https://www.ummaii.de/home/;https://www.regenbogen.ag/ferienanlagen/suhrendorf.html#tab-08d6801a-4158-4848-8fa8-16ee92788688",
+    "contact:youtube": "https://www.youtube.com/channel/UCYW327w3_XXq-sUDbzFXVnA",
+    "name": "Kite- & Surfschule Ummaii",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "operator": "Keilich Borrmann GbR",
+    "sport": "windsurfing;kitesurfing;wingsurfing",
+    "standup_paddleboard_rental": "yes",
+    "training": "surf"
+  }
+},
+{
+  "type": "node",
+  "id": 12022160933,
+  "lat": 45.0732793,
+  "lon": 37.0088578,
+  "tags": {
+    "access": "private",
+    "addr:floor": "1",
+    "charge": "400 RUB",
+    "check_date": "2024-07-09",
+    "fee": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "leisure": "sports_centre",
+    "level": "0",
+    "name": "Серф-Хата",
+    "opening_hours": "09:30-20:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "sport": "kitesurfing",
+    "website": "https://surflodge.ru",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12032002708,
+  "lat": 45.9995867,
+  "lon": 10.9538255,
+  "tags": {
+    "addr:city": "Cavedine",
+    "addr:housenumber": "6A",
+    "addr:postcode": "38073",
+    "addr:street": "Via Lungo Lago",
+    "email": "info@windvalley.it",
+    "leisure": "sports_centre",
+    "mobile": "+39 3297366760",
+    "name": "Windvalley Surf Center",
+    "sport": "windsurfing;kitesurfing;canoe;kayak;sup",
+    "website": "https://windvalley.it"
+  }
+},
+{
+  "type": "node",
+  "id": 12089664423,
+  "lat": 0.4355455,
+  "lon": 9.4171311,
+  "tags": {
+    "addr:city": "Libreville",
+    "addr:postcode": "5000",
+    "addr:street": "Boulevard de la Nation",
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "cocktails": "yes",
+    "contact:facebook": "Bar Restaurant Papillon Rouge",
+    "contact:tripadvisor": "Papillon Rouge",
+    "craft": "caterer",
+    "cuisine": "breakfast;brunch;diner;dessert;lunch",
+    "drink:beer": "yes",
+    "drink:wine": "yes",
+    "hookah": "yes",
+    "mobile": "066 30 30 10 / 077 22 22 24",
+    "name": "Papillon rouge",
+    "outdoor_seating": "yes",
+    "outdoor_seating:comfort": "cushion_chair",
+    "reservation": "yes",
+    "source": "survey",
+    "sport": "kitesurfing",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "toilets:access": "customers",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12157549097,
+  "lat": 44.7309970,
+  "lon": 3.8285336,
+  "tags": {
+    "description": "Adapté aux vents N, NO",
+    "leisure": "pitch",
+    "name": "Mas d'Armand",
+    "sport": "kitesurfing",
+    "surface": "ground"
+  }
+},
+{
+  "type": "node",
+  "id": 12157586112,
+  "lat": 44.7520115,
+  "lon": 3.7865563,
+  "tags": {
+    "description": "Adapté aux vents S, SE . Navigation au vent des bouées jaunes . Réserve de pêche interdite à la navigation .",
+    "leisure": "pitch",
+    "name": "La Presqu'île",
+    "sport": "kitesurfing",
+    "surface": "ground"
+  }
+},
+{
+  "type": "node",
+  "id": 12399881564,
+  "lat": -20.4649155,
+  "lon": 57.3176513,
+  "tags": {
+    "addr:city": "Le Morne",
+    "addr:street": "Le Morne Road",
+    "description": "Kitesurfing school -Windsurfing school",
+    "email": "hello@sonofkite.com",
+    "leisure": "sports_centre",
+    "name": "Sonofkite",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "operator": "Sonofkite",
+    "operator:type": "private",
+    "source": "survey",
+    "sport": "kitesurfing;windsurfing",
+    "website": "https://sonofkite.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12407041259,
+  "lat": 37.8862536,
+  "lon": 12.4711796,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 12407041266,
+  "lat": 37.8493811,
+  "lon": 12.4689406,
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 12512224988,
+  "lat": -41.0804147,
+  "lon": -71.1852320,
+  "tags": {
+    "club": "sport",
+    "name": "Kitesurf",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 12640404383,
+  "lat": 54.8604155,
+  "lon": 9.9989649,
+  "tags": {
+    "alt_name": "Surfers Paradise",
+    "amenity": "surf_school",
+    "branch": "Kegnaes",
+    "brand": "Surfer's Paradise",
+    "email": "kegnaes@surfers-p.de",
+    "leisure": "sports_centre",
+    "name": "Surfer's Paradise",
+    "phone": "+45 26718085",
+    "seasonal": "yes",
+    "sport": "windsurfing;kitesurfing;foilsurfing;standup_paddleboard",
+    "website": "https://daenemark.surfers-p.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 12769432787,
+  "lat": 52.7285740,
+  "lon": 4.6382466,
+  "tags": {
+    "addr:city": "Schoorl",
+    "addr:housenumber": "408",
+    "addr:postcode": "1871GL",
+    "addr:street": "Heereweg",
+    "club": "sport",
+    "name": "Hookipa Beach",
+    "sport": "surfing;kitesurfing",
+    "website": "https://hookipabeach.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 12801872102,
+  "lat": 42.8004428,
+  "lon": 2.9940361,
+  "tags": {
+    "addr:city": "Saint-Laurent-de-la-Salanque",
+    "addr:housenumber": "1587",
+    "addr:postcode": "66250",
+    "addr:street": "Los Clots",
+    "email": "hello@kiteschool-leucate.com",
+    "name": "Kite school Leucate",
+    "phone": "+33756821818",
+    "place": "square",
+    "sport": "kitesurfing;wingsurfing",
+    "website": "https://kiteschool-leucate.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12818896948,
+  "lat": 53.6455696,
+  "lon": 8.4926409,
+  "tags": {
+    "leisure": "pitch",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 12832220659,
+  "lat": 53.5745776,
+  "lon": 10.0164986,
+  "tags": {
+    "addr:city": "Hamburg",
+    "addr:country": "DE",
+    "addr:housenumber": "12",
+    "addr:postcode": "22085",
+    "addr:street": "Zimmerstraße",
+    "contact:website": "https://stokedzone.surf/news/die-stoked-zone-eroeffnet-concept-store-in-hamburg-12966/",
+    "name": "Stoked Zone",
+    "opening_hours": "Tu-We 11:00-18:30; Th 11:00-20:00; Fr 11:00-18:30; Sa 10:00-16:00; PH off",
+    "shop": "sports",
+    "sport": "surfing;kitesurfing;windsurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 12850759479,
+  "lat": 54.4131119,
+  "lon": 11.2071407,
+  "tags": {
+    "amenity": "surf_school",
+    "name": "Wassersport Charchulla",
+    "sport": "windsurfing;sailing;kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 13011609029,
+  "lat": 55.8581743,
+  "lon": 9.9163683,
+  "tags": {
+    "club": "yes",
+    "leisure": "sports_centre",
+    "name": "Horsens Kite & Windsurf",
+    "sport": "kitesurfing;windsurfing",
+    "website": "https://www.surfhorsens.dk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13068148544,
+  "lat": 10.9516257,
+  "lon": 108.2127328,
+  "tags": {
+    "check_date": "2025-08-13",
+    "contact:facebook": "https://www.facebook.com/JibesBeachClub/",
+    "contact:telegram": "https://t.me/jibesbeachclub",
+    "contact:viber": "chat?number=%2B+84914266018",
+    "contact:whatsapp": "+84914266018",
+    "email": "sales@windsurf-vietnam.com",
+    "fee": "yes",
+    "leisure": "sports_centre",
+    "name": "Jibe's Beach Club - Wind Sport Center",
+    "operator:type": "private",
+    "phone": "+84 914266018",
+    "sport": "kitesurfing;windsurfing",
+    "website": "https://jibesbeachclub.com/water-sport-center",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13068405626,
+  "lat": 10.9394602,
+  "lon": 108.1916424,
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "Nguyễn Đình Chiểu",
+    "alt_name": "Vietnam Kiteboarding School",
+    "check_date": "2025-08-13",
+    "contact:instagram": "https://www.instagram.com/vietnam_kiteboarding_school",
+    "leisure": "sports_centre",
+    "name": "VKS Wind Center",
+    "opening_hours": "08:00-18:00",
+    "payment:cards": "no",
+    "payment:cash": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "phone": "+84 982133520",
+    "sport": "kitesurfing;windsurfing",
+    "website": "https://www.vietnamkiteboardingschool.com/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13074050869,
+  "lat": 10.9404862,
+  "lon": 108.1931081,
+  "tags": {
+    "addr:housenumber": "14",
+    "addr:street": "Nguyễn Đình Chiểu",
+    "check_date": "2025-08-16",
+    "contact:instagram": "https://www.instagram.com/muinebay_kiteschool",
+    "contact:whatsapp": "+84964878989",
+    "leisure": "sports_centre",
+    "name": "Mui Ne Bay Kite School",
+    "phone": "+84 964878989",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 13086178485,
+  "lat": 42.6764230,
+  "lon": 23.2924578,
+  "tags": {
+    "contact:facebook": "https://www.facebook.com/prognozashop",
+    "contact:instagram": "https://www.instagram.com/prognoza.shop/",
+    "email": "ftwo@abv.bg",
+    "name": "prognoza.shop",
+    "name:signed": "no",
+    "operator": "Ф - 2 ЕООД",
+    "payment:contactless": "yes",
+    "payment:revolut": "yes",
+    "payment:wire_transfer": "yes",
+    "phone": "+359 88 851 6931",
+    "ref:vatin": "BG825242357",
+    "shop": "sports",
+    "sport": "skiing;kitesurfing;wingsurfing",
+    "start_date": "2024-02-07",
+    "website": "https://prognoza.shop/"
+  }
+},
+{
+  "type": "node",
+  "id": 13096348291,
+  "lat": 45.5561818,
+  "lon": 32.8298338,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Межводненское сельское поселение",
+    "brand": "Кайтшкола номер один",
+    "check_date:currency:XBT": "2023-06-25",
+    "currency:EUR": "yes",
+    "currency:RUB": "yes",
+    "currency:USD": "yes",
+    "currency:XBT": "yes",
+    "description": "Кайт станция и кайт школа ВиндЭкстрим занимается обучением кайтсерфингу и вингфойлу профессиональными инструкторами IKO. Прокат кайт оборудования. Кафе, трейлеры, палаточный отдых.",
+    "designation": "Kitesurfing",
+    "email": "kite@wind-extreme.com",
+    "internet_access": "yes",
+    "leisure": "sports_centre",
+    "level": "0",
+    "name": "Кайт центр ВиндЭкстрим Межводное, IKO",
+    "name:en": "Kite center WindExtreme Mezhvodnoe, IKO",
+    "name:ru": "Кайт центр ВиндЭктрим, Межводное, IKO",
+    "name:uk": "Кайт центр ВіндЕкстрім Міжводне, IKO",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "operator": "Кайт центр ВиндЭкстрим",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+79951151113",
+    "second_hand": "yes",
+    "shop": "water_sports",
+    "source": "local knowledge",
+    "sport": "kitesurfing;supsurfing;kiteboarding;kitesurf;kite;wingfoil;кайтсерфинг;кайтинг",
+    "start_date": "2008-05-01",
+    "website": "https://www.wind-extreme.com/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13116136131,
+  "lat": -8.8906258,
+  "lon": 116.2784632,
+  "tags": {
+    "check_date": "2025-09-03",
+    "contact:instagram": "https://www.instagram.com/Oceanaddictslombok",
+    "name": "Ocean Addicts",
+    "phone": "+62 813-5332-5630",
+    "shop": "rental",
+    "sport": "kitesurfing",
+    "website": "https://oceanaddictslombok.com/foil-boarding/"
+  }
+},
+{
+  "type": "node",
+  "id": 13123697769,
+  "lat": 46.6074590,
+  "lon": -1.8534727,
+  "tags": {
+    "club": "sport",
+    "email": "Kiteclubbretignollais@gmail.com",
+    "facebook": "https://www.facebook.com/kiteclubbretignollais85/",
+    "instagram": "https://www.instagram.com/Kiteclubbretignollais/",
+    "name": "Kite Club Btétignollais",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 13146732021,
+  "lat": 27.4350652,
+  "lon": 33.6591911,
+  "tags": {
+    "name": "Riah Kite Academy - Station",
+    "rental": "kitesurfing",
+    "shop": "water_sports",
+    "sport": "kitesurfing",
+    "website": "https://riahkiteacademy.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13271305125,
+  "lat": 43.1431428,
+  "lon": 6.0180576,
+  "tags": {
+    "addr:housenumber": "375",
+    "addr:street": "Avenue Saint-Just",
+    "name": "Funway Surfshop",
+    "opening_hours": "Mo-Sa 10:00-13:00,14:30-19:00",
+    "phone": "+33489797481",
+    "shop": "sports",
+    "sport": "surfing;kitesurfing;windsurfing",
+    "website": "https://funway.fr/"
+  }
+},
+{
+  "type": "node",
+  "id": 13445105689,
+  "lat": 43.0577884,
+  "lon": 6.1478200,
+  "tags": {
+    "club": "sport",
+    "name": "KifKite",
+    "phone": "+33678799520",
+    "sport": "kitesurfing;wingfoil"
+  }
+},
+{
+  "type": "node",
+  "id": 13460724070,
+  "lat": 47.0435286,
+  "lon": 8.5424550,
+  "tags": {
+    "addr:city": "Goldau",
+    "addr:housenumber": "7",
+    "addr:postcode": "6410",
+    "addr:street": "Aeschistrasse",
+    "alt_name": "kite-shop.ch",
+    "contact:facebook": "https://www.facebook.com/kiteshopgoldau/",
+    "email": "support@kite-shop.ch",
+    "level": "3",
+    "name": "Andy's Kite Shop",
+    "operator": "Andy's Billard GmbH",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+41 79 341 78 88",
+    "shop": "sports",
+    "sport": "kitesurfing;foiling;wingfoiling;stand-up-paddling;paddleboarding;kite_foiling;wing_foiling;parawing_foiling",
+    "website": "https://kite-shop.ch/"
+  }
+},
+{
+  "type": "node",
+  "id": 13623276701,
+  "lat": 11.9401656,
+  "lon": -69.8037755,
+  "tags": {
+    "check_date": "2026-03-07",
+    "contact:instagram": "https://www.instagram.com/windadicora",
+    "leisure": "sports_centre",
+    "name": "Wind School",
+    "payment:app": "yes",
+    "payment:cash": "yes",
+    "payment:mobile_app": "yes",
+    "payment:mobile_phone": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 13623611001,
+  "lat": 11.9399456,
+  "lon": -69.8043882,
+  "tags": {
+    "check_date": "2026-03-11",
+    "contact:instagram": "casapatyadicora",
+    "leisure": "sports_centre",
+    "name": "Escuela Kite Casa Paty",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 13623618301,
+  "lat": 11.9406476,
+  "lon": -69.8036758,
+  "tags": {
+    "check_date": "2026-03-11",
+    "contact:instagram": "30nudosadicora",
+    "leisure": "sports_centre",
+    "name": "Kite School 30 nudos",
+    "sport": "kitesurfing",
+    "website": "http://30nudosadicora.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13623618401,
+  "lat": 11.9406777,
+  "lon": -69.8034121,
+  "tags": {
+    "check_date": "2026-03-07",
+    "contact:instagram": "https://www.instagram.com/puchikite",
+    "leisure": "sports_centre",
+    "name": "Puchi Kite",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 13623623801,
+  "lat": 11.9408447,
+  "lon": -69.8030912,
+  "tags": {
+    "check_date": "2026-03-11",
+    "contact:instagram": "alphakiteschool",
+    "contact:tiktok": "https://www.tiktok.com/@www.tiktok.com",
+    "leisure": "sports_centre",
+    "name": "Alphakite",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 13632901812,
+  "lat": 11.9378155,
+  "lon": -69.8063024,
+  "tags": {
+    "club": "sport",
+    "name": "Club de playa Hotel Paradise",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 13641366352,
+  "lat": 11.9401282,
+  "lon": -69.8048168,
+  "tags": {
+    "check_date": "2026-03-11",
+    "contact:instagram": "posadaicaro",
+    "contact:phone": "+58 414 3500062",
+    "contact:whatsapp": "+58 414 3500062",
+    "leisure": "sports_centre",
+    "name": "Escuela Ícaro",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 13673593534,
+  "lat": 42.9316888,
+  "lon": 3.0373287,
+  "tags": {
+    "addr:housenumber": "19",
+    "addr:postcode": "11370",
+    "addr:street": "Avenue de la Méditerranée",
+    "contact:facebook": "https://www.facebook.com/kitepulsion/?hc_ref=ARRHqwES5VmOs31LGC9Ixk67PPqsdKJgWkRSV8IKWeH9ym3H6wiJQSi3KHlVMPxOoqs",
+    "description": "École Française de Kitesurf labellisée FFVL",
+    "leisure": "water_sports",
+    "name": "Kitepulsion",
+    "operator": "Kitepulsion",
+    "phone": "+33 6 82 31 49 20",
+    "sport": "kitesurfing",
+    "website": "https://www.kitepulsion.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13705058150,
+  "lat": 36.7699521,
+  "lon": -2.6032410,
+  "tags": {
+    "addr:street": "Paseo Marítimo Playa La Romanilla",
+    "club": "sport",
+    "name": "Blue Surf Center",
+    "opening_hours": "SH Mo-Su 10:00-20:00",
+    "operator": "Mistic",
+    "phone": "+34666623307",
+    "sport": "windsurfing;kitesurfing;paddlesurf",
+    "website": "https://bluesurfcenter.es/"
+  }
+},
+{
+  "type": "node",
+  "id": 13756559516,
+  "lat": 42.1495386,
+  "lon": 3.1143483,
+  "tags": {
+    "club": "sport",
+    "email": "golfderoses@ion-club.net",
+    "leisure": "sports_centre",
+    "name": "ION Club Golf De Roses",
+    "name:fr": "ION Club de Rosace",
+    "opening_hours": "Jul 01-Aug 31: Mo-Su 10:00-18:00; Apr 09-May 31,Sep 01-Oct 15: Mo-Su 11:00-18:00",
+    "sport": "kitesurfing;windsurfing",
+    "website": "https://www.ion-club.net/golf-de-roses/"
+  }
+},
+{
+  "type": "node",
+  "id": 13851801126,
+  "lat": 47.1302809,
+  "lon": 8.7670069,
+  "tags": {
+    "addr:city": "Einsiedeln",
+    "addr:housenumber": "14",
+    "addr:place": "Birchli",
+    "addr:postcode": "8840",
+    "check_date": "2026-05-21",
+    "check_date:currency:XBT": "2026-05-21",
+    "currency:XBT": "yes",
+    "name": "Sky High",
+    "opening_hours": "Mo-Fr 08:30-17:30",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "phone": "+41 79 5574 088",
+    "shop": "sports",
+    "sport": "kitesurfing;wingfoiling;foiling",
+    "website": "https://skyhigh.swiss/"
+  }
+},
+{
+  "type": "node",
+  "id": 13945784152,
+  "lat": 52.1015103,
+  "lon": 4.2690686,
+  "tags": {
+    "name": "Hart Beach Surf Shop",
+    "opening_hours": "Mo 12:00-18:00; Tu-We 10:00-18:00; Th 10:00-21:00; Fr-Sa 10:00-18:00; Su 12:00-18:00",
+    "shop": "sports",
+    "sport": "surfing;kitesurfing;skateboard",
+    "website": "https://hartbeach.nl/pages/surfshop"
+  }
+},
+{
+  "type": "node",
+  "id": 14007440718,
+  "lat": 11.9641727,
+  "lon": 121.9295012,
+  "tags": {
+    "addr:city": "Malay",
+    "addr:housename": "Banana Bay",
+    "addr:neighbourhood": "Bulabog Beach",
+    "addr:postcode": "5608",
+    "addr:province": "Aklan",
+    "addr:street": "Bulabog Promenade",
+    "amenity": "wingfoiling_school",
+    "brand": "Cabrinha",
+    "contact:facebook": "kitecenterbananabay",
+    "email": "bananabayboracay@gmail.com",
+    "leisure": "sports_centre",
+    "name": "Kitecenter at Banana Bay",
+    "opening_hours": "Oct-Apr: Mo-Su,PH 06:00-18:00",
+    "phone": "+63 917 724 8500",
+    "shop": "rental",
+    "sport": "kitesurfing",
+    "website": "https://kitecenter-boracay.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14041574199,
+  "lat": 42.3080778,
+  "lon": -8.6199519,
+  "tags": {
+    "addr:city": "Redondela",
+    "addr:postcode": "36800",
+    "addr:street": "Paseo da Praia",
+    "club": "sport",
+    "mobile": "+34644047298",
+    "name": "SaLiTrE Club deportivo",
+    "nohousenumber": "yes",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "operator": "Club deportivo Salitre",
+    "sport": "kitesurfing;wingfoiling;kayak;sup;windsurfing;e-foil",
+    "website": "https://salitreclubdeportivo.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14073443834,
+  "lat": 27.6707244,
+  "lon": 33.6320113,
+  "tags": {
+    "name": "Secret Spot",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 14148506271,
+  "lat": 43.5290109,
+  "lon": 3.9286599,
+  "tags": {
+    "addr:street": "Rue des Hirondelles",
+    "amenity": "surf_school",
+    "check_date": "2026-09-04",
+    "email": "montpellierkitesurf@gmail.com",
+    "name": "Monki Kite Surf School",
+    "phone": "+33 7 60 01 94 98",
+    "sport": "kitesurfing;windsurfing;efoil",
+    "website": "https://montpellierkitesurf.fr"
+  }
+},
+{
+  "type": "node",
+  "id": 14155828002,
+  "lat": -6.3224762,
+  "lon": 39.5491099,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Paje local kite school",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 14155837609,
+  "lat": -6.3237386,
+  "lon": 39.5498036,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Flamingo kite school",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 14158170283,
+  "lat": -6.3309961,
+  "lon": 39.5524631,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Olamanga Kite Surfing",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 14177301802,
+  "lat": 31.7509102,
+  "lon": 50.1495912,
+  "tags": {
+    "club": "sport",
+    "name": "باشگاه ورزش های آبی کایرو",
+    "name:en": "khuzestan kairo Water sports Club",
+    "name:fa": "باشگاه ورزش های آبی کایرو خوزستان",
+    "operator": "sadeq arghavan",
+    "phone": "+989132140130",
+    "sport": "kitesurfing;wakeboarding",
+    "website": "https://www.kairo.ir"
+  }
+},
+{
+  "type": "node",
+  "id": 14324640841,
+  "lat": -6.3072545,
+  "lon": 39.5436037,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Upepo Kite School",
+    "phone": "+255772239575,+255777686026",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 14324660125,
+  "lat": -6.2977769,
+  "lon": 39.5414044,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Mbuzi kite center",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 14324668813,
+  "lat": -6.3009126,
+  "lon": 39.5427001,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Coconuts kite",
+    "phone": "+255746620315",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 14324677025,
+  "lat": -6.3037688,
+  "lon": 39.5429343,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Jambiani Kitesurf Centre",
+    "phone": "+255768505290",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 14324684143,
+  "lat": -6.3075728,
+  "lon": 39.5436942,
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Zankite",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "node",
+  "id": 14365629764,
+  "lat": 51.5996725,
+  "lon": 7.2956583,
+  "tags": {
+    "addr:city": "Castrop-Rauxel",
+    "addr:housenumber": "10",
+    "addr:postcode": "44577",
+    "addr:street": "Industriestraße",
+    "email": "info@100-surf.de",
+    "name": "100% Surf",
+    "opening_hours": "Mar Su[-1]-Oct Su[-1] -1 day: Tu-Fr 10:00-12:30,15:00-18:00, Sa 10:00-13:00, Su,Mo closed; Oct Su[-1]-Mar Su[-1] -1 day: Tu-Fr 15:00-18:00, Sa 10:00-13:00, Su,Mo closed",
+    "phone": "+49 2367 1819965",
+    "shop": "sports",
+    "sport": "windsurfing;kitesurfing;surfing;stand_up_paddleboarding",
+    "website": "https://www.100-surf.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 14395734513,
+  "lat": 31.4982763,
+  "lon": -9.7604568,
+  "tags": {
+    "addr:city": "Essaouira الصويرة",
+    "addr:housename": "boutique 1376 lasoufal",
+    "addr:housenumber": "1376",
+    "addr:postcode": "44000",
+    "club": "sport",
+    "name": "KiteTripping",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "operator": "KiteTripping",
+    "phone": "+212762661959",
+    "sport": "kitesurfing;surfing",
+    "website": "https://kitetripping.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14493398789,
+  "lat": 28.0458294,
+  "lon": -16.5387598,
+  "tags": {
+    "addr:city": "El Medano",
+    "addr:housenumber": "3",
+    "addr:postcode": "38612",
+    "addr:street": "Avenida Príncipes de España",
+    "addr:unit": "5",
+    "contact:email": "contact@kitesurf313.com",
+    "mobile": "+34645301718",
+    "name": "Kitesurf 313 Wingfoil Surf Shop",
+    "opening_hours": "Mo-Fr 09:30-18:30",
+    "operator": "Pedro Luis Leyva Hernandez",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "shop": "water_sports",
+    "sport": "kitesurfing, wingfoil",
+    "stroller": "yes",
+    "website": "https://kitesurf313.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 24943928,
+  "center": {
+    "lat": 54.4359109,
+    "lon": 11.0698187
+  },
+  "tags": {
+    "name": "Orther Bucht",
+    "natural": "bay",
+    "note": "sehr flach",
+    "place": "locality",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 26809438,
+  "center": {
+    "lat": 53.7199911,
+    "lon": 14.5484219
+  },
+  "tags": {
+    "access": "yes",
+    "loc_name": "Plaża Czarnocin",
+    "natural": "beach",
+    "nudism": "no",
+    "sport": "surfing;swimming;kitesurfing",
+    "supervised": "no",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 27464960,
+  "center": {
+    "lat": 56.3770027,
+    "lon": 8.1264437
+  },
+  "tags": {
+    "camp_site": "serviced",
+    "caravans": "yes",
+    "drinking_water": "yes",
+    "email": "mail@thorsmindecamping.dk",
+    "fee": "yes",
+    "motor_vehicle": "yes",
+    "name": "Thorsminde Camping",
+    "phone": "+45 20451976",
+    "power_supply": "yes",
+    "sanitary_dump_station": "yes",
+    "shower": "yes",
+    "sport": "kitesurfing",
+    "stars": "3",
+    "tents": "yes",
+    "toilets": "yes",
+    "tourism": "camp_site",
+    "website": "https://www.thorsmindecamping.dk/"
+  }
+},
+{
+  "type": "way",
+  "id": 72028449,
+  "center": {
+    "lat": 43.2734215,
+    "lon": 3.5050035
+  },
+  "tags": {
+    "addr:city": "Agde",
+    "addr:postcode": "34300",
+    "addr:street": "Avenue du Passeur Challiès",
+    "addr:suburb": "Cap d'Agde",
+    "building": "retail",
+    "name": "Topkite",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "phone": "+33627777247",
+    "shop": "water_sports",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+    "sport": "kitesurfing",
+    "tourism": "water_sports",
+    "website": "https://topkite.fr/"
+  }
+},
+{
+  "type": "way",
+  "id": 74289404,
+  "center": {
+    "lat": 58.2712125,
+    "lon": 26.1339478
+  },
+  "tags": {
+    "leisure": "water_park",
+    "name": "Tamme küla Oru talu surfiplats",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 77221296,
+  "center": {
+    "lat": 16.5914233,
+    "lon": -22.9146555
+  },
+  "tags": {
+    "name": "Praia de Santa Maria",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand",
+    "wikidata": "Q55630355",
+    "wikimedia_commons": "Category:Santa Maria Beach",
+    "wikipedia": "en:Praia de Santa Maria"
+  }
+},
+{
+  "type": "way",
+  "id": 91234972,
+  "center": {
+    "lat": 48.6942262,
+    "lon": -4.0557577
+  },
+  "tags": {
+    "building": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 100613622,
+  "center": {
+    "lat": 54.4274601,
+    "lon": 11.2283404
+  },
+  "tags": {
+    "addr:city": "Fehmarn",
+    "addr:country": "DE",
+    "addr:housenumber": "12c",
+    "addr:place": "Sahrensdorf",
+    "addr:postcode": "23769",
+    "addr:suburb": "Sahrensdorf",
+    "building": "yes",
+    "name": "KiteBoarding Fehmarn GmbH",
+    "phone": "+49 173 9451710",
+    "roof:shape": "gabled",
+    "sport": "kitesurfing",
+    "survey:date": "2013-07-12",
+    "website": "https://www.kiteboardingfehmarn.de/"
+  }
+},
+{
+  "type": "way",
+  "id": 108806424,
+  "center": {
+    "lat": 49.3023903,
+    "lon": -0.0806031
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 110579310,
+  "center": {
+    "lat": 42.1886746,
+    "lon": 3.1080284
+  },
+  "tags": {
+    "name": "Kiteexperience",
+    "shop": "sports",
+    "sport": "kitesurfing; SUP"
+  }
+},
+{
+  "type": "way",
+  "id": 115713589,
+  "center": {
+    "lat": 50.9022246,
+    "lon": 1.6744392
+  },
+  "tags": {
+    "name": "Plage de Wissant",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "supervised": "no",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 120464805,
+  "center": {
+    "lat": -6.2710516,
+    "lon": 39.5492920
+  },
+  "tags": {
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 122379414,
+  "center": {
+    "lat": 53.6192159,
+    "lon": 7.1519754
+  },
+  "tags": {
+    "addr:city": "Norden",
+    "addr:country": "DE",
+    "addr:postcode": "26506",
+    "addr:street": "Badestraße",
+    "addr:suburb": "Norddeich",
+    "amenity": "surf_school",
+    "designation": "Kite- und Windsurfschule",
+    "leisure": "sports_centre",
+    "name": "Surfschule Norddeich",
+    "opening_hours": "Apr-Oct: Mo-Su 10:00-18:00",
+    "phone": "+49 170 9609446",
+    "rental": "yes",
+    "shop": "sports",
+    "sport": "windsurfing;kitesurfing;stand_up_paddling;canoe",
+    "website": "https://www.surfschule-norddeich.de/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 124255475,
+  "center": {
+    "lat": 54.3096562,
+    "lon": 12.4975043
+  },
+  "tags": {
+    "addr:city": "Saal",
+    "addr:country": "DE",
+    "addr:housenumber": "39",
+    "addr:postcode": "18317",
+    "addr:street": "Lange Straße",
+    "building": "retail",
+    "name": "Kiteshop Saal",
+    "operator": "Kitemafia",
+    "phone": "+49 38223 16 99 77",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://www.kitemafia.de/"
+  }
+},
+{
+  "type": "way",
+  "id": 125149287,
+  "center": {
+    "lat": 54.4138130,
+    "lon": 10.2229807
+  },
+  "tags": {
+    "area": "yes",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:restricted_area:restriction": "no_boating",
+    "seamark:type": "restricted_area",
+    "sport": "water_sports;kitesurfing;windsurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 139556136,
+  "center": {
+    "lat": 53.0666570,
+    "lon": 5.3523235
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 139556137,
+  "center": {
+    "lat": 52.8415900,
+    "lon": 5.4915835
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 139556139,
+  "center": {
+    "lat": 52.8664955,
+    "lon": 5.3679110
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 139556141,
+  "center": {
+    "lat": 52.9331445,
+    "lon": 5.3950225
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 139566093,
+  "center": {
+    "lat": 52.3362165,
+    "lon": 5.1106125
+  },
+  "tags": {
+    "description": "Kitesurfgebied",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 139584423,
+  "center": {
+    "lat": 53.4083388,
+    "lon": 6.1713764
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 139584425,
+  "center": {
+    "lat": 52.3248305,
+    "lon": 5.5685155
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 139584426,
+  "center": {
+    "lat": 53.1617360,
+    "lon": 5.4009225
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 139584427,
+  "center": {
+    "lat": 53.4143403,
+    "lon": 6.1673944
+  },
+  "tags": {
+    "name": "Hoek van de Bant",
+    "seamark:name": "Hoek van de Bant",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 141637023,
+  "center": {
+    "lat": 54.8653693,
+    "lon": 9.5979621
+  },
+  "tags": {
+    "addr:housenumber": "8",
+    "addr:street": "An der Promenade",
+    "building": "yes",
+    "name": "Wassersport Holnis",
+    "sport": "kitesurfing;windsurfing",
+    "website": "https://www.wassersport-holnis.de/"
+  }
+},
+{
+  "type": "way",
+  "id": 152446508,
+  "center": {
+    "lat": 55.9467051,
+    "lon": 11.8586485
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "windsurfing;kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 154902421,
+  "center": {
+    "lat": 10.9502345,
+    "lon": -75.0323925
+  },
+  "tags": {
+    "name": "Playa Puerto Velero",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 156002725,
+  "center": {
+    "lat": 46.8055640,
+    "lon": 6.7362081
+  },
+  "tags": {
+    "check_date": "2026-10-08",
+    "check_date:surface": "2026-10-08",
+    "name": "Plage des Pins",
+    "natural": "beach",
+    "source": "Orthophoto Yvonand 2012 / R-Pod @ HEIG-VD",
+    "sport": "kitesurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 159750055,
+  "center": {
+    "lat": 53.5923933,
+    "lon": 6.6582111
+  },
+  "tags": {
+    "building": "container",
+    "name": "ÖY Wassersportbasis Borkum",
+    "sport": "surfing;kitesurfing;sup",
+    "website": "https://oey-borkum.de/"
+  }
+},
+{
+  "type": "way",
+  "id": 162128345,
+  "center": {
+    "lat": -22.7515705,
+    "lon": -41.9469555
+  },
+  "tags": {
+    "name": "Praia Rasa",
+    "natural": "beach",
+    "sport": "kitesurfing;sailing",
+    "surface": "sand",
+    "wikidata": "Q10352492",
+    "wikimedia_commons": "Category:Praia Rasa",
+    "wikipedia": "pt:Praia Rasa (Búzios)"
+  }
+},
+{
+  "type": "way",
+  "id": 162924323,
+  "center": {
+    "lat": -22.7648462,
+    "lon": -41.9252700
+  },
+  "tags": {
+    "name": "Praia de Manguinhos",
+    "natural": "beach",
+    "sport": "sailing;kitesurfing",
+    "surface": "sand",
+    "wikidata": "Q10352819",
+    "wikimedia_commons": "Category:Praia de Manguinhos",
+    "wikipedia": "pt:Praia de Manguinhos"
+  }
+},
+{
+  "type": "way",
+  "id": 173184575,
+  "center": {
+    "lat": 51.1392257,
+    "lon": 2.6877071
+  },
+  "tags": {
+    "access": "yes",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 173598722,
+  "center": {
+    "lat": 42.4472978,
+    "lon": -8.8798402
+  },
+  "tags": {
+    "alt_name:es": "Playa de la Lanzada",
+    "name": "Praia da Lanzada",
+    "name:es": "Playa de A Lanzada",
+    "name:gl": "Praia da Lanzada",
+    "natural": "beach",
+    "sport": "surfing;kitesurfing;windsurfing",
+    "wikidata": "Q3398218",
+    "wikipedia": "gl:Praia da Lanzada"
+  }
+},
+{
+  "type": "way",
+  "id": 180269630,
+  "center": {
+    "lat": 54.4744150,
+    "lon": 10.0287196
+  },
+  "tags": {
+    "addr:city": "Schwedeneck",
+    "addr:country": "DE",
+    "addr:postcode": "24229",
+    "building": "yes",
+    "contact:email": "info@wassersport-schwedeneck.de",
+    "contact:website": "https://www.wassersport-schwedeneck.de/",
+    "name": "Wassersport Schwedeneck",
+    "sport": "surfing;kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 186110526,
+  "center": {
+    "lat": 36.0630918,
+    "lon": -5.6838149
+  },
+  "tags": {
+    "fixme": "There is some duplication in wikidata reference see Q5558507 and Q4985079",
+    "name": "Playa de Valdevaqueros",
+    "natural": "beach",
+    "source": "PNOA-Spain-TMS",
+    "sport": "kitesurfing",
+    "surface": "sand",
+    "wikidata": "Q4985079",
+    "wikipedia": "en:Valdevaqueros"
+  }
+},
+{
+  "type": "way",
+  "id": 210920830,
+  "center": {
+    "lat": 22.5823205,
+    "lon": -78.6487168
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 222678478,
+  "center": {
+    "lat": 38.5719800,
+    "lon": -9.1967595
+  },
+  "tags": {
+    "name": "Fonte da Telha",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand",
+    "wikidata": "Q10283308",
+    "wikimedia_commons": "Category:Fonte da Telha"
+  }
+},
+{
+  "type": "way",
+  "id": 225732899,
+  "center": {
+    "lat": 42.5629457,
+    "lon": 11.1544999
+  },
+  "tags": {
+    "name": "Kite surf beach",
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 233880218,
+  "center": {
+    "lat": 47.8484032,
+    "lon": 16.8184517
+  },
+  "tags": {
+    "building": "commercial",
+    "contact:email": "office@kitesurfing.at",
+    "contact:website": "http://kitesurfing.at/kontakt.php",
+    "email": "office@kitesurfing.at",
+    "name": "kitesurfing.at",
+    "phone": "+43 699 19678682",
+    "rental": "yes",
+    "shop": "sports",
+    "source": "geoimage.at; http://kitesurfing.at/kontakt.php",
+    "sport": "kitesurfing",
+    "website": "http://kitesurfing.at/"
+  }
+},
+{
+  "type": "way",
+  "id": 234118635,
+  "center": {
+    "lat": 47.8675105,
+    "lon": 16.8335201
+  },
+  "tags": {
+    "addr:city": "Podersdorf",
+    "addr:housenumber": "30",
+    "addr:postcode": "7141",
+    "addr:street": "Seeufergasse",
+    "building": "commercial",
+    "contact:email": "office@kite2fly.com",
+    "contact:website": "http://www.kite2fly.com/index.php?option=com_content&view=article&id=12&Itemid=14",
+    "email": "office@kite2fly.com",
+    "name": "Kiteschule kite2fly",
+    "note": "used address and contact from homepage",
+    "operator": "kite2fly",
+    "phone": "+43 664 4116957",
+    "rental": "yes",
+    "shop": "sports",
+    "source": "geoimage.at;http://www.kite2fly.com/index.php?option=com_content&view=article&id=12&Itemid=14",
+    "sport": "kitesurfing",
+    "website": "https://www.kite2fly.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 237657785,
+  "center": {
+    "lat": 46.8050918,
+    "lon": 10.5372739
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Adrenalina Kitesurfclub Reschen - Resia",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 240859165,
+  "center": {
+    "lat": -3.4806941,
+    "lon": -38.9273224
+  },
+  "tags": {
+    "addr:city": "Taiba",
+    "addr:country": "BR",
+    "building": "yes",
+    "name": "Pousada Amarela",
+    "source": "bing",
+    "sport": "kitesurfing",
+    "stars": "3",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 240859223,
+  "center": {
+    "lat": -3.4885661,
+    "lon": -38.9231274
+  },
+  "tags": {
+    "addr:city": "Taiba",
+    "addr:country": "BR",
+    "email": "info@vilamarola.com.br",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Vila Marola",
+    "phone": "+55 85 3315 6392",
+    "rooms": "28",
+    "source": "bing",
+    "sport": "kitesurfing",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.vilamarola.com.br/"
+  }
+},
+{
+  "type": "way",
+  "id": 243325387,
+  "center": {
+    "lat": 53.1461620,
+    "lon": 23.1247405
+  },
+  "tags": {
+    "addr:city": "Białystok",
+    "addr:housenumber": "7/4",
+    "addr:street": "Antoniuk Fabryczny",
+    "building": "yes",
+    "name": "Emes Sport",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-15:00",
+    "phone": "+48605265827",
+    "shop": "sports",
+    "sport": "skiing;windsurfing;swimming;canoe;wakeboarding;kitesurfing",
+    "website": "https://emes-sport.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 243397848,
+  "center": {
+    "lat": 31.4992036,
+    "lon": -9.7675765
+  },
+  "tags": {
+    "name": "Plage d'Essaouira",
+    "natural": "beach",
+    "sport": "kitesurfing;surfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 243919362,
+  "center": {
+    "lat": 12.0442161,
+    "lon": -68.2664187
+  },
+  "tags": {
+    "name": "Atlantis Beach",
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 248430612,
+  "center": {
+    "lat": 16.8257884,
+    "lon": -25.0668662
+  },
+  "tags": {
+    "lifeguard": "no",
+    "name": "Praia de São Pedro",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "supervised": "no",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 251795198,
+  "center": {
+    "lat": 36.9280493,
+    "lon": 10.2785165
+  },
+  "tags": {
+    "building": "yes",
+    "club": "sport",
+    "email": "info@blankokitesurfclub.com",
+    "name": "Blanko Kitesurf Beach Club",
+    "phone": "+216 25 226 562",
+    "sport": "kitesurfing",
+    "website": "http://www.blankokitesurfclub.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 255820398,
+  "center": {
+    "lat": -30.3222888,
+    "lon": -50.9095682
+  },
+  "tags": {
+    "name": "Praia da Varzinha",
+    "natural": "beach",
+    "source": "http://turismors.comunidades.net/",
+    "sport": "kitesurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 257515217,
+  "center": {
+    "lat": 48.9646484,
+    "lon": 18.1260728
+  },
+  "tags": {
+    "addr:city": "Nemšová",
+    "addr:conscriptionnumber": "2096",
+    "addr:country": "SK",
+    "addr:housenumber": "2096/6",
+    "addr:postcode": "91441",
+    "addr:street": "Púchovská",
+    "addr:streetnumber": "6",
+    "addr:suburb": "Nemšová",
+    "building": "yes",
+    "contact:email": "shop@crazyflyshop.com",
+    "name": "Crazyfly",
+    "ref:minvskaddress": "7002245954",
+    "shop": "sports",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2023-12",
+    "source:conscriptionnumber": "kapor2",
+    "source:name": "survey",
+    "sport": "kitesurfing",
+    "website": "https://www.crazyflyshop.com/en/"
+  }
+},
+{
+  "type": "way",
+  "id": 263031767,
+  "center": {
+    "lat": 53.6885161,
+    "lon": 7.4800036
+  },
+  "tags": {
+    "coordinates": "https://www.nationalpark-wattenmeer.de/sites/default/files/media/pdf/koordinaten_kitesurfzone_dornumersiel.pdf",
+    "leisure": "sport",
+    "name": "Kitesurfzone Dornumersiel",
+    "note": "Nutzung von 1.April bis 31. Oktober, Lizenzpflicht",
+    "sport": "kitesurfing",
+    "website": "https://www.nationalpark-wattenmeer.de/sites/default/files/media/pdf/dornumersiel_a4_hoch_300dpi.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 263031770,
+  "center": {
+    "lat": 53.6795357,
+    "lon": 7.4771215
+  },
+  "tags": {
+    "access": "private",
+    "leisure": "playground",
+    "name": "Drachenwiese",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 263844492,
+  "center": {
+    "lat": 39.9080359,
+    "lon": 25.3572881
+  },
+  "tags": {
+    "name": "Κέρος",
+    "name:de": "Keros",
+    "name:el": "Κέρος",
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 279038472,
+  "center": {
+    "lat": 19.7560857,
+    "lon": -70.4179972
+  },
+  "tags": {
+    "addr:city": "Cabarete",
+    "addr:postcode": "57000",
+    "addr:street": "Sosúa - Cabrera",
+    "building": "house",
+    "designation": "KiteBoarding School",
+    "leisure": "sports_centre",
+    "name": "ProKite Cabarete",
+    "opening_hours": "10:00-19:00",
+    "phone": "+1 809 609 23 38",
+    "sport": "kitesurfing;kiteboarding;surfing;watersport",
+    "website": "https://www.prokitecabarete.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 285095632,
+  "center": {
+    "lat": 54.4439996,
+    "lon": 11.1810274
+  },
+  "tags": {
+    "addr:city": "Fehmarn",
+    "addr:country": "DE",
+    "addr:housenumber": "1",
+    "addr:postcode": "23769",
+    "addr:street": "Gertrudenthaler Straße",
+    "addr:suburb": "Burg auf Fehmarn",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Windsport Fehmarn Surfshop",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 11:00-17:00",
+    "roof:levels": "1",
+    "shop": "water_sports",
+    "sport": "kitesurfing",
+    "website": "https://windsport.de/"
+  }
+},
+{
+  "type": "way",
+  "id": 304442709,
+  "center": {
+    "lat": 43.9317342,
+    "lon": 15.4466481
+  },
+  "tags": {
+    "access": "yes",
+    "check_date": "2026-05-19",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 305445041,
+  "center": {
+    "lat": 53.6196198,
+    "lon": 7.1454862
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 321076260,
+  "center": {
+    "lat": 12.3888815,
+    "lon": 99.9671165
+  },
+  "tags": {
+    "building": "commercial",
+    "leisure": "sports_centre",
+    "name": "Kite Cable Thailand",
+    "sport": "kitesurfing;wakeboarding"
+  }
+},
+{
+  "type": "way",
+  "id": 323037326,
+  "center": {
+    "lat": 53.8571957,
+    "lon": 8.5889692
+  },
+  "tags": {
+    "fee": "no",
+    "leisure": "beach_resort",
+    "name": "Surfschule",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 332381607,
+  "center": {
+    "lat": 39.9136034,
+    "lon": 25.3660343
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "name": "Siroko Wind Club",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 333558339,
+  "center": {
+    "lat": 38.0200500,
+    "lon": 15.6366509
+  },
+  "tags": {
+    "access": "permit",
+    "addr:city": "Pellaro",
+    "addr:country": "IT",
+    "addr:postcode": "89134",
+    "addr:province": "Reggio Calabria",
+    "addr:street": "Via Vecchia Provinciale Occhio di Pellaro",
+    "building": "school",
+    "contact:facebook": "https://www.facebook.com/NewKiteZone.iko",
+    "contact:instagram": "https://instagram.com/newkitezone",
+    "description": "NewKiteZone is an international Kiteboarding and windsport center with reserved beach and safety space. The center manage all kind of courses, from zero to hero without age limits.",
+    "email": "info@newkitezone.it",
+    "fee": "no",
+    "leisure": "sports_centre",
+    "mobile": "+39 393 1933 234",
+    "name": "NewKiteZone International IKO Kite Center",
+    "note": "Affiliated IKO Center (Verifica nr#4013) Circolo Velico Federvela FIV (Verifica nr#1535)",
+    "official_name": "NewKiteZone ACSD Punta Pellaro - Reggio Calabria",
+    "opening_hours": "10:00-20:00",
+    "operator": "NewKiteZone ACSD",
+    "operator:type": "association",
+    "phone": "+39 393 1933 234",
+    "ref:vatin": "IT02589760806",
+    "short_name": "NewKiteZone Corsi Kite",
+    "sport": "kite;kitesurfing;kitesurf;kiteboarding;wingfoil;wingfoiling;surfing;sup;windsurfing;canoe;sailing;wakeboard;sail;camper;camping;wc;toilette;bar;sport_rental;diving",
+    "website": "https://www.newkitezone.it/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 340755108,
+  "center": {
+    "lat": 44.9804309,
+    "lon": -1.1005334
+  },
+  "tags": {
+    "name": "Kite Area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 353879346,
+  "center": {
+    "lat": 54.7008630,
+    "lon": 18.6649765
+  },
+  "tags": {
+    "addr:city": "Jastarnia",
+    "addr:city:simc": "0934518",
+    "addr:postcode": "84-140",
+    "barrier": "fence",
+    "leisure": "sports_centre",
+    "name": "iKite - Szkoła kite",
+    "sport": "kitesurfing",
+    "website": "https://www.boards.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 355177380,
+  "center": {
+    "lat": 55.5361360,
+    "lon": -4.6581262
+  },
+  "tags": {
+    "description": "South Beach or Troon Beach. Water Sports include Kitesufring, Windsurfing.",
+    "name": "Troon",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "ground"
+  }
+},
+{
+  "type": "way",
+  "id": 383308124,
+  "center": {
+    "lat": 45.6886736,
+    "lon": -1.1924555
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Zone de Décollage",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 386969623,
+  "center": {
+    "lat": 33.8733748,
+    "lon": 10.9100442
+  },
+  "tags": {
+    "amenity": "surf_school",
+    "building": "yes",
+    "email": "moez@globalkite.com",
+    "name": "GlobalKite Kitesurf School Center",
+    "phone": "+216 22 792 515",
+    "sport": "kitesurfing",
+    "website": "https://www.kitesurfdjerba.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 390604458,
+  "center": {
+    "lat": 43.3593746,
+    "lon": 24.3325986
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 399062155,
+  "center": {
+    "lat": 8.2257964,
+    "lon": 79.7245607
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "beach_resort",
+    "name": "Kite Beach Villa Kalpitiya",
+    "phone": "+94775566485;+94770437099",
+    "sport": "kitesurfing",
+    "tourism": "hotel",
+    "website": "kitebeachvillakalpitiya.com"
+  }
+},
+{
+  "type": "way",
+  "id": 399062163,
+  "center": {
+    "lat": 8.2256282,
+    "lon": 79.7254078
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "beach_resort",
+    "name": "Cocodance Kite Resort",
+    "phone": "+94719463474",
+    "sport": "kitesurfing",
+    "tourism": "hotel",
+    "website": "https://cocodance.lk/"
+  }
+},
+{
+  "type": "way",
+  "id": 399470798,
+  "center": {
+    "lat": 8.2420220,
+    "lon": 79.7384440
+  },
+  "tags": {
+    "building": "shed",
+    "name": "The Rascals lagoon shed",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 399470801,
+  "center": {
+    "lat": 8.2421723,
+    "lon": 79.7384955
+  },
+  "tags": {
+    "building": "shed",
+    "name": "Kitesurf Lanka lagoon shed",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 399470804,
+  "center": {
+    "lat": 8.2433565,
+    "lon": 79.7387649
+  },
+  "tags": {
+    "building": "shed",
+    "name": "Worldwide Kite lagoon shed",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 415939080,
+  "center": {
+    "lat": 8.2307030,
+    "lon": 79.7410204
+  },
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "De Silva Windresort",
+    "sport": "kitesurfing",
+    "tourism": "hotel",
+    "website": "https://surfschool-srilanka.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 416303277,
+  "center": {
+    "lat": 8.2377992,
+    "lon": 79.7457896
+  },
+  "tags": {
+    "email": "info@srilankakite.com",
+    "leisure": "beach_resort",
+    "name": "Srilankakite",
+    "sport": "kitesurfing",
+    "tourism": "hotel",
+    "website": "http://www.srilankakite.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 418077459,
+  "center": {
+    "lat": 8.2166985,
+    "lon": 79.7161049
+  },
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "Kitesurfing Lanka",
+    "sport": "kitesurfing",
+    "tourism": "hotel",
+    "website": "https://www.kitesurfinglanka.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 435634595,
+  "center": {
+    "lat": 52.3599158,
+    "lon": 5.1174596
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "source": "RWS BaS 2016.09356.0 / CMIJ BAS nr. 83",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 436115079,
+  "center": {
+    "lat": 42.1565429,
+    "lon": 3.1141363
+  },
+  "tags": {
+    "name": "Platja des les Dunes",
+    "name:ca": "Platja des les Dunes",
+    "natural": "beach",
+    "nudism": "yes",
+    "sport": "kitesurfing;windsurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 485476083,
+  "center": {
+    "lat": 16.9051085,
+    "lon": -24.9440489
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kite School Salamansa",
+    "payment:cash": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 486971962,
+  "center": {
+    "lat": 16.9047835,
+    "lon": -24.9485182
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand",
+    "wikidata": "Q23007104",
+    "wikipedia": "en:Baía de Salamansa"
+  }
+},
+{
+  "type": "way",
+  "id": 491657962,
+  "center": {
+    "lat": 51.3506075,
+    "lon": 3.7393775
+  },
+  "tags": {
+    "name": "Paulinapolder",
+    "seamark:information": "No kite-surfing outside markings, nor with wind force >= 8, nor with offshore wind, nor with visibility conditions <= 2 km",
+    "seamark:name": "Paulinapolder",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "NtS nr: 2019/0064/00 = BASS 80/2019",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 491657989,
+  "center": {
+    "lat": 51.3919680,
+    "lon": 3.8977930
+  },
+  "tags": {
+    "name": "Baarland",
+    "seamark:information": "No kite-surfing outside markings, nor with wind force >= 8, nor with offshore wind, nor with visibility conditions <= 2 km",
+    "seamark:name": "Baarland",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "NtS nr: 2019/0064/00 = BASS 80/2019",
+    "seamark:type": "restricted_area",
+    "source": "https://www.defensie.nl/english/topics/notices-to-mariners/contents/database/by-week?week=18&year=2017&1800series=true(146/17)",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 491657990,
+  "center": {
+    "lat": 51.4018246,
+    "lon": 3.5602069
+  },
+  "tags": {
+    "name": "Breskens oost",
+    "seamark:information": "No kite-surfing outside markings, nor with wind force >= 8, nor with offshore wind, nor with visibility conditions <= 2 km",
+    "seamark:name": "Breskens oost",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "NtS nr: 2019/0064/00 = BASS 80/2019",
+    "seamark:type": "restricted_area",
+    "source": "https://www.defensie.nl/english/topics/notices-to-mariners/contents/database/by-week?week=18&year=2017&1800series=true(146/17)",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 491657992,
+  "center": {
+    "lat": 51.3873449,
+    "lon": 3.4100322
+  },
+  "tags": {
+    "lit": "no",
+    "name": "Cadzand-Bad Vlamingpolder",
+    "seamark:information": "No kite-surfing outside markings, nor with wind force >= 8, nor with offshore wind, nor with visibility conditions <= 2 km",
+    "seamark:name": "Cadzand-Bad Vlamingpolder",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "https://zoek.officielebekendmakingen.nl/stcrt-2020-28496.html ( Staatscourant van het Koninkrijk der Nederlanden)",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 494868652,
+  "center": {
+    "lat": 52.4477764,
+    "lon": 5.8126889
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 494919627,
+  "center": {
+    "lat": 51.6816439,
+    "lon": 4.1396250
+  },
+  "tags": {
+    "opening_hours": "Mar 15-Oct 31",
+    "seamark:information": "No kite-surfing outside markings, nor kite-surfing Nov 01 - Mar 14",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "source": "https://www.vaarweginformatie.nl/fdd/main/download?fileId=180907098",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 503264368,
+  "center": {
+    "lat": -4.0321254,
+    "lon": 39.7194603
+  },
+  "tags": {
+    "building": "yes",
+    "name": "pepea kite surfing",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 503798069,
+  "center": {
+    "lat": 53.7477712,
+    "lon": 7.4560670
+  },
+  "tags": {
+    "area": "yes",
+    "seamark:name": "Kitesurfzone",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 541599229,
+  "center": {
+    "lat": 45.3650426,
+    "lon": -75.8056683
+  },
+  "tags": {
+    "name": "Britannia Watersport Beach",
+    "natural": "beach",
+    "sport": "kitesurfing;windsurfing",
+    "supervised": "no",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 543574658,
+  "center": {
+    "lat": -5.0907911,
+    "lon": -36.2754494
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Kite & Surfcenter",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 544398656,
+  "center": {
+    "lat": 55.5613619,
+    "lon": -4.6584166
+  },
+  "tags": {
+    "name": "Barassie",
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 548694875,
+  "center": {
+    "lat": 51.3724160,
+    "lon": 3.3664090
+  },
+  "tags": {
+    "lit": "no",
+    "name": "Cadzand-bad west",
+    "seamark:information": "No kite-surfing outside markings, nor with wind force >= 8, nor with offshore wind, nor with visibility conditions <= 2 km",
+    "seamark:name": "Cadzand-bad west",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "NtS nr: 2019/0064/00 = BASS 80/2019",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 555548028,
+  "center": {
+    "lat": 52.5315445,
+    "lon": 5.4120555
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "https://geoservices.rijkswaterstaat.nl/apps/geoserver/vaarweg_markeringen/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=vaarweg_markering_drijvend&outputFormat=csv Date:2020-02-20",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 580954566,
+  "center": {
+    "lat": -34.8110552,
+    "lon": -57.9699772
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 580954570,
+  "center": {
+    "lat": -35.0263044,
+    "lon": -57.5015880
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 580954572,
+  "center": {
+    "lat": -35.5618159,
+    "lon": -58.0427086
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 580954573,
+  "center": {
+    "lat": -35.5665853,
+    "lon": -58.0531083
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 580954574,
+  "center": {
+    "lat": -35.5903140,
+    "lon": -58.0484634
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 580954575,
+  "center": {
+    "lat": -35.6179351,
+    "lon": -58.0240642
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 580954578,
+  "center": {
+    "lat": -36.3953548,
+    "lon": -56.7012493
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 586434926,
+  "center": {
+    "lat": 48.8030259,
+    "lon": -124.6753407
+  },
+  "tags": {
+    "addr:city": "Area F (Cowichan Lake South / Skutz Falls)",
+    "addr:province": "BC",
+    "cabins": "yes",
+    "camp_site": "standard",
+    "capacity:cabins": "6",
+    "caravans": "yes",
+    "charge": "35",
+    "fee": "yes",
+    "name": "Nitinaht Lake Campground",
+    "operator": "Ditidaht First Nation",
+    "phone": "+1-778-817-0162",
+    "sites": "104",
+    "sport": "windsurfing;kitesurfing;wing_foiling",
+    "static_caravans": "no",
+    "tents": "yes",
+    "tourism": "camp_site",
+    "website": "https://visitnitinaht.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 592740151,
+  "center": {
+    "lat": 49.1304805,
+    "lon": 10.7351208
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "pebblestone"
+  }
+},
+{
+  "type": "way",
+  "id": 602746355,
+  "center": {
+    "lat": 60.1840249,
+    "lon": 25.1459803
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing",
+    "url": "http://www.purjelautaliitto.fi/kite-spotit-helsinki-espoo/"
+  }
+},
+{
+  "type": "way",
+  "id": 614716490,
+  "center": {
+    "lat": 55.8485086,
+    "lon": 8.2778915
+  },
+  "tags": {
+    "amenity": "surf_school",
+    "building": "yes",
+    "building:levels": "1",
+    "kayak_rental": "yes",
+    "leisure": "sports_centre",
+    "name": "Westwind Bork Havn",
+    "shop": "water_sports",
+    "sport": "windsurfing;kitesurfing;canoe",
+    "standup_paddleboard_rental": "yes",
+    "website": "https://westwind.dk/shop/westwind-bork-havn-22227p.html"
+  }
+},
+{
+  "type": "way",
+  "id": 620080833,
+  "center": {
+    "lat": 46.4566995,
+    "lon": 9.7956465
+  },
+  "tags": {
+    "addr:city": "Silvaplana",
+    "addr:country": "CH",
+    "addr:housenumber": "11",
+    "addr:postcode": "7513",
+    "addr:street": "Via Mulets",
+    "building": "yes",
+    "name": "Kite School Silvaplana",
+    "shop": "sports",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 621302487,
+  "center": {
+    "lat": 51.6165979,
+    "lon": 3.9587356
+  },
+  "tags": {
+    "opening_hours": "Oct 01-Apr 30 00:00-24:00",
+    "seamark:name": "Ouwerkerk",
+    "seamark:period_end": "--0430",
+    "seamark:period_start": "--1001",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "https://english.defensie.nl/topics/notices-to-mariners/weekly-editions/2018/35 (*305/18)",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 638348346,
+  "center": {
+    "lat": 52.6283141,
+    "lon": 5.1185517
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "http://www.vaarweginformatie.nl/fdd/main/infra/downloads → Actuele vaarwegmarkering (drijvend) Author: RWS CIV Version: 24 Date: 22-10-2018",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 641453771,
+  "center": {
+    "lat": 12.5858342,
+    "lon": -70.0459335
+  },
+  "tags": {
+    "building": "hut",
+    "building:type": "commercial",
+    "name": "Fisherman's Hut",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 642325763,
+  "center": {
+    "lat": -34.8245326,
+    "lon": -57.9589394
+  },
+  "tags": {
+    "fixme": "Confirmar uso de leisure=sports_centre",
+    "leisure": "sports_centre",
+    "name": "Kitesurfing y windsurfing",
+    "sport": "kitesurfing;windsurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 655410097,
+  "center": {
+    "lat": 53.4365585,
+    "lon": 5.7665955
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 659857747,
+  "center": {
+    "lat": 51.7737441,
+    "lon": 0.9322290
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 682316838,
+  "center": {
+    "lat": 44.2126485,
+    "lon": 12.3905961
+  },
+  "tags": {
+    "fee": "no",
+    "leisure": "beach_resort",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 690549563,
+  "center": {
+    "lat": 49.3252415,
+    "lon": -0.3686610
+  },
+  "tags": {
+    "contact:city": "Langrune-sur-Mer",
+    "contact:email": "contact@voilesdenacre.fr",
+    "contact:facebook": "+33 2 31 96 77 84",
+    "contact:housenumber": "2",
+    "contact:postcode": "14830",
+    "contact:street": "Place du 6 Juin",
+    "description": "Ecole de Voile : kitesurf, catamaran, dériveur, planche à voile, paddle et longe-côte",
+    "leisure": "sports_centre",
+    "name": "Voiles de Nacre",
+    "sport": "sailing;kitesurfing;stand_up_paddling;aqua_walking",
+    "website": "https://www.voilesdenacre.fr/",
+    "wheelchair": "yes",
+    "wikidata": "Q120226449"
+  }
+},
+{
+  "type": "way",
+  "id": 692431086,
+  "center": {
+    "lat": 52.7591235,
+    "lon": 5.1342000
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "https://geoservices.rijkswaterstaat.nl/apps/geoserver/vaarweg_markeringen/ows?service=WFS&version=1.1.0&request=GetFeature&typeName=vaarweg_markering_drijvend&outputFormat=csv Date:2021-03-23",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 702126929,
+  "center": {
+    "lat": 51.3372364,
+    "lon": 3.8462752
+  },
+  "tags": {
+    "name": "Put van Terneuzen",
+    "seamark:information": "No kite-surfing outside markings, nor with wind force >= 8, nor with offshore wind, nor with visibility conditions <= 2 km",
+    "seamark:name": "Put van Terneuzen",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "NtS nr: 2019/0064/00 = BASS 80/2019",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 702126930,
+  "center": {
+    "lat": 51.4349634,
+    "lon": 3.7044565
+  },
+  "tags": {
+    "name": "Kaloot",
+    "seamark:information": "No kite-surfing outside markings, nor with wind force >= 8, nor with offshore wind, nor with visibility conditions <= 2 km",
+    "seamark:name": "Kaloot",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:source": "NtS nr: 2019/0064/00 = BASS 80/2019",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 728782550,
+  "center": {
+    "lat": -25.9320240,
+    "lon": 32.6321267
+  },
+  "tags": {
+    "access": "private",
+    "addr:city": "Maputo",
+    "addr:district": "KaMavota",
+    "addr:street": "Av. da Marginal",
+    "addr:subdistrict": "Costa do Sol",
+    "leisure": "pitch",
+    "lit": "no",
+    "ref:MZ:espdesp": "276",
+    "sport": "kitesurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 730283310,
+  "center": {
+    "lat": 37.4263399,
+    "lon": 25.3226099
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Kite Mykonos",
+    "phone": "+306943429468",
+    "source": "survey;esri",
+    "sport": "kitesurfing",
+    "website": "https://www.kitemykonos.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 730802503,
+  "center": {
+    "lat": 30.0187502,
+    "lon": 31.2177556
+  },
+  "tags": {
+    "building": "yes",
+    "club": "sport",
+    "name": "نادى الكشافة البحرية . بالجيزة",
+    "name:ar": "نادى الكشافة البحرية . بالجيزة",
+    "name:en": "Scouts Club on the river, Giza",
+    "sport": "sailing;kitesurfing;windsurfing;kayaking"
+  }
+},
+{
+  "type": "way",
+  "id": 731763927,
+  "center": {
+    "lat": 11.9393036,
+    "lon": -69.8054495
+  },
+  "tags": {
+    "check_date": "2026-03-11",
+    "contact:instagram": "badellkiteclub",
+    "contact:whatsapp": "+17864482819",
+    "leisure": "sports_centre",
+    "name": "Badell Kite Club",
+    "natural": "grass",
+    "sport": "kitesurfing;windwurfing;wingfoil;wind_sports",
+    "website": "https://wa.me/17864482819"
+  }
+},
+{
+  "type": "way",
+  "id": 731763936,
+  "center": {
+    "lat": 11.9349229,
+    "lon": -69.8082095
+  },
+  "tags": {
+    "check_date": "2026-03-06",
+    "contact:instagram": "gurkhaschooladicora",
+    "name": "Gurkha",
+    "phone": "+58 414 0520515",
+    "sport": "kitesurfing",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "way",
+  "id": 777195323,
+  "center": {
+    "lat": 43.4447660,
+    "lon": 3.6880079
+  },
+  "tags": {
+    "addr:city": "Balaruc-les-Bains",
+    "addr:postcode": "34540",
+    "addr:street": "Avenue de la Gare",
+    "leisure": "sports_centre",
+    "name": "Cente Nautique Manuréva",
+    "opening_hours": "Mo-Fr 09:00-12:00,13:30-17:30; Jun-Sep Mo-Fr 09:00-12:30,13:30-18:30",
+    "phone": "+33 4 67 48 55 63",
+    "sport": "kitesurfing;canoe;water_ski",
+    "website": "https://www.ville-balaruc-les-bains.com/le-centre-nautique"
+  }
+},
+{
+  "type": "way",
+  "id": 793463256,
+  "center": {
+    "lat": 16.2508951,
+    "lon": -61.2675193
+  },
+  "tags": {
+    "addr:street": "Rue de la République",
+    "check_date": "2024-04-02",
+    "fee": "yes",
+    "leisure": "sports_centre",
+    "name": "Base Nautique Jose Bahadour",
+    "opening_hours": "Tu-Sa 08:30-12:30,14:00-16:30; Su 10:00-17:00",
+    "phone": "+590 590 685 844",
+    "ref:FR:SIRET": "50058313300011",
+    "sport": "sailing;canoe;kitesurfing",
+    "website": "http://base-nautique-saintfrancois.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 809904096,
+  "center": {
+    "lat": 49.2849006,
+    "lon": -0.2118022
+  },
+  "tags": {
+    "building": "yes",
+    "check_date:opening_hours": "2026-08-28",
+    "club": "sport",
+    "contact:housenumber": "1 bis",
+    "contact:postcode": "14810",
+    "contact:street": "Boulevard Édouard Wattier",
+    "email": "ecoledekitesurf@gmail.com",
+    "name": "Kite-R Evolution",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "no",
+    "phone": "+33 2 31 24 12 52",
+    "ref:FR:SIRET": "79204675700011",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "website": "https://kite-r.com/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 822310728,
+  "center": {
+    "lat": 39.9184554,
+    "lon": 25.3828431
+  },
+  "tags": {
+    "building": "detached",
+    "building:levels": "1",
+    "email": "info@flamingokite.com",
+    "fee": "no",
+    "leisure": "sports_centre",
+    "name": "FlaminGokite",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "sport": "kitesurf;kitesurfing;kiteboarding",
+    "website": "https://flamingokite.com"
+  }
+},
+{
+  "type": "way",
+  "id": 822498438,
+  "center": {
+    "lat": 51.6742706,
+    "lon": 4.1401382
+  },
+  "tags": {
+    "name": "Grevelingendam",
+    "opening_hours": "PH; Jan 01-Dec 31 sunrise-sunset",
+    "seamark:name": "Grevelingendam",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "source": "https://zoek.officielebekendmakingen.nl/stcrt-2017-25317.html",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 822498439,
+  "center": {
+    "lat": 51.5224920,
+    "lon": 4.1587145
+  },
+  "tags": {
+    "name": "Strijenham",
+    "opening_hours": "PH; Jan 01-Dec 31 sunrise-sunset",
+    "seamark:name": "Strijenham",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "source": "https://zoek.officielebekendmakingen.nl/stcrt-2017-25317.html",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 822498440,
+  "center": {
+    "lat": 51.4691514,
+    "lon": 4.2144000
+  },
+  "tags": {
+    "alt_name": "Speelmansplaten",
+    "name": "Oesterdam",
+    "opening_hours": "PH; Jan 01-Dec 31 sunrise-sunset",
+    "seamark:name": "Oesterdam",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "source": "https://zoek.officielebekendmakingen.nl/stcrt-2017-25317.html",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 822498441,
+  "center": {
+    "lat": 51.5946477,
+    "lon": 3.7299605
+  },
+  "tags": {
+    "lit": "no",
+    "name": "Roompot",
+    "opening_hours": "PH; Jan 01-Dec 31 sunrise-sunset",
+    "seamark:name": "Roompot",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "source": "https://zoek.officielebekendmakingen.nl/stcrt-2017-25317.html",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 840880673,
+  "center": {
+    "lat": 38.0179186,
+    "lon": 15.6352024
+  },
+  "tags": {
+    "contact:email": "info@fskite.com",
+    "contact:phone": "+393492150603",
+    "contact:website": "https://freespiritspuntapellaro.it/",
+    "leisure": "sports_centre",
+    "name": "FreeSpirits",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 840880676,
+  "center": {
+    "lat": 38.0171916,
+    "lon": 15.6352022
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kiteloop School",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 868906193,
+  "center": {
+    "lat": 27.4348028,
+    "lon": 33.6591583
+  },
+  "tags": {
+    "building": "yes",
+    "contact:email": "info@riahkiteacademy.com",
+    "contact:phone": "+20 12 24442811",
+    "leisure": "beach_resort",
+    "name": "Riah Kite Academy",
+    "opening_hours": "Mo–Su 09:00–17:00",
+    "operator": "Riah Kite Academy",
+    "sport": "kitesurfing",
+    "website": "https://riahkiteacademy.com"
+  }
+},
+{
+  "type": "way",
+  "id": 890690613,
+  "center": {
+    "lat": 50.0290014,
+    "lon": 14.5839969
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "Smeťák",
+    "sport": "kitesurfing",
+    "website": "http://www.smetak.banda.cz/"
+  }
+},
+{
+  "type": "way",
+  "id": 905877929,
+  "center": {
+    "lat": 49.1321928,
+    "lon": 10.7323533
+  },
+  "tags": {
+    "name": "Kitesurfspot Ostufer",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 965023052,
+  "center": {
+    "lat": 45.4403216,
+    "lon": 35.8488031
+  },
+  "tags": {
+    "building": "yes",
+    "shop": "rental",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 968653410,
+  "center": {
+    "lat": 38.3389861,
+    "lon": -123.0473283
+  },
+  "tags": {
+    "addr:city": "Bodega Bay",
+    "addr:housenumber": "1805",
+    "addr:postcode": "94923",
+    "addr:state": "CA",
+    "addr:street": "Bay Highway",
+    "building": "yes",
+    "name": "Bodega Bay Surf Shack",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+1 707 875 3944",
+    "shop": "sports",
+    "sport": "surfing;kitesurfing;windsurfing;swimming;scuba_diving;rowing;sailing",
+    "website": "http://www.bodegabaysurf.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 970310504,
+  "center": {
+    "lat": 34.6629632,
+    "lon": 32.7985859
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "pebblestone"
+  }
+},
+{
+  "type": "way",
+  "id": 973557137,
+  "center": {
+    "lat": 37.5714784,
+    "lon": -122.2786296
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 975991567,
+  "center": {
+    "lat": 59.2322173,
+    "lon": 5.1840619
+  },
+  "tags": {
+    "name": "Stavasanden",
+    "natural": "beach",
+    "ref:windeye": "-KzsqOat6JWhb1ljJ7z5",
+    "ref:yr": "/Rogaland/Karmøy/Stavasanden",
+    "source": "WindEye",
+    "sport": "kitesurfing",
+    "wind:from": "202",
+    "wind:to": "315"
+  }
+},
+{
+  "type": "way",
+  "id": 1033350924,
+  "center": {
+    "lat": -32.9677863,
+    "lon": -60.7682183
+  },
+  "tags": {
+    "alt_name": "Infinite Ride Cable Ski",
+    "contact:facebook": "InfiniteRideCableSki",
+    "contact:phone": "+54 9 341 381-9058",
+    "contact:website": "https://infinite-ride.com/",
+    "leisure": "sports_centre",
+    "name": "Infinite Ride",
+    "sport": "surfing;kitesurfing;water_ski;wakeboard"
+  }
+},
+{
+  "type": "way",
+  "id": 1065266459,
+  "center": {
+    "lat": 54.3748418,
+    "lon": 10.9705468
+  },
+  "tags": {
+    "addr:city": "Heiligenhafen",
+    "addr:housenumber": "110",
+    "addr:postcode": "23774",
+    "addr:street": "Eichholzweg",
+    "email": "info@wassersportcenter-heiligenhafen.de",
+    "fax": "+49 4362 6010",
+    "fee": "no",
+    "leisure": "sports_centre",
+    "name": "Wassersportcenter Heiligenhafen",
+    "phone": "+49 4362 1441",
+    "sport": "surfing;windsurfing;sailing;SUP;kitesurfing",
+    "website": "https://www.wassersportcenter-heiligenhafen.de"
+  }
+},
+{
+  "type": "way",
+  "id": 1068467220,
+  "center": {
+    "lat": 35.1484088,
+    "lon": 32.8044875
+  },
+  "tags": {
+    "building": "yes",
+    "club": "Kitesurf",
+    "name": "Heaven Surfhouse",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1072067254,
+  "center": {
+    "lat": 43.5531191,
+    "lon": 4.0232731
+  },
+  "tags": {
+    "area": "yes",
+    "name": "Zone de Kite Surf",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1084529243,
+  "center": {
+    "lat": 41.2642065,
+    "lon": 1.9790725
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1095591006,
+  "center": {
+    "lat": 34.6580661,
+    "lon": 32.7692486
+  },
+  "tags": {
+    "building": "yes",
+    "club": "sport",
+    "name": "Kiteflex",
+    "opening_hours": "Mo-Su 13:00-18:00",
+    "sport": "kitesurfing",
+    "training": "yes",
+    "website": "https://www.kitesurfingcyprus.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 1119784380,
+  "center": {
+    "lat": 40.7428889,
+    "lon": -8.6832593
+  },
+  "tags": {
+    "natural": "water",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1160955291,
+  "center": {
+    "lat": 27.1859703,
+    "lon": 56.3330437
+  },
+  "tags": {
+    "access": "yes",
+    "contact:phone": "+989170769003",
+    "contact:website": "https://instagram.com/hamed.barkhordarzade",
+    "free_flying:club": "yes",
+    "free_flying:ground_handling": "yes",
+    "free_flying:school": "yes",
+    "free_flying:site": "training",
+    "leisure": "pitch",
+    "lit": "yes",
+    "name": "محل تمرینات زمینی پاراگلایدر",
+    "name:en": "Paraglider Ground Handling Site",
+    "name:fa": "محل تمرینات زمینی پاراگلایدر",
+    "operator": "انجمن ورزشهای هوایی ایران",
+    "ref": "پرچم",
+    "sport": "free_flying;kitesurfing;windsurfing;surfing",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1162273841,
+  "center": {
+    "lat": 26.8161176,
+    "lon": 56.1061134
+  },
+  "tags": {
+    "access": "yes",
+    "club": "sport",
+    "contact:phone": "+989170769003",
+    "contact:website": "https://instagram.com/hamed.barkhordarzade",
+    "ele": "10",
+    "free_flying:ground_handling": "yes",
+    "free_flying:guest-guidelines": "yes",
+    "free_flying:paragliding": "yes",
+    "free_flying:site": "training",
+    "free_flying:site_orientation": "E,SE,S,SW,W",
+    "free_flying:tandem": "yes",
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "کلوپ آسمان قشم",
+    "name:en": "Qeshm Sky Club",
+    "name:fa": "کلوپ آسمان قشم",
+    "opening_hours": "sunrise-sunset",
+    "phone": "+989170769003",
+    "ref": "Naz",
+    "sport": "kitesurfing;windsurfing;paragliding;surfing",
+    "surface": "ground",
+    "website": "https://instagram.com/hamed.barkhordarzade"
+  }
+},
+{
+  "type": "way",
+  "id": 1162288456,
+  "center": {
+    "lat": 26.7773459,
+    "lon": 56.0699085
+  },
+  "tags": {
+    "access": "yes",
+    "club": "sport",
+    "contact:phone": "+989170769003",
+    "contact:website": "https://instagram.com/hamed.barkhordarzade",
+    "ele": "10",
+    "free_flying:ground_handling": "yes",
+    "free_flying:guest-guidelines": "yes",
+    "free_flying:paragliding": "yes",
+    "free_flying:site": "training",
+    "free_flying:site_orientation": "E,SE,S,SW,W",
+    "free_flying:tandem": "yes",
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "کلوپ آسمان قشم",
+    "name:en": "Qeshm Sky Club",
+    "name:fa": "کلوپ آسمان قشم",
+    "opening_hours": "sunrise-sunset",
+    "phone": "+989170769003",
+    "ref": "Suza",
+    "sport": "kitesurfing;windsurfing;paragliding;surfing",
+    "surface": "ground",
+    "website": "https://instagram.com/hamed.barkhordarzade"
+  }
+},
+{
+  "type": "way",
+  "id": 1162288458,
+  "center": {
+    "lat": 26.7719695,
+    "lon": 55.7768212
+  },
+  "tags": {
+    "access": "yes",
+    "club": "sport",
+    "contact:phone": "+989170769003",
+    "contact:website": "https://instagram.com/hamed.barkhordarzade",
+    "ele": "10",
+    "free_flying:ground_handling": "yes",
+    "free_flying:guest-guidelines": "yes",
+    "free_flying:paragliding": "yes",
+    "free_flying:site": "training",
+    "free_flying:site_orientation": "E,SE,S,SW,W",
+    "free_flying:tandem": "yes",
+    "leisure": "pitch",
+    "lit": "no",
+    "name": "کلوپ آسمان قشم",
+    "name:en": "Qeshm Sky Club",
+    "name:fa": "کلوپ آسمان قشم",
+    "opening_hours": "sunrise-sunset",
+    "phone": "+989170769003",
+    "ref": "Naz",
+    "sport": "kitesurfing;windsurfing;paragliding;surfing",
+    "surface": "ground",
+    "website": "https://instagram.com/hamed.barkhordarzade"
+  }
+},
+{
+  "type": "way",
+  "id": 1177664183,
+  "center": {
+    "lat": 54.6784696,
+    "lon": 8.5607326
+  },
+  "tags": {
+    "sport": "kitesurfing;sailing;surfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1177664184,
+  "center": {
+    "lat": 54.6795697,
+    "lon": 8.5603762
+  },
+  "tags": {
+    "dog": "no",
+    "natural": "beach",
+    "smoking": "no",
+    "sport": "kitesurfing;sailing;surfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1177664185,
+  "center": {
+    "lat": 54.6787520,
+    "lon": 8.5485521
+  },
+  "tags": {
+    "sport": "kitesurfing;sailing;surfing",
+    "swimming": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1177664191,
+  "center": {
+    "lat": 54.6797489,
+    "lon": 8.5486615
+  },
+  "tags": {
+    "dog": "no",
+    "natural": "beach",
+    "smoking": "no",
+    "sport": "kitesurfing;sailing;surfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1181011569,
+  "center": {
+    "lat": 51.4512510,
+    "lon": 19.9712485
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Szkoła Wind&Kite",
+    "shop": "surf",
+    "sport": "windsurfing;kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1181982742,
+  "center": {
+    "lat": 8.2401920,
+    "lon": 79.7413337
+  },
+  "tags": {
+    "boundary": "maritime",
+    "leisure": "swimming_area",
+    "name:en": "Kalpitiya Lagoon Kitesurfing Area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1181982744,
+  "center": {
+    "lat": 8.2275457,
+    "lon": 79.7216571
+  },
+  "tags": {
+    "boundary": "maritime",
+    "leisure": "swimming_area",
+    "name:en": "Kitesurfing Area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1181982745,
+  "center": {
+    "lat": 8.2194942,
+    "lon": 79.7120467
+  },
+  "tags": {
+    "boundary": "maritime",
+    "leisure": "swimming_area",
+    "name:en": "Kitesurfing Area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1181982746,
+  "center": {
+    "lat": 8.2220878,
+    "lon": 79.7101959
+  },
+  "tags": {
+    "boundary": "maritime",
+    "leisure": "swimming_area",
+    "name:en": "Kitesurfing Area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1189931383,
+  "center": {
+    "lat": 7.7947840,
+    "lon": 98.3347619
+  },
+  "tags": {
+    "building": "yes",
+    "contact:tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g1215773-d4303384-Reviews-KBA_Kitesurfing_School_Phuket-Nai_Yang_Sakhu_Thalang_District_Phuket.html",
+    "contact:whatsapp": "+66815914594",
+    "name": "KBA Kite School",
+    "phone": "+66815914594",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "surfboard:rental": "yes",
+    "website": "https://www.kiteboardingasia.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1194510519,
+  "center": {
+    "lat": 45.6784108,
+    "lon": 13.4124377
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "brown",
+    "building:levels": "1",
+    "building:material": "wood",
+    "check_date": "2024-10-06",
+    "email": "kitelifegrado@gmail.com",
+    "internet_access": "no",
+    "leisure": "sports_centre",
+    "name": "Kite Life",
+    "phone": "+39 347 489 6077",
+    "roof:colour": "brown",
+    "roof:levels": "0",
+    "roof:material": "wood",
+    "roof:shape": "flat",
+    "source": "local knowledge",
+    "sport": "kitesurfing",
+    "start_date": "2014-03-27",
+    "website": "https://www.kitelifefvg.it/",
+    "wheelchair": "limited",
+    "wikimedia_commons": "File:Kite Life, Grado.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 1195650862,
+  "center": {
+    "lat": 10.9418593,
+    "lon": 108.1946599
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2025-08-16",
+    "fixme": "duplicate",
+    "leisure": "sports_centre",
+    "name": "Surf Point",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1204750743,
+  "center": {
+    "lat": 52.3511453,
+    "lon": 12.9749983
+  },
+  "tags": {
+    "area": "yes",
+    "description": "Kitesurfen erlaubt ausserhalb der Fahrrinnenbetonnung",
+    "leisure": "sport",
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1205648606,
+  "center": {
+    "lat": 41.9135349,
+    "lon": 16.1243669
+  },
+  "tags": {
+    "amenity": "boat_rental",
+    "fee": "yes",
+    "name": "Basty Surf",
+    "payment:cash": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1213059846,
+  "center": {
+    "lat": 16.2339184,
+    "lon": -61.5579889
+  },
+  "tags": {
+    "building": "yes",
+    "club": "sport",
+    "contact:facebook": "https://www.facebook.com/novakite971/",
+    "fee": "yes",
+    "name": "Nova Kite",
+    "phone": "+590 690 643 517",
+    "sport": "kitesurfing",
+    "website": "https://novakite.fr/"
+  }
+},
+{
+  "type": "way",
+  "id": 1215434113,
+  "center": {
+    "lat": 15.9839912,
+    "lon": -61.7180571
+  },
+  "tags": {
+    "fee": "yes",
+    "leisure": "sports_centre",
+    "name": "CNRBT",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "sport": "scuba_diving;surfing;kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1238408435,
+  "center": {
+    "lat": 43.1069583,
+    "lon": 6.1833994
+  },
+  "tags": {
+    "leisure": "common",
+    "name": "Le Mérou - Kitesurf FFV-FFVL",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1248930105,
+  "center": {
+    "lat": 36.3872736,
+    "lon": 28.0355491
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Surf & Kite Theologos",
+    "sport": "kitesurfing",
+    "website": "https://www.surftheologos.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1277823464,
+  "center": {
+    "lat": 16.9047769,
+    "lon": -24.9443544
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Kite Club Zoë",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1306747940,
+  "center": {
+    "lat": 41.8856228,
+    "lon": 19.3106673
+  },
+  "tags": {
+    "amenity": "surf_school",
+    "name": "Kiteriders Montenegro",
+    "sport": "surfing;kitesurfing",
+    "website": "https://www.kitesurfing-montenegro.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1322071037,
+  "center": {
+    "lat": 41.6809279,
+    "lon": -8.8299305
+  },
+  "tags": {
+    "alt_name": "Feelviana Sport Hotel",
+    "bar": "yes",
+    "contact:phone": "+351 258 330 330",
+    "contact:website": "https://feelviana.com/pt/home",
+    "leisure": "resort",
+    "name": "FeelViana",
+    "resort": "recreation_center",
+    "restaurant": "yes",
+    "sport": "kitesurfing;windsurf;surf;bike",
+    "swimming_pool": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1365993872,
+  "center": {
+    "lat": -36.2970190,
+    "lon": -56.7803783
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1382219086,
+  "center": {
+    "lat": 27.4344458,
+    "lon": 33.6597625
+  },
+  "tags": {
+    "addr:city": "El Gouna",
+    "addr:country": "EG",
+    "description": "Kitesurfing and Wingfoiling school and rental in El Gouna, Egypt.",
+    "email": "info@riahacademy.com",
+    "facebook": "https://www.facebook.com/riahacademy",
+    "instagram": "https://www.instagram.com/riahacademy/",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "location": "beach",
+    "name": "Riah Kite Academy",
+    "opening_hours": "08:30-17:30",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+20 127 309 0935",
+    "sport": "kitesurfing",
+    "sport:1": "wingfoiling",
+    "tourism": "activity_centre",
+    "website": "https://www.riahacademy.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1382219087,
+  "center": {
+    "lat": 27.4362466,
+    "lon": 33.6567539
+  },
+  "tags": {
+    "addr:city": "El Gouna",
+    "addr:country": "EG",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "cuisine": "international",
+    "description": "Beach Club with Kitesurfing, Wingfoiling, Restaurant, and Bar.",
+    "email": "info@makanibeachclub.com",
+    "facebook": "https://www.facebook.com/makanibeachelgouna/",
+    "instagram": "https://www.instagram.com/makani_beach_club/",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "leisure": "beach_resort",
+    "location": "beach",
+    "name": "Makani Beach Club El Gouna",
+    "opening_hours": "08:30-18:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+20 100 099 9090",
+    "sport": "kitesurfing",
+    "sport:1": "surfing",
+    "sport:2": "wingfoiling",
+    "website": "https://www.makanibeachclub.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1382220749,
+  "center": {
+    "lat": 27.4385260,
+    "lon": 33.6557653
+  },
+  "tags": {
+    "addr:city": "El Gouna",
+    "addr:country": "EG",
+    "description": "Kitesurfing and Wingfoiling school, rental and shop in El Gouna, Egypt.",
+    "email": "info@kitepower-elgouna.com",
+    "facebook": "https://www.facebook.com/kitepowerelgouna/",
+    "instagram": "https://www.instagram.com/kitepowerelgouna/",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "location": "beach",
+    "name": "Kitepower El Gouna - Kitesurfing & Wingfoiling",
+    "opening_hours": "08:30-17:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+20 122 344 4306",
+    "sport": "kitesurfing",
+    "sport:1": "surfing",
+    "sport:2": "wingfoiling",
+    "tourism": "activity_centre",
+    "website": "https://kitepower-elgouna.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1382821398,
+  "center": {
+    "lat": 42.7792654,
+    "lon": 3.0368716
+  },
+  "tags": {
+    "area": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1384166636,
+  "center": {
+    "lat": 41.6618491,
+    "lon": -8.8251283
+  },
+  "tags": {
+    "name": "Praia do Cabedelo",
+    "natural": "beach",
+    "sport": "surfing;kitesurfing;windsurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1387153948,
+  "center": {
+    "lat": 52.5240944,
+    "lon": 5.0707707
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1387153949,
+  "center": {
+    "lat": 52.5677207,
+    "lon": 5.0427300
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1387157855,
+  "center": {
+    "lat": 52.6623598,
+    "lon": 5.4188194
+  },
+  "tags": {
+    "seamark:restricted_area:category": "kite_surfing",
+    "seamark:type": "restricted_area",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1392312214,
+  "center": {
+    "lat": 50.8872596,
+    "lon": 1.6613133
+  },
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Club nautique de Wissant",
+    "sport": "kitesurfing;windsurfing;sailing"
+  }
+},
+{
+  "type": "way",
+  "id": 1409729387,
+  "center": {
+    "lat": 31.5032600,
+    "lon": -9.7625270
+  },
+  "tags": {
+    "addr:city": "Essaouira",
+    "addr:postcode": "44000",
+    "addr:street": "Rue Lalla Hasna",
+    "description": "Kitesurf & Surf School Watersports Center",
+    "email": "contact@essaouira-kiteparadise.com",
+    "fee": "yes",
+    "leisure": "sports_centre",
+    "name": "Essaouira Kite Paradise",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "payment:cash": "yes",
+    "phone": "+212 6 07 07 86 66",
+    "sport": "surfing;kitesurfing;kitesurf;surf",
+    "website": "https://essaouira-kiteparadise.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1431166312,
+  "center": {
+    "lat": 45.4476978,
+    "lon": 35.8452666
+  },
+  "tags": {
+    "building": "yes",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1446512005,
+  "center": {
+    "lat": 31.5013105,
+    "lon": -9.7618867
+  },
+  "tags": {
+    "addr:city": "Essaouira الصويرة",
+    "addr:housename": "NaneaKite - Kitesurf camp & Essaouira kitesurf school",
+    "addr:housenumber": "13",
+    "addr:postcode": "44000",
+    "addr:street": "Rue Abdari",
+    "building": "school",
+    "club": "sport",
+    "contact:instagram": "https://www.instagram.com/naneakite/",
+    "name": "NaneaKite - Kitesurf camp & Essaouira kitesurf school",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "operator": "Naneakite",
+    "phone": "+212601297087",
+    "sport": "kitesurfing;surfing",
+    "website": "https://naneakite.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1465288739,
+  "center": {
+    "lat": 36.0298777,
+    "lon": -5.6297774
+  },
+  "tags": {
+    "name": "Playa de Los Lances",
+    "natural": "beach",
+    "sport": "kitesurfing;swimming",
+    "surface": "sand",
+    "wikidata": "Q5102776"
+  }
+},
+{
+  "type": "way",
+  "id": 1507927843,
+  "center": {
+    "lat": 52.5083802,
+    "lon": -2.0303978
+  },
+  "tags": {
+    "addr:housename": "Unit 3",
+    "addr:street": "Euro Business Park",
+    "check_date": "2026-02-11",
+    "contact:facebook": "https://www.facebook.com/powerkiteshopuk/",
+    "email": "info@kiteshop.com",
+    "name": "KiteShop.com",
+    "operator": "Jhedte Limited",
+    "phone": "+44 121 544 9514",
+    "shop": "sports",
+    "sport": "kitesurfing",
+    "start_date": "2000",
+    "website": "https://kiteshop.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1507927844,
+  "center": {
+    "lat": 52.5084617,
+    "lon": -2.0303620
+  },
+  "tags": {
+    "addr:housename": "Unit 4",
+    "addr:street": "Euro Business Park",
+    "check_date": "2026-02-11",
+    "contact:facebook": "https://www.facebook.com/powerkiteshopuk/",
+    "email": "info@powerkiteshop.com",
+    "name": "Power Kite Shop.com",
+    "office": "company",
+    "operator": "Jhedte Limited",
+    "phone": "+44 121 544 9514",
+    "sport": "kitesurfing",
+    "start_date": "2000",
+    "website": "https://powerkiteshop.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1554698110,
+  "center": {
+    "lat": 54.2920716,
+    "lon": 54.6226341
+  },
+  "tags": {
+    "name": "кайтспот \"Белые камни\"",
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1554698111,
+  "center": {
+    "lat": 54.2963213,
+    "lon": 54.5936370
+  },
+  "tags": {
+    "name": "кайтспот \"Янги-Турмуш\"",
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1554698112,
+  "center": {
+    "lat": 54.3090517,
+    "lon": 54.6106083
+  },
+  "tags": {
+    "name": "кайтспот \"Мыс\"",
+    "natural": "beach",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1554698115,
+  "center": {
+    "lat": 54.3147623,
+    "lon": 54.6164979
+  },
+  "tags": {
+    "name": "кайтспот \"Глория\"",
+    "natural": "grassland",
+    "sport": "kitesurfing"
+  }
+},
+{
+  "type": "way",
+  "id": 1561055644,
+  "center": {
+    "lat": 44.7909062,
+    "lon": 12.2631851
+  },
+  "tags": {
+    "addr:city": "Comacchio",
+    "addr:housenumber": "21",
+    "addr:postcode": "44022",
+    "addr:street": "Via Lungomare del Parco",
+    "amenity": "sailing_school;boat_storage",
+    "club": "sport",
+    "email": "info@circolonauticovolano.it",
+    "image": "https://www.circolonauticovolano.it/wp-content/uploads/2024/03/main-logo-cnv2015-R2.png",
+    "name": "Circolo Nautico di Volano (CNV)",
+    "phone": "+29 335 637 1356",
+    "short_name": "CNV",
+    "sport": "sailing;kitesurfing;sup;kayak;parasailing;windsurfing;wing_foiling",
+    "website": "https://www.circolonauticovolano.it/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1571323239,
+  "center": {
+    "lat": 43.4512055,
+    "lon": 3.8095120
+  },
+  "tags": {
+    "name": "Saint-Eugène",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1571324819,
+  "center": {
+    "lat": 43.5165260,
+    "lon": 4.1230151
+  },
+  "tags": {
+    "name": "PK",
+    "natural": "beach",
+    "sport": "kitesurfing;windsurfing",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1571479080,
+  "center": {
+    "lat": -34.8014522,
+    "lon": -54.5735236
+  },
+  "tags": {
+    "building": "yes",
+    "club": "sport",
+    "sport": "kitesurfing;windsurfing"
+  }
+},
+{
+  "type": "relation",
+  "id": 8529089,
+  "center": {
+    "lat": 56.8828034,
+    "lon": 12.5022058
+  },
+  "tags": {
+    "name": "Skrea Strand",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9248967,
+  "center": {
+    "lat": -3.6132437,
+    "lon": -38.7443885
+  },
+  "tags": {
+    "name": "Praia do Cumbuco",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand",
+    "type": "multipolygon",
+    "wikidata": "Q22066746"
+  }
+},
+{
+  "type": "relation",
+  "id": 9445543,
+  "center": {
+    "lat": 41.2847824,
+    "lon": 2.1045239
+  },
+  "tags": {
+    "natural": "water",
+    "sport": "kitesurfing",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9445544,
+  "center": {
+    "lat": 41.2862886,
+    "lon": 2.1031709
+  },
+  "tags": {
+    "leisure": "beach_resort",
+    "opening_hours": "Mar 15-Aug 01,Oct 16-Dec 31",
+    "sport": "kitesurfing",
+    "type": "multipolygon",
+    "website": "https://elprat.cat/platja"
+  }
+},
+{
+  "type": "relation",
+  "id": 10217761,
+  "center": {
+    "lat": 56.8639818,
+    "lon": 12.5352273
+  },
+  "tags": {
+    "name": "Ringsegårds strand",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 10219491,
+  "center": {
+    "lat": -2.8339701,
+    "lon": -40.5665606
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "type": "multipolygon",
+    "wikidata": "Q10352789"
+  }
+},
+{
+  "type": "relation",
+  "id": 10227267,
+  "center": {
+    "lat": 57.0679141,
+    "lon": 12.2703640
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "surface": "sand",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 10228335,
+  "center": {
+    "lat": 57.0070148,
+    "lon": 12.3479267
+  },
+  "tags": {
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "type": "multipolygon",
+    "wikidata": "Q106707735"
+  }
+},
+{
+  "type": "relation",
+  "id": 10492496,
+  "center": {
+    "lat": 56.8165696,
+    "lon": 12.6103695
+  },
+  "tags": {
+    "access": "yes",
+    "natural": "beach",
+    "sport": "kitesurfing",
+    "supervised": "no",
+    "surface": "sand",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13068283,
+  "center": {
+    "lat": 57.0805217,
+    "lon": 12.2531865
+  },
+  "tags": {
+    "leisure": "swimming_area",
+    "sport": "kitesurfing",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13605511,
+  "center": {
+    "lat": -6.3363577,
+    "lon": 39.5538279
+  },
+  "tags": {
+    "BRN": "205I30036",
+    "addr:city": "Jambiani Kikadini",
+    "building": "yes",
+    "building:levels": "2",
+    "landuse": "commercial",
+    "leisure": "sports_centre",
+    "name": "Meliks Dive Center",
+    "roof:colour": "Silver",
+    "sport": "kitesurfing",
+    "type": "multipolygon",
+    "zone": "205"
+  }
+},
+{
+  "type": "relation",
+  "id": 15651240,
+  "center": {
+    "lat": 44.6034927,
+    "lon": 42.2504126
+  },
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "Кайтстанция «Унесённые ветром»",
+    "sport": "kitesurfing",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

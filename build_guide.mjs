@@ -145,6 +145,7 @@ ${Object.entries(subs).map(([id, label]) => `- [${label}](${SITE}/?ch=${ch}&sub=
 
 ## Tools
 
+- [Kitesurfing spots](${SITE}/kitesurfing/): 120 well-known kite spots worldwide with windy months, water type and level, plus OpenStreetMap kite places; data at ${SITE}/kitesurfing/data.json
 - [Music festivals](${SITE}/festivals/): world map and 12-month calendar of major music festivals, one page per festival with dates (confirmed or estimated), place, capacity and travel context; data at ${SITE}/festivals/data.json
 
 ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- [${label}](${SITE}/${href}): ${d}`).join("\n")}
@@ -169,7 +170,7 @@ Free, no key. Every answer names its sources and links back to the globe.
 `);
 
 /* ---------- sitemap.xml + robots.txt ---------- */
-const pages = ["", "guide/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "about/"];
+const pages = ["", "guide/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "kitesurfing/", "about/"];
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${policy.sitemap(pages).map((p) => `  <url><loc>${SITE}/${p}</loc></url>`).join("\n")}
