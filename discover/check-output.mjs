@@ -57,5 +57,5 @@ export function checkRepository() {
     "atlas.css", "atlas.js", "events.js", "build.mjs", "catalog.mjs", "spot.mjs",
     "town.mjs", "index-policy.mjs", "check-output.mjs"
   ]);
-  checkTree(join(root, "api/v1"), new Set(["localities.json", "spots.json", "openapi.json"]));
+  checkTree(join(root, "api/v1"), new Set(["localities.json", "spots.json", "openapi.json", "occurrences.json", "changes.json"]));
 }

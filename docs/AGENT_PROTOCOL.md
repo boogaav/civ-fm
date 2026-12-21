@@ -91,3 +91,37 @@ GET /v1/experiences?month=2&skill=beginner
 
 No deployed discovery contract is assumed. Never infer availability from
 season, or interpret a locality centroid as an access point.
+
+## Dated occurrences · development branch
+GET /v1/occurrences returns events whose dates overlap a range. from is
+inclusive and to is exclusive, both local calendar dates. Defaults are the
+Worker's UTC date and 90 days. Filters: country (two letters), near
+(latitude,longitude) with radius_km from 1 to 500, genre, certainty=confirmed,
+q, limit up to 100 and cursor. Unknown, repeated or malformed filters return
+400. Results sort by start date, then ID.
+
+Each result has a stable id, an eventId shared by all editions, edition,
+start, end, certainty (confirmed or estimated, as the cited source states),
+status (scheduled or cancelled), verified (the date our fetch found that date
+on a cited page, otherwise null), place with approximate coordinates, an
+officialUrl when available and an evidence list. Capacity, founding year and
+editorial notes are not exposed because they are unverified.
+
+Always read coverage. status none means no records are held for that area,
+so an empty list says nothing about what is happening there. Scope is major
+music festivals. No result establishes safety, ticket availability or that an
+event is under way. GET /v1/occurrences/{id or slug} returns one edition.
+GET /v1/coverage accepts the area filters alone. GET /v1/changes?since= lists
+records added, cancelled, re-dated or withdrawn.
+
+MCP tools search_events, get_occurrence, get_coverage and get_changes take
+the same filter names and call the same functions. The static copies are
+api/v1/occurrences.json and api/v1/changes.json. These routes are not yet in
+the OpenAPI document and are not deployed.
+
+### Embed
+embed/events/ renders the same query in an iframe. It accepts the filters
+above plus days (7, 30 or 90), theme=dark and title. embed/ builds the code
+to paste. The widget sets no cookies and loads no analytics. To withdraw a
+record add its slug or a source host to festivals/policy.json, rebuild and
+publish. A withdrawn source with no other evidence removes the record.

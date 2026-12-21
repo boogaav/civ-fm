@@ -132,3 +132,38 @@ JSON-LD or sitemap URLs. The repository check inventories discover/ and
 api/v1/. It checks the current generator markup and file names only. It
 cannot detect secrets inside allowed files or verify the deployed server,
 CDN, crawler behavior or other repository paths.
+
+## E01–E05 occurrence calendar · 2026-12-22
+Run python3 festivals/verify.py only when refreshing evidence (network, about
+two minutes, changes evidence.json). The deterministic chain is
+
+```sh
+node api/build_occurrences.mjs
+node embed/build.mjs
+git diff --exit-code
+node --test tests/occurrences.test.mjs
+```
+
+On develop/world-calendar all 45 Node tests and the temporary PostgreSQL
+rollback passed. A second build left tracked files unchanged and logged no
+changes. The nine occurrence tests use synthetic rows on reserved .invalid
+hosts for every failure path. They cover stable IDs across a rename and a
+date move, inclusive start and exclusive end, a range crossing the year,
+two weekends of one event, withdrawn events and sources, unknown status,
+cancellation, each change type, no-coverage versus no-events, stale data,
+cursor paging and twelve malformed queries. One test compares the in-process
+Worker REST route, the MCP tool and the direct query, then checks that the
+prebuilt widget list equals that query at the data date.
+
+Before this branch main failed one test: the tool count still expected six
+after the festival tools shipped. The count now reads twelve.
+
+Local Chrome at 1280 and 360 pixels: a radius query near Amsterdam listed
+seven festivals with distances and one unconfirmed date. A country without
+records showed the no-coverage message with an empty list. A three-letter
+country code showed the configuration error. A quiet 30-day window showed
+the no-events message. Dark theme at 360 pixels had no horizontal overflow.
+The install page produced matching preview and embed code. No console errors.
+Not tested: a separate embedding origin, WebKit, Firefox, screen readers,
+physical phones, the deployed Worker and DST handling, which does not arise
+while records carry dates without times.
