@@ -145,6 +145,8 @@ ${Object.entries(subs).map(([id, label]) => `- [${label}](${SITE}/?ch=${ch}&sub=
 
 ## Tools
 
+- [Music festivals](${SITE}/festivals/): world map and 12-month calendar of major music festivals, one page per festival with dates (confirmed or estimated), place, capacity and travel context; data at ${SITE}/festivals/data.json
+
 ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- [${label}](${SITE}/${href}): ${d}`).join("\n")}
 - [About](${SITE}/about/): who builds CIV FM
 
@@ -179,5 +181,6 @@ Allow: /
 Disallow: /projects/
 
 Sitemap: ${SITE}/sitemap.xml
+Sitemap: ${SITE}/festivals/sitemap.xml
 `);
 console.log("guide/index.html, llms.txt, sitemap.xml, robots.txt");

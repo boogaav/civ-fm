@@ -86,6 +86,8 @@ All of it is moving. The last layer asks where a place is heading this century. 
 
 ## Tools
 
+- [Music festivals](https://civ.fm/festivals/): world map and 12-month calendar of major music festivals, one page per festival with dates (confirmed or estimated), place, capacity and travel context; data at https://civ.fm/festivals/data.json
+
 - [Relief](https://civ.fm/relief/): The shape of the land and where rivers flood.
 - [Survival plan](https://civ.fm/plan/): Your country's threats, ranked, and what to do before, during and after each.
 - [Civic](https://civ.fm/civic/): Every national constitution: read, compare, find a country's constitutional brother.
