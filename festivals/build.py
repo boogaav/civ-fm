@@ -98,7 +98,7 @@ h3 {{ font-size:17px; margin:22px 0 4px; }}
 .crumb {{ font-size:13px; color:var(--muted); }} .crumb a {{ color:var(--muted); }}
 .pill {{ display:inline-block; font-size:12px; font-weight:600; border-radius:999px; padding:2px 10px; background:var(--surface); color:var(--muted); }}
 .pill.ok {{ background:#e6f6ef; color:#0e7a55; }} .pill.est {{ background:#fdf6e3; color:#8a6a00; }} .pill.off {{ background:#fdecea; color:#c43c3c; }}
-#map {{ height:460px; border-radius:14px; overflow:hidden; border:1px solid var(--rule); }}
+#map {{ height:520px; background:#0b0b0d; border-radius:14px; overflow:hidden; border:1px solid var(--rule); }}
 .big {{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }}
 .stat {{ background:var(--surface); border-radius:14px; padding:14px 16px; }} .stat b {{ display:block; font-size:22px; letter-spacing:-.02em; }} .stat span {{ font-size:13px; color:var(--muted); }}
 table {{ width:100%; border-collapse:collapse; font-size:15px; }} th, td {{ text-align:left; padding:8px 6px; border-bottom:1px solid var(--rule); vertical-align:top; }} th {{ width:190px; color:var(--muted); font-weight:500; }}
@@ -107,16 +107,14 @@ table {{ width:100%; border-collapse:collapse; font-size:15px; }} th, td {{ text
 .card:hover, .card.on {{ border-color:var(--ink); border-left-color:var(--c); box-shadow:0 2px 14px rgba(0,0,0,.06); }}
 .card h3 {{ margin:0 0 2px; font-size:17px; }} .card h3 a {{ text-decoration:none; }} .card h3 a:hover {{ text-decoration:underline; }}
 .card .d {{ font-weight:600; font-size:14px; }} .card .w {{ color:var(--muted); font-size:14px; }} .card .g {{ color:var(--faint); font-size:12.5px; margin-top:4px; }}
-.gantt {{ border:1px solid var(--rule); border-radius:14px; overflow:auto; max-height:640px; position:relative; }}
-.gin {{ min-width:900px; position:relative; }}
-.ghead {{ display:grid; grid-template-columns:200px repeat(12,1fr); position:sticky; top:0; background:#fff; z-index:3; border-bottom:1px solid var(--rule); font-size:12px; color:var(--muted); font-weight:600; }}
-.ghead span {{ padding:8px 6px; border-left:1px solid var(--rule); }} .ghead span:first-child {{ border-left:0; }}
-.grow {{ display:grid; grid-template-columns:200px 1fr; align-items:center; height:26px; font-size:13px; cursor:pointer; }}
-.grow:hover, .grow.on {{ background:var(--surface); }} .grow.on .gn {{ font-weight:700; }}
-.gn {{ padding:0 8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; position:sticky; left:0; background:inherit; z-index:2; }}
-.gt {{ position:relative; height:100%; background:repeating-linear-gradient(to right, transparent 0, transparent calc(100%/12 - 1px), var(--rule) calc(100%/12 - 1px), var(--rule) calc(100%/12)); }}
-.gb {{ position:absolute; top:6px; height:14px; min-width:6px; border-radius:7px; }} .gb.est {{ opacity:.45; outline:1.5px dashed currentColor; outline-offset:-1.5px; }}
-.now {{ position:absolute; top:0; bottom:0; width:2px; background:#c43c3c; z-index:1; pointer-events:none; }}
+.tl {{ border:1px solid var(--rule); border-radius:14px; padding:14px 16px 10px; }}
+.tl-now {{ min-height:26px; font-size:15px; }} .tl-now span {{ color:var(--muted); margin-left:6px; }}
+.tl-track {{ position:relative; height:54px; margin-top:6px; background:repeating-linear-gradient(to right, transparent 0, transparent calc(100%/12 - 1px), var(--rule) calc(100%/12 - 1px), var(--rule) calc(100%/12)); }}
+.tl-months {{ display:grid; grid-template-columns:repeat(12,1fr); font-size:11px; color:var(--muted); font-weight:600; }} .tl-months span {{ padding-left:4px; }}
+.gb {{ position:absolute; top:24px; height:20px; min-width:4px; border-radius:4px; opacity:.55; cursor:pointer; }} .gb.est {{ opacity:.25; }} .gb.on {{ opacity:1; outline:2px solid var(--ink); outline-offset:1px; z-index:2; }}
+.now {{ position:absolute; top:18px; bottom:0; width:2px; background:#c43c3c; pointer-events:none; }}
+.tl-cur {{ position:absolute; top:14px; bottom:-4px; width:3px; margin-left:-1px; background:var(--ink); border-radius:2px; pointer-events:none; z-index:3; }}
+#tl {{ width:100%; margin:6px 0 0; accent-color:var(--ink); }}
 .filters {{ display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; }} .filters button {{ font:500 13px var(--sans); border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 13px; cursor:pointer; }} .filters button.on {{ background:var(--ink); color:#fff; border-color:var(--ink); }}
 .cta {{ display:inline-block; background:var(--ink); color:#fff; border-radius:999px; padding:10px 18px; font-weight:500; font-size:14px; text-decoration:none; }}
 .faq h3 {{ margin-top:18px; }} .faq p {{ margin:4px 0 0; color:var(--body); max-width:760px; }}
@@ -230,7 +228,7 @@ total = (WIN_END - WIN_START).days + 1
 pos = lambda d: max(0, min(100, (d - WIN_START).days / total * 100))
 months = [(WIN_START.month - 1 + i) % 12 for i in range(12)]
 rows_html = "".join(
-    f'<div class="grow" data-s="{r["slug"]}" title="{esc(r["name"])} · {span(r)}"><span class="gn">{esc(r["name"])}</span><span class="gt"><i class="gb{"" if conf(r) else " est"}" style="left:{pos(r["_s"]):.2f}%;width:{max(.6, pos(r["_e"] + dt.timedelta(days=1)) - pos(r["_s"])):.2f}%;background:{colour(r)};color:{colour(r)}"></i></span></div>'
+    f'<i class="gb{"" if conf(r) else " est"}" data-s="{r["slug"]}" title="{esc(r["name"])} · {span(r)}" style="left:{pos(r["_s"]):.2f}%;width:{max(.5, pos(r["_e"] + dt.timedelta(days=1)) - pos(r["_s"])):.2f}%;background:{colour(r)};color:{colour(r)}"></i>'
     for r in live)
 cards = "".join(
     f'<article class="card" id="f-{r["slug"]}" data-s="{r["slug"]}" data-m="{r["_s"].month}" style="--c:{colour(r)}"><h3><a href="/festivals/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3>'
@@ -248,9 +246,12 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + "/festivals/", ld
 <p class="lede">{len(live)} major festivals in {countries} countries, on one map and one calendar. {n_conf} have dates confirmed by the organiser; the rest are estimated from past editions and marked. Tap a dot, a bar or a card: all three are linked.</p>
 <div id="map"></div>
 <h2>The next 12 months</h2>
-<p class="sub">One bar per festival, in date order. Solid bars are confirmed dates, faded dashed bars are estimates. The red line is today.</p>
-<div class="gantt"><div class="gin"><div class="ghead"><span>Festival</span>{''.join(f'<span>{MON[m]}</span>' for m in months)}</div>
-<div style="position:relative"><div class="now" style="left:calc(200px + (100% - 200px) * {pos(TODAY) / 100:.4f})"></div>{rows_html}</div></div></div>
+<p class="sub">Every festival on one line. Drag the bar through the year: the globe turns to the festival playing on that date. Solid bars are confirmed dates, faded ones are estimates.</p>
+<div class="tl">
+  <div class="tl-now"><b id="tlName">Move the bar to travel through the year</b> <span id="tlWhen"></span></div>
+  <div class="tl-track"><div class="tl-months">{''.join(f'<span>{MON[m]}</span>' for m in months)}</div>{rows_html}<div class="now" style="left:{pos(TODAY):.2f}%"></div><div class="tl-cur" id="tlCur"></div></div>
+  <input id="tl" type="range" min="0" max="{total - 1}" value="{(TODAY - WIN_START).days}" aria-label="Date in the next 12 months">
+</div>
 <h2>Every festival</h2>
 <div class="filters" id="filters"><button class="on" data-m="0">All</button>{''.join(f'<button data-m="{m + 1}">{MON[m]}</button>' for m in months)}</div>
 <div class="cards" id="cards">{cards}</div>
@@ -263,12 +264,13 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + "/festivals/", ld
 </div>
 </main>
 <script>
-const map = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.3, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
-let pick = () => {{}};
+const map = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/dark-matter-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.5, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
+let pick = () => {{}}, ALL = [];
+map.on("style.load", () => map.setProjection({{ type: "globe" }}));
 map.on("load", async () => {{
-  const all = await fetch("data.json").then((r) => r.json());
+  const all = (ALL = await fetch("data.json").then((r) => r.json()));
   map.addSource("f", {{ type: "geojson", data: {{ type: "FeatureCollection", features: all.map((f) => ({{ type: "Feature", geometry: {{ type: "Point", coordinates: [f.lng, f.lat] }}, properties: f }})) }} }});
-  map.addLayer({{ id: "f", type: "circle", source: "f", paint: {{ "circle-radius": ["case", ["==", ["get", "slug"], ""], 12, 6], "circle-color": ["get", "color"], "circle-opacity": .85, "circle-stroke-color": "#fff", "circle-stroke-width": 1.5 }} }});
+  map.addLayer({{ id: "f", type: "circle", source: "f", paint: {{ "circle-radius": ["case", ["==", ["get", "slug"], ""], 12, 6], "circle-color": ["get", "color"], "circle-opacity": .85, "circle-stroke-color": "#0b0b0d", "circle-stroke-width": 1.5 }} }});
   const pop = new maplibregl.Popup({{ closeButton: false, offset: 10 }});
   const show = (f) => pop.setLngLat([f.lng, f.lat]).setHTML(`<b>${{f.name}}</b><br>${{f.when}}<br>${{f.city}}, ${{f.country}}<br><a href="/festivals/${{f.slug}}/">Open guide →</a>`).addTo(map);
   map.on("mouseenter", "f", () => (map.getCanvas().style.cursor = "pointer")); map.on("mouseleave", "f", () => (map.getCanvas().style.cursor = ""));
@@ -276,20 +278,32 @@ map.on("load", async () => {{
   pick = (slug, from) => {{
     const f = all.find((x) => x.slug === slug); if (!f) return;
     map.setPaintProperty("f", "circle-radius", ["case", ["==", ["get", "slug"], slug], 12, 6]);
-    show(f); if (from !== "map") map.easeTo({{ center: [f.lng, f.lat], zoom: Math.max(map.getZoom(), 3.2), duration: 700 }});
+    show(f); if (from !== "map") map.easeTo({{ center: [f.lng, f.lat], zoom: Math.max(map.getZoom(), 2.6), duration: 700 }});
   }};
 }});
-// one selection drives the map, the timeline and the cards
+// one selection drives the globe, the timeline and the cards
+const tl = document.getElementById("tl"), DAY = 864e5, T0 = Date.parse("{WIN_START.isoformat()}");
+const dayOf = (iso) => Math.round((Date.parse(iso) - T0) / DAY);
+const cursor = (d) => (document.getElementById("tlCur").style.left = (d / {total}) * 100 + "%");
 function select(slug, from) {{
   document.querySelectorAll(".on[data-s]").forEach((e) => e.classList.remove("on"));
-  const row = document.querySelector(`.grow[data-s="${{slug}}"]`), card = document.getElementById("f-" + slug);
-  row && row.classList.add("on"); card && card.classList.add("on");
+  const bar = document.querySelector(`.gb[data-s="${{slug}}"]`), card = document.getElementById("f-" + slug), f = ALL.find((x) => x.slug === slug);
+  bar && bar.classList.add("on"); card && card.classList.add("on");
+  if (f) {{
+    document.getElementById("tlName").textContent = f.name; document.getElementById("tlWhen").textContent = `${{f.when}} · ${{f.city}}, ${{f.country}}`;
+    if (from !== "time") {{ tl.value = dayOf(f.start); cursor(+tl.value); }}
+  }}
   pick(slug, from);
-  if (from !== "gantt" && row) {{ const g = document.querySelector(".gantt"); g.scrollTo({{ top: row.offsetTop - g.clientHeight / 2, behavior: "smooth" }}); }}
-  if (from === "map") document.querySelector(".gantt").scrollIntoView({{ behavior: "smooth", block: "nearest" }});
-  if (from === "gantt" && card) {{ card.hidden = false; }}
 }}
-document.querySelectorAll(".grow").forEach((r) => (r.onclick = () => select(r.dataset.s, "gantt")));
+// moving the bar: the festival on that date, else the next one to start
+tl.addEventListener("input", () => {{
+  const d = +tl.value; cursor(d);
+  const on = ALL.filter((f) => dayOf(f.start) <= d && d <= dayOf(f.end));
+  const f = on.sort((a, b) => (b.capacity || 0) - (a.capacity || 0))[0] || ALL.find((x) => dayOf(x.start) >= d) || ALL[ALL.length - 1];
+  if (f && !document.querySelector(`.gb.on[data-s="${{f.slug}}"]`)) select(f.slug, "time");
+}});
+cursor(+tl.value);
+document.querySelectorAll(".gb").forEach((b) => (b.onclick = () => select(b.dataset.s, "bar")));
 document.querySelectorAll(".card").forEach((c) => (c.onclick = (e) => {{ if (e.target.tagName !== "A") {{ select(c.dataset.s, "card"); document.getElementById("map").scrollIntoView({{ behavior: "smooth", block: "center" }}); }} }}));
 document.querySelectorAll("#filters button").forEach((b) => (b.onclick = () => {{
   document.querySelectorAll("#filters button").forEach((x) => x.classList.toggle("on", x === b));
