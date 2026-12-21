@@ -1,3 +1,4 @@
+import { discoveryContract } from "./discovery-contract.js";
 import { searchCatalog } from "./catalog.js";
 import { searchSpots } from "./spots.js";
 import { searchLocalities } from "./localities.js";
@@ -337,6 +338,7 @@ const INDEX = {
   name: "CIV FM API", version: VERSION, about: "Sourced facts about every country, from the same data as the civ.fm globe. Free, no key. Please link to civ.fm when you use it.",
   mcp: "POST /mcp (Model Context Protocol, Streamable HTTP). Tools: " + TOOLS.map((t) => t.name).join(", "),
   endpoints: {
+    "GET /v1/openapi.json": "OpenAPI 3.1 discovery contract for this Worker.",
     "GET /v1/schools": "Reviewed schools only. Optional locality UUID.",
     "GET /v1/experiences?month=2&skill=beginner": "Reviewed experiences. Seasonal coverage does not imply availability.",
     "GET /v1/spots?country=VN&q=My%20Hoa": "Reviewed kitesurfing areas. No launch coordinates or current access claims.",
@@ -362,6 +364,7 @@ export default {
       if (p === "/mcp") return req.method === "POST" ? mcp(req, env) : json({ error: "MCP endpoint: POST JSON-RPC here." }, 405);
       if (req.method !== "GET") return json({ error: "GET only" }, 405);
       if (p === "/") return json(INDEX, 200, 3600);
+      if (p === "/v1/openapi.json") return json(discoveryContract, 200, 3600);
       if (p === "/v1/schools" || p === "/v1/experiences") return json(searchCatalog(p.slice(4), q));
       if (p === "/v1/spots") return json(searchSpots(q), 200, 3600);
       if (p === "/v1/localities") return json(searchLocalities(q), 200, 3600);

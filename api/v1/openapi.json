@@ -1,0 +1,972 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "CIV.FM discovery",
+    "version": "1.0.0",
+    "description": "Development preview. Anonymous reads only. Filters combine with AND and cannot repeat. Town coordinates never identify launches. Seasonal coverage cannot establish availability. Preserve field attribution and review dates. Unknown optional fields are omitted."
+  },
+  "servers": [
+    {
+      "url": "/",
+      "description": "Origin of the discovery Worker"
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/v1/localities": {
+      "get": {
+        "operationId": "searchLocalities",
+        "summary": "Find towns and their destination coverage",
+        "parameters": [
+          {
+            "name": "country",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z]{2}$"
+            },
+            "example": "VN",
+            "description": "Two-letter country code."
+          },
+          {
+            "name": "vertical",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "kitesurfing"
+              ]
+            },
+            "example": "kitesurfing",
+            "description": "Reviewed activity."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "Mỹ Hòa",
+            "description": "Town or area substring, case and accents ignored."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching reviewed records. Empty arrays indicate no matching approved results.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "FeatureCollection"
+                      ]
+                    },
+                    "features": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Locality"
+                      }
+                    }
+                  },
+                  "required": [
+                    "type",
+                    "features"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Unknown, repeated or malformed query filter.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Unsupported HTTP method.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "Discovery data could not be read.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/spots": {
+      "get": {
+        "operationId": "searchSpots",
+        "summary": "Find riding areas without launch coordinates",
+        "parameters": [
+          {
+            "name": "country",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z]{2}$"
+            },
+            "example": "VN",
+            "description": "Two-letter country code."
+          },
+          {
+            "name": "vertical",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "kitesurfing"
+              ]
+            },
+            "example": "kitesurfing",
+            "description": "Reviewed activity."
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "example": "Mỹ Hòa",
+            "description": "Town or area substring, case and accents ignored."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching reviewed records. Empty arrays indicate no matching approved results.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "results": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Spot"
+                      }
+                    }
+                  },
+                  "required": [
+                    "results"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Unknown, repeated or malformed query filter.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Unsupported HTTP method.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "Discovery data could not be read.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/schools": {
+      "get": {
+        "operationId": "searchSchools",
+        "summary": "Find reviewed schools",
+        "parameters": [
+          {
+            "name": "locality",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+            },
+            "example": "1e47466d-b38f-4b5a-b474-3449a07643f9",
+            "description": "Locality ID from /v1/localities."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching reviewed records. Empty arrays indicate no matching approved results.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "results": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/School"
+                      }
+                    }
+                  },
+                  "required": [
+                    "results"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Unknown, repeated or malformed query filter.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Unsupported HTTP method.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "Discovery data could not be read.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/experiences": {
+      "get": {
+        "operationId": "searchExperiences",
+        "summary": "Filter experiences by provider, month and skill",
+        "parameters": [
+          {
+            "name": "locality",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+            },
+            "example": "1e47466d-b38f-4b5a-b474-3449a07643f9",
+            "description": "Locality ID from /v1/localities."
+          },
+          {
+            "name": "school",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+            },
+            "description": "School ID from /v1/schools."
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 12
+            },
+            "example": 2,
+            "description": "Seasonal month, decimal without leading zero."
+          },
+          {
+            "name": "skill",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "beginner",
+                "intermediate",
+                "advanced"
+              ]
+            },
+            "example": "beginner",
+            "description": "Required skill level."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching reviewed records. Empty arrays indicate no matching approved results.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "results": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Experience"
+                      }
+                    }
+                  },
+                  "required": [
+                    "results"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Unknown, repeated or malformed query filter.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Unsupported HTTP method.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "Discovery data could not be read.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "error": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "error"
+        ]
+      },
+      "Activity": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "retrieved": {
+            "type": "string",
+            "format": "date"
+          },
+          "reviewed": {
+            "type": "string",
+            "format": "date"
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "editorial review"
+            ]
+          },
+          "editor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "area": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "vertical": {
+            "type": "string",
+            "enum": [
+              "kitesurfing"
+            ]
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "destination"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              },
+              "required": [
+                "label",
+                "url"
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "retrieved",
+          "reviewed",
+          "method",
+          "editor",
+          "area",
+          "summary",
+          "vertical",
+          "scope",
+          "sources"
+        ]
+      },
+      "Locality": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "Feature"
+            ]
+          },
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+          },
+          "geometry": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "Point"
+                ]
+              },
+              "coordinates": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "description": "Town centroid in longitude, latitude order.",
+                "prefixItems": [
+                  {
+                    "type": "number",
+                    "minimum": -180,
+                    "maximum": 180
+                  },
+                  {
+                    "type": "number",
+                    "minimum": -90,
+                    "maximum": 90
+                  }
+                ]
+              }
+            },
+            "required": [
+              "type",
+              "coordinates"
+            ]
+          },
+          "properties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "retrieved": {
+                "type": "string",
+                "format": "date"
+              },
+              "reviewed": {
+                "type": "string",
+                "format": "date"
+              },
+              "method": {
+                "type": "string",
+                "enum": [
+                  "editorial review"
+                ]
+              },
+              "editor": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "country": {
+                "type": "string",
+                "pattern": "^[A-Z]{2}$"
+              },
+              "timezone": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "locality"
+                ]
+              },
+              "precision": {
+                "type": "string",
+                "enum": [
+                  "locality_centroid"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "reviewed"
+                ]
+              },
+              "sourceKey": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sourceUrl": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "license": {
+                "type": "string",
+                "minLength": 1
+              },
+              "terms": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "sourceFields": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1
+              },
+              "activities": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Activity"
+                }
+              }
+            },
+            "required": [
+              "retrieved",
+              "reviewed",
+              "method",
+              "editor",
+              "name",
+              "country",
+              "timezone",
+              "kind",
+              "precision",
+              "status",
+              "sourceKey",
+              "source",
+              "sourceUrl",
+              "license",
+              "terms",
+              "sourceFields",
+              "activities"
+            ]
+          }
+        },
+        "required": [
+          "type",
+          "id",
+          "geometry",
+          "properties"
+        ]
+      },
+      "EditorialSource": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "editorial"
+            ]
+          },
+          "supports": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "label",
+          "url",
+          "basis",
+          "supports"
+        ]
+      },
+      "ProviderSource": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "basis": {
+            "type": "string",
+            "enum": [
+              "permission",
+              "open-license"
+            ]
+          },
+          "supports": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "label",
+          "url",
+          "basis",
+          "supports"
+        ]
+      },
+      "Spot": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "localityId": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+          },
+          "locality": {
+            "type": "string",
+            "minLength": 1
+          },
+          "vertical": {
+            "type": "string",
+            "enum": [
+              "kitesurfing"
+            ]
+          },
+          "retrieved": {
+            "type": "string",
+            "format": "date"
+          },
+          "reviewed": {
+            "type": "string",
+            "format": "date"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "spot"
+            ]
+          },
+          "precision": {
+            "type": "string",
+            "enum": [
+              "area"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EditorialSource"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "name",
+          "localityId",
+          "locality",
+          "vertical",
+          "retrieved",
+          "reviewed",
+          "kind",
+          "precision",
+          "summary",
+          "sources"
+        ]
+      },
+      "School": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "localityId": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+          },
+          "locality": {
+            "type": "string",
+            "minLength": 1
+          },
+          "vertical": {
+            "type": "string",
+            "enum": [
+              "kitesurfing"
+            ]
+          },
+          "retrieved": {
+            "type": "string",
+            "format": "date"
+          },
+          "reviewed": {
+            "type": "string",
+            "format": "date"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "school"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProviderSource"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "name",
+          "localityId",
+          "locality",
+          "vertical",
+          "retrieved",
+          "reviewed",
+          "kind",
+          "sources"
+        ]
+      },
+      "Experience": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "localityId": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+          },
+          "locality": {
+            "type": "string",
+            "minLength": 1
+          },
+          "vertical": {
+            "type": "string",
+            "enum": [
+              "kitesurfing"
+            ]
+          },
+          "retrieved": {
+            "type": "string",
+            "format": "date"
+          },
+          "reviewed": {
+            "type": "string",
+            "format": "date"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "experience"
+            ]
+          },
+          "schoolId": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+          },
+          "schoolName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "months": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 12
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "beginner",
+                "intermediate",
+                "advanced"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProviderSource"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "name",
+          "localityId",
+          "locality",
+          "vertical",
+          "retrieved",
+          "reviewed",
+          "kind",
+          "schoolId",
+          "schoolName",
+          "sources"
+        ]
+      }
+    }
+  }
+}

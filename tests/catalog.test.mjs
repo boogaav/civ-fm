@@ -92,3 +92,16 @@ test("T-010 anonymous Worker routes expose only approved results and reject ambi
     "experiences?skill=", "experiences?available=true", "schools?locality=unknown"])
     assert.equal((await get(path)).status, 400);
 });
+
+test("populated school and experience contracts cover only projected fields", async () => {
+  const {discoveryContract} = await import("../api/worker/src/discovery-contract.js");
+  const {schemas} = discoveryContract.components;
+  const {schools, experiences} = compileCatalog(rows, today);
+  for (const [schema, record] of [[schemas.School, schools[0]], [schemas.Experience, experiences[0]],
+    [schemas.ProviderSource, experiences[0].sources[0]]]) {
+    assert.deepEqual(Object.keys(record).sort(), Object.keys(schema.properties).sort());
+    for (const key of schema.required) assert.ok(Object.hasOwn(record, key));
+  }
+  assert.ok(!schemas.Experience.required.includes("months"));
+  assert.ok(!schemas.Experience.required.includes("skills"));
+});
