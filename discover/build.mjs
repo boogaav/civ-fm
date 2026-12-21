@@ -1,3 +1,5 @@
+import {spots} from "../api/worker/src/spots.js";
+import {buildSpot} from "./spot.mjs";
 import {readFileSync, writeFileSync} from "node:fs";
 import {localities} from "../api/worker/src/localities.js";
 
@@ -45,7 +47,8 @@ function figure(active) {
 <figcaption>Approximate coastline · Town centers © <a href="https://www.geonames.org/export/">GeoNames (CC BY)</a></figcaption>
 </figure>`;
 }
-for (const point of points) buildTown(point, points, figure(point.id));
+for (const point of points) buildTown(point, points, figure(point.id), spots);
+for (const spot of spots) buildSpot(spot, spots);
 
 writeFileSync(new URL("index.html", import.meta.url), `<!doctype html>
 <html lang="en">

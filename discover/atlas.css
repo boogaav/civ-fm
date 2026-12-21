@@ -45,3 +45,10 @@ svg a[aria-current] { fill: #ffdf80 }
   .filters { grid-template-columns: 1fr }
   .filters label { margin-top: 8px }
 }
+body[data-spot] nav { margin: 28px 0 0 }
+.notes { padding: clamp(18px, 4vw, 42px); background: #11282d; border-radius: 20px }
+.notes h2:first-child { margin-top: 0 }
+footer { padding: 24px 0; border-top: 1px solid #345055 }
+@media (max-width: 760px) {
+  .notes { margin-top: 28px }
+}

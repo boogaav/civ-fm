@@ -34,7 +34,7 @@ function distance([x,y], [u,v]) {
   return Math.round(12742 * Math.asin(Math.min(1, Math.sqrt(a))));
 }
 
-export function buildTown(point, points, figure) {
+export function buildTown(point, points, figure, spots) {
   const {id, geometry, properties: p} = point;
   const [longitude,latitude] = geometry.coordinates;
   const name = escape(p.name);
@@ -51,11 +51,13 @@ export function buildTown(point, points, figure) {
     return `<li><a href="../../${route(other.id)}">${escape(other.properties.name)}</a> · about ${km} km straight-line distance</li>`;
   });
   const activities = p.activities.map(a => {
+    const spot = spots.find(s => s.localityId === id && s.name === a.area);
     const sources = a.sources.map(source =>
       `<a href="${escape(source.url)}">${escape(source.label)}</a>`).join(" · ");
     return `<section class="activity">
 <h2>Kitesurfing · ${escape(a.area)}</h2>
 <p>${escape(a.summary)}</p>
+${spot ? `<p><a href="../../spots/${spot.slug}/">Plan a visit to ${escape(spot.name)} →</a></p>` : ""}
 <small>Reviewed <time>${a.reviewed}</time> · ${sources}</small>
 </section>`;
   });

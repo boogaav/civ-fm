@@ -1,3 +1,4 @@
+import { searchSpots } from "./spots.js";
 import { searchLocalities } from "./localities.js";
 
 // civfm-api — CIV FM's data as a public JSON API and an MCP server, so people
@@ -335,6 +336,7 @@ const INDEX = {
   name: "CIV FM API", version: VERSION, about: "Sourced facts about every country, from the same data as the civ.fm globe. Free, no key. Please link to civ.fm when you use it.",
   mcp: "POST /mcp (Model Context Protocol, Streamable HTTP). Tools: " + TOOLS.map((t) => t.name).join(", "),
   endpoints: {
+    "GET /v1/spots?country=VN&q=My%20Hoa": "Reviewed kitesurfing areas. No launch coordinates or current access claims.",
     "GET /v1/localities?country=VN&vertical=kitesurfing&q=Mui": "Destination search by town or area. Pins mark town centers. No launch sites or inventory.",
     "GET /v1/countries": "every country with ISO codes and region",
     "GET /v1/country/{name or ISO}": "full profile",
@@ -357,6 +359,7 @@ export default {
       if (p === "/mcp") return req.method === "POST" ? mcp(req, env) : json({ error: "MCP endpoint: POST JSON-RPC here." }, 405);
       if (req.method !== "GET") return json({ error: "GET only" }, 405);
       if (p === "/") return json(INDEX, 200, 3600);
+      if (p === "/v1/spots") return json(searchSpots(q), 200, 3600);
       if (p === "/v1/localities") return json(searchLocalities(q), 200, 3600);
       if (p === "/v1/indicators") return json(Object.fromEntries(Object.entries(INDICATORS).map(([k, [code, label, unit]]) => [k, { label, unit, wb_code: code }])), 200, 86400);
       if (p === "/v1/countries") return json((await countries()).rows.map(pick).sort((a, b) => a.name.localeCompare(b.name)), 200, 86400);
