@@ -1,22 +1,14 @@
 import {mkdirSync, writeFileSync} from "node:fs";
 
-// Routes are explicit so a label correction never changes a URL.
-const slugs = new Map([
-  ["1e47466d-b38f-4b5a-b474-3449a07643f9", "phan-rang"],
-  ["b75f3df5-7109-4b2f-9ffb-687691edec45", "mui-ne"]
-]);
-export function route(id) {
-  const slug = slugs.get(id);
-  if (!slug) throw new Error("Assign a reviewed town route for " + id);
-  return "vietnam/" + slug + "/";
-}
+import {policy, route} from "./index-policy.mjs";
+export {route};
 
 export const escape = s => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;")
   .replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 
-export function metadata(path, title, description) {
+export function metadata(path, title, description, publication = policy) {
   const url = "https://civ.fm/discover/" + path;
-  return `<meta name="robots" content="noindex,follow">
+  return `<meta name="robots" content="${publication.robots(path)}">
 <title>${escape(title)}</title>
 <meta name="description" content="${escape(description)}">
 <link rel="canonical" href="${url}">
