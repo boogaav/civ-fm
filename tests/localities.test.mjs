@@ -55,3 +55,29 @@ test("invalid coordinates, provenance, dates and collisions fail the build", () 
   }
   assert.throws(() => project([fixture, fixture]));
 });
+
+test("activity and area filters return the associated town, never a launch point", async () => {
+  for (const [area, name] of [["Mỹ Hòa", "Phan Rang"], ["Mũi Né Beach", "Mui Ne"]]) {
+    const result = await (await get("?vertical=kitesurfing&country=VN&q=" + encodeURIComponent(area))).json();
+    assert.equal(result.features.length, 1);
+    const p = result.features[0].properties;
+    assert.equal(p.name, name);
+    assert.equal(p.precision, "locality_centroid");
+    assert.equal(p.activities[0].scope, "destination");
+    assert.equal(p.activities[0].vertical, "kitesurfing");
+    assert.ok(p.activities[0].sources.every(s => new URL(s.url).protocol === "https:"));
+    assert.equal(new Set(p.activities[0].sources.map(s => s.url)).size, 2);
+    for (const field of ["coordinates", "merchant", "price", "availability", "safety"])
+      assert.ok(!(field in p.activities[0]));
+  }
+  for (const query of ["?vertical=unknown", "?vertical=", "?vertical=kitesurfing&vertical=kitesurfing"])
+    assert.equal((await get(query)).status, 400);
+});
+
+test("a reviewed locality cannot inject spot or provider fields", () => {
+  for (const kind of ["spot", "provider", "school", "experience"]) {
+    assert.deepEqual(project([{...fixture, kind}]).features, []);
+    const injected = {...fixture, activities: [{kind, status: "reviewed"}], offers: [1]};
+    assert.deepEqual(project([injected]), project([fixture]));
+  }
+});

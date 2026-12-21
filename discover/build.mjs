@@ -15,9 +15,12 @@ for (const {id, geometry, properties: p} of points) {
     throw new Error("Expand the regional map before adding " + id);
   const name = escape(p.name);
   const href = "../?locality=" + id;
-  rows.push(`<li data-id="${id}">
+  const verticals = p.activities.map(a => a.vertical).join(" ");
+  const areas = p.activities.map(a => escape(a.area)).join(", ");
+  rows.push(`<li data-id="${id}" data-verticals="${escape(verticals)}">
     <a class="place" href="${href}"><strong>${name}</strong><span>Open globe ↗</span></a>
     <div class="coords">${lat}° N &nbsp; ${lon}° E</div>
+    ${areas ? `<div>Kitesurfing area · <span class="area">${areas}</span></div>` : ""}
     <a class="town-link" href="${route(id)}">${name} town guide →</a>
     <small>Reviewed <time>${p.reviewed}</time> · <a href="${p.sourceUrl}">GeoNames</a></small>
   </li>`);
@@ -60,10 +63,10 @@ ${metadata("", "Vietnam · Kitesurfing atlas preview | CIV.FM", "Explore Vietnam
 <section>
 <p class="kicker">Kitesurfing &nbsp; / &nbsp; Southeast Asia</p>
 <h1>Vietnam</h1>
-<p>Explore two coastal towns on the globe. Pins mark town centers. Kite launches and schools are still under review.</p>
+<p>Explore two coastal towns on the globe. Search by town or kitesurfing area. Pins mark town centers. Launch sites and schools are still under review.</p>
 <div class="filters" hidden>
 <label>Explore<select><option value="all">All towns</option><option value="kitesurfing">Kitesurfing</option></select></label>
-<label>Find a town<input type="search" placeholder="Search by name" maxlength="100"></label>
+<label>Town or area<input type="search" placeholder="Search by name" maxlength="100"></label>
 </div>
 <ul>
 ${rows.join("\n")}

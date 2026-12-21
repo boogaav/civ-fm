@@ -1,3 +1,5 @@
+import { activitiesFor } from "./activities.js";
+
 // Public geography only. Keep merchant and launch-site data in separate contracts.
 const records = [
   {
@@ -51,18 +53,26 @@ export function project(rows) {
 }
 
 export const localities = project(records);
+for (const point of localities.features) {
+  point.properties.activities = activitiesFor(point.id);
+}
 const normalize = text => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
 
 export function searchLocalities(query) {
   for (const key of query.keys()) {
-    if (!["country", "q"].includes(key) || query.getAll(key).length !== 1)
+    if (!["country", "q", "vertical"].includes(key) || query.getAll(key).length !== 1)
       throw Object.assign(new Error("Expected one value per supported filter"), {status: 400});
   }
   const country = query.get("country");
+  const vertical = query.get("vertical");
+  if (vertical !== null && vertical !== "kitesurfing")
+    throw Object.assign(new Error("Unsupported vertical"), {status: 400});
   const term = query.get("q") ?? "";
   if ((country !== null && !/^[a-z]{2}$/i.test(country)) || term.length > 100)
     throw Object.assign(new Error("Expected ISO alpha-2 country and q up to 100 characters"), {status: 400});
   const needle = normalize(term);
   return {type: "FeatureCollection", features: localities.features.filter(({properties: p}) =>
-    (!country || p.country === country.toUpperCase()) && normalize(p.name).includes(needle))};
+    (!country || p.country === country.toUpperCase()) &&
+    (!vertical || p.activities.some(a => a.vertical === vertical)) &&
+    [p.name, ...p.activities.map(a => a.area)].some(name => normalize(name).includes(needle)))};
 }

@@ -27,3 +27,12 @@ Use feature.id for joins and longitude before latitude. Render GeoNames
 credit and link sourceUrl alongside each result. These points represent
 localities only. Never infer launch access, merchant presence or availability.
 No Worker deployment or new MCP tool accompanies this change.
+
+### Destination activity filter
+GET /v1/localities?country=VN&vertical=kitesurfing&q=My%20Hoa returns the
+Phan Rang locality. The optional vertical currently accepts kitesurfing only.
+The q filter covers the town and reviewed area names. Read properties.activities
+for editorial summaries and their dated citations. GeoNames attribution covers
+the locality fields only. Never interpret the resulting geometry as the
+location of a launch, school or lesson. The static collection carries the
+same records without query processing.

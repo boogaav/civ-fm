@@ -50,6 +50,15 @@ export function buildTown(point, points, figure) {
     const km = distance(geometry.coordinates, other.geometry.coordinates);
     return `<li><a href="../../${route(other.id)}">${escape(other.properties.name)}</a> · about ${km} km straight-line distance</li>`;
   });
+  const activities = p.activities.map(a => {
+    const sources = a.sources.map(source =>
+      `<a href="${escape(source.url)}">${escape(source.label)}</a>`).join(" · ");
+    return `<section class="activity">
+<h2>Kitesurfing · ${escape(a.area)}</h2>
+<p>${escape(a.summary)}</p>
+<small>Reviewed <time>${a.reviewed}</time> · ${sources}</small>
+</section>`;
+  });
   const folder = new URL(path, import.meta.url);
   mkdirSync(folder, {recursive:true});
   writeFileSync(new URL("index.html", folder), `<!doctype html>
@@ -68,7 +77,8 @@ ${metadata(path, p.name + ", Vietnam · CIV.FM", "Locate " + p.name + " on Vietn
 <section>
 <nav aria-label="Breadcrumb"><a href="../../">Vietnam</a> / ${name}</nav>
 <h1>${name}</h1>
-<p>This pin marks the town center. Kite launches and schools are still under review.</p>
+${activities.join("\n")}
+<p>The pin marks the town center. Launch sites and schools are still under review.</p>
 <dl>
 <dt>Town center</dt><dd class="coords">${latitude}° N &nbsp; ${longitude}° E</dd>
 <dt>Time zone</dt><dd>${escape(p.timezone)}</dd>

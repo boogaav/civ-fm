@@ -32,6 +32,28 @@
           "country",
           "timezone",
           "coordinates"
+        ],
+        "activities": [
+          {
+            "vertical": "kitesurfing",
+            "scope": "destination",
+            "area": "My Hoa Lagoon",
+            "summary": "Kitesurfing around Phan Rang includes My Hoa Lagoon, roughly 16 km northeast of downtown. If you are comparing places to stay, check whether the address is in town or by the lagoon.",
+            "reviewed": "2026-12-21",
+            "retrieved": "2026-12-21",
+            "method": "editorial review",
+            "editor": "CIV.FM",
+            "sources": [
+              {
+                "label": "VnExpress",
+                "url": "https://e.vnexpress.net/news/sports/interest-in-kitesurfing-soars-in-sun-bathed-phan-rang-4003383.html"
+              },
+              {
+                "label": "VietnamPlus",
+                "url": "https://en.vietnamplus.vn/kitesurfers-from-12-countries-perform-in-ninh-thuan-tournament-post307647.vnp"
+              }
+            ]
+          }
         ]
       }
     },
@@ -66,6 +88,28 @@
           "country",
           "timezone",
           "coordinates"
+        ],
+        "activities": [
+          {
+            "vertical": "kitesurfing",
+            "scope": "destination",
+            "area": "Mui Ne Beach",
+            "summary": "Kiteboarders ride along the beach at Mũi Né. When comparing meeting points, ask which stretch of beach to use. A town address alone won’t tell you where to meet.",
+            "reviewed": "2026-12-21",
+            "retrieved": "2026-12-21",
+            "method": "editorial review",
+            "editor": "CIV.FM",
+            "sources": [
+              {
+                "label": "Việt Nam News · beach report",
+                "url": "https://vietnamnews.vn/life-style/1691390/mui-ne-beach-bursts-with-colour-during-kiteboarding-season.html"
+              },
+              {
+                "label": "Việt Nam News · destination profile",
+                "url": "https://vietnamnews.vn/life-style/1783187/mui-ne-emerges-as-one-of-asia-s-top-kitesurfing-destinations.html"
+              }
+            ]
+          }
         ]
       }
     }

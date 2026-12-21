@@ -51,3 +51,18 @@ test("town pages agree with GeoJSON, visible geography and canonical routes", ()
     .map(entry => "https://civ.fm/discover/vietnam/" + entry.name + "/");
   assert.deepEqual(generated.sort(), [...urls].sort(), "Remove stale town pages before review");
 });
+
+test("each destination displays its area, sources and verification date without JS", () => {
+  for (const {id, properties: p} of towns) {
+    const row = page.split('data-id="' + id + '"')[1].split("</li>")[0];
+    const path = row.match(/class="town-link" href="([^"]+)"/)[1];
+    const guide = readFileSync("discover/" + path + "index.html", "utf8");
+    for (const activity of p.activities) {
+      assert.ok(row.includes('data-verticals="' + activity.vertical + '"'));
+      assert.ok(row.includes(activity.area));
+      assert.ok(guide.includes(activity.summary));
+      assert.ok(guide.includes("<time>" + activity.reviewed + "</time>"));
+      for (const source of activity.sources) assert.ok(guide.includes('href="' + source.url + '"'));
+    }
+  }
+});

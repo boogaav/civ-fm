@@ -32,3 +32,31 @@ Vietnam.travel https://vietnam.travel/term-conditions/ restricts commercial reus
 
 ## Next
 D01 remains incomplete: verify a reusable spot-level coordinate source and lawful merchant field reuse basis, identities and service facts. D02 geography projection and synthetic contract tests can proceed independently; no merchant fixture may enter public outputs. No production migration or deployment.
+
+## Destination evidence reviewed 2026-12-21
+
+The activity filter covers the broader destination. The map continues to
+identify its town center. These original editorial notes use public reporting
+to establish the association only. No third-party text, photography, directory
+records or spot coordinates were imported.
+
+- **Phan Rang**. [VnExpress](https://e.vnexpress.net/news/sports/interest-in-kitesurfing-soars-in-sun-bathed-phan-rang-4003383.html)
+  places the lagoon at My Hoa roughly 16 km northeast of downtown and documents
+  kitesurfing there. [VietnamPlus](https://en.vietnamplus.vn/kitesurfers-from-12-countries-perform-in-ninh-thuan-tournament-post307647.vnp)
+  reports competition at My Hoa beach. The approximate distance is context,
+  not route guidance.
+- **Mui Ne**. Việt Nam News documents riding at the beach in its
+  [beach report](https://vietnamnews.vn/life-style/1691390/mui-ne-beach-bursts-with-colour-during-kiteboarding-season.html)
+  and covers the wider destination in a [later profile](https://vietnamnews.vn/life-style/1783187/mui-ne-emerges-as-one-of-asia-s-top-kitesurfing-destinations.html).
+  These articles share a publisher. The [local operator](https://c2skykitecenter.com/)
+  independently advertises instruction in the area.
+
+### Exclusions and follow-up
+
+[GeoNames 1592935](https://www.geonames.org/1592935/my-hoa.html) is a populated
+place elsewhere in Vietnam. Do not map that namesake to the lagoon.
+[Phi](https://phikiteschool.com/) and [Phan Rang Kite Center](https://phanrangkitecenter.vn/)
+both associate My Hoa with their operations. The [IKO school page](https://www.ikointl.com/school/vietnam/mui-ne-phan-thiet/c2sky-kitecenter-mui-ne)
+corroborates the C2Sky name and area. No certification, ownership or inventory
+assertions follow from this review. These remain research leads. Spot-level
+geography and provider field permissions remain unresolved.

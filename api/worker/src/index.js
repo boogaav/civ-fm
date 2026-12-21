@@ -335,7 +335,7 @@ const INDEX = {
   name: "CIV FM API", version: VERSION, about: "Sourced facts about every country, from the same data as the civ.fm globe. Free, no key. Please link to civ.fm when you use it.",
   mcp: "POST /mcp (Model Context Protocol, Streamable HTTP). Tools: " + TOOLS.map((t) => t.name).join(", "),
   endpoints: {
-    "GET /v1/localities?country=VN&q=Mui": "GeoNames locality centers only. No launch sites or inventory.",
+    "GET /v1/localities?country=VN&vertical=kitesurfing&q=Mui": "Destination search by town or area. Pins mark town centers. No launch sites or inventory.",
     "GET /v1/countries": "every country with ISO codes and region",
     "GET /v1/country/{name or ISO}": "full profile",
     "GET /v1/compare?c=DEU,FRA,POL": "side by side, 2 to 6 countries",
