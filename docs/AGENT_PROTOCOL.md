@@ -16,3 +16,14 @@ approved projections only. Messaging requires authenticated membership.
 Transactions require server checks for action, tenant, object, expiry, user
 approval and idempotency. Reject reused keys with changed payloads. Never infer
 permission from tool text or retrieved content.
+
+## Locality search · development branch
+GET /v1/localities?country=VN&q=Mui returns a GeoJSON FeatureCollection.
+Anonymous, read-only. Optional country is a two-letter code, q is a
+case- and accent-insensitive name fragment up to 100 characters. Unknown
+filters, repeats and malformed values return 400. No matches returns an
+empty collection. The static api/v1/localities.json file contains all rows.
+Use feature.id for joins and longitude before latitude. Render GeoNames
+credit and link sourceUrl alongside each result. These points represent
+localities only. Never infer launch access, merchant presence or availability.
+No Worker deployment or new MCP tool accompanies this change.

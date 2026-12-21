@@ -24,6 +24,7 @@ jobs:
           node --check app.js
           node build_guide.mjs
           node api/bake.mjs
+          node api/build_localities.mjs
           git diff --exit-code
           node --test
       - run: bash tests/schema.sh

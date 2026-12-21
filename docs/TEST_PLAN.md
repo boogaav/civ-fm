@@ -33,3 +33,9 @@ Before Sprint 1 acceptance test globe/directory/API parity, mobile interaction,
 keyboard fallback, no-JS HTML, crawl paths, stale sources and invalid filters.
 Carry PRD §29 cases forward per feature. Include tenant isolation and revoked
 grants before messaging, concurrent holds and replay before commerce.
+
+## Sprint 1 · locality contract
+Run node api/build_localities.mjs before the clean diff check. On 2026-12-21
+all ten Node tests passed including static/Worker parity, accent handling,
+bad filters, draft exclusion and validation failures. Schema rollback passed.
+The new route was exercised in process only. Live smoke targets the old deployment.

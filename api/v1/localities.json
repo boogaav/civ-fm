@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "1e47466d-b38f-4b5a-b474-3449a07643f9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.98858,
+          11.56432
+        ]
+      },
+      "properties": {
+        "name": "Phan Rang",
+        "country": "VN",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "kind": "locality",
+        "precision": "locality_centroid",
+        "sourceKey": "geonames:1571067",
+        "source": "GeoNames",
+        "sourceUrl": "https://www.geonames.org/1571067/phan-rang-thap-cham.html",
+        "license": "CC BY",
+        "terms": "https://www.geonames.org/export/",
+        "reviewed": "2026-12-18",
+        "retrieved": "2026-12-18",
+        "method": "editorial review",
+        "status": "reviewed",
+        "editor": "CIV.FM",
+        "sourceFields": [
+          "name",
+          "country",
+          "timezone",
+          "coordinates"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "b75f3df5-7109-4b2f-9ffb-687691edec45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.28327,
+          10.93314
+        ]
+      },
+      "properties": {
+        "name": "Mui Ne",
+        "country": "VN",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "kind": "locality",
+        "precision": "locality_centroid",
+        "sourceKey": "geonames:7304197",
+        "source": "GeoNames",
+        "sourceUrl": "https://www.geonames.org/7304197/mui-ne.html",
+        "license": "CC BY",
+        "terms": "https://www.geonames.org/export/",
+        "reviewed": "2026-12-18",
+        "retrieved": "2026-12-18",
+        "method": "editorial review",
+        "status": "reviewed",
+        "editor": "CIV.FM",
+        "sourceFields": [
+          "name",
+          "country",
+          "timezone",
+          "coordinates"
+        ]
+      }
+    }
+  ]
+}
