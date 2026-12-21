@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>Embed an events calendar · CIV FM</title>
+<link rel="canonical" href="https://civ.fm/embed/">
+<style>
+body{margin:0 auto;max-width:860px;padding:32px 20px 60px;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}
+h1{font-size:28px;margin:0 0 6px}
+p{color:#556;margin:0 0 18px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+label{display:grid;gap:4px;font-size:13px;color:#556}
+input,select,textarea,button{font:inherit;padding:8px 10px;border:1px solid #d0d0d6;border-radius:6px;background:#fff;color:#111}
+textarea{width:100%;font:13px/1.4 ui-monospace,Menlo,monospace;min-height:96px}
+button{cursor:pointer;background:#111;color:#fff;border-color:#111}
+iframe{width:100%;height:460px;border:1px solid #e6e6ea;border-radius:8px}
+h2{font-size:16px;margin:22px 0 8px}
+small{color:#556}
+a{color:#0a58ca}
+</style>
+</head>
+<body>
+<p><a href="../festivals/">← Festivals</a></p>
+<h1>Put an events calendar on your site</h1>
+<p>A list of upcoming major music festivals near you, each linked to its official site and to the source of its dates. Preview. Free with the CIV FM credit.</p>
+<form id="f">
+<label>Country code <input name="country" maxlength="2" placeholder="ES" autocomplete="off"></label>
+<label>Or near (latitude,longitude) <input name="near" placeholder="52.37,4.90" autocomplete="off"></label>
+<label>Radius, km <input name="radius_km" type="number" min="1" max="500" placeholder="100"></label>
+<label>Period <select name="days"><option value="90">Next 90 days</option><option value="30">Next 30 days</option><option value="7">Next 7 days</option></select></label>
+<label>Dates <select name="certainty"><option value="">Confirmed and estimated</option><option value="confirmed">Confirmed only</option></select></label>
+<label>Theme <select name="theme"><option value="">Light</option><option value="dark">Dark</option></select></label>
+<label>Title <input name="title" maxlength="80" placeholder="Upcoming events"></label>
+</form>
+<h2>Preview</h2>
+<iframe id="frame" title="Upcoming events preview" src="events/"></iframe>
+<h2>Code to paste <button id="copy" type="button">Copy</button> <small id="copied" role="status"></small></h2>
+<textarea id="code" readonly aria-label="Embed code"></textarea>
+<p><small>The same list as data: <a id="api" href="../api/v1/occurrences.json">occurrences.json</a>. Coverage is major music festivals only. An area we hold no data for says so instead of showing an empty calendar. The widget sets no cookies and does not track visitors.</small></p>
+<script>
+const f = document.getElementById("f"), frame = document.getElementById("frame"), code = document.getElementById("code");
+function update() {
+  const q = new URLSearchParams([...new FormData(f)].filter(([, v]) => v.trim()).map(([k, v]) => [k, v.trim()]));
+  if (!q.has("near")) q.delete("radius_km");
+  const path = "events/" + (q.size ? "?" + q : "");
+  frame.src = path;
+  code.value = '<iframe src="https://civ.fm/embed/' + path.replaceAll("&", "&amp;") + '" title="Upcoming events" loading="lazy" style="width:100%;height:460px;border:0"></iframe>';
+}
+f.addEventListener("change", update);
+f.addEventListener("submit", e => e.preventDefault());
+document.getElementById("copy").onclick = async () => {
+  await navigator.clipboard.writeText(code.value);
+  document.getElementById("copied").textContent = "Copied";
+};
+update();
+</script>
+</body>
+</html>

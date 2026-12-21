@@ -9,3 +9,8 @@
 - Added Discover to the globe navigation, with two Vietnam town guides and two area guides.
 - Added four discovery reads and their OpenAPI contract to civfm-api.
 - Preview pages remain noindex. School and experience results are empty pending verification.
+
+# Unreleased · Occurrence calendar · 2026-12-22
+- Added a source-checked projection of festival editions with stable IDs.
+- Added occurrence, coverage and change reads, four MCP tools and an embeddable list.
+- Branch only. No merge, Worker deployment or indexing change.

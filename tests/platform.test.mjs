@@ -44,7 +44,7 @@ test('REST index and indicator catalogue work offline', async () => {
 test('MCP handshake and published tools agree with llms.txt', async () => {
   assert.equal((await rpc('initialize')).result.serverInfo.name, 'civ-fm');
   const tools = (await rpc('tools/list')).result.tools;
-  assert.equal(new Set(tools.map(t => t.name)).size, 6);
+  assert.equal(new Set(tools.map(t => t.name)).size, 12);
   for (const tool of tools) assert.ok(read('llms.txt').includes(tool.name), tool.name);
 });
 

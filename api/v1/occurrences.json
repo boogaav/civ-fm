@@ -1,0 +1,5555 @@
+{
+ "schemaVersion": "1.0.0",
+ "retrieved": "2026-12-22",
+ "scope": "Major music festivals worldwide. Not a complete local events calendar.",
+ "results": [
+  {
+   "id": "14b06098-c45a-5d79-89b0-a0c45e0b836b",
+   "eventId": "adb79c0f-0a34-5a21-890e-78fe8d654058",
+   "slug": "rhythm-and-vines",
+   "name": "Rhythm and Vines",
+   "edition": "2026",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "drum and bass",
+    "pop"
+   ],
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Gisborne",
+    "country": "NZ",
+    "countryName": "New Zealand",
+    "longitude": 177.99,
+    "latitude": -38.617,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rhythmandvines.co.nz",
+   "evidence": [
+    {
+     "url": "https://www.rhythmandvines.co.nz/event-info/about",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/rhythm-and-vines/"
+  },
+  {
+   "id": "3a9ec6ac-bf37-5ec6-8e15-1a3dddcc76cd",
+   "eventId": "b50cfb20-eb17-5d06-8cf7-ee9caa6f3dcb",
+   "slug": "beyond-the-valley",
+   "name": "Beyond The Valley",
+   "edition": "2026",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hesse, Victoria",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 143.85,
+    "latitude": -38.05,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.beyondthevalley.com.au",
+   "evidence": [
+    {
+     "url": "https://beat.com.au/beyond-the-valley-2026/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/beyond-the-valley/"
+  },
+  {
+   "id": "0684179b-c7f8-54a3-8455-c5b21b960b15",
+   "eventId": "79296ebf-d276-5b87-8532-dcc12a8eb69c",
+   "slug": "lollapalooza-india",
+   "name": "Lollapalooza India",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Mumbai",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 72.82,
+    "latitude": 18.984,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lollaindia.com",
+   "evidence": [
+    {
+     "url": "https://news.pollstar.com/2026/08/27/lollapalooza-india-returns-to-mumbai-for-fifth-edition-in-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/lollapalooza-india/"
+  },
+  {
+   "id": "fa890276-21d4-5671-8751-a6cd9d54920a",
+   "eventId": "35140fca-ad57-5172-8289-01e447e206fd",
+   "slug": "cosquin-rock",
+   "name": "Cosquín Rock",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "latin"
+   ],
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Santa María de Punilla, Córdoba",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -64.464,
+    "latitude": -31.289,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://cosquinrock.net",
+   "evidence": [
+    {
+     "url": "https://www.cadena3.com/noticia/juntos/cosquin-rock-2027-ya-tiene-fecha-confirmada-cuando-sera_576138",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/cosquin-rock/"
+  },
+  {
+   "id": "cb53f7c7-d89c-5aeb-8780-b4a49b20c485",
+   "eventId": "ab811df3-16ef-511e-8372-7f093f984ced",
+   "slug": "laneway-festival",
+   "name": "Laneway Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "alternative",
+    "electronic"
+   ],
+   "start": "2027-02-12",
+   "end": "2027-02-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Sydney, New South Wales",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.234,
+    "latitude": -33.898,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://lanewayfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.pedestrian.tv/music/laneway-festival-2027-locations-dates/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/laneway-festival/"
+  },
+  {
+   "id": "cfc86831-7f77-53da-812f-e598737aabd5",
+   "eventId": "7f98fa53-fd9c-5610-8b7b-e8b9aac63e84",
+   "slug": "edc-mexico",
+   "name": "EDC Mexico",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Mexico City",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -99.0907,
+    "latitude": 19.4042,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mexico.electricdaisycarnival.com",
+   "evidence": [
+    {
+     "url": "https://www.insomniac.com/events/festivals/mexico-city/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/edc-mexico/"
+  },
+  {
+   "id": "03bb235e-1d63-53c2-868a-be2d07a9647f",
+   "eventId": "f0d2355d-0ed6-583e-86ef-34cdb021787d",
+   "slug": "vina-del-mar-international-song-festival",
+   "name": "Viña del Mar International Song Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "latin",
+    "pop"
+   ],
+   "start": "2027-02-22",
+   "end": "2027-02-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Viña del Mar",
+    "country": "CL",
+    "countryName": "Chile",
+    "longitude": -71.551,
+    "latitude": -33.029,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.festivaldevinachile.cl",
+   "evidence": [
+    {
+     "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/06/17/anuncian-fechas-de-vina-del-mar-2027-revelan-cuando-sera-la-gala-y-el-festival.shtml",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/vina-del-mar-international-song-festival/"
+  },
+  {
+   "id": "3298d839-df20-5d76-8fb4-985835afa78f",
+   "eventId": "47e8ce9a-ed2b-5652-8069-ba4ff422ea52",
+   "slug": "cape-town-international-jazz-festival",
+   "name": "Cape Town International Jazz Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "jazz",
+    "soul",
+    "Afro"
+   ],
+   "start": "2027-03-01",
+   "end": "2027-03-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Cape Town",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 18.4265,
+    "latitude": -33.9155,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://capetownjazzfest.com",
+   "evidence": [
+    {
+     "url": "https://capetownjazzfest.com/news/cape-town-s-jazz-festival-will-evolve-into-month-long-cultural-celebration-in-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/cape-town-international-jazz-festival/"
+  },
+  {
+   "id": "1c6ae09e-42d0-5cc6-84dd-0611239ef479",
+   "eventId": "385221d3-0211-59e9-8ac0-815048b3bb37",
+   "slug": "womadelaide",
+   "name": "WOMADelaide",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "world",
+    "folk",
+    "electronic"
+   ],
+   "start": "2027-03-05",
+   "end": "2027-03-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Adelaide, South Australia",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 138.61,
+    "latitude": -34.916,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.womadelaide.com.au",
+   "evidence": [
+    {
+     "url": "https://www.womadelaide.com.au/news/womadelaide-news/womadelaide-2027-early-bird-tickets-on-sale-now/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/womadelaide/"
+  },
+  {
+   "id": "0845125f-df18-5f1a-8436-bea85db6d66b",
+   "eventId": "d1231980-3d66-5d7e-8271-6d7e8ae38078",
+   "slug": "lollapalooza-chile",
+   "name": "Lollapalooza Chile",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Santiago",
+    "country": "CL",
+    "countryName": "Chile",
+    "longitude": -70.66,
+    "latitude": -33.464,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lollapaloozacl.com",
+   "evidence": [
+    {
+     "url": "https://www.ticketnews.com/2026/10/travis-scott-charli-xcx-and-the-killers-lead-lollapaloozas-2027-south-american-lineups/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/lollapalooza-chile/"
+  },
+  {
+   "id": "750f3ed7-78c8-594a-8c4e-80c7bce2d38a",
+   "eventId": "5128edf0-ed84-5d34-8d55-30fad19a1441",
+   "slug": "lollapalooza-argentina",
+   "name": "Lollapalooza Argentina",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Buenos Aires",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -58.518,
+    "latitude": -34.48,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lollapaloozaar.com",
+   "evidence": [
+    {
+     "url": "https://www.ticketnews.com/2026/10/travis-scott-charli-xcx-and-the-killers-lead-lollapaloozas-2027-south-american-lineups/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/lollapalooza-argentina/"
+  },
+  {
+   "id": "05871027-b79f-524e-820d-514ca9c1853c",
+   "eventId": "1202fc02-ef70-51a0-8bff-b377677d5f97",
+   "slug": "vive-latino",
+   "name": "Vive Latino",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "latin",
+    "alternative"
+   ],
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mexico City",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -99.0944,
+    "latitude": 19.4046,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.vivelatino.com.mx",
+   "evidence": [
+    {
+     "url": "https://www.unotv.com/entretenimiento/vive-latino-2027-ya-tiene-fechas-oficiales-cuando-sera-el-festival-en-cdmx/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/vive-latino/"
+  },
+  {
+   "id": "88333187-35ee-5ddd-8a5c-b25b132a4f10",
+   "eventId": "3bebb4cd-345b-538d-84d5-ef9e6bf12b0f",
+   "slug": "sxsw-music-festival",
+   "name": "SXSW Music Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "rock",
+    "hip-hop"
+   ],
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Austin, Texas",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -97.7431,
+    "latitude": 30.2672,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sxsw.com",
+   "evidence": [
+    {
+     "url": "https://sxsw.com/festivals/innovation-conference/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/sxsw-music-festival/"
+  },
+  {
+   "id": "684e31c4-56c5-5023-89b0-c2b5aaa0a2b0",
+   "eventId": "8c6f9c1d-5957-51c0-82b3-4dc92b5f3f1f",
+   "slug": "festival-estereo-picnic",
+   "name": "Festival Estéreo Picnic",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "electronic"
+   ],
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bogotá",
+    "country": "CO",
+    "countryName": "Colombia",
+    "longitude": -74.0935,
+    "latitude": 4.658,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.festivalestereopicnic.com",
+   "evidence": [
+    {
+     "url": "https://bogota.gov.co/que-hacer/cultura/planes-bogota-festival-estereo-picnic-2027-conoce-artistas-y-boleteria",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/festival-estereo-picnic/"
+  },
+  {
+   "id": "bd71a9c7-c83a-5c7b-83ac-ca326106b7eb",
+   "eventId": "a150bbb8-2efb-52dd-85a5-0af0ffb691a2",
+   "slug": "lollapalooza-brasil",
+   "name": "Lollapalooza Brasil",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.697,
+    "latitude": -23.701,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lollapaloozabr.com",
+   "evidence": [
+    {
+     "url": "https://billboard.com.br/lollapalooza-brasil-2027-lollalovers-esgotados/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/lollapalooza-brasil/"
+  },
+  {
+   "id": "c0d2616a-d52f-5b7f-8914-bd4a0dcb418c",
+   "eventId": "4696bbcf-52d9-579c-8ece-7c9beb963a14",
+   "slug": "tomorrowland-winter",
+   "name": "Tomorrowland Winter",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "EDM",
+    "house"
+   ],
+   "start": "2027-03-20",
+   "end": "2027-03-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Alpe d'Huez",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 6.0683,
+    "latitude": 45.0924,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tomorrowland.com/en/winter",
+   "evidence": [
+    {
+     "url": "https://djmag.com/news/tomorrowland-winter-2027-dates-and-ticket-sales-announced",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/tomorrowland-winter/"
+  },
+  {
+   "id": "bcf68cce-9949-5d51-8aad-cbe500b21dec",
+   "eventId": "a2f38f66-f48c-59ce-8e96-84252212477c",
+   "slug": "bluesfest-byron-bay",
+   "name": "Bluesfest Byron Bay",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "blues",
+    "roots",
+    "rock"
+   ],
+   "start": "2027-03-25",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Byron Bay, New South Wales",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 153.55,
+    "latitude": -28.59,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.bluesfest.com.au",
+   "evidence": [
+    {
+     "url": "https://au.rollingstone.com/music/music-news/bluesfest-2026-dates-75694/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/bluesfest-byron-bay/"
+  },
+  {
+   "id": "3b7bf694-926d-5d1b-8b5f-38ca7d2089af",
+   "eventId": "fc137ab1-d28e-55b4-8e64-91ea4ce32cee",
+   "slug": "ultra-music-festival",
+   "name": "Ultra Music Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Miami, Florida",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -80.1862,
+    "latitude": 25.7753,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ultramusicfestival.com",
+   "evidence": [
+    {
+     "url": "https://ultramusicfestival.com/tickets/miami/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/ultra-music-festival/"
+  },
+  {
+   "id": "b89ff710-2a18-576e-80e4-a1e950c68e17",
+   "eventId": "aef3a4fe-3968-5c1b-8af3-665668962112",
+   "slug": "tecate-pal-norte",
+   "name": "Tecate Pa'l Norte",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "latin"
+   ],
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Monterrey",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -100.284,
+    "latitude": 25.6785,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tecatepalnorte.com",
+   "evidence": [
+    {
+     "url": "https://www.nmas.com.mx/entretenimiento/musica-conciertos/cuando-es-tecate-pal-norte-2027-cuantos-dias-durara-fechas-oficiales-festival/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/tecate-pal-norte/"
+  },
+  {
+   "id": "325d3df5-1d63-5cd8-8b84-8b8771c5d38c",
+   "eventId": "5867b0c7-0568-5d63-8ad3-3af93550ba47",
+   "slug": "time-warp",
+   "name": "Time Warp",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "start": "2027-04-03",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Mannheim",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 8.521,
+    "latitude": 49.467,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.time-warp.de",
+   "evidence": [
+    {
+     "url": "https://www.eventim.de/en/artist/time-warp-festival/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/time-warp/"
+  },
+  {
+   "id": "80392f32-fede-54ae-85de-897816ad37b4",
+   "eventId": "38f25623-9d2e-50c7-8da4-2e4e91856317",
+   "slug": "coachella",
+   "name": "Coachella",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "start": "2027-04-09",
+   "end": "2027-04-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Indio, California",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -116.2374,
+    "latitude": 33.6803,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.coachella.com",
+   "evidence": [
+    {
+     "url": "https://www.nme.com/news/music/coachella-announce-dates-for-2027-and-how-to-get-tickets-3941844",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/coachella/"
+  },
+  {
+   "id": "6a6c481f-2a4d-5856-8101-4ae48bf6ac58",
+   "eventId": "9d549e8b-edef-5990-8f97-66359d3390bf",
+   "slug": "s2o-songkran-music-festival",
+   "name": "S2O Songkran Music Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-04-13",
+   "end": "2027-04-15",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bangkok",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 100.573,
+    "latitude": 13.765,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.s2ofestival.com",
+   "evidence": [
+    {
+     "url": "https://www.thaiholidayguide.com/events/s2o-songkran-music-festival/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/s2o-songkran-music-festival/"
+  },
+  {
+   "id": "5cad3c04-3dd1-5b1b-817a-6ed12c7426be",
+   "eventId": "2a8c7bbe-3ebd-5bf0-80d7-6e3fbff3a311",
+   "slug": "new-orleans-jazz-heritage-festival",
+   "name": "New Orleans Jazz & Heritage Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "jazz",
+    "blues",
+    "rock"
+   ],
+   "start": "2027-04-22",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "New Orleans, Louisiana",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -90.081,
+    "latitude": 29.9835,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.nojazzfest.com",
+   "evidence": [
+    {
+     "url": "https://www.jambase.com/article/new-orleans-jazz-fest-lineup-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/new-orleans-jazz-heritage-festival/"
+  },
+  {
+   "id": "94376319-9c0f-5f23-82f3-1d8619072714",
+   "eventId": "ffef49c0-cae1-5f70-8752-cc53e88ba25f",
+   "slug": "stagecoach",
+   "name": "Stagecoach",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "country"
+   ],
+   "start": "2027-04-23",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Indio, California",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -116.2374,
+    "latitude": 33.6803,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.stagecoachfestival.com",
+   "evidence": [
+    {
+     "url": "https://news.pollstar.com/2026/06/16/2027-stagecoach-to-take-place-april-23-25/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/stagecoach/"
+  },
+  {
+   "id": "5cb83bae-7e68-5f7f-8b21-a26b68e339a9",
+   "eventId": "451af8df-2bed-5ea2-869c-607a2afdb451",
+   "slug": "afrikaburn",
+   "name": "AfrikaBurn",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "arts",
+    "electronic"
+   ],
+   "start": "2027-04-26",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Tankwa Karoo",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 19.96,
+    "latitude": -32.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.afrikaburn.org",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/AfrikaBurn",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/afrikaburn/"
+  },
+  {
+   "id": "f3b5b337-7530-5b48-8b80-581ee71a5e09",
+   "eventId": "14451c61-4054-54a9-8fce-bbda9242a2c0",
+   "slug": "tomorrowland-brasil",
+   "name": "Tomorrowland Brasil",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Itu, São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -47.343,
+    "latitude": -23.327,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tomorrowlandbrasil.com",
+   "evidence": [
+    {
+     "url": "https://billboard.com.br/tomorrowland-brasil-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/tomorrowland-brasil/"
+  },
+  {
+   "id": "82b098f2-2652-5c6d-80ec-64f20157b89f",
+   "eventId": "fac3198b-2c91-51f7-8640-f354544b6e27",
+   "slug": "strawberry-music-festival",
+   "name": "Strawberry Music Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "indie",
+    "pop"
+   ],
+   "start": "2027-05-01",
+   "end": "2027-05-03",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Beijing",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 115.955,
+    "latitude": 40.445,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.modernsky.com",
+   "evidence": [
+    {
+     "url": "https://english.beijing.gov.cn/whatson/events/performance/202604/t20260417_4589271.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/strawberry-music-festival/"
+  },
+  {
+   "id": "df0027fc-72e7-50a7-825d-222395774ac5",
+   "eventId": "d3005b51-fe56-524f-876f-914f8da5ffbe",
+   "slug": "welcome-to-rockville",
+   "name": "Welcome to Rockville",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "start": "2027-05-06",
+   "end": "2027-05-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Daytona Beach, Florida",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -81.0705,
+    "latitude": 29.1852,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://welcometorockville.com",
+   "evidence": [
+    {
+     "url": "https://www.kerrang.com/welcome-to-rockville-confirms-dates-for-2027-edition",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/welcome-to-rockville/"
+  },
+  {
+   "id": "bc482b4c-1fc0-59ee-8f8f-90c3ee839f63",
+   "eventId": "0a754903-a09b-5c06-84d9-200fd484e63a",
+   "slug": "rolling-loud-florida",
+   "name": "Rolling Loud Florida",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "hip-hop"
+   ],
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Orlando, Florida",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -81.4028,
+    "latitude": 28.539,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rollingloud.com",
+   "evidence": [
+    {
+     "url": "https://www.orlandoweekly.com/music/rolling-loud-announces-dates-for-2027-return-to-orlando/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/rolling-loud-florida/"
+  },
+  {
+   "id": "d6860bb8-4410-55e5-8efd-88bb4b905f8d",
+   "eventId": "36536997-e802-5570-82d7-c722bb3c2bac",
+   "slug": "eurovision-song-contest-2027",
+   "name": "Eurovision Song Contest 2027",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop"
+   ],
+   "start": "2027-05-11",
+   "end": "2027-05-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Burgas",
+    "country": "BG",
+    "countryName": "Bulgaria",
+    "longitude": 27.4474,
+    "latitude": 42.5298,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.eurovision.com",
+   "evidence": [
+    {
+     "url": "https://www.eurovision.com/stories/burgas-to-host-71st-eurovision-bulgaria-2027/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/eurovision-song-contest-2027/"
+  },
+  {
+   "id": "1de5d6fc-5f9c-51e9-8676-a905a36747fb",
+   "eventId": "f38dd427-76e7-593c-8f96-6ead34361f3c",
+   "slug": "sonic-temple",
+   "name": "Sonic Temple",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "start": "2027-05-13",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Columbus, Ohio",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -82.9911,
+    "latitude": 40.0095,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sonictemplefestival.com",
+   "evidence": [
+    {
+     "url": "https://metalinjection.net/tour-dates/festivals/sonic-temple-2027-dates-announcement",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/sonic-temple/"
+  },
+  {
+   "id": "f38b480b-d44a-5fb9-8f9c-4516ac1f7834",
+   "eventId": "740dec71-43f7-588f-8706-4cad4743df9b",
+   "slug": "edc-las-vegas",
+   "name": "EDC Las Vegas",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-05-14",
+   "end": "2027-05-23",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Las Vegas, Nevada",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -115.01,
+    "latitude": 36.2722,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://lasvegas.electricdaisycarnival.com",
+   "evidence": [
+    {
+     "url": "https://press.insomniac.com/blog/edc-las-vegas-introduces-new-dusk-till-dawn-2027-12-day-festival-concept-spanning-two-consecutive-weekends",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/edc-las-vegas/"
+  },
+  {
+   "id": "62b07fb6-b94a-507e-8f36-95689059fa1b",
+   "eventId": "1f108ad3-a627-54f6-8967-a31db816dbc3",
+   "slug": "sand-in-my-boots",
+   "name": "Sand In My Boots",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "country",
+    "rock"
+   ],
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Gulf Shores, Alabama",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -87.687,
+    "latitude": 30.246,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sandinmybootsfest.com",
+   "evidence": [
+    {
+     "url": "https://news.pollstar.com/2026/10/30/morgan-wallens-sand-in-my-boots-festival-returns-to-gulf-shores-may-21-23/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/sand-in-my-boots/"
+  },
+  {
+   "id": "5ddd5fc2-5bc2-5671-88f7-300acd093467",
+   "eventId": "2bf02c19-75e1-5fef-8a7f-f797f910092e",
+   "slug": "lightning-in-a-bottle",
+   "name": "Lightning in a Bottle",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "indie"
+   ],
+   "start": "2027-05-26",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bakersfield, California",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -119.296,
+    "latitude": 35.178,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lightninginabottle.org",
+   "evidence": [
+    {
+     "url": "https://edmidentity.com/2026/11/17/lightning-in-a-bottle-2027-lineup/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/lightning-in-a-bottle/"
+  },
+  {
+   "id": "f2c14a40-9f28-5af3-84d6-7b2dd7a50f66",
+   "eventId": "f3dd94ce-7711-57ad-88f0-bdaabd5c9d44",
+   "slug": "jakarta-international-java-jazz-festival",
+   "name": "Jakarta International Java Jazz Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "jazz",
+    "soul",
+    "pop"
+   ],
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Tangerang (Greater Jakarta)",
+    "country": "ID",
+    "countryName": "Indonesia",
+    "longitude": 106.69,
+    "latitude": -6.05,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.javajazzfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.bandwagon.asia/articles/tori-kelly-pami-james-alyn-brkfst-blend-more-announced-for-indonesia-s-java-jazz-festival-in-may-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/jakarta-international-java-jazz-festival/"
+  },
+  {
+   "id": "2ee121a2-03b5-52e5-8ec8-0dccf65dd020",
+   "eventId": "6af79d42-ced8-52e3-8e89-8eb360e2977d",
+   "slug": "field-day",
+   "name": "Field Day",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "indie"
+   ],
+   "start": "2027-05-29",
+   "end": "2027-05-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.107,
+    "latitude": 51.451,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fielddayfestivals.com",
+   "evidence": [
+    {
+     "url": "https://www.timeout.com/london/news/field-day-2027-headliners-fakemink-overmono-tickets-prices-112426",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/field-day/"
+  },
+  {
+   "id": "32a84979-c70a-51d8-8c2b-2f5365b7e2a1",
+   "eventId": "dcaf29cb-5cc5-55ee-860a-9837bff4c926",
+   "slug": "movement",
+   "name": "Movement",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "techno",
+    "electronic"
+   ],
+   "start": "2027-05-29",
+   "end": "2027-05-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Detroit, Michigan",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -83.044,
+    "latitude": 42.3273,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://movementfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.metrotimes.com/music-2/movement-detroit-2027-lineup-teaser/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/movement/"
+  },
+  {
+   "id": "9bd16b4a-97ad-5e00-8208-5d01dd7ffc0d",
+   "eventId": "0e143012-3401-5be1-8c42-4078b294cd38",
+   "slug": "primavera-sound-barcelona",
+   "name": "Primavera Sound Barcelona",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "pop",
+    "electronic"
+   ],
+   "start": "2027-06-02",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Barcelona",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": 2.226,
+    "latitude": 41.4106,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.primaverasound.com",
+   "evidence": [
+    {
+     "url": "https://www.catalannews.com/culture/item/doechii-phoebe-bridgers-fontaines-dc-and-massive-attack-lead-primavera-sound-2027-lineup",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/primavera-sound-barcelona/"
+  },
+  {
+   "id": "43e503e3-e5a7-57a0-8144-b337e8311cb2",
+   "eventId": "4ed713f1-ea6f-513f-8934-a6c188a3baf3",
+   "slug": "rock-am-ring",
+   "name": "Rock am Ring",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "metal",
+    "alternative"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Nürburg",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.9475,
+    "latitude": 50.3356,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rock-am-ring.com",
+   "evidence": [
+    {
+     "url": "https://www.rock-am-ring.com/en/info",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/rock-am-ring/"
+  },
+  {
+   "id": "7ea35fe7-f094-55b2-83f6-3550005b3b10",
+   "eventId": "50539ee8-25d2-596b-80f5-2a655a6a6e69",
+   "slug": "governors-ball",
+   "name": "Governors Ball",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "hip-hop",
+    "indie"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "New York City, New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -73.8407,
+    "latitude": 40.74,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.governorsballmusicfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.governorsballmusicfestival.com/beyond-the-music",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/governors-ball/"
+  },
+  {
+   "id": "e61b01d4-f903-5af6-891f-867a84e60190",
+   "eventId": "d5e1a1b6-5c4f-5ea7-88cf-fc4e938c5340",
+   "slug": "we-love-green",
+   "name": "We Love Green",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "electronic",
+    "hip-hop"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.441,
+    "latitude": 48.828,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.welovegreen.fr",
+   "evidence": [
+    {
+     "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/70521-we-love-green-in-paris-here-are-the-dates-for-the-2027-edition",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/we-love-green/"
+  },
+  {
+   "id": "eaec8ee0-45f6-55aa-88b4-7bd9d2135c74",
+   "eventId": "8f37b4f5-3348-53fc-85ee-d0f587628470",
+   "slug": "rock-im-park",
+   "name": "Rock im Park",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "metal",
+    "alternative"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Nuremberg",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 11.124,
+    "latitude": 49.431,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rock-im-park.com",
+   "evidence": [
+    {
+     "url": "https://www.rock-im-park.com/en/info",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/rock-im-park/"
+  },
+  {
+   "id": "c8636f11-ef0c-589c-80ef-2a6c0c982815",
+   "eventId": "e551dc61-4e5f-56df-870f-b6e8dd7aa1f7",
+   "slug": "download-festival",
+   "name": "Download Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "start": "2027-06-09",
+   "end": "2027-06-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Castle Donington",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.375,
+    "latitude": 52.8306,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://downloadfestival.co.uk",
+   "evidence": [
+    {
+     "url": "https://www.officialcharts.com/chart-news/download-festival-2027-tickets-lineup-date-blink-182-bring-me-the-horizon-evanescence/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/download-festival/"
+  },
+  {
+   "id": "5c24ad7c-579f-59b2-87e3-855623bbadca",
+   "eventId": "adf4f849-e358-57c2-8ea2-5756240477b0",
+   "slug": "nova-rock",
+   "name": "Nova Rock",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "metal",
+    "punk"
+   ],
+   "start": "2027-06-10",
+   "end": "2027-06-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Nickelsdorf",
+    "country": "AT",
+    "countryName": "Austria",
+    "longitude": 17.056,
+    "latitude": 47.951,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.novarock.at",
+   "evidence": [
+    {
+     "url": "https://www.festivalhopper.de/festival/nova-rock-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/nova-rock/"
+  },
+  {
+   "id": "8b4c53ce-d315-536c-85cd-9befcaca66a0",
+   "eventId": "4d2fe80d-815e-524d-84e2-945969181285",
+   "slug": "bonnaroo",
+   "name": "Bonnaroo",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "indie",
+    "electronic"
+   ],
+   "start": "2027-06-10",
+   "end": "2027-06-13",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "cancelled",
+   "verified": null,
+   "place": {
+    "name": "Manchester, Tennessee",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -86.0522,
+    "latitude": 35.4759,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.bonnaroo.com",
+   "evidence": [
+    {
+     "url": "https://www.jambase.com/article/bonnaroo-2027-canceled-weather",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "f0b44e18-8a2a-5eaa-8c7e-4905ff4c3834",
+   "eventId": "813e2944-4fb0-56da-8c11-d5183b035321",
+   "slug": "cma-fest",
+   "name": "CMA Fest",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "country"
+   ],
+   "start": "2027-06-10",
+   "end": "2027-06-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Nashville, Tennessee",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -86.7713,
+    "latitude": 36.1665,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://cmafest.com",
+   "evidence": [
+    {
+     "url": "https://www.wsmv.com/2026/08/14/cma-fest-2027-tickets-sale-festival-prepares-new-nissan-stadium-debut/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/cma-fest/"
+  },
+  {
+   "id": "845113cf-9b5c-5a70-893d-d82f458ad38a",
+   "eventId": "b0cd727b-62aa-5f7b-8a7d-1d2a427b3813",
+   "slug": "hellfest",
+   "name": "Hellfest",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "metal",
+    "hard rock",
+    "punk"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Clisson",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": -1.2707,
+    "latitude": 47.0747,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://hellfest.fr",
+   "evidence": [
+    {
+     "url": "https://www.jds.fr/nantes/actu/hellfest-2027-les-dates-de-la-20e-edition-sont-deja-connues-1587856_A",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/hellfest/"
+  },
+  {
+   "id": "91e476ee-dcd5-53c7-8608-3e828dcabc41",
+   "eventId": "8bb309da-6a89-5b88-8769-fb1a4474265d",
+   "slug": "isle-of-wight-festival",
+   "name": "Isle of Wight Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Newport, Isle of Wight",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.287,
+    "latitude": 50.709,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://isleofwightfestival.com",
+   "evidence": [
+    {
+     "url": "https://isleofwightfestival.com/news/iow2027-is-go",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/isle-of-wight-festival/"
+  },
+  {
+   "id": "c29887f9-9022-56d7-86e4-59d3d622397c",
+   "eventId": "aa37b163-31ac-5f72-8bd6-ae22658a12f8",
+   "slug": "sonar",
+   "name": "Sónar",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "experimental"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-06-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Barcelona",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": 2.128,
+    "latitude": 41.3546,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sonar.es",
+   "evidence": [
+    {
+     "url": "https://sonar.es/en/news/preventa-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/sonar/"
+  },
+  {
+   "id": "c7327bdf-e9c5-50cc-896f-fe2aecc7c175",
+   "eventId": "148db851-8f3a-5edb-8e2e-a88b0b50fed2",
+   "slug": "graspop-metal-meeting",
+   "name": "Graspop Metal Meeting",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "metal",
+    "hard rock"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Dessel",
+    "country": "BE",
+    "countryName": "Belgium",
+    "longitude": 5.113,
+    "latitude": 51.24,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.graspop.be",
+   "evidence": [
+    {
+     "url": "https://www.festivalinfo.nl/festival/36834/Graspop-Metal-Meeting/2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/graspop-metal-meeting/"
+  },
+  {
+   "id": "51037bdc-87ad-55e3-8523-54464aaceaff",
+   "eventId": "c53c3ed1-ffcd-5589-8a28-365aeadc5b22",
+   "slug": "mawazine",
+   "name": "Mawazine",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "world",
+    "Arabic"
+   ],
+   "start": "2027-06-18",
+   "end": "2027-06-26",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Rabat",
+    "country": "MA",
+    "countryName": "Morocco",
+    "longitude": -6.8416,
+    "latitude": 34.0209,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mawazine.ma",
+   "evidence": [
+    {
+     "url": "https://www.moroccoworldnews.com/2026/04/288645/mawazine-festival-returns-for-21st-edition-from-june-19-27/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/mawazine/"
+  },
+  {
+   "id": "5f6f2664-04ad-5dc2-836e-f73d5e985db1",
+   "eventId": "82e39043-d598-53b1-8e8c-e1e24a7bec1d",
+   "slug": "pinkpop",
+   "name": "Pinkpop",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop"
+   ],
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Landgraaf",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 6.006,
+    "latitude": 50.883,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.pinkpop.nl",
+   "evidence": [
+    {
+     "url": "https://www.festivalinfo.nl/festival/37229/Pinkpop/2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/pinkpop/"
+  },
+  {
+   "id": "302b2019-071e-5ae1-8fcd-39492fd422c8",
+   "eventId": "d5bc51c6-9596-5bc6-84cf-22ccd0af6ea6",
+   "slug": "glastonbury",
+   "name": "Glastonbury Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "electronic"
+   ],
+   "start": "2027-06-23",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Pilton, Somerset",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -2.5859,
+    "latitude": 51.1557,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.glastonburyfestivals.co.uk",
+   "evidence": [
+    {
+     "url": "https://www.nme.com/news/music/glastonbury-announce-dates-for-2027-festival-and-prize-draw-for-first-tickets-3895150",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/glastonbury/"
+  },
+  {
+   "id": "45973de0-713f-54bb-8bc0-33e346036a67",
+   "eventId": "22f17197-6ce2-5265-81b9-c9de2ed86317",
+   "slug": "summerfest",
+   "name": "Summerfest",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "country"
+   ],
+   "start": "2027-06-24",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Milwaukee, Wisconsin",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -87.899,
+    "latitude": 43.028,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.summerfest.com",
+   "evidence": [
+    {
+     "url": "https://cbs58.com/news/summerfest-welcomes-more-than-613-000-fans-announces-2027-dates",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/summerfest/"
+  },
+  {
+   "id": "74274baf-7246-53dd-8633-01bef7628f33",
+   "eventId": "72ec0ce8-f997-54eb-8680-9a25aa616de3",
+   "slug": "defqon-1",
+   "name": "Defqon.1",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "hardstyle",
+    "hardcore"
+   ],
+   "start": "2027-06-24",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Biddinghuizen",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 5.762,
+    "latitude": 52.438,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.q-dance.com/en/events/defqon-1",
+   "evidence": [
+    {
+     "url": "https://edmidentity.com/2026/07/08/defqon-1-weekend-festival-2027-dates/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/defqon-1/"
+  },
+  {
+   "id": "9c341790-e49b-5257-8d92-01ae2cc6aaf5",
+   "eventId": "890ff7c7-641b-5b82-8741-80f450fedf06",
+   "slug": "electric-forest",
+   "name": "Electric Forest",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "jam"
+   ],
+   "start": "2027-06-24",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rothbury, Michigan",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -86.344,
+    "latitude": 43.512,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.electricforestfestival.com",
+   "evidence": [
+    {
+     "url": "https://edmidentity.com/2026/11/25/electric-forest-2027-dates/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/electric-forest/"
+  },
+  {
+   "id": "8b91cb8d-7122-528c-8064-c238a72cdd54",
+   "eventId": "44ce4d13-bde4-5ada-86e8-601d3ca1635d",
+   "slug": "montreal-international-jazz-festival",
+   "name": "Montreal International Jazz Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "jazz",
+    "blues",
+    "world"
+   ],
+   "start": "2027-06-25",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Montreal, Quebec",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -73.5665,
+    "latitude": 45.5088,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://montrealjazzfest.com",
+   "evidence": [
+    {
+     "url": "https://www.bonjourquebec.com/en/listing/events/festival-international-de-jazz-de-montreal/0rgm",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/montreal-international-jazz-festival/"
+  },
+  {
+   "id": "d7c248b2-d717-57b6-8a43-67247f6cd30a",
+   "eventId": "9d095c19-50ef-51d2-8106-dd023894f6ec",
+   "slug": "roskilde",
+   "name": "Roskilde Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2027-06-26",
+   "end": "2027-07-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Roskilde",
+    "country": "DK",
+    "countryName": "Denmark",
+    "longitude": 12.078,
+    "latitude": 55.6217,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.roskilde-festival.dk",
+   "evidence": [
+    {
+     "url": "https://www.roskilde-festival.dk/en/press/press-kit",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/roskilde/"
+  },
+  {
+   "id": "4450069e-d76f-5c7f-8999-75ea4ec32ee1",
+   "eventId": "2d017739-cfe4-50f3-8f8b-7bdc944b1bd1",
+   "slug": "fusion-festival",
+   "name": "Fusion Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "techno",
+    "world"
+   ],
+   "start": "2027-06-30",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "cancelled",
+   "verified": null,
+   "place": {
+    "name": "Lärz",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 12.743,
+    "latitude": 53.305,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fusion-festival.de",
+   "evidence": [
+    {
+     "url": "https://www.berliner-zeitung.de/article/fusion-festival-faellt-2027-aus-das-ist-der-grund-10007201",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "674fba83-fbcd-5b87-8d26-d6a45df1b5db",
+   "eventId": "4af1f2ae-a4ac-5955-87d3-99f93f032d9e",
+   "slug": "opener-festival",
+   "name": "Open'er Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2027-06-30",
+   "end": "2027-07-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Gdynia",
+    "country": "PL",
+    "countryName": "Poland",
+    "longitude": 18.517,
+    "latitude": 54.579,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://opener.pl",
+   "evidence": [
+    {
+     "url": "https://opener.pl/en",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/opener-festival/"
+  },
+  {
+   "id": "06746ecd-7496-58c1-8d9f-50088bf40bac",
+   "eventId": "08f0ecf1-3264-5ce5-82ff-9c050b1cc8c6",
+   "slug": "exit-festival",
+   "name": "EXIT Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "rock",
+    "hip-hop"
+   ],
+   "start": "2027-07-01",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Novi Sad",
+    "country": "RS",
+    "countryName": "Serbia",
+    "longitude": 19.862,
+    "latitude": 45.2526,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.exitfest.org",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Exit_(festival)",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/exit-festival/"
+  },
+  {
+   "id": "8416648e-4129-558e-882c-1597fca7709e",
+   "eventId": "ae4067f7-3a0d-5985-8ef7-a8a3c68565c1",
+   "slug": "rock-werchter",
+   "name": "Rock Werchter",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "indie"
+   ],
+   "start": "2027-07-01",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Werchter",
+    "country": "BE",
+    "countryName": "Belgium",
+    "longitude": 4.683,
+    "latitude": 50.969,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rockwerchter.be",
+   "evidence": [
+    {
+     "url": "https://www.rockwerchter.be/en/news/tame-impala-first-headliner-for-rock-werchter-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/rock-werchter/"
+  },
+  {
+   "id": "a025fc28-efd0-5540-8584-f0c49dd36c40",
+   "eventId": "bfdc54e8-f066-5dc6-8a5b-9287fde53d64",
+   "slug": "essence-festival-of-culture",
+   "name": "Essence Festival of Culture",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "r&b",
+    "hip-hop",
+    "soul"
+   ],
+   "start": "2027-07-01",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Atlanta, Georgia",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -84.398,
+    "latitude": 33.7596,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.essence.com/essence-festival/",
+   "evidence": [
+    {
+     "url": "https://www.wabe.org/essence-festival-to-make-atlanta-its-new-home-in-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/essence-festival-of-culture/"
+  },
+  {
+   "id": "6df2e681-8dd3-5c14-8f02-47dcd8c2d223",
+   "eventId": "732efa01-4829-5e77-8be5-3fc3f2c24178",
+   "slug": "eurockeennes",
+   "name": "Les Eurockéennes de Belfort",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "electronic"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Belfort",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 6.801,
+    "latitude": 47.686,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.eurockeennes.fr",
+   "evidence": [
+    {
+     "url": "https://www.macommune.info/muse-placebo-martin-garrix-plk-les-eurockeennes-devoilent-les-premiers-noms-de-leur-edition-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/eurockeennes/"
+  },
+  {
+   "id": "94660511-fdff-52ea-8c27-52d159be4eba",
+   "eventId": "9677cc4c-a674-5329-8f91-57e76653e40f",
+   "slug": "montreux-jazz-festival",
+   "name": "Montreux Jazz Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "jazz",
+    "pop",
+    "rock"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Montreux",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 6.904,
+    "latitude": 46.439,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.montreuxjazzfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.montreuxjazzfestival.com/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/montreux-jazz-festival/"
+  },
+  {
+   "id": "d83d1490-5eab-5ca6-85e5-27750637035c",
+   "eventId": "b5cacf93-6edb-5a6a-8609-15f8c2da7e07",
+   "slug": "mad-cool",
+   "name": "Mad Cool",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "indie",
+    "pop"
+   ],
+   "start": "2027-07-07",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Madrid",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -3.694,
+    "latitude": 40.337,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://madcoolfestival.es",
+   "evidence": [
+    {
+     "url": "https://www.laganzua.net/noticias/32933-el-mad-cool-2027-de-madrid-ya-tiene-fechas-sera-del-7-al-10-de-julio-en-el-iberdrola-music",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/mad-cool/"
+  },
+  {
+   "id": "487afb88-4452-52cf-8e23-813f253cd34e",
+   "eventId": "715e052a-5f35-5fa8-8fc6-7b7104734bb8",
+   "slug": "nos-alive",
+   "name": "NOS Alive",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "indie",
+    "pop"
+   ],
+   "start": "2027-07-08",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Lisbon (Algés)",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -9.235,
+    "latitude": 38.698,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://nosalive.com",
+   "evidence": [
+    {
+     "url": "https://www.nit.pt/cultura/musica/ja-ha-datas-para-a-proxima-edicao-do-nos-alive",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/nos-alive/"
+  },
+  {
+   "id": "81120914-4494-53c1-8590-19e8c0e02819",
+   "eventId": "2d78f75d-4f2f-50cb-8bf9-816d496cc406",
+   "slug": "melt-festival",
+   "name": "Melt Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "indie"
+   ],
+   "start": "2027-07-08",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "cancelled",
+   "verified": null,
+   "place": {
+    "name": "Gräfenhainichen",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 12.448,
+    "latitude": 51.757,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.meltfestival.de",
+   "evidence": [
+    {
+     "url": "https://mixmag.net/amp/germany-melt-festival-stop-running-27-years-cancelled",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "c583ca9a-c637-570d-87de-c7d3f53ee99f",
+   "eventId": "ac865ec6-69eb-55d9-8344-de789d5f2e87",
+   "slug": "openair-frauenfeld",
+   "name": "Openair Frauenfeld",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "hip-hop",
+    "rap"
+   ],
+   "start": "2027-07-08",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Frauenfeld",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 8.873,
+    "latitude": 47.574,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://openair-frauenfeld.ch",
+   "evidence": [
+    {
+     "url": "https://openair-frauenfeld.ch/en/info",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/openair-frauenfeld/"
+  },
+  {
+   "id": "c67cc2ac-5944-596f-8c96-9dbb3ed756a6",
+   "eventId": "6e75105a-3fd7-548b-8c89-9f385c8d51e1",
+   "slug": "bilbao-bbk-live",
+   "name": "Bilbao BBK Live",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "indie",
+    "electronic"
+   ],
+   "start": "2027-07-08",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bilbao",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -2.968,
+    "latitude": 43.252,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.bilbaobbklive.com",
+   "evidence": [
+    {
+     "url": "https://www.dodmagazine.es/bilbao-bbk-live-fechas-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/bilbao-bbk-live/"
+  },
+  {
+   "id": "def5b43c-6e9c-5963-89b6-bf1ec7288e2c",
+   "eventId": "d7c550bb-66d0-5f46-8452-0295dcaa97a4",
+   "slug": "festival-dete-de-quebec",
+   "name": "Festival d'été de Québec",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2027-07-08",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Quebec City, Quebec",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -71.219,
+    "latitude": 46.801,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.feq.ca",
+   "evidence": [
+    {
+     "url": "https://ca.billboard.com/music/music-news/feq-lineup-2026",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/festival-dete-de-quebec/"
+  },
+  {
+   "id": "5f890ea2-e869-59ef-8bb5-d9e39d6e7ed9",
+   "eventId": "cca2dcfb-323e-54ff-8048-f982d2a5b740",
+   "slug": "ultra-europe",
+   "name": "Ultra Europe",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "EDM",
+    "house",
+    "techno"
+   ],
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Split",
+    "country": "HR",
+    "countryName": "Croatia",
+    "longitude": 16.4318,
+    "latitude": 43.5195,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ultraeurope.com",
+   "evidence": [
+    {
+     "url": "https://www.technoairlines.com/festival/ultra-europe-split-croatia-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/ultra-europe/"
+  },
+  {
+   "id": "8d595037-2ae4-5613-8922-4e2cfb088fba",
+   "eventId": "1ee7b812-a17b-52e2-8e32-06c2188a5e9c",
+   "slug": "awakenings",
+   "name": "Awakenings Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hilvarenbeek",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 5.123,
+    "latitude": 51.523,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.awakenings.com",
+   "evidence": [
+    {
+     "url": "https://www.beatportal.com/articles/1758629-awakenings-festival-unveils-first-24-acts-for-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/awakenings/"
+  },
+  {
+   "id": "c907baa5-1362-5047-8d2b-fe80f2ef8150",
+   "eventId": "5dcc9b96-46c0-54be-8e78-67c77e38cb31",
+   "slug": "ruisrock",
+   "name": "Ruisrock",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Turku",
+    "country": "FI",
+    "countryName": "Finland",
+    "longitude": 22.159,
+    "latitude": 60.429,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ruisrock.fi",
+   "evidence": [
+    {
+     "url": "https://ruisrock.fi/en/ruisrock-2/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/ruisrock/"
+  },
+  {
+   "id": "105b17de-f441-57fd-8d87-981f5f96489f",
+   "eventId": "72dda97a-c556-56a0-8348-651908a69361",
+   "slug": "parklife",
+   "name": "Parklife",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "hip-hop",
+    "pop"
+   ],
+   "start": "2027-07-10",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Manchester",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -2.255,
+    "latitude": 53.536,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://parklife.uk.com",
+   "evidence": [
+    {
+     "url": "https://www.ents24.com/festival/pepsi-max-presents-parklife-2027/7501939",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/parklife/"
+  },
+  {
+   "id": "557ff589-13b5-5687-8bd0-c48958b6c54c",
+   "eventId": "67df04e1-5b67-5d1e-803c-2fd9ba0df79b",
+   "slug": "electric-castle",
+   "name": "Electric Castle",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "electronic",
+    "indie"
+   ],
+   "start": "2027-07-15",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Bonțida",
+    "country": "RO",
+    "countryName": "Romania",
+    "longitude": 23.812,
+    "latitude": 46.914,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://electriccastle.ro",
+   "evidence": [
+    {
+     "url": "https://www.romania-insider.com/romanias-electric-castle-announces-dates-2027-edition",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/electric-castle/"
+  },
+  {
+   "id": "9ded9b4f-9ff7-5e4d-8054-6756aa0bcfc0",
+   "eventId": "e8a77b32-6490-53d0-8956-04a0336c9d42",
+   "slug": "vieilles-charrues",
+   "name": "Les Vieilles Charrues",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "chanson"
+   ],
+   "start": "2027-07-15",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Carhaix-Plouguer",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": -3.556,
+    "latitude": 48.271,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.vieillescharrues.asso.fr",
+   "evidence": [
+    {
+     "url": "https://www.sortiraparis.com/en/getaways-from-paris/northwest/articles/50235-les-vieilles-charrues-here-are-the-dates-for-the-2027-edition",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/vieilles-charrues/"
+  },
+  {
+   "id": "e5c42e2f-e9b6-5490-83bf-6df882142134",
+   "eventId": "fe5b3d85-d654-50f6-815f-f9ace14c5923",
+   "slug": "fib-benicassim",
+   "name": "FIB Benicàssim",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "rock",
+    "electronic"
+   ],
+   "start": "2027-07-15",
+   "end": "2027-07-17",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Benicàssim",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": 0.045,
+    "latitude": 40.046,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fiberfib.com",
+   "evidence": [
+    {
+     "url": "https://www.planomato.com/es/villareal/n/abonos-fechas-fib-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/fib-benicassim/"
+  },
+  {
+   "id": "2ad7e6c9-fe1e-5d83-8769-aaa4ec70964a",
+   "eventId": "cc94a713-0c6e-5eb8-886d-26dda253860f",
+   "slug": "parookaville",
+   "name": "Parookaville",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "EDM",
+    "house",
+    "hardstyle"
+   ],
+   "start": "2027-07-16",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Weeze",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.142,
+    "latitude": 51.602,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.parookaville.com",
+   "evidence": [
+    {
+     "url": "https://www.festivalhopper.de/festival/parookaville-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/parookaville/"
+  },
+  {
+   "id": "4737caed-4d07-5674-865d-84218f3d631f",
+   "eventId": "aace61a6-34fd-5927-81d8-1ddaeee185f1",
+   "slug": "pitchfork-music-festival",
+   "name": "Pitchfork Music Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "hip-hop",
+    "electronic"
+   ],
+   "start": "2027-07-16",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "cancelled",
+   "verified": null,
+   "place": {
+    "name": "Chicago, Illinois",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -87.6645,
+    "latitude": 41.884,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://pitchforkmusicfestival.com",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pitchfork_Music_Festival",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "d704d76c-88d4-5425-8094-3d42bf4bd921",
+   "eventId": "a2f3ec41-bac0-5c43-801b-daee78f5934f",
+   "slug": "tomorrowland",
+   "name": "Tomorrowland",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "EDM",
+    "house",
+    "techno"
+   ],
+   "start": "2027-07-16",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Boom",
+    "country": "BE",
+    "countryName": "Belgium",
+    "longitude": 4.3856,
+    "latitude": 51.0914,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tomorrowland.com",
+   "evidence": [
+    {
+     "url": "https://djmag.com/news/tomorrowland-2027-dates-and-ticket-details-announced",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/tomorrowland/"
+  },
+  {
+   "id": "94ec4ec0-a111-59b5-8b35-72f6e918d080",
+   "eventId": "2ba91ea1-99d1-5832-861e-ce5e8cd2fc85",
+   "slug": "lollapalooza-berlin",
+   "name": "Lollapalooza Berlin",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "start": "2027-07-17",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Berlin",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.2395,
+    "latitude": 52.5146,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lollapaloozade.com",
+   "evidence": [
+    {
+     "url": "https://news.pollstar.com/2026/10/08/robbie-williams-the-neighbourhood-sombr-to-headline-lollapalooza-berlin-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/lollapalooza-berlin/"
+  },
+  {
+   "id": "a845a12d-13a4-5196-8a00-46049c428fb1",
+   "eventId": "5b6ec51f-ebbd-543a-8783-f9495471ef1b",
+   "slug": "paleo-festival",
+   "name": "Paléo Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "chanson"
+   ],
+   "start": "2027-07-19",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Nyon",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 6.211,
+    "latitude": 46.405,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://yeah.paleo.ch",
+   "evidence": [
+    {
+     "url": "https://www.letemps.ch/culture/musiques/apres-une-edition-de-reve-paleo-annonce-sept-jours-de-fete-pour-sa-cinquantieme",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/paleo-festival/"
+  },
+  {
+   "id": "6271443b-f564-5ae0-8f60-04320e6396f9",
+   "eventId": "64f863ad-6544-5496-840a-44e18337059d",
+   "slug": "colours-of-ostrava",
+   "name": "Colours of Ostrava",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "world"
+   ],
+   "start": "2027-07-21",
+   "end": "2027-07-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Ostrava",
+    "country": "CZ",
+    "countryName": "Czechia",
+    "longitude": 18.28,
+    "latitude": 49.82,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.colours.cz",
+   "evidence": [
+    {
+     "url": "https://www.visitczechia.com/en-us/things-to-do/events/2027/07/e-colours-of-ostrava",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/colours-of-ostrava/"
+  },
+  {
+   "id": "02de225f-597a-56c5-8ec8-1f405e9d5fc1",
+   "eventId": "3d0f609f-e302-50b4-80c0-3597acec8101",
+   "slug": "newport-folk-festival",
+   "name": "Newport Folk Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "folk",
+    "americana"
+   ],
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Newport, Rhode Island",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -71.3377,
+    "latitude": 41.478,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.newportfolk.org",
+   "evidence": [
+    {
+     "url": "https://spinmagazine.com/2026/12/lucy-dacus-newport-folk-festival/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/newport-folk-festival/"
+  },
+  {
+   "id": "2b3b52cb-1e14-561b-876b-2c14e881a4fd",
+   "eventId": "c88dd722-b004-54be-818d-218906aea3ad",
+   "slug": "fuji-rock-festival",
+   "name": "Fuji Rock Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "indie",
+    "electronic"
+   ],
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Yuzawa, Niigata",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 138.783,
+    "latitude": 36.79,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://en.fujirockfestival.com",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Fuji_Rock_Festival",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/fuji-rock-festival/"
+  },
+  {
+   "id": "fa8f6b88-2ecc-5b62-8ec3-ea4750d5c9d0",
+   "eventId": "ea346dcf-70fd-5667-8ff1-dfe00305b13e",
+   "slug": "shambhala-music-festival",
+   "name": "Shambhala Music Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "bass"
+   ],
+   "start": "2027-07-23",
+   "end": "2027-07-26",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Salmo, British Columbia",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -117.249,
+    "latitude": 49.103,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://shambhalamusicfestival.com",
+   "evidence": [
+    {
+     "url": "https://shambhalamusicfestival.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/shambhala-music-festival/"
+  },
+  {
+   "id": "28563ffd-7b83-5d25-8a6d-2d8ea127f338",
+   "eventId": "7cc831e7-5c8d-5397-859e-6900a1c09769",
+   "slug": "wacken-open-air",
+   "name": "Wacken Open Air",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "metal",
+    "hard rock"
+   ],
+   "start": "2027-07-28",
+   "end": "2027-07-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Wacken",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 9.376,
+    "latitude": 54.0228,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.wacken.com",
+   "evidence": [
+    {
+     "url": "https://www.festivalhopper.de/festival/wacken-open-air-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/wacken-open-air/"
+  },
+  {
+   "id": "0353ce7d-35e0-5c9f-884f-2d65b100c7a5",
+   "eventId": "d69e700c-d3f1-53e5-84fc-a2b5e08904c5",
+   "slug": "poland-rock-festival",
+   "name": "Pol'and'Rock Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "metal",
+    "folk"
+   ],
+   "start": "2027-07-29",
+   "end": "2027-07-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Czaplinek",
+    "country": "PL",
+    "countryName": "Poland",
+    "longitude": 16.28,
+    "latitude": 53.527,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://polandrockfestival.pl",
+   "evidence": [
+    {
+     "url": "https://www.ebilet.pl/now/wiemy-kiedy-odbedzie-sie-polandrock-festival-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/poland-rock-festival/"
+  },
+  {
+   "id": "57f38217-376a-50bf-84ab-f6557a802ba1",
+   "eventId": "8e5691f5-88a8-5826-8d99-c0cb536a5d28",
+   "slug": "lollapalooza",
+   "name": "Lollapalooza",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "rock",
+    "hip-hop"
+   ],
+   "start": "2027-07-29",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Chicago, Illinois",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -87.6189,
+    "latitude": 41.8758,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lollapalooza.com",
+   "evidence": [
+    {
+     "url": "https://www.choosechicago.com/articles/festivals-special-events/lollapalooza/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/lollapalooza/"
+  },
+  {
+   "id": "328971ea-dbe9-55b4-894e-6315ce6fce23",
+   "eventId": "3c14ddf5-1b2e-5d28-82db-c86d5bc6c1f6",
+   "slug": "osheaga",
+   "name": "Osheaga",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Montreal, Quebec",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -73.533,
+    "latitude": 45.513,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://osheaga.com",
+   "evidence": [
+    {
+     "url": "https://www.livenation.com/artist/K8vZ91794a0/osheaga-events",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/osheaga/"
+  },
+  {
+   "id": "abdd4c0c-8e77-5684-86a0-a633ba6259dc",
+   "eventId": "5ee5635b-ec4b-5d2a-8f86-c78a6a8f1aa1",
+   "slug": "incheon-pentaport-rock-festival",
+   "name": "Incheon Pentaport Rock Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Incheon",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 126.633,
+    "latitude": 37.407,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://pentaport.co.kr",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pentaport_Rock_Festival",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/incheon-pentaport-rock-festival/"
+  },
+  {
+   "id": "e7438398-21ab-58cd-8163-aa1829de1973",
+   "eventId": "0288a84c-3373-5503-855f-1db03eaad2cd",
+   "slug": "newport-jazz-festival",
+   "name": "Newport Jazz Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "jazz"
+   ],
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Newport, Rhode Island",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -71.3377,
+    "latitude": 41.478,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.newportjazz.org",
+   "evidence": [
+    {
+     "url": "https://whatsupnewp.com/2025/08/newport-folk-jazz-festivals-announce-2026-dates/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/newport-jazz-festival/"
+  },
+  {
+   "id": "e497d716-2439-5698-8c3e-5dc5a73465c4",
+   "eventId": "b8cf788e-729f-5709-8b5c-6c76fb596a81",
+   "slug": "untold",
+   "name": "UNTOLD",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "EDM",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2027-08-05",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cluj-Napoca",
+    "country": "RO",
+    "countryName": "Romania",
+    "longitude": 23.5724,
+    "latitude": 46.7686,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://untold.com",
+   "evidence": [
+    {
+     "url": "https://www.romania-insider.com/untold-dates-passes-star-edition-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/untold/"
+  },
+  {
+   "id": "e7455d17-2a81-5bb7-8957-d8c246da931e",
+   "eventId": "61087452-3be9-5116-85a3-838f4f99b906",
+   "slug": "outside-lands",
+   "name": "Outside Lands",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "electronic"
+   ],
+   "start": "2027-08-06",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Francisco, California",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.4862,
+    "latitude": 37.7694,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sfoutsidelands.com",
+   "evidence": [
+    {
+     "url": "https://sfoutsidelands.com/news/eager-beaver-presale-is-back",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/outside-lands/"
+  },
+  {
+   "id": "f2755d3c-ba4a-5cad-8746-06bfb7df475a",
+   "eventId": "3f156c9d-a772-54ff-8771-245888440c52",
+   "slug": "sziget",
+   "name": "Sziget Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "rock",
+    "electronic"
+   ],
+   "start": "2027-08-10",
+   "end": "2027-08-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Budapest",
+    "country": "HU",
+    "countryName": "Hungary",
+    "longitude": 19.0536,
+    "latitude": 47.5536,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://szigetfestival.com",
+   "evidence": [
+    {
+     "url": "https://szigetfestival.com/en/festival-info",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/sziget/"
+  },
+  {
+   "id": "9e251b47-a1bd-5aef-8c87-565d7dd0b0e1",
+   "eventId": "469bd33e-b947-5ed0-829b-6315eae41072",
+   "slug": "oya-festival",
+   "name": "Øyafestivalen",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "rock",
+    "pop"
+   ],
+   "start": "2027-08-11",
+   "end": "2027-08-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Oslo",
+    "country": "NO",
+    "countryName": "Norway",
+    "longitude": 10.773,
+    "latitude": 59.917,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.oyafestivalen.no",
+   "evidence": [
+    {
+     "url": "https://www.festivalmates.com/festivals/oya-festival-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/oya-festival/"
+  },
+  {
+   "id": "ce09fd40-01bd-56a2-8546-e0b46c6b9ebc",
+   "eventId": "effb6a13-5786-5480-843d-9d5b23d680c3",
+   "slug": "boomtown",
+   "name": "Boomtown",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "reggae",
+    "bass"
+   ],
+   "start": "2027-08-11",
+   "end": "2027-08-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Winchester",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.242,
+    "latitude": 51.053,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.boomtownfair.co.uk",
+   "evidence": [
+    {
+     "url": "https://www.officialcharts.com/chart-news/boomtown-2027-line-up-dates-tickets/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/boomtown/"
+  },
+  {
+   "id": "2a173e9d-e813-54eb-8f43-03f03b1e8f00",
+   "eventId": "fc110b9b-d24f-5fbe-8db1-519d64ead188",
+   "slug": "way-out-west",
+   "name": "Way Out West",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2027-08-12",
+   "end": "2027-08-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Gothenburg",
+    "country": "SE",
+    "countryName": "Sweden",
+    "longitude": 11.943,
+    "latitude": 57.685,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.wayoutwest.se",
+   "evidence": [
+    {
+     "url": "https://www.goteborg.com/en/events/way-out-west",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/way-out-west/"
+  },
+  {
+   "id": "72bd5c8f-af19-5c1a-8e4d-d84ac602f670",
+   "eventId": "e594b393-8d48-5fc0-8d79-fd458d635677",
+   "slug": "flow-festival",
+   "name": "Flow Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "electronic",
+    "pop"
+   ],
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Helsinki",
+    "country": "FI",
+    "countryName": "Finland",
+    "longitude": 24.973,
+    "latitude": 60.187,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.flowfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.flowfestival.com/en/info/info-faq",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/flow-festival/"
+  },
+  {
+   "id": "7fb1c86c-b1e2-52d3-8b72-7c5497fd077c",
+   "eventId": "71e256d1-e8e9-5375-850a-f8682774d527",
+   "slug": "summer-sonic",
+   "name": "Summer Sonic",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop"
+   ],
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Chiba (Tokyo) and Osaka",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 140.031,
+    "latitude": 35.6453,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.summersonic.com",
+   "evidence": [
+    {
+     "url": "https://en.japantravel.com/chiba/summer-sonic-tokyo-supersonic/61477",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/summer-sonic/"
+  },
+  {
+   "id": "8eab8ded-968d-5942-81ee-106055ca586d",
+   "eventId": "dba8550f-1b9c-541e-8b16-e678c4344fec",
+   "slug": "pukkelpop",
+   "name": "Pukkelpop",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "electronic",
+    "hip-hop"
+   ],
+   "start": "2027-08-19",
+   "end": "2027-08-22",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hasselt",
+    "country": "BE",
+    "countryName": "Belgium",
+    "longitude": 5.362,
+    "latitude": 50.963,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.pukkelpop.be",
+   "evidence": [
+    {
+     "url": "https://www.festivalinfo.nl/festival/37175/Pukkelpop/2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/pukkelpop/"
+  },
+  {
+   "id": "e56ebbb6-c2f0-5a63-82a2-f91a68010eaf",
+   "eventId": "ab35594b-7bad-532d-8a68-e210f4c4c963",
+   "slug": "frequency-festival",
+   "name": "FM4 Frequency Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "electronic"
+   ],
+   "start": "2027-08-19",
+   "end": "2027-08-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "St. Pölten",
+    "country": "AT",
+    "countryName": "Austria",
+    "longitude": 15.651,
+    "latitude": 48.213,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.frequency.at",
+   "evidence": [
+    {
+     "url": "https://www.festivalhopper.de/festival/fm-4-frequency-festival-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/frequency-festival/"
+  },
+  {
+   "id": "205ec33f-afcc-533b-8a1e-5d17badb3edb",
+   "eventId": "f6ff1549-790a-53d0-87d5-8ce057824728",
+   "slug": "lowlands",
+   "name": "Lowlands",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "electronic",
+    "pop"
+   ],
+   "start": "2027-08-20",
+   "end": "2027-08-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Biddinghuizen",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 5.762,
+    "latitude": 52.438,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://lowlands.nl",
+   "evidence": [
+    {
+     "url": "https://www.festivalinfo.nl/news/59232/Organisatie-onthult-datums-voor-Lowlands-2027-na-succesvolle-editie/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/lowlands/"
+  },
+  {
+   "id": "b64bad8b-f7b9-5b82-8ff5-98d4e2eb14a5",
+   "eventId": "111be81c-279a-5e80-8d28-55fd9bf07cf7",
+   "slug": "all-points-east",
+   "name": "All Points East",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "electronic",
+    "pop"
+   ],
+   "start": "2027-08-20",
+   "end": "2027-08-27",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.039,
+    "latitude": 51.5363,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.allpointseastfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.officialcharts.com/chart-news/all-points-east-2027-phoebe-bridgers-lineup-tickets-date-victoria-park/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/all-points-east/"
+  },
+  {
+   "id": "ed76d9f1-e5d8-5b09-8b5d-4afb03cba8fe",
+   "eventId": "f3ff91c2-7f86-5bfc-8797-0549e159b62a",
+   "slug": "rock-en-seine",
+   "name": "Rock en Seine",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "indie",
+    "pop"
+   ],
+   "start": "2027-08-25",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "cancelled",
+   "verified": null,
+   "place": {
+    "name": "Saint-Cloud",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.218,
+    "latitude": 48.837,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rockenseine.com",
+   "evidence": [
+    {
+     "url": "https://www.sortiraparis.com/en/news/in-paris/articles/356036-rock-en-seine-canceled-in-2027-festival-set-to-return-to-the-domaine-national-de-saint-cloud-in-2028",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "48cabcca-ae19-540f-8ee9-ae9e9c0be144",
+   "eventId": "6ae909a2-6d85-5154-86ad-9b10474c4c01",
+   "slug": "reading-festival",
+   "name": "Reading Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Reading",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.993,
+    "latitude": 51.4645,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.readingfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.ticketnews.com/2026/09/reading-leeds-draws-more-than-500000-fans-announces-2027-ticket-sales/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/reading-festival/"
+  },
+  {
+   "id": "944a052a-a69b-5f7f-8689-c66bcd0046f0",
+   "eventId": "4465eb1d-3df4-586e-8fd6-6c4d5d30404a",
+   "slug": "leeds-festival",
+   "name": "Leeds Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "hip-hop"
+   ],
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Leeds",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.388,
+    "latitude": 53.869,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.leedsfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.ticketnews.com/2026/09/reading-leeds-draws-more-than-500000-fans-announces-2027-ticket-sales/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/leeds-festival/"
+  },
+  {
+   "id": "d6fcea0c-693a-5a8c-8dae-1ee4c08ab4f0",
+   "eventId": "1e98bbdb-f522-5aae-80e8-687eb964ca5e",
+   "slug": "creamfields",
+   "name": "Creamfields",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "EDM",
+    "house",
+    "techno"
+   ],
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Daresbury, Cheshire",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -2.635,
+    "latitude": 53.339,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.creamfields.com",
+   "evidence": [
+    {
+     "url": "https://help.ticketmaster.co.uk/hc/en-us/articles/360006454593",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/creamfields/"
+  },
+  {
+   "id": "72de3fef-01c4-594a-8cbc-098d8fc1cf6e",
+   "eventId": "3b113f34-2cc8-59d4-8da5-685bdadd109f",
+   "slug": "mysteryland",
+   "name": "Mysteryland",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "EDM",
+    "house",
+    "techno"
+   ],
+   "start": "2027-08-27",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Haarlemmermeer",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 4.679,
+    "latitude": 52.326,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mysteryland.nl",
+   "evidence": [
+    {
+     "url": "https://www.festivalinfo.nl/festival/37431/Mysteryland/2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/mysteryland/"
+  },
+  {
+   "id": "4aa3aa14-be13-51f9-8382-bbaca4ec2664",
+   "eventId": "9365e14f-a33d-5e90-84b5-b1b3e2a2d45b",
+   "slug": "burning-man",
+   "name": "Burning Man",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "arts",
+    "electronic"
+   ],
+   "start": "2027-08-29",
+   "end": "2027-09-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Black Rock City, Nevada",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -119.2065,
+    "latitude": 40.7864,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://burningman.org",
+   "evidence": [
+    {
+     "url": "https://burningman.org/black-rock-city/black-rock-city-2027/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/burning-man/"
+  },
+  {
+   "id": "6a9a8398-cd9d-5b8d-8b86-6388813b4af5",
+   "eventId": "ce568e2b-0771-506f-8161-302328282ffb",
+   "slug": "the-town",
+   "name": "The Town",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "pop",
+    "rock"
+   ],
+   "start": "2027-09-04",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.697,
+    "latitude": -23.701,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://thetown.com.br",
+   "evidence": [
+    {
+     "url": "https://rollingstone.com.br/guia-show/the-town-anuncia-as-5-datas-da-edicao-de-2027-veja/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/the-town/"
+  },
+  {
+   "id": "c94788c8-99bb-567b-8264-5cf4b25cc2e9",
+   "eventId": "3568bc73-4b3b-52a0-8113-832cb0c1cb96",
+   "slug": "rock-in-japan-festival",
+   "name": "Rock in Japan Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "j-rock",
+    "j-pop"
+   ],
+   "start": "2027-09-11",
+   "end": "2027-09-20",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Chiba",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 140.123,
+    "latitude": 35.577,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://rijfes.jp",
+   "evidence": [
+    {
+     "url": "https://www.fashion-press.net/news/146586",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/rock-in-japan-festival/"
+  },
+  {
+   "id": "e554fa50-1bd5-59ab-8881-ab2610552fb0",
+   "eventId": "84b92120-65c0-5dc8-8467-63a68395da50",
+   "slug": "louder-than-life",
+   "name": "Louder Than Life",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "metal"
+   ],
+   "start": "2027-09-16",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Louisville, Kentucky",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -85.742,
+    "latitude": 38.1996,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://louderthanlifefestival.com",
+   "evidence": [
+    {
+     "url": "https://metalinjection.net/tour-dates/festivals/louder-than-life-announces-2027-festival-dates",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/louder-than-life/"
+  },
+  {
+   "id": "8cec49a3-8389-517f-836f-2c72ca188b17",
+   "eventId": "461da4c1-4dcb-578d-8e10-7308b363fe43",
+   "slug": "riot-fest",
+   "name": "Riot Fest",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "punk",
+    "rock",
+    "alternative"
+   ],
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Chicago, Illinois",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -87.699,
+    "latitude": 41.86,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://riotfest.org",
+   "evidence": [
+    {
+     "url": "https://www.fox32chicago.com/news/riot-fest-douglass-park-2027-new-deal",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/riot-fest/"
+  },
+  {
+   "id": "d576af56-3364-5372-8788-5b806bc89825",
+   "eventId": "2edb18b5-5584-5dfb-8ec6-d6b816b42ff7",
+   "slug": "shaky-knees",
+   "name": "Shaky Knees",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "indie"
+   ],
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Atlanta, Georgia",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -84.3738,
+    "latitude": 33.7851,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.shakykneesfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.jambase.com/festival/shaky-knees-2026",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/shaky-knees/"
+  },
+  {
+   "id": "8fde3d4f-13dd-50f8-8577-eea7efa6d0a2",
+   "eventId": "55f91557-d143-5c0d-86dd-92ce87db4fad",
+   "slug": "ultra-japan",
+   "name": "Ultra Japan",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-09-18",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.775,
+    "latitude": 35.625,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ultrajapan.com",
+   "evidence": [
+    {
+     "url": "https://www.festivalmates.com/festivals/ultra-japan-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/ultra-japan/"
+  },
+  {
+   "id": "b2cb5722-623b-5e11-8041-0db99145acd3",
+   "eventId": "105d3c3d-9ee9-58ae-8c41-b68a06b20c98",
+   "slug": "ultra-korea",
+   "name": "Ultra Korea",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-09-18",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Seoul",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 127.0728,
+    "latitude": 37.5153,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ultrakorea.com",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ultra_Korea",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/ultra-korea/"
+  },
+  {
+   "id": "57102af9-1bff-54fc-83cd-ec1a7c5d6ee5",
+   "eventId": "a490b751-294d-5e19-86aa-1f55008f0b7e",
+   "slug": "portola",
+   "name": "Portola",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-09-25",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "San Francisco, California",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.379,
+    "latitude": 37.751,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://portolamusicfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.sfmta.com/travel-updates/portola-music-festival-september-26-27-2026",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/portola/"
+  },
+  {
+   "id": "8538c747-ae85-5c4f-801a-2deec19a5733",
+   "eventId": "e23cf0a2-f331-5440-8fb8-50b1dbf9950b",
+   "slug": "aftershock",
+   "name": "Aftershock",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "metal",
+    "punk"
+   ],
+   "start": "2027-09-30",
+   "end": "2027-10-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sacramento, California",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -121.508,
+    "latitude": 38.601,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://aftershockfestival.com",
+   "evidence": [
+    {
+     "url": "https://metalinjection.net/tour-dates/festivals/aftershock-festival-announces-2027-dates",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/aftershock/"
+  },
+  {
+   "id": "b4ff7fe2-e41a-5fd3-8c7d-fd711874a2c3",
+   "eventId": "ae9ebb82-2d16-5859-8f0b-69e8e64527a0",
+   "slug": "austin-city-limits-music-festival",
+   "name": "Austin City Limits Music Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop",
+    "indie"
+   ],
+   "start": "2027-10-01",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Austin, Texas",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -97.7729,
+    "latitude": 30.2669,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.aclfestival.com",
+   "evidence": [
+    {
+     "url": "https://cbsaustin.com/news/local/acl-fest-2027-tickets-go-on-presale-before-lineup-is-announced",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/austin-city-limits-music-festival/"
+  },
+  {
+   "id": "9875578b-208a-50e5-8b3a-8bcbb834c5f5",
+   "eventId": "216a063a-eba6-5e92-87c3-6b45f7443744",
+   "slug": "iii-points",
+   "name": "III Points",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "indie",
+    "hip-hop"
+   ],
+   "start": "2027-10-15",
+   "end": "2027-10-16",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Miami, Florida",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -80.201,
+    "latitude": 25.796,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://iiipoints.com",
+   "evidence": [
+    {
+     "url": "https://www.miaminewtimes.com/music/iii-points-festival-returns-to-miami-october-16-17-40536734/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/iii-points/"
+  },
+  {
+   "id": "cbf99dd3-18d8-55f5-84a6-4a69d6272686",
+   "eventId": "7ab12509-57e0-5897-81ae-5b744cbe8eb4",
+   "slug": "when-we-were-young",
+   "name": "When We Were Young",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "emo",
+    "pop-punk",
+    "rock"
+   ],
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Las Vegas, Nevada",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -115.156,
+    "latitude": 36.1447,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.whenwewereyoungfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.fox5vegas.com/2026/11/17/blink-182-pierce-veil-headline-when-we-were-young-festival-las-vegas/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/when-we-were-young/"
+  },
+  {
+   "id": "0a96abbb-1658-5c43-825f-2362976a0e94",
+   "eventId": "7234bcb1-3fc9-5dd4-8854-64ab7f248ec7",
+   "slug": "amsterdam-dance-event",
+   "name": "Amsterdam Dance Event",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "house",
+    "techno"
+   ],
+   "start": "2027-10-20",
+   "end": "2027-10-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Amsterdam",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 4.9041,
+    "latitude": 52.3676,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.amsterdam-dance-event.nl",
+   "evidence": [
+    {
+     "url": "https://djmag.com/news/ade-2027-dates-announced",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/amsterdam-dance-event/"
+  },
+  {
+   "id": "bc3ac308-d33d-5fb7-8551-1d21ad3c68b0",
+   "eventId": "afdaa88e-75a6-59e5-84d4-3c7fbed7a8cd",
+   "slug": "edc-orlando",
+   "name": "EDC Orlando",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-11-05",
+   "end": "2027-11-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Orlando, Florida",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -81.404,
+    "latitude": 28.5386,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://orlando.electricdaisycarnival.com",
+   "evidence": [
+    {
+     "url": "https://edmidentity.com/2026/11/10/edc-orlando-2027-dates-tickets/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/edc-orlando/"
+  },
+  {
+   "id": "c0950ba2-3672-5a07-8909-8bdbc9333ca5",
+   "eventId": "312239e2-e751-5223-8ed7-e067a17a2ffc",
+   "slug": "iceland-airwaves",
+   "name": "Iceland Airwaves",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "electronic",
+    "pop"
+   ],
+   "start": "2027-11-11",
+   "end": "2027-11-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Reykjavík",
+    "country": "IS",
+    "countryName": "Iceland",
+    "longitude": -21.9426,
+    "latitude": 64.1466,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://icelandairwaves.is",
+   "evidence": [
+    {
+     "url": "https://icelandairwaves.is/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/festivals/iceland-airwaves/"
+  },
+  {
+   "id": "8d91fa8d-34c2-5880-8ec7-f4d31c07618f",
+   "eventId": "090a01f8-3b14-5cb8-8f56-50fe153c955b",
+   "slug": "corona-capital",
+   "name": "Corona Capital",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "rock",
+    "pop"
+   ],
+   "start": "2027-11-19",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mexico City",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -99.0907,
+    "latitude": 19.4042,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.coronacapital.com.mx",
+   "evidence": [
+    {
+     "url": "https://www.chilango.com/que-hacer/musica/corona-capital-2026-cartel-fechas-sede-y-boletos/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/festivals/corona-capital/"
+  },
+  {
+   "id": "85d42995-06f7-523e-8187-0aa4f6708ac8",
+   "eventId": "93355d75-cdb2-563a-826a-57aeda86b049",
+   "slug": "wonderfruit",
+   "name": "Wonderfruit",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic",
+    "arts",
+    "world"
+   ],
+   "start": "2027-12-02",
+   "end": "2027-12-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Pattaya",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 101.02,
+    "latitude": 12.93,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://wonderfruit.co",
+   "evidence": [
+    {
+     "url": "https://www.timeout.com/asia/news/all-you-need-to-know-about-wonderfruit-2026-dates-ticketing-and-new-kyoto-edition-030926",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "023dcd2a-1414-5205-84c1-8d310a5bc485",
+   "eventId": "8bcb6dfe-9782-5abd-88e3-3de397d8609a",
+   "slug": "clockenflap",
+   "name": "Clockenflap",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "indie",
+    "rock",
+    "electronic"
+   ],
+   "start": "2027-12-03",
+   "end": "2027-12-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Hong Kong",
+    "country": "HK",
+    "countryName": "Hong Kong",
+    "longitude": 114.162,
+    "latitude": 22.285,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.clockenflap.com",
+   "evidence": [
+    {
+     "url": "https://www.clockenflap.com/info",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "1240bc0d-3c27-5002-8a07-6ad336de3540",
+   "eventId": "0aec73d1-f300-5dfd-8011-cde92a30d993",
+   "slug": "djakarta-warehouse-project",
+   "name": "Djakarta Warehouse Project",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-12-10",
+   "end": "2027-12-12",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Jakarta",
+    "country": "ID",
+    "countryName": "Indonesia",
+    "longitude": 106.845,
+    "latitude": -6.146,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.djakartawarehouse.com",
+   "evidence": [
+    {
+     "url": "https://djmag.com/news/djakarta-warehouse-project-announces-second-phase-of-2026-line",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "78e44632-ec31-58ef-8912-ff9493ab36e7",
+   "eventId": "9d48d4d2-cb36-55c8-8b8f-43507acadeba",
+   "slug": "tomorrowland-thailand",
+   "name": "Tomorrowland Thailand",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-12-10",
+   "end": "2027-12-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Pattaya",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 100.96,
+    "latitude": 12.8,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tomorrowland.com",
+   "evidence": [
+    {
+     "url": "https://djmag.com/news/tomorrowland-thailand-2027-dates-announced",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "ff4ffdf8-cfd7-5158-8e31-661986181be0",
+   "eventId": "42170b1c-7127-5212-896e-b7b2d9d87e5f",
+   "slug": "rolling-loud-california",
+   "name": "Rolling Loud California",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "hip-hop"
+   ],
+   "start": "2027-12-10",
+   "end": "2027-12-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Bernardino, California",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -117.2831,
+    "latitude": 34.0903,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rollingloud.com",
+   "evidence": [
+    {
+     "url": "https://www.ticketnews.com/2026/09/rolling-loud-returning-to-california-in-2027-with-three-day-festival/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ]
+  },
+  {
+   "id": "921004f1-75fc-558b-8f60-34bb59faebeb",
+   "eventId": "971e56ca-9d01-514f-8c7a-11838269f93f",
+   "slug": "sunburn-festival",
+   "name": "Sunburn Festival",
+   "edition": "2027",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "electronic"
+   ],
+   "start": "2027-12-17",
+   "end": "2027-12-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mumbai",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 72.82,
+    "latitude": 18.984,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sunburn.in",
+   "evidence": [
+    {
+     "url": "https://www.newsbytesapp.com/news/entertainment/sunburn-festival-announces-19th-edition-in-mumbai-december-18-19-2026/tldr",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ]
+  },
+  {
+   "id": "abd713b6-7335-513e-8cb7-a02ba2fd1246",
+   "eventId": "4fe39e12-6172-5843-81ac-ad8237db3e41",
+   "slug": "rock-in-rio-lisboa",
+   "name": "Rock in Rio Lisboa",
+   "edition": "2028",
+   "category": "music",
+   "format": "festival",
+   "genres": [
+    "rock",
+    "pop"
+   ],
+   "start": "2028-06-17",
+   "end": "2028-06-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "cancelled",
+   "verified": null,
+   "place": {
+    "name": "Lisbon",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -9.094,
+    "latitude": 38.793,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://rockinriolisboa.pt",
+   "evidence": [
+    {
+     "url": "https://www.rtp.pt/noticias/cultura/rock-in-rio-lisboa-regressa-ao-parque-tejo-em-1718-24-e-25-de-junho-de-2028_n1750039",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ]
+  }
+ ]
+}

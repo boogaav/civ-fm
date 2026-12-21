@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [develop/civ-platform]
+    branches: [develop/civ-platform, develop/world-calendar]
 permissions:
   contents: read
 concurrency:
@@ -26,9 +26,11 @@ jobs:
           node api/bake.mjs
           node api/build_localities.mjs
           node discover/build.mjs
+          node api/build_occurrences.mjs
+          node embed/build.mjs
           node --check discover/atlas.js
           node --check discover/events.js
           git diff --exit-code
-          test -z "$(git ls-files --others --exclude-standard -- discover api/v1)"
+          test -z "$(git ls-files --others --exclude-standard -- discover api/v1 embed)"
           node --test
       - run: bash tests/schema.sh
