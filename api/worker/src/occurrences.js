@@ -18,6 +18,29 @@ export function km(aLat, aLng, bLat, bLng) {
   return 12742 * Math.asin(Math.sqrt(h));
 }
 
+// Shape every published record must have, whatever adapter produced it.
+export function check(o, ids) {
+  if (!uuid.test(o.id) || !uuid.test(o.eventId) || ids.has(o.id) || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(o.slug)
+      || typeof o.name !== "string" || !o.name.trim() || !validDate(o.start) || !validDate(o.end) || o.end < o.start
+      || !/^[A-Z]{2}$/.test(o.place.country) || !Number.isFinite(o.place.latitude) || Math.abs(o.place.latitude) > 90
+      || !Number.isFinite(o.place.longitude) || Math.abs(o.place.longitude) > 180
+      || !["confirmed", "estimated"].includes(o.certainty) || !["scheduled", "cancelled"].includes(o.status)
+      || !o.evidence.length || !o.evidence.every(e => https(e.url)) || ("officialUrl" in o && !https(o.officialUrl)))
+    throw new Error("Invalid occurrence: " + o.slug);
+  ids.add(o.id);
+  return o;
+}
+
+// Several collections (one file each) queried as one. Each keeps its own scope and check date.
+export function merge(...files) {
+  const ids = new Set(), collections = {};
+  const results = files.flatMap(f => {
+    collections[f.collection] = {scope: f.scope, retrieved: f.retrieved};
+    return f.results.map(o => check({...o, collection: f.collection}, ids));
+  }).sort((a, b) => a.start.localeCompare(b.start) || a.id.localeCompare(b.id));
+  return {schemaVersion: SCHEMA, collections, results};
+}
+
 // rows: researched records. checks: automated fetch results per slug (festivals/verify.py).
 // policy: {withdrawnEvents: [slug], withdrawnSources: [host]}. Fails closed: a record
 // with no remaining evidence, an unknown status or a withdrawn organizer is left out.
@@ -26,19 +49,14 @@ export function project(rows, checks, policy) {
   for (const row of rows) {
     if (!["scheduled", "cancelled"].includes(row.status) || policy.withdrawnEvents.includes(row.slug)) continue;
     const {id, eventId, slug, name, start, end, country, latitude, longitude} = row;
-    if (!uuid.test(id) || !uuid.test(eventId) || ids.has(id) || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)
-        || typeof name !== "string" || !name.trim() || !validDate(start) || !validDate(end) || end < start
-        || !/^[A-Z]{2}$/.test(country) || !Number.isFinite(latitude) || Math.abs(latitude) > 90
-        || !Number.isFinite(longitude) || Math.abs(longitude) > 180
-        || !https(row.source) || !https(row.website)) throw new Error("Invalid occurrence: " + slug);
+    if (!https(row.source) || !https(row.website) || !validDate(start)) throw new Error("Invalid occurrence: " + slug);
     const official = !gone.has(host(row.website));
     if (gone.has(host(row.source))) continue;
-    const check = checks.records[slug] ?? {source: {}, official: {}};
+    const fetched = checks.records[slug] ?? {source: {}, official: {}};
     const kind = host(row.source) === host(row.website) ? "official"
       : /(^|\.)wikipedia\.org$/.test(host(row.source)) ? "reference" : "press";
-    const seen = check.source.date_found || (official && check.official.date_found);
-    ids.add(id);
-    results.push({
+    const seen = fetched.source.date_found || (official && fetched.official.date_found);
+    results.push(check({
       id, eventId, slug, name, edition: start.slice(0, 4), category: "music", format: "festival",
       genres: [...row.genres], start, end, datePrecision: "day",
       // "confirmed" is what the cited source says; "verified" is our own dated check of that claim
@@ -47,15 +65,15 @@ export function project(rows, checks, policy) {
       place: {name: row.city, country, countryName: row.countryName, longitude, latitude, precision: "approximate"},
       ...(official ? {officialUrl: row.website} : {}),
       evidence: [{url: row.source, kind, supports: ["dates"], checked: checks.checked,
-        reachable: check.source.status === 200, dateFound: !!check.source.date_found}],
+        reachable: fetched.source.status === 200, dateFound: !!fetched.source.date_found}],
       ...(row.page ? {page: row.page} : {})
-    });
+    }, ids));
   }
   results.sort((a, b) => a.start.localeCompare(b.start) || a.id.localeCompare(b.id));
-  return {schemaVersion: SCHEMA, retrieved: checks.checked, scope: SCOPE, results};
+  return {schemaVersion: SCHEMA, collection: "festivals", retrieved: checks.checked, scope: SCOPE, results};
 }
 
-const FILTERS = ["country", "near", "radius_km", "from", "to", "genre", "certainty", "q", "limit", "cursor"];
+const FILTERS = ["country", "near", "radius_km", "from", "to", "category", "genre", "certainty", "starting", "q", "limit", "cursor"];
 function area(data, query) {
   for (const key of query.keys())
     if (!FILTERS.includes(key) || query.getAll(key).length !== 1) throw bad("Expected one value per supported filter: " + FILTERS.join(", "));
@@ -85,7 +103,10 @@ export function searchOccurrences(data, query, today) {
   const rows = area(data, query);
   const from = query.get("from") ?? today, to = query.get("to") ?? addDays(from, 90);
   if (!validDate(from) || !validDate(to) || to <= from || to > addDays(from, 732)) throw bad("from and to are YYYY-MM-DD, to after from, at most two years apart");
-  const certainty = query.get("certainty"), genre = query.get("genre"), q = query.get("q") ?? "";
+  const certainty = query.get("certainty"), genre = query.get("genre"), q = query.get("q") ?? "", category = query.get("category");
+  if (category !== null && !/^[a-z-]{1,30}$/.test(category)) throw bad("category is a lowercase word, e.g. music");
+  const starting = query.get("starting");
+  if (starting !== null && starting !== "true") throw bad("starting accepts true");
   if (certainty !== null && certainty !== "confirmed") throw bad("certainty accepts confirmed");
   if (q.length > 100 || (genre ?? "").length > 40) throw bad("q up to 100 characters, genre up to 40");
   const limit = Number(query.get("limit") ?? 20);
@@ -95,12 +116,14 @@ export function searchOccurrences(data, query, today) {
   const key = o => o.start + "_" + o.id;
   const hits = rows.filter(o => o.start < to && o.end >= from
     && (!certainty || o.certainty === "confirmed")
+    && (!starting || o.start >= from)     // leave out runs that began before the range
+    && (!category || o.category === category)
     && (!genre || o.genres.some(g => fold(g).includes(fold(genre))))
     && [o.name, o.place.name].some(v => fold(v).includes(fold(q)))
     && (!cursor || key(o) > cursor));
   const results = hits.slice(0, limit);
   return {
-    schemaVersion: data.schemaVersion, query: {from, to, limit},
+    schemaVersion: SCHEMA, query: {from, to, limit},
     coverage: coverage(data, rows, today), results,
     nextCursor: hits.length > limit ? key(results.at(-1)) : null
   };
@@ -109,10 +132,13 @@ export function searchOccurrences(data, query, today) {
 // An empty result is only meaningful when the area has coverage. "none" means
 // we hold no records there at all, which says nothing about what is happening.
 function coverage(data, rows, today) {
-  const warnings = [];
+  const warnings = [], held = [...new Set(rows.map(o => o.collection))].sort().map(name => data.collections[name]);
+  // with nothing held for the area, report the oldest check so the answer is never fresher than the data
+  const retrieved = (held.length ? held : Object.values(data.collections)).map(c => c.retrieved).sort()[0];
   if (!rows.length) warnings.push("No coverage for this area. An empty list does not mean nothing is happening there.");
-  if (data.retrieved < addDays(today, -30)) warnings.push("Sources were last checked on " + data.retrieved + ". Dates may have changed.");
-  return {status: rows.length ? "partial" : "none", scope: data.scope, records: rows.length, retrieved: data.retrieved, warnings};
+  if (retrieved < addDays(today, -30)) warnings.push("Sources were last checked on " + retrieved + ". Dates may have changed.");
+  return {status: rows.length ? "partial" : "none", scope: held.map(c => c.scope).join(" ") || "None for this area.",
+    records: rows.length, retrieved, warnings};
 }
 export const getCoverage = (data, query, today) => {
   if ([...query.keys()].some(k => !["country", "near", "radius_km"].includes(k))) throw bad("coverage accepts country, near and radius_km");

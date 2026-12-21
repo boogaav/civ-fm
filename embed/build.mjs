@@ -4,11 +4,13 @@
 // query the API runs, on the viewer's date and the embedder's filters.
 // Usage: node api/build_occurrences.mjs && node embed/build.mjs
 import { readFileSync, writeFileSync } from "node:fs";
-import { searchOccurrences } from "../api/worker/src/occurrences.js";
+import { merge, searchOccurrences } from "../api/worker/src/occurrences.js";
 import { list } from "./events/render.js";
 
-const data = JSON.parse(readFileSync(new URL("../api/v1/occurrences.json", import.meta.url), "utf8"));
-const {results} = searchOccurrences(data, new URLSearchParams({limit: "100"}), data.retrieved);
+// The prebuilt list is the festival collection only: a no-JavaScript page cannot filter a city agenda.
+const file = JSON.parse(readFileSync(new URL("../api/v1/occurrences.json", import.meta.url), "utf8"));
+const data = {retrieved: file.retrieved};
+const {results} = searchOccurrences(merge(file), new URLSearchParams({limit: "100"}), file.retrieved);
 
 writeFileSync(new URL("events/index.html", import.meta.url), `<!doctype html>
 <html lang="en">
@@ -48,33 +50,50 @@ ${list(results)}
 </ol>
 <footer>Dates come from the linked sources, last checked <span id="checked">${data.retrieved}</span>. <a href="https://civ.fm/festivals/" target="_blank" rel="noopener">Powered by CIV FM</a></footer>
 <script type="module">
-import { searchOccurrences } from "../../api/worker/src/occurrences.js";
 import { list } from "./render.js";
+const API = "https://civfm-api.boogaav.workers.dev/v1/occurrences?";
+const FILES = ["../../api/v1/occurrences.json", "../../api/v1/occurrences-es-barcelona.json"];
+// Same query either way: the API runs this module too. The static path keeps the
+// widget working if the API is down, and is what a local preview uses.
+async function search(q, today) {
+  if (!["localhost", "127.0.0.1"].includes(location.hostname)) try {
+    const r = await fetch(API + q);
+    if (r.ok) return r.json();
+    if (r.status === 400) throw Object.assign(new Error((await r.json()).error), {status: 400});
+  } catch (e) { if (e.status === 400) throw e; }
+  const {merge, searchOccurrences} = await import("../../api/worker/src/occurrences.js");
+  const files = await Promise.all(FILES.map(async f => {
+    const r = await fetch(f);
+    if (!r.ok) throw Object.assign(new Error("HTTP " + r.status), {load: true});
+    return r.json();
+  }));
+  return searchOccurrences(merge(...files), q, today);
+}
 const $ = id => document.getElementById(id), q = new URLSearchParams(location.search);
 const say = (text, warn) => { $("status").textContent = text; $("status").className = warn ? "warn" : ""; };
 if (q.get("theme") === "dark") document.documentElement.dataset.theme = "dark";
 if (q.get("title")) $("title").textContent = q.get("title").slice(0, 80);
 const today = new Date().toLocaleDateString("en-CA");   // the viewer's calendar date
 const days = Number(q.get("days") ?? 90);
-for (const key of ["theme", "title", "days"]) q.delete(key);
+// a calendar of what is coming: long runs that began earlier are left out unless ongoing=true is asked for
+if (q.get("ongoing") !== "true") q.set("starting", "true");
+for (const key of ["theme", "title", "days", "ongoing"]) q.delete(key);
 if (!q.has("limit")) q.set("limit", "50");
 try {
   if (![7, 30, 90].includes(days)) throw new Error("days is 7, 30 or 90");
   if (!q.has("from")) q.set("from", today);
   if (!q.has("to")) q.set("to", new Date(Date.parse(q.get("from")) + days * 864e5).toISOString().slice(0, 10));
   say("Loading events…");
-  const response = await fetch("../../api/v1/occurrences.json");
-  if (!response.ok) throw Object.assign(new Error("HTTP " + response.status), {load: true});
-  const out = searchOccurrences(await response.json(), q, today);
+  const out = await search(q, today);
   $("list").innerHTML = list(out.results);
   $("checked").textContent = out.coverage.retrieved;
   const stale = out.coverage.warnings.find(w => w.startsWith("Sources"));
   if (out.coverage.status === "none") say("We do not have event data for this area yet, so this list cannot tell you whether anything is on.", true);
-  else if (!out.results.length) say("No listed festivals in these dates. We track major music festivals only." + (stale ? " " + stale : ""), !!stale);
-  else say(out.results.length + (out.nextCursor ? "+" : "") + " major music festivals, " + out.query.from + " to " + out.query.to + ". Not a complete local calendar." + (stale ? " " + stale : ""), !!stale);
+  else if (!out.results.length) say("No listed events in these dates. Covered here: " + out.coverage.scope + (stale ? " " + stale : ""), !!stale);
+  else say(out.results.length + (out.nextCursor ? "+" : "") + " events, " + out.query.from + " to " + out.query.to + "." + (stale ? " " + stale : ""), !!stale);
 } catch (e) {
   // keep the prebuilt list on a network failure; hide it when the embed code itself is wrong
-  if (e.load || e instanceof TypeError) say("Could not refresh this calendar. Showing the list as of " + $("checked").textContent + ".", true);
+  if (e.status !== 400) say("Could not refresh this calendar. Showing the list as of " + $("checked").textContent + ".", true);
   else { $("list").innerHTML = ""; say("This calendar is set up incorrectly: " + e.message, true); }
 }
 </script>

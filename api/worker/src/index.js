@@ -2,7 +2,7 @@ import { discoveryContract } from "./discovery-contract.js";
 import { searchCatalog } from "./catalog.js";
 import { searchSpots } from "./spots.js";
 import { searchLocalities } from "./localities.js";
-import { getCoverage, getOccurrence, searchChanges, searchOccurrences } from "./occurrences.js";
+import { getCoverage, getOccurrence, merge, searchChanges, searchOccurrences } from "./occurrences.js";
 
 // civfm-api — CIV FM's data as a public JSON API and an MCP server, so people
 // and AI assistants can ask the same globe questions without the globe.
@@ -313,7 +313,13 @@ async function festival(slug) {
 
 /* ---------------- occurrences: one query for REST, MCP and the embed ---------------- */
 const today = () => new Date().toISOString().slice(0, 10);   // UTC calendar date
-const occurrenceData = () => site("/api/v1/occurrences.json", 900);
+const COLLECTIONS = ["/api/v1/occurrences.json", "/api/v1/occurrences-es-barcelona.json"];
+let merged;   // rebuilt only when site() hands back a refreshed file
+async function occurrenceData() {
+  const files = await Promise.all(COLLECTIONS.map((f) => site(f, 900)));
+  if (!merged || merged.files.some((f, i) => f !== files[i])) merged = { files, data: merge(...files) };
+  return merged.data;
+}
 // MCP arguments use the same filters as the query string, so the two cannot drift
 const params = (a = {}) => new URLSearchParams(Object.entries(a).filter(([, v]) => v !== undefined && v !== null && v !== "").map(([k, v]) => [k, String(v)]));
 const AREA = { country: { type: "string", description: "Two-letter country code, e.g. ES" }, near: { type: "string", description: "latitude,longitude" }, radius_km: { type: "number", description: "1 to 500, default 100; needs near" } };
@@ -343,8 +349,8 @@ const TOOLS = [
   { name: "get_festival", description: "One music festival by name or slug: dates and whether they are confirmed, place and coordinates, capacity, official site, festivals on the same dates, the nearest festivals, and visa and safety links for the country.",
     inputSchema: { type: "object", properties: { festival: { type: "string", description: "Name or slug, e.g. 'Glastonbury', 'tomorrowland'" } }, required: ["festival"] },
     run: (env, a) => festival(a.festival) },
-  { name: "search_events", description: "Dated events near a place or in a country (first vertical: major music festivals). Returns stable ids, local dates (from inclusive, to exclusive; default the next 90 days), date certainty, cancellations, the cited source and when it was checked, plus a coverage block: an empty list with coverage 'none' means no data for that area, not that nothing is happening.",
-    inputSchema: { type: "object", properties: { ...AREA, from: { type: "string", description: "YYYY-MM-DD" }, to: { type: "string", description: "YYYY-MM-DD, exclusive" }, genre: { type: "string" }, certainty: { type: "string", enum: ["confirmed"] }, q: { type: "string", description: "event name or city" }, limit: { type: "integer", default: 20, maximum: 100 }, cursor: { type: "string", description: "nextCursor from the previous page" } } },
+  { name: "search_events", description: "Dated events near a place or in a country: major music festivals worldwide and the full Barcelona city agenda (titles in Catalan). Returns stable ids, local dates (from inclusive, to exclusive; default the next 90 days), date certainty, cancellations, the cited source and when it was checked, plus a coverage block: an empty list with coverage 'none' means no data for that area, not that nothing is happening.",
+    inputSchema: { type: "object", properties: { ...AREA, from: { type: "string", description: "YYYY-MM-DD" }, to: { type: "string", description: "YYYY-MM-DD, exclusive" }, category: { type: "string", description: "music, arts-culture, celebrations, ideas-technology, sports, food-lifestyle or other" }, genre: { type: "string" }, certainty: { type: "string", enum: ["confirmed"] }, starting: { type: "string", enum: ["true"], description: "only events that start inside the range" }, q: { type: "string", description: "event name or city" }, limit: { type: "integer", default: 20, maximum: 100 }, cursor: { type: "string", description: "nextCursor from the previous page" } } },
     run: async (env, a) => searchOccurrences(await occurrenceData(), params(a), today()) },
   { name: "get_occurrence", description: "One dated event edition by its stable id or slug: dates, certainty, status, place, official link and evidence.",
     inputSchema: { type: "object", properties: { id: { type: "string", description: "Occurrence id or slug, e.g. 'sonar'" } }, required: ["id"] },
@@ -409,7 +415,7 @@ const INDEX = {
     "GET /v1/links/{country}?type=trade|migration": "strongest partners",
     "GET /v1/constitution/{country}?q=freedom of speech": "search the constitution's text",
     "GET /v1/topic?q=right to health": "which constitutions cover a topic",
-    "GET /v1/occurrences?country=ES&from=2027-06-01&to=2027-07-01": "dated events with stable ids, certainty, evidence and coverage; also near=lat,lng, radius_km, genre, certainty, q, limit, cursor",
+    "GET /v1/occurrences?country=ES&from=2027-06-01&to=2027-07-01": "dated events with stable ids, certainty, evidence and coverage; also near=lat,lng, radius_km, category, genre, starting=true, certainty, q, limit, cursor",
     "GET /v1/occurrences/{id or slug}": "one event edition",
     "GET /v1/coverage?near=52.37,4.90&radius_km=150": "what we hold for an area and when it was last checked",
     "GET /v1/changes?since=2026-12-01": "events added, cancelled, re-dated or withdrawn",

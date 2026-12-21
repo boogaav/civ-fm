@@ -125,3 +125,15 @@ above plus days (7, 30 or 90), theme=dark and title. embed/ builds the code
 to paste. The widget sets no cookies and loads no analytics. To withdraw a
 record add its slug or a source host to festivals/policy.json, rebuild and
 publish. A withdrawn source with no other evidence removes the record.
+
+### Collections · development branch
+Results now come from two collections: major music festivals worldwide and
+the Barcelona city agenda published by the Ajuntament de Barcelona under
+CC BY 4.0. Each result names its collection. Barcelona records carry
+language ca, an address-level point, a category and the licence in their
+evidence. Show the evidence label wherever a Barcelona record is displayed.
+New filters: category (music, arts-culture, celebrations, ideas-technology,
+sports, food-lifestyle or other) and starting=true, which keeps only events
+that begin inside the range. coverage.scope lists the collections held for
+the queried area. The feed has no cancellation flag, so a removed event
+appears in /v1/changes as withdrawn.

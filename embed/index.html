@@ -24,13 +24,15 @@ a{color:#0a58ca}
 <body>
 <p><a href="../festivals/">← Festivals</a></p>
 <h1>Put an events calendar on your site</h1>
-<p>A list of upcoming major music festivals near you, each linked to its official site and to the source of its dates. Preview. Free with the CIV FM credit.</p>
+<p>A list of upcoming events near you, each linked to its official site and to the source of its dates. Covers the full Barcelona city agenda and major music festivals worldwide. Free with the CIV FM credit.</p>
 <form id="f">
 <label>Country code <input name="country" maxlength="2" placeholder="ES" autocomplete="off"></label>
-<label>Or near (latitude,longitude) <input name="near" placeholder="52.37,4.90" autocomplete="off"></label>
+<label>Or near (latitude,longitude) <input name="near" placeholder="41.39,2.17" autocomplete="off"></label>
 <label>Radius, km <input name="radius_km" type="number" min="1" max="500" placeholder="100"></label>
 <label>Period <select name="days"><option value="90">Next 90 days</option><option value="30">Next 30 days</option><option value="7">Next 7 days</option></select></label>
+<label>Type <select name="category"><option value="">All</option><option value="music">Music</option><option value="arts-culture">Arts and culture</option><option value="celebrations">Celebrations</option><option value="ideas-technology">Talks and ideas</option><option value="sports">Sports</option></select></label>
 <label>Dates <select name="certainty"><option value="">Confirmed and estimated</option><option value="confirmed">Confirmed only</option></select></label>
+<label>Long runs <select name="ongoing"><option value="">Only events starting in the period</option><option value="true">Also show ones already running</option></select></label>
 <label>Theme <select name="theme"><option value="">Light</option><option value="dark">Dark</option></select></label>
 <label>Title <input name="title" maxlength="80" placeholder="Upcoming events"></label>
 </form>
@@ -38,7 +40,7 @@ a{color:#0a58ca}
 <iframe id="frame" title="Upcoming events preview" src="events/"></iframe>
 <h2>Code to paste <button id="copy" type="button">Copy</button> <small id="copied" role="status"></small></h2>
 <textarea id="code" readonly aria-label="Embed code"></textarea>
-<p><small>The same list as data: <a id="api" href="../api/v1/occurrences.json">occurrences.json</a>. Coverage is major music festivals only. An area we hold no data for says so instead of showing an empty calendar. The widget sets no cookies and does not track visitors.</small></p>
+<p><small>The same list as data: <a id="api" href="../api/v1/occurrences.json">occurrences.json</a>. Barcelona events come from the Ajuntament de Barcelona open data feed (CC BY 4.0) and keep their Catalan titles. An area we hold no data for says so instead of showing an empty calendar. The widget sets no cookies and does not track visitors.</small></p>
 <script>
 const f = document.getElementById("f"), frame = document.getElementById("frame"), code = document.getElementById("code");
 function update() {

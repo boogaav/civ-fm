@@ -167,3 +167,21 @@ The install page produced matching preview and embed code. No console errors.
 Not tested: a separate embedding origin, WebKit, Firefox, screen readers,
 physical phones, the deployed Worker and DST handling, which does not arise
 while records carry dates without times.
+
+## E06 Barcelona city agenda · 2026-12-22
+Run node api/ingest_barcelona.mjs --dry-run to fetch and report without
+writing. A real run needs the network and is never part of CI. The first
+run read 4,617 rows from Open Data BCN and published 3,747. It skipped 396
+without both dates, 94 already ended, 313 longer than 120 days and 67 without
+a point inside the metropolitan area, including two the feed placed near
+latitude zero. A run that returns under half the previous count writes
+nothing. The portal answered 503 to parallel requests, so requests run one
+at a time with two spaced retries.
+
+All 45 Node tests pass. They check the licence and attribution on every
+Barcelona record, that each point lies in the city area, that the merged
+collections keep unique IDs, and that the Worker returns the same city
+results as the direct query. Local Chrome at 360 pixels listed music events
+within five kilometres for the coming week with no overflow or console
+errors. Not tested: the deployed Worker with this collection, the API path
+of the widget, which a local preview skips, and Catalan screen reader output.
