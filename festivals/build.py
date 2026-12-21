@@ -43,6 +43,17 @@ live.sort(key=lambda r: (r["_s"], r["name"]))
 off = [r for r in rows if r not in live]
 assert len(live) >= 20, f"only {len(live)} festivals in the window"
 
+def region(r):
+    c = W.get(r.get("iso3"), {})
+    reg, sub = c.get("region"), c.get("subregion") or ""
+    if reg == "Europe": return "europe"
+    if sub == "North America": return "na"
+    if reg == "Americas": return "latam"
+    if reg == "Africa" or sub == "Western Asia": return "mea"
+    if reg == "Asia": return "asia"
+    return "oceania"
+REGIONS = [("europe", "Europe"), ("na", "US & Canada"), ("latam", "Latin America"), ("asia", "Asia"), ("oceania", "Oceania"), ("mea", "Africa & Middle East")]
+
 def km(a, b):
     p = math.pi / 180
     h = math.sin((b["lat"] - a["lat"]) * p / 2) ** 2 + math.cos(a["lat"] * p) * math.cos(b["lat"] * p) * math.sin((b["lng"] - a["lng"]) * p / 2) ** 2
@@ -80,6 +91,7 @@ HEAD = """<!doctype html>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="/sun.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 {ld}
 <style>
@@ -98,7 +110,7 @@ h3 {{ font-size:17px; margin:22px 0 4px; }}
 .crumb {{ font-size:13px; color:var(--muted); }} .crumb a {{ color:var(--muted); }}
 .pill {{ display:inline-block; font-size:12px; font-weight:600; border-radius:999px; padding:2px 10px; background:var(--surface); color:var(--muted); }}
 .pill.ok {{ background:#e6f6ef; color:#0e7a55; }} .pill.est {{ background:#fdf6e3; color:#8a6a00; }} .pill.off {{ background:#fdecea; color:#c43c3c; }}
-#map {{ height:520px; background:#0b0b0d; border-radius:14px; overflow:hidden; border:1px solid var(--rule); }}
+#map {{ height:640px; background:#e9ecef; border-radius:14px; overflow:hidden; border:1px solid var(--rule); }}
 .big {{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }}
 .stat {{ background:var(--surface); border-radius:14px; padding:14px 16px; }} .stat b {{ display:block; font-size:22px; letter-spacing:-.02em; }} .stat span {{ font-size:13px; color:var(--muted); }}
 table {{ width:100%; border-collapse:collapse; font-size:15px; }} th, td {{ text-align:left; padding:8px 6px; border-bottom:1px solid var(--rule); vertical-align:top; }} th {{ width:190px; color:var(--muted); font-weight:500; }}
@@ -107,19 +119,25 @@ table {{ width:100%; border-collapse:collapse; font-size:15px; }} th, td {{ text
 .card:hover, .card.on {{ border-color:var(--ink); border-left-color:var(--c); box-shadow:0 2px 14px rgba(0,0,0,.06); }}
 .card h3 {{ margin:0 0 2px; font-size:17px; }} .card h3 a {{ text-decoration:none; }} .card h3 a:hover {{ text-decoration:underline; }}
 .card .d {{ font-weight:600; font-size:14px; }} .card .w {{ color:var(--muted); font-size:14px; }} .card .g {{ color:var(--faint); font-size:12.5px; margin-top:4px; }}
-.tl {{ border:1px solid var(--rule); border-radius:14px; padding:14px 16px 10px; }}
-.tl-now {{ min-height:26px; font-size:15px; }} .tl-now span {{ color:var(--muted); margin-left:6px; }}
+.stage {{ position:relative; }}
+.tl {{ position:absolute; left:12px; right:12px; bottom:12px; background:rgba(255,255,255,.92); backdrop-filter:blur(12px); border:1px solid var(--rule); border-radius:14px; padding:10px 12px 6px; box-shadow:0 6px 24px rgba(0,0,0,.08); }}
+.tl-top {{ display:flex; align-items:center; gap:10px; }}
+.tl-top button {{ flex:none; width:36px; height:36px; border-radius:50%; border:1px solid var(--rule); background:#fff; font-size:20px; line-height:1; cursor:pointer; }} .tl-top button:hover {{ background:var(--surface); }}
+.tl-now {{ flex:1; min-width:0; font-size:15px; line-height:1.25; }} .tl-now b {{ display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }} .tl-now span {{ color:var(--muted); font-size:13px; }}
+.tl-open {{ flex:none; font-size:13px; font-weight:600; background:var(--ink); color:#fff; border-radius:999px; padding:7px 13px; text-decoration:none; }}
+.tl-scroll {{ overflow-x:auto; margin-top:4px; scrollbar-width:thin; }} .tl-in {{ width:200%; }}
 .tl-track {{ position:relative; height:54px; margin-top:6px; background:repeating-linear-gradient(to right, transparent 0, transparent calc(100%/12 - 1px), var(--rule) calc(100%/12 - 1px), var(--rule) calc(100%/12)); }}
 .tl-months {{ display:grid; grid-template-columns:repeat(12,1fr); font-size:11px; color:var(--muted); font-weight:600; }} .tl-months span {{ padding-left:4px; }}
+.gb[hidden], .card[hidden] {{ display:none; }}
 .gb {{ position:absolute; top:24px; height:20px; min-width:4px; border-radius:4px; opacity:.55; cursor:pointer; }} .gb.est {{ opacity:.25; }} .gb.on {{ opacity:1; outline:2px solid var(--ink); outline-offset:1px; z-index:2; }}
 .now {{ position:absolute; top:18px; bottom:0; width:2px; background:#c43c3c; pointer-events:none; }}
 .tl-cur {{ position:absolute; top:14px; bottom:-4px; width:3px; margin-left:-1px; background:var(--ink); border-radius:2px; pointer-events:none; z-index:3; }}
 #tl {{ width:100%; margin:6px 0 0; accent-color:var(--ink); }}
-.filters {{ display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; }} .filters button {{ font:500 13px var(--sans); border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 13px; cursor:pointer; }} .filters button.on {{ background:var(--ink); color:#fff; border-color:var(--ink); }}
+.filters {{ display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; }} .filters button {{ font:500 13px var(--sans); border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 13px; cursor:pointer; }} .filters button small {{ color:var(--faint); }} .filters button.on small {{ color:#ccc; }} .filters button.on {{ background:var(--ink); color:#fff; border-color:var(--ink); }}
 .cta {{ display:inline-block; background:var(--ink); color:#fff; border-radius:999px; padding:10px 18px; font-weight:500; font-size:14px; text-decoration:none; }}
 .faq h3 {{ margin-top:18px; }} .faq p {{ margin:4px 0 0; color:var(--body); max-width:760px; }}
 footer {{ max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--rule); line-height:1.6; }}
-@media (max-width:720px) {{ .big {{ grid-template-columns:1fr 1fr; }} th {{ width:120px; }} #map {{ height:340px; }} }}
+@media (max-width:720px) {{ .tl-in {{ width:400%; }} .tl-open {{ display:none; }} .big {{ grid-template-columns:1fr 1fr; }} th {{ width:120px; }} #map {{ height:340px; }} }}
 </style>
 </head>
 <body>
@@ -228,10 +246,10 @@ total = (WIN_END - WIN_START).days + 1
 pos = lambda d: max(0, min(100, (d - WIN_START).days / total * 100))
 months = [(WIN_START.month - 1 + i) % 12 for i in range(12)]
 rows_html = "".join(
-    f'<i class="gb{"" if conf(r) else " est"}" data-s="{r["slug"]}" title="{esc(r["name"])} · {span(r)}" style="left:{pos(r["_s"]):.2f}%;width:{max(.5, pos(r["_e"] + dt.timedelta(days=1)) - pos(r["_s"])):.2f}%;background:{colour(r)};color:{colour(r)}"></i>'
+    f'<i class="gb{"" if conf(r) else " est"}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" title="{esc(r["name"])} · {span(r)}" style="left:{pos(r["_s"]):.2f}%;width:{max(.5, pos(r["_e"] + dt.timedelta(days=1)) - pos(r["_s"])):.2f}%;background:{colour(r)};color:{colour(r)}"></i>'
     for r in live)
 cards = "".join(
-    f'<article class="card" id="f-{r["slug"]}" data-s="{r["slug"]}" data-m="{r["_s"].month}" style="--c:{colour(r)}"><h3><a href="/festivals/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3>'
+    f'<article class="card" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" style="--c:{colour(r)}"><h3><a href="/festivals/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3>'
     f'<div class="d">{span(r)} {"" if conf(r) else "<span class=\'pill est\'>est.</span>"}</div><div class="w">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
     f'<div class="g">{esc(" · ".join(r.get("genres") or []))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div></article>'
     for r in live)
@@ -244,16 +262,21 @@ hub_ld = [ld({"@context": "https://schema.org", "@type": "ItemList", "name": tit
 hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + "/festivals/", ld="\n".join(hub_ld)) + f"""<main>
 <h1>Music festivals around the world, {first} to {last}</h1>
 <p class="lede">{len(live)} major festivals in {countries} countries, on one map and one calendar. {n_conf} have dates confirmed by the organiser; the rest are estimated from past editions and marked. Tap a dot, a bar or a card: all three are linked.</p>
+<div class="filters" id="fRegion"><button class="on" data-r="">Everywhere</button>{''.join(f'<button data-r="{k}">{n} <small>{sum(region(r) == k for r in live)}</small></button>' for k, n in REGIONS if any(region(r) == k for r in live))}</div>
+<div class="filters" id="filters"><button class="on" data-m="0">Any month</button>{''.join(f'<button data-m="{m + 1}">{MON[m]}</button>' for m in months)}</div>
+<div class="stage">
 <div id="map"></div>
-<h2>The next 12 months</h2>
-<p class="sub">Every festival on one line. Drag the bar through the year: the globe turns to the festival playing on that date. Solid bars are confirmed dates, faded ones are estimates.</p>
 <div class="tl">
-  <div class="tl-now"><b id="tlName">Move the bar to travel through the year</b> <span id="tlWhen"></span></div>
-  <div class="tl-track"><div class="tl-months">{''.join(f'<span>{MON[m]}</span>' for m in months)}</div>{rows_html}<div class="now" style="left:{pos(TODAY):.2f}%"></div><div class="tl-cur" id="tlCur"></div></div>
-  <input id="tl" type="range" min="0" max="{total - 1}" value="{(TODAY - WIN_START).days}" aria-label="Date in the next 12 months">
+  <div class="tl-top"><button id="tlPrev" aria-label="Previous festival">‹</button><div class="tl-now"><b id="tlName">Drag the bar or press › to travel through the year</b><span id="tlWhen"></span></div><a id="tlOpen" class="tl-open" hidden>Open guide →</a><button id="tlNext" aria-label="Next festival">›</button></div>
+  <div class="tl-scroll" id="tlScroll"><div class="tl-in">
+    <div class="tl-track"><div class="tl-months">{''.join(f'<span>{MON[m]}</span>' for m in months)}</div>{rows_html}<div class="now" style="left:{pos(TODAY):.2f}%"></div><div class="tl-cur" id="tlCur"></div></div>
+    <input id="tl" type="range" min="0" max="{total - 1}" value="{(TODAY - WIN_START).days}" aria-label="Date in the next 12 months">
+  </div></div>
 </div>
+</div>
+<p class="sub" style="margin-top:10px">Six months show at a time: scroll the line sideways for the rest. Solid bars are confirmed dates, faded ones are estimates, the red line is today.</p>
 <h2>Every festival</h2>
-<div class="filters" id="filters"><button class="on" data-m="0">All</button>{''.join(f'<button data-m="{m + 1}">{MON[m]}</button>' for m in months)}</div>
+<p class="sub" id="count"></p>
 <div class="cards" id="cards">{cards}</div>
 {('<h2>Not happening this year</h2><ul>' + ''.join(f'<li>{esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain")) + '</ul>') if any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
 <h2>Questions</h2>
@@ -264,13 +287,15 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + "/festivals/", ld
 </div>
 </main>
 <script>
-const map = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/dark-matter-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.5, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
+const map = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.5, attributionControl: false, cooperativeGestures: true }});
 let pick = () => {{}}, ALL = [];
 map.on("style.load", () => map.setProjection({{ type: "globe" }}));
+map.addControl(new maplibregl.AttributionControl({{ compact: true }}), "top-right");
 map.on("load", async () => {{
   const all = (ALL = await fetch("data.json").then((r) => r.json()));
+  addSunShade(map, 0.16);
   map.addSource("f", {{ type: "geojson", data: {{ type: "FeatureCollection", features: all.map((f) => ({{ type: "Feature", geometry: {{ type: "Point", coordinates: [f.lng, f.lat] }}, properties: f }})) }} }});
-  map.addLayer({{ id: "f", type: "circle", source: "f", paint: {{ "circle-radius": ["case", ["==", ["get", "slug"], ""], 12, 6], "circle-color": ["get", "color"], "circle-opacity": .85, "circle-stroke-color": "#0b0b0d", "circle-stroke-width": 1.5 }} }});
+  map.addLayer({{ id: "f", type: "circle", source: "f", paint: {{ "circle-radius": ["case", ["==", ["get", "slug"], ""], 12, 6], "circle-color": ["get", "color"], "circle-opacity": .85, "circle-stroke-color": "#fff", "circle-stroke-width": 1.5 }} }});
   const pop = new maplibregl.Popup({{ closeButton: false, offset: 10 }});
   const show = (f) => pop.setLngLat([f.lng, f.lat]).setHTML(`<b>${{f.name}}</b><br>${{f.when}}<br>${{f.city}}, ${{f.country}}<br><a href="/festivals/${{f.slug}}/">Open guide →</a>`).addTo(map);
   map.on("mouseenter", "f", () => (map.getCanvas().style.cursor = "pointer")); map.on("mouseleave", "f", () => (map.getCanvas().style.cursor = ""));
@@ -278,7 +303,7 @@ map.on("load", async () => {{
   pick = (slug, from) => {{
     const f = all.find((x) => x.slug === slug); if (!f) return;
     map.setPaintProperty("f", "circle-radius", ["case", ["==", ["get", "slug"], slug], 12, 6]);
-    show(f); if (from !== "map") map.easeTo({{ center: [f.lng, f.lat], zoom: Math.max(map.getZoom(), 2.6), duration: 700 }});
+    if (from !== "map") map.easeTo({{ center: [f.lng, f.lat], zoom: Math.max(map.getZoom(), 2.6), duration: 700, padding: {{ bottom: 170 }} }});
   }};
 }});
 // one selection drives the globe, the timeline and the cards
@@ -291,30 +316,53 @@ function select(slug, from) {{
   bar && bar.classList.add("on"); card && card.classList.add("on");
   if (f) {{
     document.getElementById("tlName").textContent = f.name; document.getElementById("tlWhen").textContent = `${{f.when}} · ${{f.city}}, ${{f.country}}`;
+    const o = document.getElementById("tlOpen"); o.hidden = false; o.href = "/festivals/" + f.slug + "/";
     if (from !== "time") {{ tl.value = dayOf(f.start); cursor(+tl.value); }}
+    const sc = document.getElementById("tlScroll"), x = (+tl.value / {total}) * sc.scrollWidth;
+    if (x < sc.scrollLeft + 40 || x > sc.scrollLeft + sc.clientWidth - 40) sc.scrollTo({{ left: x - sc.clientWidth / 3, behavior: "smooth" }});
   }}
   pick(slug, from);
 }}
 // moving the bar: the festival on that date, else the next one to start
 tl.addEventListener("input", () => {{
   const d = +tl.value; cursor(d);
-  const on = ALL.filter((f) => dayOf(f.start) <= d && d <= dayOf(f.end));
-  const f = on.sort((a, b) => (b.capacity || 0) - (a.capacity || 0))[0] || ALL.find((x) => dayOf(x.start) >= d) || ALL[ALL.length - 1];
+  const V = ALL.filter(ok), on = V.filter((f) => dayOf(f.start) <= d && d <= dayOf(f.end));
+  const f = on.sort((a, b) => (b.capacity || 0) - (a.capacity || 0))[0] || V.find((x) => dayOf(x.start) >= d) || V[V.length - 1];
   if (f && !document.querySelector(`.gb.on[data-s="${{f.slug}}"]`)) select(f.slug, "time");
 }});
 cursor(+tl.value);
+const step = (n) => {{
+  const V = ALL.filter(ok), cur = document.querySelector(".gb.on"), i = cur ? V.findIndex((f) => f.slug === cur.dataset.s) : (n > 0 ? -1 : 0);
+  const f = V[Math.max(0, Math.min(V.length - 1, i + n))]; if (f) select(f.slug, "step");
+}};
+document.getElementById("tlPrev").onclick = () => step(-1); document.getElementById("tlNext").onclick = () => step(1);
 document.querySelectorAll(".gb").forEach((b) => (b.onclick = () => select(b.dataset.s, "bar")));
 document.querySelectorAll(".card").forEach((c) => (c.onclick = (e) => {{ if (e.target.tagName !== "A") {{ select(c.dataset.s, "card"); document.getElementById("map").scrollIntoView({{ behavior: "smooth", block: "center" }}); }} }}));
-document.querySelectorAll("#filters button").forEach((b) => (b.onclick = () => {{
-  document.querySelectorAll("#filters button").forEach((x) => x.classList.toggle("on", x === b));
-  document.querySelectorAll(".card").forEach((c) => (c.hidden = b.dataset.m !== "0" && c.dataset.m !== b.dataset.m));
+// filters: region and month narrow the globe, the timeline and the cards together
+const F = {{ r: "", m: "0" }};
+const ok = (f) => (!F.r || f.region === F.r) && (F.m === "0" || String(f.month) === F.m);
+function applyFilters() {{
+  const vis = ALL.filter(ok), set = new Set(vis.map((f) => f.slug));
+  document.querySelectorAll(".gb, .card").forEach((e) => (e.hidden = !set.has(e.dataset.s)));
+  if (map.getLayer("f")) map.setFilter("f", ["in", ["get", "slug"], ["literal", [...set]]]);
+  document.getElementById("count").textContent = `${{vis.length}} festival${{vis.length === 1 ? "" : "s"}} shown`;
+  if (vis.length && map.getLayer("f")) {{
+    const b = new maplibregl.LngLatBounds(); vis.forEach((f) => b.extend([f.lng, f.lat]));
+    F.r || F.m !== "0" ? map.fitBounds(b, {{ padding: {{ top: 60, left: 60, right: 60, bottom: 200 }}, maxZoom: 4.5, duration: 800 }}) : map.easeTo({{ center: [10, 30], zoom: 1.5, duration: 800 }});
+    const sc = document.getElementById("tlScroll"); sc.scrollTo({{ left: Math.max(0, (dayOf(vis[0].start) / {total}) * sc.scrollWidth - 40), behavior: "smooth" }});
+  }}
+}}
+const bind = (sel, key, attr) => document.querySelectorAll(sel + " button").forEach((b) => (b.onclick = () => {{
+  document.querySelectorAll(sel + " button").forEach((x) => x.classList.toggle("on", x === b)); F[key] = b.dataset[attr]; applyFilters();
 }}));
+bind("#fRegion", "r", "r"); bind("#filters", "m", "m");
+map.on("load", () => setTimeout(applyFilters, 600));
 </script>
 """ + FOOT.format(today=TODAY.isoformat())
 open(os.path.join(HERE, "index.html"), "w").write(hub)
 
 json.dump([{"slug": r["slug"], "name": r["name"], "city": r["city"], "country": r["country"], "iso3": r.get("iso3"), "lat": r["lat"], "lng": r["lng"],
-            "start": r["start"], "end": r["end"], "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
+            "start": r["start"], "end": r["end"], "region": region(r), "month": r["_s"].month, "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
             "website": r.get("website"), "color": colour(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     f"  <url><loc>{SITE}/festivals/</loc><lastmod>{TODAY}</lastmod></url>\n" +

@@ -166,6 +166,7 @@ footer a { color:var(--muted); }
 </footer>
 
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="../sun.js"></script>
 <script src="download.js"></script>
 <script>
 (async () => {
@@ -256,6 +257,7 @@ footer a { color:var(--muted); }
       GL.map.on("mouseleave", "cons", () => { GL.map.getCanvas().style.cursor = ""; popup.remove(); });
       GL.map.on("click", "cons", (e) => { if (byIso[e.features[0].properties.iso]) show(e.features[0].properties.iso); });
       paintGlobe();
+      addSunShade(GL.map, 0.16);
       if (current) flyTo(current);
     });
   })();

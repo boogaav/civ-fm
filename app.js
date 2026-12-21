@@ -230,49 +230,8 @@ applySpin();
   map.jumpTo({ center: [c.lng + (SPIN.degPerSec * k * dt) / 1000, c.lat] });
 })(performance.now());
 
-/* ---------------- solar / terminator ---------------- */
-
-function subsolarPoint(date) {
-  const rad = Math.PI / 180;
-  const d = (date.getTime() - Date.UTC(2000, 0, 1, 12)) / 86400000;
-  const L = (280.46 + 0.9856474 * d) % 360;
-  const g = ((357.528 + 0.9856003 * d) % 360) * rad;
-  const lambda = (L + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * rad;
-  const eps = (23.439 - 0.0000004 * d) * rad;
-  const decl = Math.asin(Math.sin(eps) * Math.sin(lambda)) / rad;
-  const ra = Math.atan2(Math.cos(eps) * Math.sin(lambda), Math.cos(lambda)) / rad;
-  const gmst = (280.46061837 + 360.98564736629 * d) % 360;
-  let lng = ((ra - gmst) % 360 + 540) % 360 - 180;
-  return { lat: decl, lng };
-}
-
-function nightPolygon() {
-  const sun = subsolarPoint(new Date());
-  const rad = Math.PI / 180;
-  const pts = [];
-  for (let lng = -180; lng <= 180; lng += 2) {
-    const H = (lng - sun.lng) * rad;
-    const lat = Math.atan(-Math.cos(H) / Math.tan(sun.lat * rad)) / rad;
-    pts.push([lng, lat]);
-  }
-  const pole = sun.lat > 0 ? -90 : 90;
-  pts.push([180, pole], [-180, pole], pts[0]);
-  return { type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates: [pts] } };
-}
-
-function addTerminator() {
-  map.addSource("terminator", { type: "geojson", data: nightPolygon() });
-  map.addLayer({
-    id: "terminator-fill",
-    type: "fill",
-    source: "terminator",
-    paint: { "fill-color": "#000000", "fill-opacity": 0.4 },
-  });
-  state.timers.terminator = setInterval(() => {
-    const src = map.getSource("terminator");
-    if (src) src.setData(nightPolygon());
-  }, 60000);
-}
+/* solar / terminator: sun.js (shared by every globe on the site) */
+const addTerminator = () => addSunShade(map);
 
 /* ---------------- utils ---------------- */
 
@@ -2329,7 +2288,7 @@ const CHANNELS = {
       clearChannelLayers();
       // day/night shading belongs to the sky and the ground, not to a data map
       map.getLayer("terminator-fill") &&
-        map.setLayoutProperty("terminator-fill", "visibility", id === "water" || id === "risk" ? "none" : "visible");
+        map.setLayoutProperty("terminator-fill", "visibility", "visible");
       $("#freq-question").textContent = CHANNELS[id].q;
       await CHANNELS[id].activate();
       if (state.borders) applyBorders();
@@ -2607,7 +2566,7 @@ const CHANNELS = {
       const ticker = $("#ticker");
       ticker.classList.toggle("hidden", id !== "signal");
       map.getLayer("terminator-fill") &&
-        map.setLayoutProperty("terminator-fill", "visibility", id === "signal" ? "visible" : "none");
+        map.setLayoutProperty("terminator-fill", "visibility", "visible");
       $("#freq-question").textContent = id === "signal" ? CHANNELS.signal.q : id === "radio" ? CHANNELS.radio.q : this.q;
       if (id === "signal") {
         $("#ticker-lines").innerHTML = "";
@@ -2815,12 +2774,12 @@ async function tune(ch) {
   setStatus("Tuning…");
   clearChannelLayers();
   $("#ticker").classList.add("hidden"); // People › Signal shows it again
-  // day/night shading only where it means something; data channels get full clarity
+  // the night side shows on every channel
   if (map.getLayer("terminator-fill"))
     map.setLayoutProperty(
       "terminator-fill",
       "visibility",
-      ch === "earth" && !["water", "risk"].includes(state.subs.earth || "air") ? "visible" : "none"
+      "visible"
     );
   state.weak = false;
   try {

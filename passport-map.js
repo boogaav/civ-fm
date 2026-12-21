@@ -158,6 +158,7 @@
         map.getCanvas().style.cursor = "";
         popup.remove();
       });
+      if (typeof addSunShade === "function") addSunShade(map, 0.3);
       map.on("click", "pm", (e) => {
         const p = e.features[0].properties;
         // touch has no hover, and on phones the popup would open under the
