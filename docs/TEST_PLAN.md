@@ -49,3 +49,21 @@ marker loaded the existing globe at 108.98858 E, 11.56432 N, zoom 8.
 WebKit launch stalled with a mismatched cached browser and was stopped.
 Physical phones and screen readers remain untested. All 12 Node tests and
 temporary database rollback passed. CI checks generated content and ID parity.
+
+## Town detail previews · 2026-12-21
+At 3960c1c all 13 Node tests passed. Rebuilds produced no tracked diffs.
+The directory suite verifies that the two reviewed towns match their visible
+coordinates, source links, canonical metadata and Place JSON-LD. It also
+rejects leftover town folders. Temporary PostgreSQL rollback passed.
+
+In local Chrome at 360px and 1280px, switch to Kitesurfing and check that
+no unverified results appear. Switch back to All towns, search for Mũi Né,
+follow the town guide, then the Phan Rang link. Both pages fit without
+horizontal scroll. With JS disabled the Phan Rang page remained reachable.
+The globe centered at Phan Rang at zoom 8. Basemap requests were interrupted
+during the handoff or browser closure. Full tile coverage was not tested.
+
+Listen for civ:discovery on document before page scripts run. The local test
+observed vertical_select, search with a result count and town_view, without
+the search text. The preview has no analytics transport or storage. Preserve
+consent controls before wiring events to any remote service.
