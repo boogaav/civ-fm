@@ -39,3 +39,13 @@ Run node api/build_localities.mjs before the clean diff check. On 2026-12-21
 all ten Node tests passed including static/Worker parity, accent handling,
 bad filters, draft exclusion and validation failures. Schema rollback passed.
 The new route was exercised in process only. Live smoke targets the old deployment.
+
+## Sprint 1 · directory preview, 2026-12-21
+Run node discover/build.mjs after the locality generator. Preview /discover/
+from a local HTTP server rooted at the checkout. Chrome at 360px and 1280px
+passed horizontal overflow, Mũi Né filtering, zero results and reset checks.
+Both towns remained visible without JavaScript. Clicking the Phan Rang map
+marker loaded the existing globe at 108.98858 E, 11.56432 N, zoom 8.
+WebKit launch stalled with a mismatched cached browser and was stopped.
+Physical phones and screen readers remain untested. All 12 Node tests and
+temporary database rollback passed. CI checks generated content and ID parity.
