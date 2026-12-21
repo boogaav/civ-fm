@@ -119,3 +119,16 @@ for all four routes and the populated synthetic school and experience
 responses. Both synthetic schemas rejected an injected availability field.
 These external checks are separate from dependency-free CI. No live Worker
 was changed or tested for this preview.
+
+## D07 static publication · 2026-12-21
+At 1c8ceeb, all 36 Node tests and the temporary PostgreSQL suite passed.
+The four generators left tracked HTML, API data, robots, llms and sitemap
+unchanged. Run node --test tests/index-policy.test.mjs for the focused checks.
+
+Temporary fixtures exercise indexing, reversion to preview and removal.
+Tests reject stale approvals, duplicate and unsafe paths, unlisted files,
+symlinks, stale internal links, and inconsistent canonical, Open Graph,
+JSON-LD or sitemap URLs. The repository check inventories discover/ and
+api/v1/. It checks the current generator markup and file names only. It
+cannot detect secrets inside allowed files or verify the deployed server,
+CDN, crawler behavior or other repository paths.
