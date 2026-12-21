@@ -89,3 +89,19 @@ The local test verified both headings, spot_view, no horizontal overflow,
 and the first area link with scripts disabled. The separate Phan Rang globe
 check reached zoom 8. Some tile requests were interrupted during navigation
 or teardown. No claim of full basemap coverage or deployed route testing.
+
+## D05 catalog contracts · 2026-12-21
+
+At bc06749 all 25 Node tests, script syntax checks, deterministic rebuilds
+and the disposable PostgreSQL rollback passed. The local Chrome check
+intercepted requests with in-memory HTML and the existing stylesheet at
+360 and 1280 pixels, with JavaScript disabled. School → lesson → school
+navigation passed at both widths without horizontal overflow.
+
+T-002 and T-004 cover canonical paths, markup escaping, expiry and parent
+withdrawal. T-007 uses synthetic December–February coverage, skill and
+unknown-field cases. T-010 checks anonymous Worker response and rejection
+paths in process. The positive result uses a synthetic catalog injected
+into the query function. No approved provider records exist and no merchant
+pages were written. Replace the empty-catalog assertions with approved-ID
+parity checks during the first real data review.

@@ -45,3 +45,24 @@ dates, and supporting source links. The static equivalent is api/v1/spots.json.
 An empty array means no matching reviewed records. Precision is area only.
 No coordinates, current access, safety, inventory or price are inferred.
 Never substitute the associated town location for a launch point.
+
+### School and experience lookup · development only
+
+- GET /v1/schools accepts an optional locality UUID.
+- GET /v1/experiences?month=2&skill=beginner accepts optional locality and
+  school UUIDs, month (1 through 12 without a leading zero) and skill
+  (beginner, intermediate or advanced). Filters combine with AND.
+- These anonymous read-only operations return a JSON results array and
+  Cache-Control no-store. Unsupported, malformed or repeated filters return
+  HTTP 400. An empty array means no matching approved records.
+- Missing season or skill data cannot satisfy a corresponding filter.
+  Months describe seasonal coverage only. No live availability, price,
+  booking or certification claims are supported.
+
+Both routes intentionally have zero approved records. The fixture-based
+HTML renderer only returns a Map in memory. Before adding any real school,
+verify identity, operations, permission scope, review window and source
+evidence. Confirm that the record is appropriate for public Git history.
+The inclusive UTC review window applies to each request. A withdrawn,
+expired or closed school suppresses its experiences. Static release also
+requires removing old files and clearing caches on withdrawal or expiry.
