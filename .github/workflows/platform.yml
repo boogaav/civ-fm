@@ -1,0 +1,34 @@
+name: Platform contracts
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [develop/civ-platform]
+permissions:
+  contents: read
+concurrency:
+  group: platform-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  foundation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: |
+          node --check app.js
+          node build_guide.mjs
+          node api/bake.mjs
+          node api/build_localities.mjs
+          node discover/build.mjs
+          node --check discover/atlas.js
+          node --check discover/events.js
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard -- discover api/v1)"
+          node --test
+      - run: bash tests/schema.sh

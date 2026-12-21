@@ -3,6 +3,7 @@
 // matches the dial. Run after changing channels or explanations:
 //   node build_guide.mjs
 import fs from "node:fs";
+import {policy} from "./discover/index-policy.mjs";
 
 const src = fs.readFileSync("explain.js", "utf8");
 const EXPLAIN = new Function(src.slice(0, src.indexOf("\n};", src.indexOf("const EXPLAIN")) + 3) + ";return EXPLAIN")();
@@ -169,7 +170,7 @@ Free, no key. Every answer names its sources and links back to the globe.
 const pages = ["", "guide/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "about/"];
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.map((p) => `  <url><loc>${SITE}/${p}</loc></url>`).join("\n")}
+${policy.sitemap(pages).map((p) => `  <url><loc>${SITE}/${p}</loc></url>`).join("\n")}
 </urlset>
 `);
 // shortcut: blanket allow, AI crawlers included on purpose (we want to be cited); /projects/ stays out

@@ -43,6 +43,25 @@ map.on("style.load", () => {
   if (sub && (CHANNELS[start].subs || []).some((s) => s.id === sub)) state.subs[start] = sub;
   tune(start);
   setStatus(LIVE);
+  const locality = qp.get("locality");
+  if (locality) {
+    getJSON("/api/v1/localities.json").then(({ features }) => {
+      if (state.interacted) return;
+      const point = features.find(f => f.id === locality);
+      if (!point) throw new Error("Unknown locality");
+      const [lng, lat] = point.geometry.coordinates;
+      state.interacted = true;
+      map.jumpTo({ center: [lng, lat], zoom: 8 });
+      map.addSource("locality-credit", {
+        type: "geojson", data: point,
+        attribution: '<a href="https://www.geonames.org/export/">GeoNames (CC BY)</a>'
+      });
+      map.addLayer({id: "locality-center", type: "circle", source: "locality-credit",
+        paint: {"circle-radius": 16, "circle-color": "#75ffbc", "circle-opacity": 0.35}});
+      return setHere(lat, lng);
+    }).catch(() => setStatus('Town unavailable · <a href="/discover/">Return to directory</a>'));
+    return;
+  }
   const c3 = (qp.get("c") || "").toUpperCase();
   if (/^[A-Z]{3}$/.test(c3)) loadFacts().then((f) => {
     const c = f.by3[c3];

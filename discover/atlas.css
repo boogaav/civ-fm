@@ -1,0 +1,54 @@
+* { box-sizing: border-box }
+body { margin: auto; width: min(1100px, 90%); background: #08191e; color: #f3fcf8; font: 17px/1.5 system-ui, sans-serif }
+header, .place { display: flex; justify-content: space-between; align-items: center; gap: 12px }
+header { padding: 24px 0; border-bottom: 1px solid #345055; font-size: 14px }
+header a { font-size: 21px; font-weight: 850; letter-spacing: -.04em; text-decoration: none; color: inherit }
+main { display: grid; grid-template-columns: 2fr 3fr; align-items: center; gap: 7%; margin: 8vh 0 }
+.kicker, label { display: block; font: 600 12px/1.5 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .1em; color: #a7f9cf }
+h1 { font-size: clamp(52px, 6vw, 80px); letter-spacing: -.065em; line-height: 1; margin: 16px 0 }
+p, small, header span, figcaption { color: #bad2d3 }
+label { margin: 28px 0 0 }
+input, select { display: block; width: 100%; margin: 7px 0; background: #11282d; border: 1px solid #547378; padding: 13px; border-radius: 10px; color: white; font: 16px system-ui }
+input::placeholder { color: #abc3c6 }
+ul { list-style: none; padding: 0 }
+li { border-bottom: 1px solid #345055; padding: 6px 0 18px }
+a { color: #a7f9cf; text-underline-offset: 3px }
+.place { min-height: 48px; text-decoration: none; font-size: 14px }
+strong { font-size: 23px; color: #fff }
+.coords { font: 14px/1.7 ui-monospace, monospace }
+figure { margin: 0; min-width: 0 }
+svg { display: block; width: 100%; background: #0a3345; border-radius: 20px }
+svg a { fill: #b6ffcf; font-size: 21px; font-weight: 700 }
+svg a text { stroke: #123437; stroke-width: 5; paint-order: stroke }
+figcaption { margin-top: 14px; font-size: 13px }
+a:hover, a:hover strong { color: white; text-decoration: underline }
+svg a:hover, svg a:focus { fill: #ffdf80 }
+:focus-visible { outline: 3px solid #ffdf80; outline-offset: 3px }
+[hidden], .filtered { display: none }
+@media (max-width: 760px) {
+  main { display: flex; flex-direction: column; align-items: stretch; margin: 24px 0 }
+  header span { font-size: 12px }
+}
+nav, dt { font-size: 14px; color: #bad2d3 }
+dd { margin: 3px 0 14px }
+h2 { font-size: 20px; margin: 30px 0 0 }
+.globe { display: inline-block; background: #a7f9cf; color: #08191e; padding: 13px 18px; border-radius: 10px; font-weight: 650; text-decoration: none }
+.globe:hover { background: #d1ffe7; color: #08191e }
+svg a[aria-current] { fill: #ffdf80 }
+.town-link { display: inline-block; padding: 10px 0; font-size: 15px }
+.town-link + small { display: block }
+
+.filters { display: grid; grid-template-columns: minmax(140px, 1fr) minmax(0, 1.25fr); gap: 10px }
+.filters select { height: 48px; padding: 0 8px }
+.filters input { height: 48px }
+@media (max-width: 390px) {
+  .filters { grid-template-columns: 1fr }
+  .filters label { margin-top: 8px }
+}
+body[data-spot] nav { margin: 28px 0 0 }
+.notes { padding: clamp(18px, 4vw, 42px); background: #11282d; border-radius: 20px }
+.notes h2:first-child { margin-top: 0 }
+footer { padding: 24px 0; border-top: 1px solid #345055 }
+@media (max-width: 760px) {
+  .notes { margin-top: 28px }
+}
