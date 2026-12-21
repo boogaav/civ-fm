@@ -66,3 +66,28 @@ evidence. Confirm that the record is appropriate for public Git history.
 The inclusive UTC review window applies to each request. A withdrawn,
 expired or closed school suppresses its experiences. Static release also
 requires removing old files and clearing caches on withdrawal or expiry.
+
+## Discovery OpenAPI · development preview
+The Worker index links GET /v1/openapi.json. Its OpenAPI 3.1 document covers
+the four anonymous discovery reads only. The server URL resolves against
+the Worker origin. When using the [static copy](../api/v1/openapi.json)
+offline, configure the client with a local preview Worker origin. Pages
+serves files and cannot process these query parameters.
+
+Generate the checked-in copy with `node api/build_localities.mjs`. Edit
+`api/worker/src/discovery-contract.js` and the corresponding route together.
+Keep the schema version independent of the civic API version. Additive
+fields require a contract update because response objects reject extra
+properties. Keep breaking changes off the existing v1 paths.
+
+Example reads against the preview Worker
+
+```http
+GET /v1/localities?country=VN&vertical=kitesurfing
+GET /v1/spots?q=My%20Hoa
+GET /v1/schools?locality=1e47466d-b38f-4b5a-b474-3449a07643f9
+GET /v1/experiences?month=2&skill=beginner
+```
+
+No deployed discovery contract is assumed. Never infer availability from
+season, or interpret a locality centroid as an access point.

@@ -105,3 +105,17 @@ paths in process. The positive result uses a synthetic catalog injected
 into the query function. No approved provider records exist and no merchant
 pages were written. Replace the empty-catalog assertions with approved-ID
 parity checks during the first real data review.
+
+## D06 discovery contract · 2026-12-21
+At baf3c5d all 31 Node tests, generator and syntax checks, and temporary
+PostgreSQL rollback passed. The Node suite compares the static contract to
+the in-process Worker, exercises each filter, rejects duplicates, checks
+unknown parameters and unsupported methods, and compares response fields.
+
+Independent local checks used Swagger Parser 13.1.0 and Ajv 8.20.0 with
+ajv-formats 3.0.1 installed outside the repository. The parser accepted the
+document. After dereferencing, Ajv 2020 validated HTTP 200 and 400 bodies
+for all four routes and the populated synthetic school and experience
+responses. Both synthetic schemas rejected an injected availability field.
+These external checks are separate from dependency-free CI. No live Worker
+was changed or tested for this preview.
