@@ -3,17 +3,11 @@
 // Inputs: festivals/raw_*.json, festivals/data.json (published confirmation
 // flag and page), festivals/evidence.json, festivals/policy.json.
 // Usage: node api/build_occurrences.mjs   (deterministic: no clock, no network)
-import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { stableId } from "./ids.mjs";
 import { diff, project } from "./worker/src/occurrences.js";
 
 const read = path => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
-// Stable IDs: a name-based UUID (v5 layout) of a key that survives renames and date moves.
-export function stableId(key) {
-  const h = createHash("sha1").update("civ.fm:" + key).digest("hex");
-  return [h.slice(0, 8), h.slice(8, 12), "5" + h.slice(13, 16), "8" + h.slice(17, 20), h.slice(20, 32)].join("-");
-}
-
 const countries = new Map(read("../vendor/world-countries.json").map(c => [c.cca3, c]));
 const published = new Map(read("../festivals/data.json").map(f => [f.slug, f]));
 const dir = new URL("../festivals/", import.meta.url);

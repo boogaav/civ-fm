@@ -10,7 +10,7 @@ export function item(o) {
   return `<li${off ? ' class="off"' : ""}>
 <time datetime="${o.start}">${esc(range(o.start, o.end))}</time>
 <div><strong>${name}</strong>${off ? ' <b class="tag bad">Cancelled</b>' : o.certainty === "confirmed" ? "" : ' <b class="tag">Dates not confirmed</b>'}
-<span>${esc(o.place.name)}, ${esc(o.place.countryName)}${o.distanceKm === undefined ? "" : " · " + o.distanceKm + " km"} · <a href="${esc(o.evidence[0].url)}" target="_blank" rel="noopener">source</a></span></div>
+<span>${esc(o.place.name)}, ${esc(o.place.locality ? o.place.locality + ", " : "")}${esc(o.place.countryName)}${o.distanceKm === undefined ? "" : " · " + o.distanceKm + " km"} · <a href="${esc(o.evidence[0].url)}" target="_blank" rel="noopener">${esc(o.evidence[0].label ?? "source")}</a></span></div>
 </li>`;
 }
 export const list = rows => rows.map(item).join("\n");

@@ -2,11 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import worker from "../api/worker/src/index.js";
-import {diff, getCoverage, getOccurrence, project, searchOccurrences} from "../api/worker/src/occurrences.js";
-import {stableId} from "../api/build_occurrences.mjs";
+import {diff, getCoverage, getOccurrence, merge, project, searchOccurrences} from "../api/worker/src/occurrences.js";
+import {stableId} from "../api/ids.mjs";
 import {list} from "../embed/events/render.js";
 
-const data = JSON.parse(readFileSync("api/v1/occurrences.json", "utf8"));
+const file = name => JSON.parse(readFileSync("api/v1/" + name, "utf8"));
+const festivals = file("occurrences.json"), barcelona = file("occurrences-es-barcelona.json");
+const data = merge(festivals, barcelona);
 const html = readFileSync("embed/events/index.html", "utf8");
 const TODAY = "2027-06-01";
 const find = (query, today = TODAY, source = data) => searchOccurrences(source, new URLSearchParams(query), today);
@@ -20,12 +22,19 @@ const row = (slug, patch = {}) => ({
 });
 const checks = {checked: "2027-05-20", records: {a: {source: {status: 200, date_found: true}, official: {status: 200, date_found: false}}}};
 const open = {withdrawnEvents: [], withdrawnSources: []};
-const build = (rows, policy = open) => project(rows, checks, policy);
+const build = (rows, policy = open) => merge(project(rows, checks, policy));
 
 test("published projection is the generator's output and carries evidence on every record", () => {
-  assert.ok(data.results.length >= 100);
+  assert.ok(festivals.results.length >= 100 && barcelona.results.length >= 1000);
   assert.equal(new Set(data.results.map(o => o.id)).size, data.results.length);
-  for (const o of data.results) {
+  for (const o of barcelona.results) {
+    assert.equal(o.evidence[0].license, "CC BY 4.0");
+    assert.match(o.evidence[0].label, /Ajuntament de Barcelona/);
+    assert.ok(o.place.precision === "address" && Math.abs(o.place.latitude - 41.4) < 0.2 && Math.abs(o.place.longitude - 2.15) < 0.25 && o.end >= barcelona.retrieved);
+    assert.ok(Date.parse(o.end) - Date.parse(o.start) <= 120 * 864e5);
+  }
+  assert.match(list(barcelona.results.slice(0, 1)), /Ajuntament de Barcelona, CC BY 4\.0<\/a>/);
+  for (const o of festivals.results) {
     assert.equal(o.id, stableId("festival:" + o.slug + ":" + o.edition));
     assert.ok(o.evidence.length && o.evidence.every(e => e.url.startsWith("https://")));
     assert.ok(["confirmed", "estimated"].includes(o.certainty) && ["scheduled", "cancelled"].includes(o.status));
@@ -49,9 +58,11 @@ test("date range is local, from inclusive and to exclusive, matched by overlap",
   assert.deepEqual(names({from: "2027-07-01", to: "2027-07-09"}), []);         // to is exclusive
   assert.deepEqual(names({from: "2027-07-01", to: "2027-07-10"}), ["a"]);
   assert.deepEqual(names({from: "2028-01-01", to: "2028-01-05"}), ["b"]);      // crosses the year
+  assert.deepEqual(names({from: "2027-07-10", to: "2027-07-12", starting: "true"}), []);   // began before the range
+  assert.deepEqual(names({from: "2027-07-09", to: "2027-07-12", starting: "true"}), ["a"]);
   assert.deepEqual(names({}), ["a"]);                                           // default: 90 days from today
   for (const q of [{from: "2027-02-30"}, {from: "2027-07-02", to: "2027-07-02"}, {to: "2031-01-01"}, {limit: "0"},
-    {limit: "101"}, {radius_km: "5"}, {near: "91,0"}, {near: "1"}, {country: "PRT"}, {certainty: "maybe"}, {cursor: "x"}, {bogus: "1"}])
+    {limit: "101"}, {radius_km: "5"}, {near: "91,0"}, {near: "1"}, {country: "PRT"}, {certainty: "maybe"}, {starting: "1"}, {category: "Music"}, {cursor: "x"}, {bogus: "1"}])
     assert.throws(() => find(q, TODAY, set), {status: 400}, JSON.stringify(q));
   assert.throws(() => searchOccurrences(set, new URLSearchParams("country=PT&country=ES"), TODAY), {status: 400});
 });
@@ -113,7 +124,7 @@ test("cursor pages are stable and complete", () => {
 });
 
 test("Worker REST, MCP and the widget return the same records for one query", async t => {
-  const files = {"/api/v1/occurrences.json": "api/v1/occurrences.json", "/api/v1/changes.json": "api/v1/changes.json"};
+  const files = Object.fromEntries(["occurrences.json", "occurrences-es-barcelona.json", "changes.json"].map(f => ["/api/v1/" + f, "api/v1/" + f]));
   t.mock.method(globalThis, "fetch", async url => {
     const file = files[new URL(url).pathname];
     return file ? new Response(readFileSync(file)) : new Response("", {status: 404});
@@ -138,8 +149,11 @@ test("Worker REST, MCP and the widget return the same records for one query", as
   assert.equal((await (await get("/v1/changes?since=2026-01-01")).json()).results.length,
     JSON.parse(readFileSync("api/v1/changes.json", "utf8")).results.length);
   // the widget imports the same module and file, and its prebuilt list is that query at the data date
-  assert.ok(html.includes('from "../../api/worker/src/occurrences.js"') && html.includes('fetch("../../api/v1/occurrences.json")'));
-  const prebuilt = find({limit: "100"}, data.retrieved).results;
+  assert.ok(html.includes('import("../../api/worker/src/occurrences.js")') && html.includes('"../../api/v1/occurrences-es-barcelona.json"'));
+  const city = await (await get("/v1/occurrences?near=41.39,2.17&radius_km=10&category=music&from=2027-01-10&to=2027-01-17&limit=5")).json();
+  assert.deepEqual(city, find({near: "41.39,2.17", radius_km: "10", category: "music", from: "2027-01-10", to: "2027-01-17", limit: "5"}));
+  assert.ok(city.results.length === 5 && city.nextCursor && /Barcelona city agenda/.test(city.coverage.scope));
+  const prebuilt = find({limit: "100"}, festivals.retrieved, merge(festivals)).results;
   assert.ok(html.includes(list(prebuilt)));
   assert.equal((html.match(/<li[ >]/g) ?? []).length, prebuilt.length);
   assert.ok(html.includes('content="noindex,follow"') && html.includes("<noscript>"));
