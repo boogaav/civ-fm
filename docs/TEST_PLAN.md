@@ -57,7 +57,7 @@ coordinates, source links, canonical metadata and Place JSON-LD. It also
 rejects leftover town folders. Temporary PostgreSQL rollback passed.
 
 In local Chrome at 360px and 1280px, switch to Kitesurfing and check that
-no unverified results appear. Switch back to All towns, search for Mũi Né,
+only reviewed destinations appear. Switch back to All towns, search for Mũi Né,
 follow the town guide, then the Phan Rang link. Both pages fit without
 horizontal scroll. With JS disabled the Phan Rang page remained reachable.
 The globe centered at Phan Rang at zoom 8. Basemap requests were interrupted
@@ -67,3 +67,12 @@ Listen for civ:discovery on document before page scripts run. The local test
 observed vertical_select, search with a result count and town_view, without
 the search text. The preview has no analytics transport or storage. Preserve
 consent controls before wiring events to any remote service.
+
+## Destination activity review · 2026-12-21
+At a52ffb9 all 16 Node tests passed. The temporary database rollback and
+generator parity checks passed. In local Chrome at 360 and 1280 pixels,
+Kitesurfing returned two destinations. Searching Mỹ Hòa narrowed the pins
+and directory to Phan Rang. Both town guides remained navigable, including
+the Phan Rang link without JavaScript. The globe centered on the town at
+zoom 8. Some tile requests were aborted during navigation or teardown.
+No claim of full tile coverage, deployed API behavior or launch verification.
