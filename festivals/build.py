@@ -363,7 +363,7 @@ open(os.path.join(HERE, "index.html"), "w").write(hub)
 
 json.dump([{"slug": r["slug"], "name": r["name"], "city": r["city"], "country": r["country"], "iso3": r.get("iso3"), "lat": r["lat"], "lng": r["lng"],
             "start": r["start"], "end": r["end"], "region": region(r), "month": r["_s"].month, "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
-            "website": r.get("website"), "color": colour(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+            "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     f"  <url><loc>{SITE}/festivals/</loc><lastmod>{TODAY}</lastmod></url>\n" +
     "".join(f"  <url><loc>{SITE}/festivals/{r['slug']}/</loc><lastmod>{TODAY}</lastmod></url>\n" for r in live) + "</urlset>\n")

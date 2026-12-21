@@ -47,7 +47,7 @@ async function site(path, ttl = 3600) {
   if (hit && Date.now() - hit.t < ttl * 1000) return hit.v;
   // only successes stay long; a missing file is re-checked within a minute
   // (?c=3 bumps the edge cache key past 404s cached before this rule)
-  const r = await fetch(SITE + path + "?c=3", { cf: { cacheTtlByStatus: { "200-299": ttl, "404": 60, "500-599": 0 }, cacheEverything: true } });
+  const r = await fetch(SITE + path + "?c=4", { cf: { cacheTtlByStatus: { "200-299": ttl, "404": 60, "500-599": 0 }, cacheEverything: true } });
   if (!r.ok) throw new Error(`${path}: ${r.status}`);
   const v = path.endsWith(".json") ? await r.json() : await r.text();
   mem.set(path, { t: Date.now(), v });
@@ -275,6 +275,39 @@ async function uaSearch(qs, limit = 20) {
     .slice(0, limit).map((t) => ({ ...uaBrief(t), in: t.parent && by.get(t.parent)?.name.uk }));
 }
 
+/* ---------------- music festivals ---------------- */
+
+const festOut = (f) => ({ name: f.name, slug: f.slug, city: f.city, country: f.country, iso3: f.iso3, start: f.start, end: f.end,
+  dates_confirmed: f.confirmed, genres: f.genres, daily_capacity: f.capacity, founded: f.founded ?? null, note: f.note ?? null,
+  official_site: f.website, dates_source: f.source ?? null, lat: f.lat, lng: f.lng, guide: `${SITE}/festivals/${f.slug}/` });
+const FEST_REGION = { europe: "europe", us: "na", usa: "na", "north america": "na", canada: "na", "latin america": "latam", latam: "latam", "south america": "latam",
+  asia: "asia", oceania: "oceania", australia: "oceania", africa: "mea", "middle east": "mea" };
+async function festivals({ region, country, month, genre, q, from, to, confirmed_only, limit } = {}) {
+  let rows = await site("/festivals/data.json", 3600);
+  const c = country ? await need(country) : null;
+  const reg = region ? FEST_REGION[norm(region)] : null;
+  if (region && !reg) throw fail(400, `Unknown region. Use one of: ${[...new Set(Object.keys(FEST_REGION))].join(", ")}.`);
+  const mo = month ? (Number(month) || ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"].indexOf(norm(month).slice(0, 3)) + 1) : null;
+  if (month && !(mo >= 1 && mo <= 12)) throw fail(400, "month must be 1-12 or a month name.");
+  const g = genre && norm(genre), n = q && norm(q);
+  rows = rows.filter((f) => (!c || f.iso3 === c.cca3) && (!reg || f.region === reg) && (!mo || f.month === mo) &&
+    (!g || f.genres.some((x) => norm(x).includes(g))) && (!n || norm(f.name).includes(n) || norm(f.city).includes(n)) &&
+    (!from || f.end >= from) && (!to || f.start <= to) && (!confirmed_only || f.confirmed));
+  return { count: rows.length, festivals: rows.slice(0, Math.min(200, Number(limit) || 50)).map(festOut),
+    note: "dates_confirmed false means the organiser has not announced dates yet; the dates are estimated from past editions.",
+    map_and_timeline: `${SITE}/festivals/`, source: "CIV FM festival guide, each festival's dates_source" };
+}
+async function festival(slug) {
+  const rows = await site("/festivals/data.json", 3600), n = norm(slug);
+  const f = rows.find((x) => x.slug === String(slug).toLowerCase()) || rows.find((x) => norm(x.name) === n) || rows.find((x) => norm(x.name).includes(n));
+  if (!f) throw fail(404, `No festival matches "${slug}". List them with /v1/festivals.`);
+  const d = (a, b) => { const p = Math.PI / 180, h = Math.sin((b.lat - a.lat) * p / 2) ** 2 + Math.cos(a.lat * p) * Math.cos(b.lat * p) * Math.sin((b.lng - a.lng) * p / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
+  return { ...festOut(f),
+    same_dates: rows.filter((x) => x !== f && x.start <= f.end && x.end >= f.start).slice(0, 8).map((x) => ({ name: x.name, city: x.city, country: x.country, start: x.start, end: x.end })),
+    nearest: rows.filter((x) => x !== f).sort((a, b) => d(f, a) - d(f, b)).slice(0, 5).map((x) => ({ name: x.name, city: x.city, country: x.country, start: x.start, km: Math.round(d(f, x)) })),
+    travel: { visa: `${SITE}/passport/#${f.iso3}`, safety_and_emergency: `${SITE}/plan/#${f.iso3}` } };
+}
+
 /* ---------------- MCP (Streamable HTTP, stateless JSON responses) ---------------- */
 
 const TOOLS = [
@@ -296,6 +329,12 @@ const TOOLS = [
   { name: "constitutions_with_topic", description: "Which national constitutions in force cover a topic (Constitute Project's coding), e.g. 'right to health care', 'death penalty', 'term limits', 'official language'.",
     inputSchema: { type: "object", properties: { topic: { type: "string" } }, required: ["topic"] },
     run: (env, a) => constitutionTopic(a.topic) },
+  { name: "list_festivals", description: "Major music festivals worldwide in the next 12 months, with dates (confirmed or estimated), city, country, genres, capacity and official site. Filter by region (europe, us, latin america, asia, oceania, africa, middle east), country, month, genre, name or city, or a date range.",
+    inputSchema: { type: "object", properties: { region: { type: "string" }, country: { type: "string" }, month: { type: "string", description: "1-12 or a month name" }, genre: { type: "string" }, q: { type: "string", description: "festival name or city" }, from: { type: "string", description: "YYYY-MM-DD" }, to: { type: "string", description: "YYYY-MM-DD" }, confirmed_only: { type: "boolean" }, limit: { type: "integer", default: 50, maximum: 200 } } },
+    run: (env, a) => festivals(a) },
+  { name: "get_festival", description: "One music festival by name or slug: dates and whether they are confirmed, place and coordinates, capacity, official site, festivals on the same dates, the nearest festivals, and visa and safety links for the country.",
+    inputSchema: { type: "object", properties: { festival: { type: "string", description: "Name or slug, e.g. 'Glastonbury', 'tomorrowland'" } }, required: ["festival"] },
+    run: (env, a) => festival(a.festival) },
 ];
 
 async function mcp(req, env) {
@@ -350,6 +389,8 @@ const INDEX = {
     "GET /v1/links/{country}?type=trade|migration": "strongest partners",
     "GET /v1/constitution/{country}?q=freedom of speech": "search the constitution's text",
     "GET /v1/topic?q=right to health": "which constitutions cover a topic",
+    "GET /v1/festivals?region=europe&month=jul&genre=rock": "music festivals in the next 12 months; also country, q, from, to, confirmed_only",
+    "GET /v1/festivals/{name or slug}": "one festival, with overlapping and nearest festivals",
     "GET /v1/ua/territories?q=Бровари": "Ukraine: find any region, district, community or village (no q: the 27 regions)",
     "GET /v1/ua/territories/{KATOTTG}": "Ukraine: one unit with its parents and children (31,428 units)",
   },
@@ -376,6 +417,8 @@ export default {
       if (p === "/v1/rank") return json(await rank(env, { indicator: q.get("indicator"), order: q.get("order") || "desc", limit: q.get("limit"), region: q.get("region") }), 200, 3600);
       if ((m = p.match(/^\/v1\/links\/(.+)$/))) return json(await links(m[1], q.get("type") || "trade"), 200, 3600);
       if ((m = p.match(/^\/v1\/constitution\/(.+)$/))) return json(await constitutionSearch(m[1], q.get("q") || "", Math.min(30, Number(q.get("limit")) || 8)), 200, 3600);
+      if (p === "/v1/festivals") return json(await festivals({ region: q.get("region"), country: q.get("country"), month: q.get("month"), genre: q.get("genre"), q: q.get("q"), from: q.get("from"), to: q.get("to"), confirmed_only: q.get("confirmed_only") === "true", limit: q.get("limit") }), 200, 3600);
+      if ((m = p.match(/^\/v1\/festivals\/(.+)$/))) return json(await festival(m[1]), 200, 3600);
       if (p === "/v1/topic") return json(await constitutionTopic(q.get("q") || ""), 200, 3600);
       if (p === "/v1/ua/territories" && !q.get("q")) return json((await uaTree()).rows.filter((t) => t.level === "region").map(uaBrief), 200, 86400);
       if (p === "/v1/ua/territories") return json(await uaSearch(q.get("q") || "", Math.min(100, Number(q.get("limit")) || 20)), 200, 3600);

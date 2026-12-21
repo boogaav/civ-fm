@@ -19,7 +19,11 @@ assert.equal(d.links.migration.emigrants_live_in[0].iso3, "RUS");
 
 d = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "smoke", version: "1" } });
 assert.equal(d.result.serverInfo.name, "civ-fm");
-d = await rpc("tools/list", {}); assert.equal(d.result.tools.length, 6);
+d = await rpc("tools/list", {}); assert.equal(d.result.tools.length, 8);
+d = await rpc("tools/call", { name: "list_festivals", arguments: { region: "europe", month: "jun" } }); assert.ok(d.result.structuredContent.count >= 5, "June festivals in Europe");
+d = await rpc("tools/call", { name: "get_festival", arguments: { festival: "Glastonbury" } }); assert.equal(d.result.structuredContent.country, "United Kingdom");
+[s, d] = await get("/v1/festivals?country=USA&limit=3"); assert.equal(d.festivals.length, 3);
+[s, d] = await get("/v1/festivals/nonexistent-fest"); assert.equal(s, 404);
 d = await rpc("tools/call", { name: "rank_countries", arguments: { indicator: "gdp_per_capita_ppp", limit: 3 } }); assert.equal(d.result.structuredContent.results.length, 3);
 d = await rpc("tools/call", { name: "get_country_profile", arguments: { country: "Nowhere" } }); assert.equal(d.result.isError, true);
 console.log("civfm-api smoke: all checks passed");
