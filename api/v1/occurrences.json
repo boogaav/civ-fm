@@ -216,6 +216,49 @@
    "page": "https://civ.fm/celebrations/carnivals/harbin-ice-and-snow-festival/"
   },
   {
+   "id": "b9fe158c-5c23-55f8-80be-b66487b01839",
+   "eventId": "ddd0996c-59ce-57cb-8ef8-a5ffa94295e7",
+   "slug": "ces",
+   "name": "CES",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "consumer electronics",
+    "trade show",
+    "tech"
+   ],
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Las Vegas",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -115.14,
+    "latitude": 36.17,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ces.tech/",
+   "evidence": [
+    {
+     "url": "https://www.ces.tech/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/ces/"
+  },
+  {
    "id": "864aea29-e7a5-5645-8c15-128ddd1f6733",
    "eventId": "0bdd00cd-c1d0-5857-8433-1300023a8b65",
    "slug": "genna-lalibela",
@@ -256,6 +299,49 @@
     }
    ],
    "page": "https://civ.fm/gatherings/wellness/genna-lalibela/"
+  },
+  {
+   "id": "8941562f-90ae-5348-8655-5b18728bcac5",
+   "eventId": "ad55fa89-74c2-54fa-8f02-62fd02ed04ee",
+   "slug": "ocean-race-alicante",
+   "name": "The Ocean Race 2027: Alicante Grand Start",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "round the world"
+   ],
+   "start": "2027-01-08",
+   "end": "2027-01-17",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Alicante",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -0.48,
+    "latitude": 38.35,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.theoceanrace.com/",
+   "evidence": [
+    {
+     "url": "https://www.theoceanrace.com/en/route",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/ocean-race-alicante/"
   },
   {
    "id": "866aecf7-6c66-5ce8-8401-df4dca148048",
@@ -511,6 +597,49 @@
     }
    ],
    "page": "https://civ.fm/gatherings/wellness/gangasagar-mela/"
+  },
+  {
+   "id": "9ef8454f-b657-50be-813f-c10c87ebe896",
+   "eventId": "84807a91-54df-50ff-85e0-153b658d15f9",
+   "slug": "evo-singapore",
+   "name": "Evo Singapore",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "esports",
+    "fighting games",
+    "tournament"
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Singapore",
+    "country": "SG",
+    "countryName": "Singapore",
+    "longitude": 103.86,
+    "latitude": 1.283,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://evosingapore.gg/",
+   "evidence": [
+    {
+     "url": "https://evosingapore.gg/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/evo-singapore/"
   },
   {
    "id": "a43d0cc6-6b81-5520-8f25-e7895e562edc",
@@ -1023,6 +1152,92 @@
    "page": "https://civ.fm/music/festivals/lollapalooza-india/"
   },
   {
+   "id": "7163518c-1bb0-59f0-8824-37f52ce7caba",
+   "eventId": "5fb6e86e-1e27-5cc5-8f88-168361f6f20c",
+   "slug": "boot-dusseldorf",
+   "name": "boot Düsseldorf",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "boat show",
+    "watersports",
+    "exhibition"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Düsseldorf",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.74,
+    "latitude": 51.26,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.boot.de/",
+   "evidence": [
+    {
+     "url": "https://www.boot.de/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/boot-dusseldorf/"
+  },
+  {
+   "id": "83dcac5f-4d20-50b8-81bf-4f4f5ae48a5d",
+   "eventId": "cd8121ab-e91d-580b-8a0a-e1fb2accd333",
+   "slug": "sailgp-hong-kong",
+   "name": "American Express Hong Kong Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hong Kong",
+    "country": "HK",
+    "countryName": "Hong Kong",
+    "longitude": 114.21,
+    "latitude": 22.31,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/races/2027/hong-kong-sail-grand-prix/overview/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-hong-kong/"
+  },
+  {
    "id": "c59bb450-3673-5560-8989-9b36ad1f0a22",
    "eventId": "921b31bf-c359-5a1e-87a7-a91a201ea4b0",
    "slug": "venice-carnival",
@@ -1150,6 +1365,49 @@
     }
    ],
    "page": "https://civ.fm/celebrations/carnivals/up-helly-aa/"
+  },
+  {
+   "id": "380fc21b-0d8a-5bd7-8c5a-03110c2c3148",
+   "eventId": "23e61387-b544-53e0-87d8-fc150d9df789",
+   "slug": "kiwiburn",
+   "name": "Kiwiburn",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "regional burn",
+    "art",
+    "community"
+   ],
+   "start": "2027-01-27",
+   "end": "2027-02-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hunterville",
+    "country": "NZ",
+    "countryName": "New Zealand",
+    "longitude": 175.57,
+    "latitude": -39.94,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://kiwiburn.com/",
+   "evidence": [
+    {
+     "url": "https://kiwiburn.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/kiwiburn/"
   },
   {
    "id": "545bbc2f-ecd8-5e40-87b2-823e3dceed6a",
@@ -1365,6 +1623,92 @@
    "page": "https://civ.fm/arts/film/goteborg-film-festival/"
   },
   {
+   "id": "3b4a4b9d-522e-5109-8328-41282c9ec045",
+   "eventId": "b0aed4cb-64b1-5596-85ce-25d2455a41e0",
+   "slug": "fosdem",
+   "name": "FOSDEM",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "open source",
+    "developer conference",
+    "community"
+   ],
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Brussels",
+    "country": "BE",
+    "countryName": "Belgium",
+    "longitude": 4.38,
+    "latitude": 50.81,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fosdem.org/",
+   "evidence": [
+    {
+     "url": "https://fosdem.org/2027/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/fosdem/"
+  },
+  {
+   "id": "09440dd7-a902-5a21-8748-b9ad4794fd79",
+   "eventId": "b70ff4d2-a104-53aa-8152-1137ea09a1ff",
+   "slug": "web-summit-qatar",
+   "name": "Web Summit Qatar",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "startup",
+    "tech conference",
+    "investors"
+   ],
+   "start": "2027-01-31",
+   "end": "2027-02-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Doha",
+    "country": "QA",
+    "countryName": "Qatar",
+    "longitude": 51.53,
+    "latitude": 25.29,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://qatar.websummit.com/",
+   "evidence": [
+    {
+     "url": "https://qatar.websummit.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/web-summit-qatar/"
+  },
+  {
    "id": "45642459-ce92-5ef3-8408-420464925260",
    "eventId": "53f4b0fb-6418-58ea-8d13-dbd2eccffd4b",
    "slug": "marcialonga",
@@ -1493,6 +1837,49 @@
    "page": "https://civ.fm/food/festivals/madrid-fusion/"
   },
   {
+   "id": "e849b067-4c36-574e-8914-f550626d85a2",
+   "eventId": "7a414cc2-76ae-5355-8ebe-858c85103109",
+   "slug": "consensus-hong-kong",
+   "name": "Consensus Hong Kong",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "crypto",
+    "blockchain",
+    "finance"
+   ],
+   "start": "2027-02-01",
+   "end": "2027-02-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hong Kong",
+    "country": "HK",
+    "countryName": "Hong Kong",
+    "longitude": 114.17,
+    "latitude": 22.28,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://consensus-hongkong.coindesk.com/",
+   "evidence": [
+    {
+     "url": "https://consensus-hongkong.coindesk.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/consensus-hong-kong/"
+  },
+  {
    "id": "c1de737a-606b-5480-8b69-d4cd6e6dd7fe",
    "eventId": "2ad0ddc2-8c80-5301-8dd8-5f261961c369",
    "slug": "seoul-fashion-week-fw27",
@@ -1618,6 +2005,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/india-art-fair/"
+  },
+  {
+   "id": "6391e68c-ae26-5643-86b1-048acdb59904",
+   "eventId": "f79819fd-8bcc-59b7-8136-9e0f6cc01ae3",
+   "slug": "iem-krakow",
+   "name": "IEM Kraków",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "esports",
+    "counter-strike",
+    "tournament"
+   ],
+   "start": "2027-02-04",
+   "end": "2027-02-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Kraków",
+    "country": "PL",
+    "countryName": "Poland",
+    "longitude": 19.992,
+    "latitude": 50.067,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.intelextrememasters.com/",
+   "evidence": [
+    {
+     "url": "https://www.intelextrememasters.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/iem-krakow/"
   },
   {
    "id": "7e7033f9-15df-5dee-8d8f-d05555747877",
@@ -2256,6 +2686,49 @@
    "page": "https://civ.fm/sport/traditional/royal-shrovetide-football/"
   },
   {
+   "id": "0674a3d6-6a98-55b5-8525-32daf6ccedf7",
+   "eventId": "c5c95e8b-8349-5cc8-8cd9-625e8ae38b4e",
+   "slug": "miami-boat-show",
+   "name": "Miami International Boat Show",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "boat show",
+    "yachts",
+    "exhibition"
+   ],
+   "start": "2027-02-10",
+   "end": "2027-02-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Miami",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -80.19,
+    "latitude": 25.76,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.miamiboatshow.com/",
+   "evidence": [
+    {
+     "url": "https://www.miamiboatshow.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/miami-boat-show/"
+  },
+  {
    "id": "1956ffad-3420-5bd7-850d-263f98d6cda5",
    "eventId": "a4326b68-95a9-51e7-8740-9bb150fe1a69",
    "slug": "berlinale",
@@ -2340,6 +2813,49 @@
     }
    ],
    "page": "https://civ.fm/gatherings/wellness/lourdes-feast/"
+  },
+  {
+   "id": "cbad1300-ad77-5426-8bbe-ebf6e108f776",
+   "eventId": "eb84a5ec-9ccb-5e16-8db8-52ec416aef1b",
+   "slug": "frostburn",
+   "name": "Frostburn",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "regional burn",
+    "winter",
+    "camping"
+   ],
+   "start": "2027-02-11",
+   "end": "2027-02-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Masontown",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -79.8,
+    "latitude": 39.55,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.frostburn.org/",
+   "evidence": [
+    {
+     "url": "https://www.frostburn.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/frostburn/"
   },
   {
    "id": "c190c78e-83b0-5d81-8706-40af984cc95b",
@@ -2808,6 +3324,92 @@
    "page": "https://civ.fm/music/festivals/edc-mexico/"
   },
   {
+   "id": "11dddde2-3011-5573-8ab2-30f1aad81f6a",
+   "eventId": "955e03c6-5181-567d-8315-a1a2870e455b",
+   "slug": "sailgp-perth",
+   "name": "Perth Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Perth",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 115.86,
+    "latitude": -31.95,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-perth/"
+  },
+  {
+   "id": "ce97d740-4d1c-5213-8ee8-d4f973d7a31e",
+   "eventId": "b2bed13b-062b-5bce-8487-2431077ba7b2",
+   "slug": "ocean-race-auckland",
+   "name": "The Ocean Race 2027: Auckland stopover",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "round the world"
+   ],
+   "start": "2027-02-20",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Auckland",
+    "country": "NZ",
+    "countryName": "New Zealand",
+    "longitude": 174.76,
+    "latitude": -36.84,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.theoceanrace.com/",
+   "evidence": [
+    {
+     "url": "https://www.theoceanrace.com/en/route",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/ocean-race-auckland/"
+  },
+  {
    "id": "d706a647-9afb-56ac-83a8-cd259af1ae7e",
    "eventId": "fd82e835-449f-523c-85f6-d4ca8d543cc9",
    "slug": "daytona-500",
@@ -2891,6 +3493,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/vina-del-mar-international-song-festival/"
+  },
+  {
+   "id": "0c64f0fc-8ce5-5191-84bd-8c75b537cddd",
+   "eventId": "391ff7bb-6ba1-55fc-82d2-5b139334ef66",
+   "slug": "rorc-caribbean-600",
+   "name": "RORC Caribbean 600",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "caribbean"
+   ],
+   "start": "2027-02-22",
+   "end": "2027-02-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "English Harbour",
+    "country": "AG",
+    "countryName": "Antigua and Barbuda",
+    "longitude": -61.76,
+    "latitude": 17.01,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://caribbean600.rorc.org/",
+   "evidence": [
+    {
+     "url": "https://caribbean600.rorc.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/rorc-caribbean-600/"
   },
   {
    "id": "6787e56e-4abd-57e1-82ca-04de250c0547",
@@ -3148,6 +3793,49 @@
    "page": "https://civ.fm/food/festivals/fiesta-nacional-de-la-vendimia/"
   },
   {
+   "id": "2df92609-9954-5532-83e3-3c0aa3eb422e",
+   "eventId": "2fca4a91-b33e-5866-811f-dd76fa6c56ce",
+   "slug": "black-hat-asia",
+   "name": "Black Hat Asia",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "cybersecurity",
+    "training",
+    "briefings"
+   ],
+   "start": "2027-02-28",
+   "end": "2027-03-03",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Singapore",
+    "country": "SG",
+    "countryName": "Singapore",
+    "longitude": 103.86,
+    "latitude": 1.28,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.blackhat.com/",
+   "evidence": [
+    {
+     "url": "https://www.blackhat.com/upcoming.html",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/black-hat-asia/"
+  },
+  {
    "id": "3298d839-df20-5d76-8fb4-985835afa78f",
    "eventId": "47e8ce9a-ed2b-5652-8069-ba4ff422ea52",
    "slug": "cape-town-international-jazz-festival",
@@ -3189,6 +3877,92 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/cape-town-international-jazz-festival/"
+  },
+  {
+   "id": "4d8ec4d6-de13-5836-8f72-3e98af115b98",
+   "eventId": "b19ef739-286c-5ce0-87ce-4cdf2c94e330",
+   "slug": "ted",
+   "name": "TED2027",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "ideas",
+    "talks",
+    "conference"
+   ],
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Diego",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -117.16,
+    "latitude": 32.72,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://conferences.ted.com/",
+   "evidence": [
+    {
+     "url": "https://conferences.ted.com/ted2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/ted/"
+  },
+  {
+   "id": "71238b15-bcd1-51a0-8953-bb15559f0513",
+   "eventId": "9a9e9a6f-8cd7-511f-8090-241acd24b6c7",
+   "slug": "mwc-barcelona",
+   "name": "MWC Barcelona",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "mobile",
+    "telecom",
+    "trade show"
+   ],
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Barcelona",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": 2.13,
+    "latitude": 41.35,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mwcbarcelona.com/",
+   "evidence": [
+    {
+     "url": "https://www.mwcbarcelona.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/mwc-barcelona/"
   },
   {
    "id": "a640bd8c-7cee-5280-8cd7-aff452f4920a",
@@ -3234,6 +4008,48 @@
    "page": "https://civ.fm/arts/fashion/paris-fashion-week-womenswear-fw27/"
   },
   {
+   "id": "e692798c-ad04-58a7-8f6c-bd28abd27f53",
+   "eventId": "fa4124a5-3f88-57cf-862f-41e7bd9de672",
+   "slug": "gdc-festival-of-gaming",
+   "name": "GDC Festival of Gaming",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "conference",
+    "developers"
+   ],
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Francisco",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.402,
+    "latitude": 37.784,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Game_Developers_Conference",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/gdc-festival-of-gaming/"
+  },
+  {
    "id": "6fb0065b-4f61-5660-867f-4db9837a5ca8",
    "eventId": "c34fff3b-f26b-592f-8dba-4c1b7c95c456",
    "slug": "arco-madrid",
@@ -3274,6 +4090,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/arco-madrid/"
+  },
+  {
+   "id": "0a6438af-010e-52fb-8fbb-7d616f74498d",
+   "eventId": "50bb348b-14c3-5779-81ed-b59f40d08ec5",
+   "slug": "def-con-singapore",
+   "name": "DEF CON Singapore",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "hacking",
+    "cybersecurity",
+    "community"
+   ],
+   "start": "2027-03-04",
+   "end": "2027-03-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Singapore",
+    "country": "SG",
+    "countryName": "Singapore",
+    "longitude": 103.86,
+    "latitude": 1.28,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://defcon.org/",
+   "evidence": [
+    {
+     "url": "https://defcon.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/def-con-singapore/"
   },
   {
    "id": "15985f7b-ac36-5981-838d-ec288eca4fdf",
@@ -3319,6 +4178,49 @@
    "page": "https://civ.fm/sport/traditional/golden-shears/"
   },
   {
+   "id": "6ccc79df-7989-5978-8d69-917864b9dcb8",
+   "eventId": "ca7d517b-1608-57ba-8d2f-5bd01e475c7b",
+   "slug": "st-maarten-heineken-regatta",
+   "name": "St. Maarten Heineken Regatta",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "caribbean"
+   ],
+   "start": "2027-03-04",
+   "end": "2027-03-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Simpson Bay",
+    "country": "SX",
+    "countryName": "Sint Maarten",
+    "longitude": -63.09,
+    "latitude": 18.03,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://heinekenregatta.com/",
+   "evidence": [
+    {
+     "url": "https://heinekenregatta.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/st-maarten-heineken-regatta/"
+  },
+  {
    "id": "1c6ae09e-42d0-5cc6-84dd-0611239ef479",
    "eventId": "385221d3-0211-59e9-8ac0-815048b3bb37",
    "slug": "womadelaide",
@@ -3360,6 +4262,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/womadelaide/"
+  },
+  {
+   "id": "5c089569-8c89-5f77-81b3-04a698a9bc7f",
+   "eventId": "a4a1b9b3-48bd-5efc-800e-55f16aa8ebd5",
+   "slug": "rainbow-spirit-festival",
+   "name": "Rainbow Spirit Festival",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "transformational",
+    "psytrance",
+    "camping"
+   ],
+   "start": "2027-03-05",
+   "end": "2027-03-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Glenaroua",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 144.97,
+    "latitude": -37.1,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://rainbowspirit.net/",
+   "evidence": [
+    {
+     "url": "https://rainbowspirit.net/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/rainbow-spirit-festival/"
   },
   {
    "id": "c47d37b7-d4d9-5d49-81b5-1b37b4902deb",
@@ -4385,6 +5330,49 @@
    "page": "https://civ.fm/arts/film/sxsw-film-tv-festival/"
   },
   {
+   "id": "729dab51-69b3-58c6-8c64-3b27b8e91f37",
+   "eventId": "d5d35c39-b9ff-5161-805a-5935889858e2",
+   "slug": "sxsw",
+   "name": "SXSW",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "tech",
+    "film",
+    "music"
+   ],
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Austin",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -97.74,
+    "latitude": 30.27,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sxsw.com/",
+   "evidence": [
+    {
+     "url": "https://www.sxsw.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/sxsw/"
+  },
+  {
    "id": "88333187-35ee-5ddd-8a5c-b25b132a4f10",
    "eventId": "3bebb4cd-345b-538d-84d5-ef9e6bf12b0f",
    "slug": "sxsw-music-festival",
@@ -4428,6 +5416,49 @@
    "page": "https://civ.fm/music/festivals/sxsw-music-festival/"
   },
   {
+   "id": "b557915a-b0f6-592c-87eb-bc7dbe837478",
+   "eventId": "68041772-b05d-5ccc-86a4-0ad442e6a8f0",
+   "slug": "kubecon-europe",
+   "name": "KubeCon + CloudNativeCon Europe",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "cloud native",
+    "open source",
+    "developer conference"
+   ],
+   "start": "2027-03-15",
+   "end": "2027-03-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Barcelona",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": 2.17,
+    "latitude": 41.39,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/",
+   "evidence": [
+    {
+     "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/kubecon-europe/"
+  },
+  {
    "id": "bc5a3197-5869-5537-880d-5327af899c5e",
    "eventId": "a6aaca5e-3159-563a-8bf6-78c2afe9be82",
    "slug": "rakuten-fashion-week-tokyo-aw27",
@@ -4469,6 +5500,49 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/rakuten-fashion-week-tokyo-aw27/"
+  },
+  {
+   "id": "dedd6eaa-d5a4-5f05-81aa-e5aa8cb96401",
+   "eventId": "d5e137a4-a60d-5e80-873f-1e140a6155af",
+   "slug": "nvidia-gtc",
+   "name": "NVIDIA GTC",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "ai",
+    "developer conference",
+    "hardware"
+   ],
+   "start": "2027-03-15",
+   "end": "2027-03-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Jose",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -121.89,
+    "latitude": 37.33,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.nvidia.com/gtc/",
+   "evidence": [
+    {
+     "url": "https://www.nvidia.com/gtc/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/nvidia-gtc/"
   },
   {
    "id": "ebe7289e-c70b-54a4-8e7f-aad8031d769e",
@@ -4936,6 +6010,49 @@
    "page": "https://civ.fm/sport/endurance/cape-epic/"
   },
   {
+   "id": "4acf9da1-c5bd-5643-8d37-907f01706986",
+   "eventId": "1533eb5b-ba7b-5151-814c-cdb41ca6d16b",
+   "slug": "blazing-swan",
+   "name": "Blazing Swan",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "regional burn",
+    "art",
+    "community"
+   ],
+   "start": "2027-03-24",
+   "end": "2027-03-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Kulin",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 118.16,
+    "latitude": -32.67,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://blazingswan.com.au/",
+   "evidence": [
+    {
+     "url": "https://blazingswan.com.au/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/blazing-swan/"
+  },
+  {
    "id": "b01a5a80-717f-5cae-8d16-cf01f12b5eb6",
    "eventId": "31599094-49f9-5d75-8798-16a045e9c5d9",
    "slug": "shanghai-fashion-week-aw27",
@@ -4976,6 +6093,49 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/shanghai-fashion-week-aw27/"
+  },
+  {
+   "id": "bc8ee274-50cd-5fee-8586-6496c8d9ee8d",
+   "eventId": "86ee0ce6-54e4-5bc0-8fe2-f82171db3005",
+   "slug": "ethdenver",
+   "name": "ETHDenver",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "ethereum",
+    "crypto",
+    "hackathon"
+   ],
+   "start": "2027-03-24",
+   "end": "2027-03-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Denver",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -104.99,
+    "latitude": 39.74,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ethdenver.com/",
+   "evidence": [
+    {
+     "url": "https://www.ethdenver.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/ethdenver/"
   },
   {
    "id": "f5acf21d-111d-5ffb-8276-e0d4c775e265",
@@ -5189,6 +6349,220 @@
    "page": "https://civ.fm/music/festivals/tecate-pal-norte/"
   },
   {
+   "id": "f0f5bfe8-be7e-56b6-89cc-c01554815236",
+   "eventId": "6da740a1-0733-5782-8126-b6f6f377b612",
+   "slug": "evo-brazil",
+   "name": "Evo Brazil",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "esports",
+    "fighting games",
+    "tournament"
+   ],
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.633,
+    "latitude": -23.55,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.evo.gg/",
+   "evidence": [
+    {
+     "url": "https://www.evo.gg/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/evo-brazil/"
+  },
+  {
+   "id": "b4fc411d-0386-5322-82e6-cab02b916227",
+   "eventId": "12d824a0-610d-5829-8f8b-704f5b20e78f",
+   "slug": "animejapan",
+   "name": "AnimeJapan",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "anime",
+    "expo"
+   ],
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Osaka",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 135.418,
+    "latitude": 34.637,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.anime-japan.jp/en/",
+   "evidence": [
+    {
+     "url": "https://www.anime-japan.jp/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/animejapan/"
+  },
+  {
+   "id": "15762188-e579-5db5-8bd8-67d8b08fa6db",
+   "eventId": "277c4be4-61e6-5ab8-8f27-33c73aca8079",
+   "slug": "bvi-spring-regatta",
+   "name": "BVI Spring Regatta & Sailing Festival",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "caribbean"
+   ],
+   "start": "2027-03-29",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Road Town",
+    "country": "VG",
+    "countryName": "British Virgin Islands",
+    "longitude": -64.63,
+    "latitude": 18.4,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://bvispringregatta.org/",
+   "evidence": [
+    {
+     "url": "https://bvispringregatta.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/bvi-spring-regatta/"
+  },
+  {
+   "id": "4cec4cb1-b105-532f-8946-84f442ddc472",
+   "eventId": "28462203-90d6-56d4-8e90-63612fd6d7f8",
+   "slug": "ocean-race-itajai",
+   "name": "The Ocean Race 2027: Itajaí stopover",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "round the world"
+   ],
+   "start": "2027-03-31",
+   "end": "2027-04-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Itajaí",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -48.66,
+    "latitude": -26.91,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.theoceanrace.com/",
+   "evidence": [
+    {
+     "url": "https://www.theoceanrace.com/en/route",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/ocean-race-itajai/"
+  },
+  {
+   "id": "3d336da7-31ff-5420-8483-00a4f0101858",
+   "eventId": "9aaba706-890c-5d3f-8781-d36e49fb5c7a",
+   "slug": "star-wars-celebration",
+   "name": "Star Wars Celebration",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "pop culture",
+    "film",
+    "convention"
+   ],
+   "start": "2027-04-01",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Los Angeles",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -118.27,
+    "latitude": 34.04,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.starwarscelebration.com/",
+   "evidence": [
+    {
+     "url": "https://www.starwarscelebration.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/star-wars-celebration/"
+  },
+  {
    "id": "29f7c256-eea9-53ca-8d3e-9b83f602a1b3",
    "eventId": "144ee8de-7285-50d0-8cdc-75fb353b6c81",
    "slug": "f1-australia-grand-prix",
@@ -5232,6 +6606,49 @@
    "page": "https://civ.fm/sport/motorsport/f1-australia-grand-prix/"
   },
   {
+   "id": "396b8a67-c1fa-5866-8d5c-5e4737f1c5d4",
+   "eventId": "5a80560b-31f4-5503-8f52-c785dea4b008",
+   "slug": "dreamhack-birmingham",
+   "name": "DreamHack Birmingham",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "esports",
+    "festival"
+   ],
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Birmingham",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.903,
+    "latitude": 52.48,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://dreamhack.com/",
+   "evidence": [
+    {
+     "url": "https://dreamhack.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/dreamhack-birmingham/"
+  },
+  {
    "id": "e9e42b0c-964c-52b8-8b82-7509faafa58a",
    "eventId": "ca9253fa-89cd-5c1b-87fe-61d838dfa488",
    "slug": "marathon-des-sables",
@@ -5273,6 +6690,49 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/marathon-des-sables/"
+  },
+  {
+   "id": "07f27b25-3c39-5ff5-8816-d2f1170c830a",
+   "eventId": "c849313b-4d7a-5439-8cfc-99ed20d3b71e",
+   "slug": "sailgp-san-francisco",
+   "name": "San Francisco Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-04-03",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "San Francisco",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.42,
+    "latitude": 37.77,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-san-francisco/"
   },
   {
    "id": "325d3df5-1d63-5cd8-8b84-8b8771c5d38c",
@@ -5400,6 +6860,92 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/paris-marathon/"
+  },
+  {
+   "id": "9365b7cd-4553-5453-8300-ad63d42fb62a",
+   "eventId": "b6e34d89-1edf-5173-8fff-8f78c73b9c08",
+   "slug": "rsa-conference",
+   "name": "RSAC Conference",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "cybersecurity",
+    "conference",
+    "expo"
+   ],
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "San Francisco",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.4,
+    "latitude": 37.78,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rsaconference.com/",
+   "evidence": [
+    {
+     "url": "https://www.rsaconference.com/usa",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/rsa-conference/"
+  },
+  {
+   "id": "cd82f900-c392-5218-87ed-0d70245dc718",
+   "eventId": "99d7cad0-bc97-527b-849b-537ad90996f3",
+   "slug": "hannover-messe",
+   "name": "Hannover Messe",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "industry",
+    "manufacturing",
+    "trade show"
+   ],
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hannover",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 9.8,
+    "latitude": 52.32,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.hannovermesse.de/en/",
+   "evidence": [
+    {
+     "url": "https://www.hannovermesse.de/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/hannover-messe/"
   },
   {
    "id": "0d3463dc-4308-5b31-8fc3-d7a821870f13",
@@ -5614,6 +7160,92 @@
    "page": "https://civ.fm/food/festivals/vinitaly/"
   },
   {
+   "id": "4cf8fdf5-700c-5395-8a80-1e194ce62be8",
+   "eventId": "cdce6bfa-23fc-5ec6-862c-df4d41281557",
+   "slug": "the-boat-race",
+   "name": "The Boat Race",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "rowing",
+    "university race",
+    "river"
+   ],
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.22,
+    "latitude": 51.47,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.theboatrace.org/",
+   "evidence": [
+    {
+     "url": "https://www.theboatrace.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/the-boat-race/"
+  },
+  {
+   "id": "0266ac00-3b60-54d9-878c-53127efb9377",
+   "eventId": "e5edec52-83aa-5177-84be-e8e5367ee6f7",
+   "slug": "ethcc",
+   "name": "EthCC",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "ethereum",
+    "crypto",
+    "community"
+   ],
+   "start": "2027-04-12",
+   "end": "2027-04-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cannes",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 7.02,
+    "latitude": 43.55,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ethcc.io/",
+   "evidence": [
+    {
+     "url": "https://ethcc.io/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/ethcc/"
+  },
+  {
    "id": "e4cdadc3-31ee-5cdb-88e1-a8ada2dfef80",
    "eventId": "0ad13662-396e-5f30-8aae-daa6c1197a59",
    "slug": "feria-de-abril",
@@ -5654,6 +7286,49 @@
     }
    ],
    "page": "https://civ.fm/celebrations/carnivals/feria-de-abril/"
+  },
+  {
+   "id": "feabde72-d22a-521d-86b6-63879045877b",
+   "eventId": "f4f41b74-a58c-5605-85bf-c9405b627cff",
+   "slug": "leap",
+   "name": "LEAP",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "tech conference",
+    "startup",
+    "expo"
+   ],
+   "start": "2027-04-12",
+   "end": "2027-04-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Riyadh",
+    "country": "SA",
+    "countryName": "Saudi Arabia",
+    "longitude": 46.68,
+    "latitude": 24.71,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://onegiantleap.com/",
+   "evidence": [
+    {
+     "url": "https://onegiantleap.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/leap/"
   },
   {
    "id": "320fea73-991b-5d37-8828-92c0731d72e0",
@@ -5952,6 +7627,220 @@
    "page": "https://civ.fm/sport/endurance/boston-marathon/"
   },
   {
+   "id": "2f59055f-1096-56cc-83e5-f39d7e1943a7",
+   "eventId": "e9fbe920-bb2d-58fa-8114-6300b41879e7",
+   "slug": "token2049-dubai",
+   "name": "TOKEN2049 Dubai",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "crypto",
+    "blockchain",
+    "conference"
+   ],
+   "start": "2027-04-21",
+   "end": "2027-04-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Dubai",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "longitude": 55.18,
+    "latitude": 25.13,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.token2049.com/",
+   "evidence": [
+    {
+     "url": "https://token2049.com/dubai",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/token2049-dubai/"
+  },
+  {
+   "id": "6c3d2c1c-62e6-540c-8339-259bddc39907",
+   "eventId": "ade31018-9532-50b6-80ca-7fef9be1603b",
+   "slug": "saguaro-man",
+   "name": "Saguaro Man",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "regional burn",
+    "art",
+    "camping"
+   ],
+   "start": "2027-04-21",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Willcox",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -109.83,
+    "latitude": 32.25,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://azburners.org/saguaro-man/",
+   "evidence": [
+    {
+     "url": "https://azburners.org/saguaro-man/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/saguaro-man/"
+  },
+  {
+   "id": "eb337852-0c80-5fd3-8302-734e567cc56d",
+   "eventId": "fbe1b7c3-3690-547d-8e1c-dda778b439ee",
+   "slug": "antigua-sailing-week",
+   "name": "Antigua Sailing Week",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "caribbean"
+   ],
+   "start": "2027-04-21",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "English Harbour",
+    "country": "AG",
+    "countryName": "Antigua and Barbuda",
+    "longitude": -61.76,
+    "latitude": 17.01,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sailingweek.com/",
+   "evidence": [
+    {
+     "url": "https://sailingweek.com/the-countdown-to-antigua-sailing-week-2027-begins/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/antigua-sailing-week/"
+  },
+  {
+   "id": "193d0a23-8614-50ed-8f7c-bdd98d82b617",
+   "eventId": "885db146-76e6-5b24-8ebd-73daede901ce",
+   "slug": "gamescom-latam",
+   "name": "Gamescom Latam",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "expo"
+   ],
+   "start": "2027-04-22",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.636,
+    "latitude": -23.516,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://latam.gamescom.global/",
+   "evidence": [
+    {
+     "url": "https://latam.gamescom.global/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/gamescom-latam/"
+  },
+  {
+   "id": "5b62044f-4503-5a88-8d8b-fd1d539a1d17",
+   "eventId": "7659cacb-3e82-5a20-8d70-716344e6db68",
+   "slug": "pax-east",
+   "name": "PAX East",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "convention",
+    "tabletop"
+   ],
+   "start": "2027-04-22",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Boston",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -71.046,
+    "latitude": 42.346,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.paxsite.com/",
+   "evidence": [
+    {
+     "url": "https://www.paxsite.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/pax-east/"
+  },
+  {
    "id": "5cad3c04-3dd1-5b1b-817a-6ed12c7426be",
    "eventId": "2a8c7bbe-3ebd-5bf0-80d7-6e3fbff3a311",
    "slug": "new-orleans-jazz-heritage-festival",
@@ -6205,6 +8094,49 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/london-marathon/"
+  },
+  {
+   "id": "2af1dc18-6eda-5460-89f1-0719e3a7cd32",
+   "eventId": "b3809ac9-bd11-5517-885f-4fd2c606bd92",
+   "slug": "gitex-africa",
+   "name": "GITEX Africa",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "tech",
+    "startup",
+    "trade show"
+   ],
+   "start": "2027-04-26",
+   "end": "2027-04-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Marrakech",
+    "country": "MA",
+    "countryName": "Morocco",
+    "longitude": -7.99,
+    "latitude": 31.63,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://gitexafrica.com/",
+   "evidence": [
+    {
+     "url": "https://gitexafrica.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/gitex-africa/"
   },
   {
    "id": "5cb83bae-7e68-5f7f-8b21-a26b68e339a9",
@@ -6547,6 +8479,92 @@
    "page": "https://civ.fm/music/festivals/strawberry-music-festival/"
   },
   {
+   "id": "c3c3d9cf-21e1-5518-8ab6-841e67d79b70",
+   "eventId": "0d13deab-23f1-5751-870d-6b62b7a2ce95",
+   "slug": "sailgp-bermuda",
+   "name": "Bermuda Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Hamilton",
+    "country": "BM",
+    "countryName": "Bermuda",
+    "longitude": -64.78,
+    "latitude": 32.29,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-bermuda/"
+  },
+  {
+   "id": "82d175c1-5ef4-53bc-83b5-d2e373595bcb",
+   "eventId": "8d40cb29-83d4-57ce-8a76-e5f8a3154362",
+   "slug": "semaine-du-golfe-du-morbihan",
+   "name": "La Semaine du Golfe du Morbihan",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "traditional boats",
+    "maritime festival",
+    "sailing"
+   ],
+   "start": "2027-05-03",
+   "end": "2027-05-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Vannes",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": -2.76,
+    "latitude": 47.66,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.semainedugolfe.com/",
+   "evidence": [
+    {
+     "url": "https://www.semainedugolfe.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/semaine-du-golfe-du-morbihan/"
+  },
+  {
    "id": "d15c70e8-e54c-503c-8f10-9b15aa34dbc3",
    "eventId": "4a41bfc8-55d5-5f75-826f-7b96d834095a",
    "slug": "met-gala",
@@ -6589,6 +8607,92 @@
    "page": "https://civ.fm/arts/fashion/met-gala/"
   },
   {
+   "id": "1dfba99e-5c57-51f7-80c0-c383b83bc067",
+   "eventId": "43cf886c-3d09-568f-8577-32ef572783b4",
+   "slug": "consensus-miami",
+   "name": "Consensus",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "crypto",
+    "blockchain",
+    "finance"
+   ],
+   "start": "2027-05-04",
+   "end": "2027-05-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Miami",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -80.19,
+    "latitude": 25.76,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://consensus.coindesk.com/",
+   "evidence": [
+    {
+     "url": "https://consensus.coindesk.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/consensus-miami/"
+  },
+  {
+   "id": "d72635b8-f07c-5191-87fc-d5cf8f6e74e0",
+   "eventId": "fb7836ff-f149-5e79-81a9-bdf978855eab",
+   "slug": "ocean-race-st-pete-clearwater",
+   "name": "The Ocean Race 2027: St. Pete-Clearwater stopover",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "round the world"
+   ],
+   "start": "2027-05-04",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "St. Petersburg",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -82.64,
+    "latitude": 27.77,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.theoceanrace.com/",
+   "evidence": [
+    {
+     "url": "https://www.theoceanrace.com/en/route",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/ocean-race-st-pete-clearwater/"
+  },
+  {
    "id": "df0027fc-72e7-50a7-825d-222395774ac5",
    "eventId": "d3005b51-fe56-524f-876f-914f8da5ffbe",
    "slug": "welcome-to-rockville",
@@ -6629,6 +8733,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/welcome-to-rockville/"
+  },
+  {
+   "id": "0ff27440-faf0-511b-8ab8-8a7eb3e371ef",
+   "eventId": "95175ef4-a109-52d6-8040-68320c787a6e",
+   "slug": "iem-rio",
+   "name": "IEM Rio",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "esports",
+    "counter-strike",
+    "tournament"
+   ],
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rio de Janeiro",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -43.39,
+    "latitude": -22.975,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.intelextrememasters.com/",
+   "evidence": [
+    {
+     "url": "https://www.intelextrememasters.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/iem-rio/"
   },
   {
    "id": "9b7d4cc4-3173-53ca-8810-793c27bf0de3",
@@ -7308,6 +9455,49 @@
    "page": "https://civ.fm/gatherings/wellness/romeria-el-rocio/"
   },
   {
+   "id": "7e11f63b-a00f-53ad-8aa9-03566157f262",
+   "eventId": "f848cf8e-1892-54b3-89f3-8b7f6aa1d5c0",
+   "slug": "sailgp-halifax",
+   "name": "Halifax Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-05-15",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Halifax",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -63.57,
+    "latitude": 44.65,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-halifax/"
+  },
+  {
    "id": "a5f6ab59-1369-56e9-8c58-69c83f45a4a6",
    "eventId": "1ea5e0fa-b4e3-5a84-8cf2-65e4f861ad31",
    "slug": "ironman-lanzarote",
@@ -7347,6 +9537,92 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/ironman-lanzarote/"
+  },
+  {
+   "id": "7c1a406b-8854-50a5-89ba-d4c2a817e0f2",
+   "eventId": "feb0e82e-2c11-5b58-8f4b-26bea3ef45a5",
+   "slug": "google-io",
+   "name": "Google I/O",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "developer conference",
+    "ai",
+    "software"
+   ],
+   "start": "2027-05-18",
+   "end": "2027-05-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mountain View",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.08,
+    "latitude": 37.43,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://io.google/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Google_I/O",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/google-io/"
+  },
+  {
+   "id": "bf705c74-6b9b-5908-89a7-3d6f6d6d76d0",
+   "eventId": "ff95dd3a-6704-594f-88e3-fd817e267c7f",
+   "slug": "latitude59",
+   "name": "Latitude59",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "startup",
+    "tech conference",
+    "investors"
+   ],
+   "start": "2027-05-19",
+   "end": "2027-05-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Tallinn",
+    "country": "EE",
+    "countryName": "Estonia",
+    "longitude": 24.75,
+    "latitude": 59.44,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://latitude59.ee/",
+   "evidence": [
+    {
+     "url": "https://latitude59.ee/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/latitude59/"
   },
   {
    "id": "2fdedf73-cf0b-52a4-8e31-7c3b831cfaa0",
@@ -7431,6 +9707,49 @@
     }
    ],
    "page": "https://civ.fm/gatherings/wellness/vesak-borobudur/"
+  },
+  {
+   "id": "e3d0b650-8e54-5041-80c0-6b2d7549da7a",
+   "eventId": "9218a906-7313-55ec-8c27-1210dd4a8bee",
+   "slug": "sushi-tech-tokyo",
+   "name": "SusHi Tech Tokyo",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "startup",
+    "tech conference",
+    "sustainability"
+   ],
+   "start": "2027-05-20",
+   "end": "2027-05-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.79,
+    "latitude": 35.63,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sushitech-startup.metro.tokyo.lg.jp/en/",
+   "evidence": [
+    {
+     "url": "https://sushitech-startup.metro.tokyo.lg.jp/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/sushi-tech-tokyo/"
   },
   {
    "id": "27a870e4-e347-52e6-8549-a9ef2c0215bb",
@@ -7518,6 +9837,49 @@
    "page": "https://civ.fm/music/festivals/sand-in-my-boots/"
   },
   {
+   "id": "c3fe4180-d8a7-5fb5-88ba-b12774ee49b7",
+   "eventId": "3c33465d-5550-5447-8371-e98bfa338e69",
+   "slug": "bitsummit",
+   "name": "BitSummit",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "indie games",
+    "expo"
+   ],
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Kyoto",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 135.768,
+    "latitude": 35.012,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://bitsummit.org/en/",
+   "evidence": [
+    {
+     "url": "https://bitsummit.org/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/bitsummit/"
+  },
+  {
    "id": "be811b81-c3dd-569c-841f-f738d9bfd933",
    "eventId": "e948b3d1-de41-5e56-8c51-0ab3d4e86989",
    "slug": "cape-town-marathon",
@@ -7559,6 +9921,135 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/cape-town-marathon/"
+  },
+  {
+   "id": "fc893803-69dd-5d6e-8367-72a0ed31b0bb",
+   "eventId": "e3a3f47d-0874-5c31-8315-6f1fa914a795",
+   "slug": "twitchcon-europe",
+   "name": "TwitchCon Europe",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "streaming",
+    "creators",
+    "convention"
+   ],
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Berlin",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.273,
+    "latitude": 52.504,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.twitchcon.com/",
+   "evidence": [
+    {
+     "url": "https://www.twitchcon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/twitchcon-europe/"
+  },
+  {
+   "id": "182990c1-fbe5-5033-86fb-94a7049afef3",
+   "eventId": "d78898dc-ec88-56b2-8ae1-ca1a332e4672",
+   "slug": "sxsw-london",
+   "name": "SXSW London",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "tech",
+    "music",
+    "film"
+   ],
+   "start": "2027-05-24",
+   "end": "2027-05-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.08,
+    "latitude": 51.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sxswlondon.com/",
+   "evidence": [
+    {
+     "url": "https://www.sxswlondon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/sxsw-london/"
+  },
+  {
+   "id": "3d340fbe-71c7-57b4-8b5c-9cfe4f61b633",
+   "eventId": "fbbf8d96-9548-50ae-813e-2d9d6357a942",
+   "slug": "burning-nest",
+   "name": "Burning Nest",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "regional burn",
+    "art",
+    "community"
+   ],
+   "start": "2027-05-24",
+   "end": "2027-05-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Newton Abbot",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -3.61,
+    "latitude": 50.53,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://burningnest.co.uk/",
+   "evidence": [
+    {
+     "url": "https://burningnest.co.uk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/burning-nest/"
   },
   {
    "id": "63ec0f9b-79a0-5018-886d-eb438630740d",
@@ -7603,6 +10094,49 @@
    "page": "https://civ.fm/gatherings/wellness/lag-baomer-meron/"
   },
   {
+   "id": "ced430ab-3f6a-533d-82b4-cd0f5aab80c0",
+   "eventId": "042dad62-6b79-51e3-8d31-0e95f7559a3a",
+   "slug": "web-summit-vancouver",
+   "name": "Web Summit Vancouver",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "startup",
+    "tech conference",
+    "investors"
+   ],
+   "start": "2027-05-25",
+   "end": "2027-05-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Vancouver",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -123.12,
+    "latitude": 49.29,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://vancouver.websummit.com/",
+   "evidence": [
+    {
+     "url": "https://vancouver.websummit.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/web-summit-vancouver/"
+  },
+  {
    "id": "5ddd5fc2-5bc2-5671-88f7-300acd093467",
    "eventId": "2bf02c19-75e1-5fef-8a7f-f797f910092e",
    "slug": "lightning-in-a-bottle",
@@ -7643,6 +10177,92 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/lightning-in-a-bottle/"
+  },
+  {
+   "id": "abaa857d-357b-59fc-8119-97887a28ca52",
+   "eventId": "16977014-c84c-5936-85de-1b98793f586d",
+   "slug": "ocean-race-cascais",
+   "name": "The Ocean Race 2027: Cascais stopover",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "round the world"
+   ],
+   "start": "2027-05-26",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Cascais",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -9.42,
+    "latitude": 38.7,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.theoceanrace.com/",
+   "evidence": [
+    {
+     "url": "https://www.theoceanrace.com/en/route",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/ocean-race-cascais/"
+  },
+  {
+   "id": "9ee4c9e3-7d87-5382-8d86-d2eb9873a27d",
+   "eventId": "7bd0067e-003e-584c-8507-ba55e536f36b",
+   "slug": "playa-del-fuego",
+   "name": "Playa del Fuego",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "regional burn",
+    "art",
+    "camping"
+   ],
+   "start": "2027-05-27",
+   "end": "2027-05-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tamaqua",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -75.97,
+    "latitude": 40.8,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.playadelfuego.org/",
+   "evidence": [
+    {
+     "url": "https://www.playadelfuego.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/playa-del-fuego/"
   },
   {
    "id": "d2095081-4f60-5894-8fff-5f7e722e7890",
@@ -7814,6 +10434,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/vivid-sydney/"
+  },
+  {
+   "id": "62fbdb75-71b9-5d49-8496-4aaeb49dabf6",
+   "eventId": "e923ab8b-ab61-589e-895b-4b8027af97b7",
+   "slug": "mcm-london-comic-con-may",
+   "name": "MCM London Comic Con (May)",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "comics",
+    "pop culture",
+    "convention"
+   ],
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": 0.03,
+    "latitude": 51.508,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mcmcomiccon.com/",
+   "evidence": [
+    {
+     "url": "https://www.mcmcomiccon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/mcm-london-comic-con-may/"
   },
   {
    "id": "c73fd3c0-94d5-5f79-8bde-cebdc172bda4",
@@ -8156,6 +10819,48 @@
    "page": "https://civ.fm/sport/motorsport/indianapolis-500/"
   },
   {
+   "id": "39c88c7c-f8c0-5734-8356-e6d0c9ad8c25",
+   "eventId": "a23f459c-3f1c-5586-8614-4bd742574d48",
+   "slug": "cs-major-buenos-aires",
+   "name": "Counter-Strike Major Buenos Aires",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "esports",
+    "counter-strike",
+    "tournament"
+   ],
+   "start": "2027-05-31",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Buenos Aires",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -58.381,
+    "latitude": -34.604,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Counter-Strike_Major_Championships",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/cs-major-buenos-aires/"
+  },
+  {
    "id": "762de210-b3fc-5cc8-84af-612a530c3650",
    "eventId": "f78945ba-28a3-5f22-8b45-27fdc2cd5eb8",
    "slug": "isle-of-man-tt",
@@ -8239,6 +10944,49 @@
     }
    ],
    "page": "https://civ.fm/sport/traditional/coopers-hill-cheese-rolling/"
+  },
+  {
+   "id": "2fd04aff-4ecd-50a6-8f1f-413c093c5111",
+   "eventId": "79986f57-f5d6-5c48-84b1-5e764c18c48c",
+   "slug": "computex-taipei",
+   "name": "COMPUTEX Taipei",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "hardware",
+    "computing",
+    "trade show"
+   ],
+   "start": "2027-06-01",
+   "end": "2027-06-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Taipei",
+    "country": "TW",
+    "countryName": "Taiwan",
+    "longitude": 121.62,
+    "latitude": 25.06,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.computextaipei.com.tw/en/index.html",
+   "evidence": [
+    {
+     "url": "https://www.computextaipei.com.tw/en/index.html",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/computex-taipei/"
   },
   {
    "id": "9bd16b4a-97ad-5e00-8208-5d01dd7ffc0d",
@@ -8327,6 +11075,47 @@
    "page": "https://civ.fm/arts/film/tribeca-festival/"
   },
   {
+   "id": "0a247f9f-b530-5a65-8706-a6d0ef5f800f",
+   "eventId": "5393a22f-9849-5df1-8023-f42512e32bfe",
+   "slug": "summer-game-fest",
+   "name": "Summer Game Fest",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "showcase"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-07",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Los Angeles",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -118.34,
+    "latitude": 34.103,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Summer_Game_Fest",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/summer-game-fest/"
+  },
+  {
    "id": "43e503e3-e5a7-57a0-8144-b337e8311cb2",
    "eventId": "4ed713f1-ea6f-513f-8934-a6c188a3baf3",
    "slug": "rock-am-ring",
@@ -8368,6 +11157,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/rock-am-ring/"
+  },
+  {
+   "id": "54ae48d0-1e60-5fcf-8cb5-1e13c06d127b",
+   "eventId": "8beaa6d9-df63-5727-8c24-ec5a5b86b64f",
+   "slug": "uk-games-expo",
+   "name": "UK Games Expo",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "tabletop",
+    "board games",
+    "convention"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Birmingham",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.719,
+    "latitude": 52.453,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ukgamesexpo.co.uk/",
+   "evidence": [
+    {
+     "url": "https://www.ukgamesexpo.co.uk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/uk-games-expo/"
   },
   {
    "id": "7ea35fe7-f094-55b2-83f6-3550005b3b10",
@@ -8628,6 +11460,49 @@
    "page": "https://civ.fm/celebrations/pride/tokyo-pride/"
   },
   {
+   "id": "7c607124-4d20-5fa3-8db8-7b5c7a90abc1",
+   "eventId": "86ed86d8-09ab-5008-8c62-9ad40b409be0",
+   "slug": "sailgp-new-york",
+   "name": "New York Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -74.01,
+    "latitude": 40.71,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-new-york/"
+  },
+  {
    "id": "e117b280-7544-5fb6-8d26-48702975a985",
    "eventId": "ac8eb864-dbd8-54c5-842b-8087ff0cdb82",
    "slug": "liverpool-biennial",
@@ -8669,6 +11544,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/liverpool-biennial/"
+  },
+  {
+   "id": "6df00552-753f-553b-85b0-7324fec37881",
+   "eventId": "701c78b4-c674-510f-858e-951b1adb3897",
+   "slug": "apple-wwdc",
+   "name": "Apple WWDC",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "developer conference",
+    "software",
+    "apple"
+   ],
+   "start": "2027-06-07",
+   "end": "2027-06-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Cupertino",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.01,
+    "latitude": 37.33,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://developer.apple.com/wwdc/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Worldwide_Developers_Conference",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/apple-wwdc/"
   },
   {
    "id": "e2c77026-db79-51d5-895e-78cf3c706e1a",
@@ -8797,6 +11715,49 @@
     }
    ],
    "page": "https://civ.fm/arts/film/sydney-film-festival/"
+  },
+  {
+   "id": "b585f1a5-9810-5f87-8563-03ea6ac4d563",
+   "eventId": "ad08c430-e40d-501b-8c7e-ccd3fff11365",
+   "slug": "microsoft-build",
+   "name": "Microsoft Build",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "developer conference",
+    "software",
+    "ai"
+   ],
+   "start": "2027-06-09",
+   "end": "2027-06-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Francisco",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.42,
+    "latitude": 37.77,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://build.microsoft.com/",
+   "evidence": [
+    {
+     "url": "https://build.microsoft.com/en-US/home",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/microsoft-build/"
   },
   {
    "id": "c8636f11-ef0c-589c-80ef-2a6c0c982815",
@@ -9180,6 +12141,49 @@
    "page": "https://civ.fm/celebrations/pride/tel-aviv-pride/"
   },
   {
+   "id": "f66cceb1-c29e-5224-8a4b-f67c39c48c1d",
+   "eventId": "25c91f85-3674-53fc-85d1-191df99f125e",
+   "slug": "ocean-race-imperia",
+   "name": "The Ocean Race 2027: Imperia stopover",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "round the world"
+   ],
+   "start": "2027-06-11",
+   "end": "2027-06-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Imperia",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 8.04,
+    "latitude": 43.89,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.theoceanrace.com/",
+   "evidence": [
+    {
+     "url": "https://www.theoceanrace.com/en/route",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/ocean-race-imperia/"
+  },
+  {
    "id": "10cc1d18-f3fb-5f29-8986-05b346861eef",
    "eventId": "32caefe7-86f0-510c-8493-c5f2fdb07e31",
    "slug": "documenta",
@@ -9393,6 +12397,49 @@
    "page": "https://civ.fm/sport/endurance/comrades-marathon/"
   },
   {
+   "id": "40710637-a47f-51dc-8633-0d450cf5a2be",
+   "eventId": "d415d72f-2323-5d38-8faf-44e03015eb26",
+   "slug": "web-summit-rio",
+   "name": "Web Summit Rio",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "startup",
+    "tech conference",
+    "investors"
+   ],
+   "start": "2027-06-14",
+   "end": "2027-06-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rio de Janeiro",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -43.41,
+    "latitude": -22.98,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://rio.websummit.com/",
+   "evidence": [
+    {
+     "url": "https://rio.websummit.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/web-summit-rio/"
+  },
+  {
    "id": "808c59d5-b252-53a3-8de4-dfb087b214f3",
    "eventId": "f96dd76f-3772-5b80-8672-c95c16753393",
    "slug": "pitti-uomo-112",
@@ -9476,6 +12523,49 @@
     }
    ],
    "page": "https://civ.fm/gatherings/wellness/ashura-karbala/"
+  },
+  {
+   "id": "0ac4dc24-567f-550c-8485-d9991a6d2de6",
+   "eventId": "ab57ebc5-02f0-5470-883a-34a0624500d5",
+   "slug": "vivatech",
+   "name": "VivaTech",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "startup",
+    "tech conference",
+    "innovation"
+   ],
+   "start": "2027-06-16",
+   "end": "2027-06-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.29,
+    "latitude": 48.83,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://vivatechnology.com/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Viva_Technology",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/vivatech/"
   },
   {
    "id": "845113cf-9b5c-5a70-893d-d82f458ad38a",
@@ -9690,6 +12780,49 @@
    "page": "https://civ.fm/arts/art-design/art-basel/"
   },
   {
+   "id": "ef81e0da-e408-5a63-8723-0e9106d15183",
+   "eventId": "2f7daba9-1b57-5c9e-887d-570d89b9c8da",
+   "slug": "armada-rouen",
+   "name": "L'Armada de Rouen",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "tall ships",
+    "harbour festival",
+    "maritime"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rouen",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 1.1,
+    "latitude": 49.44,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.armada.org/",
+   "evidence": [
+    {
+     "url": "https://www.armada.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/armada-rouen/"
+  },
+  {
    "id": "51037bdc-87ad-55e3-8523-54464aaceaff",
    "eventId": "c53c3ed1-ffcd-5589-8a28-365aeadc5b22",
    "slug": "mawazine",
@@ -9857,6 +12990,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/pinkpop/"
+  },
+  {
+   "id": "7fc1cf49-e92a-5f75-8bda-0f6c382701fd",
+   "eventId": "50691057-36b0-5667-8b28-6de371f49d06",
+   "slug": "dreamhack-anaheim",
+   "name": "DreamHack Anaheim",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "esports",
+    "festival"
+   ],
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Anaheim",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -117.92,
+    "latitude": 33.802,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://dreamhack.com/",
+   "evidence": [
+    {
+     "url": "https://dreamhack.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/dreamhack-anaheim/"
   },
   {
    "id": "82b4c35b-36fb-547f-8e28-046d227b8f10",
@@ -10029,6 +13205,49 @@
    "page": "https://civ.fm/celebrations/pride/roma-pride/"
   },
   {
+   "id": "c7b335a8-a41f-5e18-880e-24af164c1979",
+   "eventId": "160f0048-e3ff-540f-8632-8bce4a676721",
+   "slug": "kieler-woche",
+   "name": "Kieler Woche (Kiel Week)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "festival"
+   ],
+   "start": "2027-06-19",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Kiel",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 10.14,
+    "latitude": 54.32,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.kieler-woche.de/",
+   "evidence": [
+    {
+     "url": "https://www.kieler-woche.de/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/kieler-woche/"
+  },
+  {
    "id": "3e004b0a-2ec9-5f0f-8d1f-330ca3d0df73",
    "eventId": "07cacd73-bff4-5b89-8d73-f2cd7cb524d7",
    "slug": "summer-solstice-stonehenge",
@@ -10112,6 +13331,49 @@
     }
    ],
    "page": "https://civ.fm/celebrations/pride/la-pride/"
+  },
+  {
+   "id": "6d63c09b-d9b9-5a88-8bcd-f0c40a480558",
+   "eventId": "c9057b10-e90b-5464-833c-2a8e8b74dcec",
+   "slug": "cvpr",
+   "name": "CVPR",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "ai",
+    "computer vision",
+    "academic"
+   ],
+   "start": "2027-06-20",
+   "end": "2027-06-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Seattle",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.33,
+    "latitude": 47.61,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://cvpr.thecvf.com/",
+   "evidence": [
+    {
+     "url": "https://cvpr.thecvf.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/cvpr/"
   },
   {
    "id": "72346735-3350-5deb-8ad5-1e6e2381a216",
@@ -10284,6 +13546,49 @@
     }
    ],
    "page": "https://civ.fm/celebrations/pride/dublin-pride/"
+  },
+  {
+   "id": "67dbe580-3512-5254-8132-174cdc9380a7",
+   "eventId": "4535babb-c011-5da9-8fe3-82a8b79f36fc",
+   "slug": "mwc-shanghai",
+   "name": "MWC Shanghai",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "mobile",
+    "telecom",
+    "trade show"
+   ],
+   "start": "2027-06-23",
+   "end": "2027-06-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Shanghai",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 121.56,
+    "latitude": 31.21,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mwcshanghai.com/",
+   "evidence": [
+    {
+     "url": "https://www.mwcshanghai.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/mwc-shanghai/"
   },
   {
    "id": "12d34538-9c91-5a11-8c49-dc0df9cb051c",
@@ -10541,6 +13846,49 @@
    "page": "https://civ.fm/sport/traditional/calcio-storico-fiorentino/"
   },
   {
+   "id": "4f5a4fa4-c81f-5779-8233-ba9daafe582f",
+   "eventId": "56afbcc7-2464-58a4-8634-a402de960b99",
+   "slug": "pax-unplugged-houston",
+   "name": "PAX Unplugged Houston",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "tabletop",
+    "board games",
+    "convention"
+   ],
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Houston",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -95.365,
+    "latitude": 29.757,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.paxsite.com/",
+   "evidence": [
+    {
+     "url": "https://www.paxsite.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/pax-unplugged-houston/"
+  },
+  {
    "id": "770570d5-84dd-5bc4-8b5f-24bdd02a4e9d",
    "eventId": "5f96e6ad-8e1a-5761-8d9e-886d9b4d185a",
    "slug": "pride-toronto",
@@ -10668,6 +14016,49 @@
     }
    ],
    "page": "https://civ.fm/sport/motorsport/motogp-netherlands-assen/"
+  },
+  {
+   "id": "fc1a235e-da63-5048-8084-2eb8674be5b4",
+   "eventId": "42f9b992-f436-5842-8ef1-1e072c543aa4",
+   "slug": "d23-asia",
+   "name": "D23 Asia",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "pop culture",
+    "film",
+    "fan event"
+   ],
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Singapore",
+    "country": "SG",
+    "countryName": "Singapore",
+    "longitude": 103.86,
+    "latitude": 1.283,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.d23asia.com/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/D23_(Disney)",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/d23-asia/"
   },
   {
    "id": "81db46eb-c92e-5988-8b4e-3ac4db91cc94",
@@ -11048,6 +14439,49 @@
    "page": "https://civ.fm/food/festivals/haro-wine-battle/"
   },
   {
+   "id": "eaf635bd-2388-591a-81b1-5c75400726ac",
+   "eventId": "4a94bf90-5435-5d98-8874-4fa4684a57c2",
+   "slug": "henley-royal-regatta",
+   "name": "Henley Royal Regatta",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "rowing",
+    "regatta",
+    "river"
+   ],
+   "start": "2027-06-29",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Henley-on-Thames",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.9,
+    "latitude": 51.54,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.hrr.co.uk/",
+   "evidence": [
+    {
+     "url": "https://www.hrr.co.uk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/henley-royal-regatta/"
+  },
+  {
    "id": "4450069e-d76f-5c7f-8999-75ea4ec32ee1",
    "eventId": "2d017739-cfe4-50f3-8f8b-7bdc944b1bd1",
    "slug": "fusion-festival",
@@ -11344,6 +14778,49 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/berlin-fashion-week-ss28/"
+  },
+  {
+   "id": "80e3b46c-692a-51e2-8195-90c433ff9c0b",
+   "eventId": "dc0884b2-6fa2-5807-8cb4-c10ee67b0a70",
+   "slug": "ocean-race-amaala",
+   "name": "The Ocean Race 2027: AMAALA Grand Finale",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "round the world"
+   ],
+   "start": "2027-07-01",
+   "end": "2027-07-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "AMAALA",
+    "country": "SA",
+    "countryName": "Saudi Arabia",
+    "longitude": 36.2,
+    "latitude": 26.7,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.theoceanrace.com/",
+   "evidence": [
+    {
+     "url": "https://www.theoceanrace.com/en/route",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/ocean-race-amaala/"
   },
   {
    "id": "8416648e-4129-558e-882c-1597fca7709e",
@@ -11687,6 +15164,49 @@
     }
    ],
    "page": "https://civ.fm/food/festivals/knysna-oyster-festival/"
+  },
+  {
+   "id": "c4c5abce-c1c3-59fe-85c1-b0367fce7e8d",
+   "eventId": "b32c1034-a18c-5e6d-880b-b0e24df0a60a",
+   "slug": "anime-expo",
+   "name": "Anime Expo",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "anime",
+    "manga",
+    "convention"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Los Angeles",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -118.27,
+    "latitude": 34.04,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.anime-expo.org/",
+   "evidence": [
+    {
+     "url": "https://www.anime-expo.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/anime-expo/"
   },
   {
    "id": "c5c3bb2b-189a-525f-8a9c-5da260b57a88",
@@ -12154,6 +15674,92 @@
    "page": "https://civ.fm/celebrations/carnivals/san-fermin/"
   },
   {
+   "id": "54d57287-dc42-5a5f-8626-70ed43401d73",
+   "eventId": "370d1122-b1ff-5bff-8c92-018066ed7cad",
+   "slug": "transpac",
+   "name": "Transpac (Transpacific Yacht Race)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "transpacific"
+   ],
+   "start": "2027-07-06",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Los Angeles",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -118.29,
+    "latitude": 33.71,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://transpacyc.com/",
+   "evidence": [
+    {
+     "url": "https://transpacyc.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/transpac/"
+  },
+  {
+   "id": "5ac5b891-17ff-5d9b-83cf-6e4feb43a9bd",
+   "eventId": "14571640-1a6e-51f2-80fe-8bf629b46c13",
+   "slug": "nowhere",
+   "name": "Nowhere",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "regional burn",
+    "art",
+    "desert"
+   ],
+   "start": "2027-07-06",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Castejón de Monegros",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -0.24,
+    "latitude": 41.62,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.goingnowhere.org/",
+   "evidence": [
+    {
+     "url": "https://www.goingnowhere.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/nowhere/"
+  },
+  {
    "id": "b8da7abc-19e8-5d3d-89f0-d9da154c5919",
    "eventId": "5a329f97-87ad-5c8f-83df-57c95e30fa90",
    "slug": "pizza-village-napoli",
@@ -12324,6 +15930,92 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/mad-cool/"
+  },
+  {
+   "id": "0d68b0a9-a321-544f-854c-0b11f93969d8",
+   "eventId": "19b46c9b-2e63-566d-8744-2fc4d7320e75",
+   "slug": "tall-ships-races-bordeaux",
+   "name": "The Tall Ships Races 2027: Bordeaux",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "tall ships",
+    "harbour festival",
+    "sail training"
+   ],
+   "start": "2027-07-08",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bordeaux",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": -0.58,
+    "latitude": 44.84,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailtraininginternational.org/",
+   "evidence": [
+    {
+     "url": "https://sailtraininginternational.org/sailtraining/news/three-ports-of-the-tall-ships-races-2027-announced/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/tall-ships-races-bordeaux/"
+  },
+  {
+   "id": "2f4f8a8f-e9c7-500f-86fb-ae43d26e6c82",
+   "eventId": "0ff440fb-ba0e-5ce6-856c-cd3fd6998c1f",
+   "slug": "japan-expo-paris",
+   "name": "Japan Expo Paris",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "anime",
+    "manga",
+    "convention"
+   ],
+   "start": "2027-07-08",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Villepinte",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.516,
+    "latitude": 48.972,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://paris.japan-expo.com/en",
+   "evidence": [
+    {
+     "url": "https://paris.japan-expo.com/en",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/japan-expo-paris/"
   },
   {
    "id": "487afb88-4452-52cf-8e23-813f253cd34e",
@@ -12709,6 +16401,49 @@
    "page": "https://civ.fm/music/festivals/ultra-europe/"
   },
   {
+   "id": "7e9d7778-a056-5979-87c4-d5d8321da525",
+   "eventId": "da0fdfef-3992-5d76-87c2-0c4345644412",
+   "slug": "oregon-country-fair",
+   "name": "Oregon Country Fair",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "counterculture",
+    "crafts",
+    "community"
+   ],
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Veneta",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -123.35,
+    "latitude": 44.05,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.oregoncountryfair.org/",
+   "evidence": [
+    {
+     "url": "https://www.oregoncountryfair.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/oregon-country-fair/"
+  },
+  {
    "id": "8d595037-2ae4-5613-8922-4e2cfb088fba",
    "eventId": "1ee7b812-a17b-52e2-8e32-06c2188a5e9c",
    "slug": "awakenings",
@@ -12923,6 +16658,92 @@
    "page": "https://civ.fm/music/festivals/parklife/"
   },
   {
+   "id": "904eaab6-0f1d-59cf-85e5-1c88c12de76e",
+   "eventId": "b9ee30d2-1224-548b-8aed-3ad6942766d4",
+   "slug": "americas-cup-match",
+   "name": "Louis Vuitton 38th America's Cup Match",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "match racing",
+    "americas cup"
+   ],
+   "start": "2027-07-10",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Naples",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 14.25,
+    "latitude": 40.84,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.americascup.com/",
+   "evidence": [
+    {
+     "url": "https://www.yachtingworld.com/all-latest-posts/38th-americas-cup-match-dates-set-and-dylan-fletcher-back-on-the-helm-for-british-team-161756",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/americas-cup-match/"
+  },
+  {
+   "id": "da41e57a-a656-54f2-8b74-62d877e5bd28",
+   "eventId": "4cf51abf-2914-5577-8787-95cc3f0534d7",
+   "slug": "round-the-island-race",
+   "name": "Round the Island Race",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "yacht race",
+    "mass participation"
+   ],
+   "start": "2027-07-10",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cowes",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.3,
+    "latitude": 50.76,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://roundtheisland.org.uk/",
+   "evidence": [
+    {
+     "url": "https://roundtheisland.org.uk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/round-the-island-race/"
+  },
+  {
    "id": "ad0f56ee-f277-5fff-8105-9419546f02e8",
    "eventId": "ea7fb5a9-4942-5562-8143-81f694e655cd",
    "slug": "naadam",
@@ -13006,6 +16827,49 @@
     }
    ],
    "page": "https://civ.fm/sport/traditional/sumo-nagoya-basho/"
+  },
+  {
+   "id": "e8d0081e-0582-5b0e-82b2-0d58f08c2eff",
+   "eventId": "c46d3301-753a-5e3f-87f6-907bdef66241",
+   "slug": "admirals-cup",
+   "name": "Admiral's Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "team racing",
+    "offshore race"
+   ],
+   "start": "2027-07-13",
+   "end": "2027-07-28",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Cowes",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.3,
+    "latitude": 50.76,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://admiralscup.rorc.org/",
+   "evidence": [
+    {
+     "url": "https://admiralscup.rorc.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/admirals-cup/"
   },
   {
    "id": "2d48c6fb-35a0-59f5-884d-06cbaed9d2c3",
@@ -13093,6 +16957,49 @@
     }
    ],
    "page": "https://civ.fm/sport/motorsport/goodwood-festival-of-speed/"
+  },
+  {
+   "id": "514be74f-0cdb-5fe0-8c4a-5fc561ce4e75",
+   "eventId": "ff6c75bb-4c1b-5de0-8759-996822504ad3",
+   "slug": "bitcoin-conference",
+   "name": "Bitcoin 2027",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "bitcoin",
+    "crypto",
+    "conference"
+   ],
+   "start": "2027-07-15",
+   "end": "2027-07-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Nashville",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -86.78,
+    "latitude": 36.16,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.b.tc/conference",
+   "evidence": [
+    {
+     "url": "https://www.b.tc/conference",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/bitcoin-conference/"
   },
   {
    "id": "557ff589-13b5-5687-8bd0-c48958b6c54c",
@@ -13393,6 +17300,49 @@
    "page": "https://civ.fm/music/festivals/tomorrowland/"
   },
   {
+   "id": "dd373d80-042d-5db2-860e-1bed022bf4c8",
+   "eventId": "6d8d2cfb-272e-5f63-8e91-1759c7a3aec9",
+   "slug": "tall-ships-races-a-coruna",
+   "name": "The Tall Ships Races 2027: A Coruña",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "tall ships",
+    "harbour festival",
+    "sail training"
+   ],
+   "start": "2027-07-16",
+   "end": "2027-07-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "A Coruña",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -8.4,
+    "latitude": 43.37,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailtraininginternational.org/",
+   "evidence": [
+    {
+     "url": "https://sailtraininginternational.org/sailtraining/news/three-ports-of-the-tall-ships-races-2027-announced/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/tall-ships-races-a-coruna/"
+  },
+  {
    "id": "94ec4ec0-a111-59b5-8b35-72f6e918d080",
    "eventId": "2ba91ea1-99d1-5832-861e-ce5e8cd2fc85",
    "slug": "lollapalooza-berlin",
@@ -13434,6 +17384,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/lollapalooza-berlin/"
+  },
+  {
+   "id": "9adfcd9e-c89b-5aba-8fda-c3716f5c5a33",
+   "eventId": "38d0f47a-57a5-5e07-8d42-e92c7fce0fa7",
+   "slug": "boom-festival",
+   "name": "Boom Festival",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "transformational",
+    "psytrance",
+    "art"
+   ],
+   "start": "2027-07-18",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Idanha-a-Nova",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -7.24,
+    "latitude": 39.92,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.boomfestival.org/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Boom_Festival",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/boom-festival/"
   },
   {
    "id": "a845a12d-13a4-5196-8a00-46049c428fb1",
@@ -13520,6 +17513,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/colours-of-ostrava/"
+  },
+  {
+   "id": "839849f8-7d30-50ad-8687-f7c709b50cb1",
+   "eventId": "ed272bb1-fa0f-5dd9-8714-1305940624e1",
+   "slug": "san-diego-comic-con",
+   "name": "San Diego Comic-Con",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "comics",
+    "pop culture",
+    "convention"
+   ],
+   "start": "2027-07-22",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Diego",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -117.161,
+    "latitude": 32.706,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.comic-con.org/cc/",
+   "evidence": [
+    {
+     "url": "https://www.comic-con.org/cc/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/san-diego-comic-con/"
   },
   {
    "id": "9ef85566-f637-5f18-8714-e0340ae2acff",
@@ -13861,6 +17897,92 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/shambhala-music-festival/"
+  },
+  {
+   "id": "7a1bd319-56df-54b0-87c3-57c5f8d830ee",
+   "eventId": "e89d441e-a1cd-5f84-8a13-dc16e53d1268",
+   "slug": "rolex-fastnet-race",
+   "name": "Rolex Fastnet Race",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "yacht race"
+   ],
+   "start": "2027-07-24",
+   "end": "2027-07-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cowes",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.3,
+    "latitude": 50.76,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rolexfastnetrace.com/",
+   "evidence": [
+    {
+     "url": "https://www.rolexfastnetrace.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/rolex-fastnet-race/"
+  },
+  {
+   "id": "9a7a1688-00f5-5a87-81ff-d5afade41591",
+   "eventId": "69427980-3f52-5ca5-8f1f-78a1047b88f7",
+   "slug": "sailgp-portsmouth",
+   "name": "Great Britain Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-07-24",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Portsmouth",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.09,
+    "latitude": 50.8,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-portsmouth/"
   },
   {
    "id": "db57bea6-dba5-553d-8831-3f0a877dcf24",
@@ -14246,6 +18368,49 @@
    "page": "https://civ.fm/celebrations/pride/fierte-montreal/"
   },
   {
+   "id": "fc4efcb7-8103-57db-8cb6-8a12884545d5",
+   "eventId": "e525c47c-f690-5304-8223-cc2f03092617",
+   "slug": "tall-ships-races-sines",
+   "name": "The Tall Ships Races 2027: Sines",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "tall ships",
+    "harbour festival",
+    "sail training"
+   ],
+   "start": "2027-07-29",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Sines",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -8.87,
+    "latitude": 37.96,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailtraininginternational.org/",
+   "evidence": [
+    {
+     "url": "https://sailtraininginternational.org/sailtraining/news/three-ports-of-the-tall-ships-races-2027-announced/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/tall-ships-races-sines/"
+  },
+  {
    "id": "328971ea-dbe9-55b4-894e-6315ce6fce23",
    "eventId": "3c14ddf5-1b2e-5d28-82db-c86d5bc6c1f6",
    "slug": "osheaga",
@@ -14287,6 +18452,91 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/osheaga/"
+  },
+  {
+   "id": "33d66912-3db5-5d1a-8007-410e73fcd14d",
+   "eventId": "cd1b03e0-cf5e-506d-8243-d6530babf1e6",
+   "slug": "chinajoy",
+   "name": "ChinaJoy",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "expo"
+   ],
+   "start": "2027-07-30",
+   "end": "2027-08-02",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Shanghai",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 121.563,
+    "latitude": 31.211,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.chinajoy.net/",
+   "evidence": [
+    {
+     "url": "https://zh.wikipedia.org/wiki/ChinaJoy",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/chinajoy/"
+  },
+  {
+   "id": "4993f469-38fc-5713-8799-3c6bd774340d",
+   "eventId": "651bcab4-6960-5476-81fb-1b58419051b5",
+   "slug": "mcm-birmingham-comic-con",
+   "name": "MCM Birmingham Comic Con",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "comics",
+    "pop culture",
+    "convention"
+   ],
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Birmingham",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.719,
+    "latitude": 52.453,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mcmcomiccon.com/",
+   "evidence": [
+    {
+     "url": "https://www.mcmcomiccon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/mcm-birmingham-comic-con/"
   },
   {
    "id": "abdd4c0c-8e77-5684-86a0-a633ba6259dc",
@@ -14542,6 +18792,135 @@
     }
    ],
    "page": "https://civ.fm/celebrations/carnivals/toronto-caribbean-carnival/"
+  },
+  {
+   "id": "75f19fc0-dfb5-5f33-88cb-cb0463ee6fa0",
+   "eventId": "eecb0bcc-805d-58c5-8bf5-f7f947699d33",
+   "slug": "cowes-week",
+   "name": "Cowes Week",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "sailing week"
+   ],
+   "start": "2027-07-31",
+   "end": "2027-08-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cowes",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.3,
+    "latitude": 50.76,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.cowesweek.co.uk/",
+   "evidence": [
+    {
+     "url": "https://www.cowesweek.co.uk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/cowes-week/"
+  },
+  {
+   "id": "8c49919c-5e8d-5fc4-8c95-9aa2e24219dd",
+   "eventId": "aeab5860-d9cb-51ec-8069-f8d436a53eaa",
+   "slug": "black-hat-usa",
+   "name": "Black Hat USA",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "cybersecurity",
+    "training",
+    "briefings"
+   ],
+   "start": "2027-07-31",
+   "end": "2027-08-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Las Vegas",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -115.18,
+    "latitude": 36.09,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.blackhat.com/",
+   "evidence": [
+    {
+     "url": "https://www.blackhat.com/upcoming.html",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/black-hat-usa/"
+  },
+  {
+   "id": "9de1aec2-8a3a-5ae6-80f6-09487e60036c",
+   "eventId": "648b6f12-f0fa-5cc2-8585-5c061c895947",
+   "slug": "icml",
+   "name": "ICML",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "ai",
+    "machine learning",
+    "academic"
+   ],
+   "start": "2027-07-31",
+   "end": "2027-08-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rio de Janeiro",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -43.41,
+    "latitude": -22.98,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://icml.cc/",
+   "evidence": [
+    {
+     "url": "https://icml.cc/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/icml/"
   },
   {
    "id": "0b88353c-0ba8-50ab-869c-3aac70ac5530",
@@ -15014,6 +19393,135 @@
    "page": "https://civ.fm/arts/film/melbourne-international-film-festival/"
   },
   {
+   "id": "4767cde5-5b12-55f5-85a0-c4844bdaf4c3",
+   "eventId": "1d3c557c-32f1-5869-886e-a0d944a3cbff",
+   "slug": "gen-con",
+   "name": "Gen Con",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "tabletop",
+    "board games",
+    "convention"
+   ],
+   "start": "2027-08-05",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Indianapolis",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -86.163,
+    "latitude": 39.765,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.gencon.com/",
+   "evidence": [
+    {
+     "url": "https://www.gencon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/gen-con/"
+  },
+  {
+   "id": "5678f3b2-d7aa-5ea9-88b5-c6ae26a76d95",
+   "eventId": "d88e84e8-0715-53fd-80bb-7a14f320dbf4",
+   "slug": "hanse-sail-rostock",
+   "name": "Hanse Sail Rostock",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "tall ships",
+    "harbour festival",
+    "maritime"
+   ],
+   "start": "2027-08-05",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rostock",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 12.13,
+    "latitude": 54.09,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.hansesail.com/",
+   "evidence": [
+    {
+     "url": "https://www.hansesail.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/hanse-sail-rostock/"
+  },
+  {
+   "id": "aa4760af-af01-53fd-860e-ab80a4021b66",
+   "eventId": "c272f787-141c-57d5-8503-badd373ff1c9",
+   "slug": "def-con",
+   "name": "DEF CON",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "hacking",
+    "cybersecurity",
+    "community"
+   ],
+   "start": "2027-08-05",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Las Vegas",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -115.15,
+    "latitude": 36.13,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://defcon.org/",
+   "evidence": [
+    {
+     "url": "https://defcon.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/def-con/"
+  },
+  {
    "id": "e497d716-2439-5698-8c3e-5dc5a73465c4",
    "eventId": "b8cf788e-729f-5709-8b5c-6c76fb596a81",
    "slug": "untold",
@@ -15399,6 +19907,49 @@
    "page": "https://civ.fm/celebrations/carnivals/awa-odori/"
   },
   {
+   "id": "57446d9d-5d37-5eb9-8811-80368dad2acb",
+   "eventId": "51171c27-c6a5-59a4-8d8a-48b1c2748de0",
+   "slug": "iem-cologne",
+   "name": "IEM Cologne",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "esports",
+    "counter-strike",
+    "tournament"
+   ],
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cologne",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.983,
+    "latitude": 50.938,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.intelextrememasters.com/",
+   "evidence": [
+    {
+     "url": "https://www.intelextrememasters.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/iem-cologne/"
+  },
+  {
    "id": "72bd5c8f-af19-5c1a-8e4d-d84ac602f670",
    "eventId": "e594b393-8d48-5fc0-8d79-fd458d635677",
    "slug": "flow-festival",
@@ -15524,6 +20075,92 @@
     }
    ],
    "page": "https://civ.fm/celebrations/pride/copenhagen-pride/"
+  },
+  {
+   "id": "c0aeb85e-d22a-580d-8589-10ae0b04a25f",
+   "eventId": "d9a0d71f-76a7-5668-8026-7ed4bf0f6b6d",
+   "slug": "sailgp-sassnitz",
+   "name": "Germany Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-08-14",
+   "end": "2027-08-15",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sassnitz",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.64,
+    "latitude": 54.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-sassnitz/"
+  },
+  {
+   "id": "c3e0a38a-37ba-57a0-84cd-69365e212a2b",
+   "eventId": "045b65bc-08eb-505b-8d46-e5d4c6e3bda5",
+   "slug": "comiket-summer",
+   "name": "Comiket 110 (Summer)",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "doujinshi",
+    "manga",
+    "fan market"
+   ],
+   "start": "2027-08-14",
+   "end": "2027-08-15",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.797,
+    "latitude": 35.631,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.comiket.co.jp/",
+   "evidence": [
+    {
+     "url": "https://www.comiket.co.jp/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/comiket-summer/"
   },
   {
    "id": "303a24a1-6440-51c1-8c0f-8275f571def1",
@@ -15697,6 +20334,49 @@
    "page": "https://civ.fm/music/festivals/lowlands/"
   },
   {
+   "id": "5cdf6c7b-649d-54f5-80f0-7582f92a239a",
+   "eventId": "265be1e9-7268-5306-8e17-19f9da1a465a",
+   "slug": "hamilton-island-race-week",
+   "name": "Hamilton Island Race Week",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "sailing week"
+   ],
+   "start": "2027-08-20",
+   "end": "2027-08-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hamilton Island",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 148.96,
+    "latitude": -20.35,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.hamiltonislandraceweek.com.au/",
+   "evidence": [
+    {
+     "url": "https://www.hamiltonislandraceweek.com.au/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/hamilton-island-race-week/"
+  },
+  {
    "id": "b64bad8b-f7b9-5b82-8ff5-98d4e2eb14a5",
    "eventId": "111be81c-279a-5e80-8d28-55fd9bf07cf7",
    "slug": "all-points-east",
@@ -15824,6 +20504,49 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/utmb-mont-blanc/"
+  },
+  {
+   "id": "68922d29-793c-547d-87e0-d20f19ee10de",
+   "eventId": "95207540-2ce6-5d5a-869a-92fab7a19780",
+   "slug": "gamescom",
+   "name": "Gamescom",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "expo",
+    "trade fair"
+   ],
+   "start": "2027-08-25",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cologne",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.975,
+    "latitude": 50.944,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.gamescom.global/en",
+   "evidence": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Gamescom",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/gamescom/"
   },
   {
    "id": "d77bc4b7-4bb9-580d-8e10-6252178d2474",
@@ -16083,6 +20806,49 @@
    "page": "https://civ.fm/music/festivals/reading-festival/"
   },
   {
+   "id": "685c2c11-1302-52b7-8761-76515c492992",
+   "eventId": "4f3786e4-1f8f-5a78-8052-3dc867893007",
+   "slug": "hadra-trance-festival",
+   "name": "Hadra Trance Festival",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "psytrance",
+    "transformational",
+    "camping"
+   ],
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Vieure",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.88,
+    "latitude": 46.5,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.hadratrancefestival.net/",
+   "evidence": [
+    {
+     "url": "https://www.hadratrancefestival.net/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/hadra-trance-festival/"
+  },
+  {
    "id": "944a052a-a69b-5f7f-8689-c66bcd0046f0",
    "eventId": "4465eb1d-3df4-586e-8fd6-6c4d5d30404a",
    "slug": "leeds-festival",
@@ -16167,6 +20933,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/creamfields/"
+  },
+  {
+   "id": "e168dfc1-ca86-5cea-8509-ead06a18d53d",
+   "eventId": "8f791663-358e-5474-8735-82c4c7bc6bcb",
+   "slug": "bitcoin-hong-kong",
+   "name": "Bitcoin Hong Kong",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "bitcoin",
+    "crypto",
+    "conference"
+   ],
+   "start": "2027-08-26",
+   "end": "2027-08-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hong Kong",
+    "country": "HK",
+    "countryName": "Hong Kong",
+    "longitude": 114.17,
+    "latitude": 22.28,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.b.tc/conference",
+   "evidence": [
+    {
+     "url": "https://www.b.tc/conference",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/bitcoin-hong-kong/"
   },
   {
    "id": "72de3fef-01c4-594a-8cbc-098d8fc1cf6e",
@@ -16553,6 +21362,49 @@
    "page": "https://civ.fm/arts/film/venice-film-festival/"
   },
   {
+   "id": "43c19d0c-5aa8-58a0-83fb-6761e5d5d8db",
+   "eventId": "9c46200f-cef5-5565-8bc8-34f6ef530bc9",
+   "slug": "dragon-con",
+   "name": "Dragon Con",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "pop culture",
+    "sci-fi",
+    "convention"
+   ],
+   "start": "2027-09-02",
+   "end": "2027-09-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Atlanta",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -84.388,
+    "latitude": 33.761,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.dragoncon.org/",
+   "evidence": [
+    {
+     "url": "https://www.dragoncon.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/dragon-con/"
+  },
+  {
    "id": "db4ecd8b-01fa-50c7-873b-f4453907e254",
    "eventId": "bb81a2a4-c39b-5120-8ae6-213f2e2bf854",
    "slug": "singapore-food-festival",
@@ -16638,6 +21490,48 @@
    "page": "https://civ.fm/arts/film/telluride-film-festival/"
   },
   {
+   "id": "5a72fbdf-f3c1-5f96-8ed7-a12c44bff160",
+   "eventId": "628c0699-72d0-5ef0-89c8-47922d1b4bdf",
+   "slug": "pax-west",
+   "name": "PAX West",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "convention"
+   ],
+   "start": "2027-09-03",
+   "end": "2027-09-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Seattle",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.331,
+    "latitude": 47.612,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.paxsite.com/",
+   "evidence": [
+    {
+     "url": "https://www.paxsite.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/pax-west/"
+  },
+  {
    "id": "751487f4-f94a-5638-8472-b305f0e97d15",
    "eventId": "ae524d3b-7031-5bbc-8044-9e210d524be9",
    "slug": "belgian-beer-weekend",
@@ -16678,6 +21572,49 @@
     }
    ],
    "page": "https://civ.fm/food/festivals/belgian-beer-weekend/"
+  },
+  {
+   "id": "c428a130-99b1-5379-865e-be2a1fc777cd",
+   "eventId": "4f7a112c-4de1-5e87-8159-00508d05866a",
+   "slug": "ifa-berlin",
+   "name": "IFA Berlin",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "consumer electronics",
+    "home appliances",
+    "trade show"
+   ],
+   "start": "2027-09-03",
+   "end": "2027-09-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Berlin",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.27,
+    "latitude": 52.5,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ifa-berlin.com/",
+   "evidence": [
+    {
+     "url": "https://www.ifa-berlin.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/ifa-berlin/"
   },
   {
    "id": "c7321460-b4c0-5356-88a9-5e536b1b748e",
@@ -16764,6 +21701,49 @@
     }
    ],
    "page": "https://civ.fm/sport/traditional/birdsville-races/"
+  },
+  {
+   "id": "68eb09e6-1cad-515c-8f91-6060c7c45b94",
+   "eventId": "2f973355-fa7b-5101-8a02-557219e2a96a",
+   "slug": "sailgp-valencia",
+   "name": "Spain Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-09-04",
+   "end": "2027-09-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Valencia",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -0.38,
+    "latitude": 39.47,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-valencia/"
   },
   {
    "id": "6a9a8398-cd9d-5b8d-8b86-6388813b4af5",
@@ -16891,6 +21871,49 @@
     }
    ],
    "page": "https://civ.fm/sport/traditional/braemar-gathering/"
+  },
+  {
+   "id": "616a7f9d-875c-5af4-8d61-f32414e14bda",
+   "eventId": "5645a001-8f04-5e9c-8c82-4a8c8cce0c31",
+   "slug": "cannes-yachting-festival",
+   "name": "Cannes Yachting Festival",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "boat show",
+    "yachts",
+    "exhibition"
+   ],
+   "start": "2027-09-07",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cannes",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 7.02,
+    "latitude": 43.55,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.cannesyachtingfestival.com/",
+   "evidence": [
+    {
+     "url": "https://www.cannesyachtingfestival.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/cannes-yachting-festival/"
   },
   {
    "id": "0779c19d-e1c1-5769-8f81-a55baccfe7a3",
@@ -17233,6 +22256,49 @@
    "page": "https://civ.fm/food/festivals/onam/"
   },
   {
+   "id": "6e91a34b-6339-5c6c-8182-328982ecf6f6",
+   "eventId": "581751f7-c0b6-588f-8a6b-f5a882d98e9b",
+   "slug": "sailgp-rome",
+   "name": "Rome Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-09-11",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Rome",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 12.5,
+    "latitude": 41.9,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-rome/"
+  },
+  {
    "id": "c94788c8-99bb-567b-8264-5cf4b25cc2e9",
    "eventId": "3568bc73-4b3b-52a0-8113-832cb0c1cb96",
    "slug": "rock-in-japan-festival",
@@ -17402,6 +22468,49 @@
    "page": "https://civ.fm/arts/fashion/mbfw-madrid-ss28/"
   },
   {
+   "id": "21421a73-b740-51ac-8ff4-f993f5f3d3e8",
+   "eventId": "9ea92fad-c5e3-5c4b-8cfb-c8c488381fb0",
+   "slug": "rolex-big-boat-series",
+   "name": "Rolex Big Boat Series",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "yacht race"
+   ],
+   "start": "2027-09-15",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Francisco",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.44,
+    "latitude": 37.81,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://rolexbigboatseries.com/",
+   "evidence": [
+    {
+     "url": "https://rolexbigboatseries.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/rolex-big-boat-series/"
+  },
+  {
    "id": "3a9d8070-bed9-503d-8492-d6cf92aba9a7",
    "eventId": "779ad151-5025-5436-8af3-5f3f778224bc",
    "slug": "london-fashion-week-ss28",
@@ -17443,6 +22552,91 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/london-fashion-week-ss28/"
+  },
+  {
+   "id": "9ea4dd8e-5712-5c7b-81c6-fd4e0548889f",
+   "eventId": "13f4d55d-c8f0-5127-8a1a-929454ee9385",
+   "slug": "tokyo-game-show",
+   "name": "Tokyo Game Show",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "expo"
+   ],
+   "start": "2027-09-16",
+   "end": "2027-09-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Chiba",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 140.035,
+    "latitude": 35.648,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://tgs.cesa.or.jp/en/",
+   "evidence": [
+    {
+     "url": "https://tgs.cesa.or.jp/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/tokyo-game-show/"
+  },
+  {
+   "id": "a94a3b7d-fe25-53b2-8d54-c5985500ed28",
+   "eventId": "f5b19398-0d80-57d6-855b-37259a546b88",
+   "slug": "genoa-boat-show",
+   "name": "Genoa International Boat Show (Salone Nautico)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "boat show",
+    "yachts",
+    "exhibition"
+   ],
+   "start": "2027-09-16",
+   "end": "2027-09-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Genoa",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 8.93,
+    "latitude": 44.41,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://salonenautico.com/en/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Genoa_International_Boat_Show",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/genoa-boat-show/"
   },
   {
    "id": "e554fa50-1bd5-59ab-8881-ab2610552fb0",
@@ -17613,6 +22807,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/shaky-knees/"
+  },
+  {
+   "id": "06e92e57-93ce-5220-89f3-3b78a4c80d3c",
+   "eventId": "545c727a-c667-50e3-80cb-8d36a67708dc",
+   "slug": "southampton-boat-show",
+   "name": "Southampton International Boat Show",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "boat show",
+    "yachts",
+    "exhibition"
+   ],
+   "start": "2027-09-18",
+   "end": "2027-09-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Southampton",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.4,
+    "latitude": 50.9,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.southamptonboatshow.com/",
+   "evidence": [
+    {
+     "url": "https://www.southamptonboatshow.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/southampton-boat-show/"
   },
   {
    "id": "7a303138-c3b5-5ad8-8025-a369ca74ca0b",
@@ -17950,6 +23187,92 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/milan-fashion-week-womens-ss28/"
+  },
+  {
+   "id": "7e226036-c191-541a-8a2d-34576130f822",
+   "eventId": "9025149f-167d-5433-8253-0301c3f00b33",
+   "slug": "dreamforce",
+   "name": "Dreamforce",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "software",
+    "enterprise",
+    "ai"
+   ],
+   "start": "2027-09-21",
+   "end": "2027-09-23",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Francisco",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.4,
+    "latitude": 37.78,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.salesforce.com/dreamforce/",
+   "evidence": [
+    {
+     "url": "https://www.salesforce.com/dreamforce/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/dreamforce/"
+  },
+  {
+   "id": "6df76da4-6f1f-5a03-84cf-cd7e0c86022d",
+   "eventId": "e55b22c1-21fd-5029-88a7-d45302588e27",
+   "slug": "monaco-yacht-show",
+   "name": "Monaco Yacht Show",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "boat show",
+    "superyachts",
+    "exhibition"
+   ],
+   "start": "2027-09-22",
+   "end": "2027-09-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Monaco",
+    "country": "MC",
+    "countryName": "Monaco",
+    "longitude": 7.42,
+    "latitude": 43.73,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.monacoyachtshow.com/",
+   "evidence": [
+    {
+     "url": "https://www.monacoyachtshow.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/monaco-yacht-show/"
   },
   {
    "id": "8d4cd667-7824-5b9f-8341-fd1e4db69dbc",
@@ -18336,6 +23659,49 @@
    "page": "https://civ.fm/music/festivals/portola/"
   },
   {
+   "id": "ec8fc8b2-a4a9-5531-8731-10aaeb6b9212",
+   "eventId": "962c99bc-3343-527b-89d1-a105b5dcd52f",
+   "slug": "voiles-de-saint-tropez",
+   "name": "Les Voiles de Saint-Tropez",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "classic yachts"
+   ],
+   "start": "2027-09-25",
+   "end": "2027-10-03",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Saint-Tropez",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 6.64,
+    "latitude": 43.27,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lesvoilesdesaint-tropez.fr/",
+   "evidence": [
+    {
+     "url": "https://www.societe-nautique-saint-tropez.fr/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/voiles-de-saint-tropez/"
+  },
+  {
    "id": "533eba03-dbb5-5389-8cf1-926e797245c4",
    "eventId": "3f86d903-e722-5e21-8f35-82351a46ccf4",
    "slug": "berlin-marathon",
@@ -18594,6 +23960,49 @@
    "page": "https://civ.fm/arts/film/busan-international-film-festival/"
   },
   {
+   "id": "7cf4a541-fa1e-5406-831f-a6378de897ce",
+   "eventId": "9006689a-5234-564d-8f59-c5dba01b2e2e",
+   "slug": "token2049-singapore",
+   "name": "TOKEN2049 Singapore",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "crypto",
+    "blockchain",
+    "conference"
+   ],
+   "start": "2027-10-06",
+   "end": "2027-10-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Singapore",
+    "country": "SG",
+    "countryName": "Singapore",
+    "longitude": 103.86,
+    "latitude": 1.28,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.token2049.com/",
+   "evidence": [
+    {
+     "url": "https://token2049.com/singapore",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/token2049-singapore/"
+  },
+  {
    "id": "82ede22d-5230-5c92-8d7f-1d95075b016b",
    "eventId": "197c834d-cb93-57cc-8bde-0db1d8ad2919",
    "slug": "bfi-london-film-festival",
@@ -18809,6 +24218,134 @@
    "page": "https://civ.fm/arts/film/sitges-film-festival/"
   },
   {
+   "id": "e07b0c3c-2b46-57b2-83c6-755705098278",
+   "eventId": "9bfe0a1e-fdb7-5da0-8235-9aec685d0048",
+   "slug": "new-york-comic-con",
+   "name": "New York Comic Con",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "comics",
+    "pop culture",
+    "convention"
+   ],
+   "start": "2027-10-07",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -74.003,
+    "latitude": 40.758,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.newyorkcomiccon.com/",
+   "evidence": [
+    {
+     "url": "https://www.newyorkcomiccon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/new-york-comic-con/"
+  },
+  {
+   "id": "e1b22ddf-109d-5dca-8ef6-55f0643f2de6",
+   "eventId": "d7c8c268-9339-5535-893f-c1c25ed9abd2",
+   "slug": "burning-japan",
+   "name": "Burning Japan",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "regional burn",
+    "art",
+    "camping"
+   ],
+   "start": "2027-10-07",
+   "end": "2027-10-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tsumagoi",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 138.53,
+    "latitude": 36.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://burningjapan.org/",
+   "evidence": [
+    {
+     "url": "https://burningjapan.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/burning-japan/"
+  },
+  {
+   "id": "4fd4a200-47ca-5ed8-8f02-c89e9c266798",
+   "eventId": "38c7d038-cdc2-57e0-8eda-afec9effc8be",
+   "slug": "pax-aus",
+   "name": "PAX Aus",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "convention"
+   ],
+   "start": "2027-10-08",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Melbourne",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 144.954,
+    "latitude": -37.826,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.paxsite.com/",
+   "evidence": [
+    {
+     "url": "https://www.paxsite.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/pax-aus/"
+  },
+  {
    "id": "5fb0d2de-246f-5687-8b48-0b725be57c46",
    "eventId": "8c3f7dbb-3582-5ad3-8d46-94894130451f",
    "slug": "f1-singapore-grand-prix",
@@ -18892,6 +24429,134 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/shanghai-fashion-week-ss28/"
+  },
+  {
+   "id": "ccd3b138-6092-5b3a-857e-ae6ded775c5d",
+   "eventId": "856543ba-92af-580c-8305-0fadc92f6fbc",
+   "slug": "brasil-game-show",
+   "name": "Brasil Game Show",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "expo"
+   ],
+   "start": "2027-10-08",
+   "end": "2027-10-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.613,
+    "latitude": -23.511,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.brasilgameshow.com.br/",
+   "evidence": [
+    {
+     "url": "https://www.brasilgameshow.com.br/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/brasil-game-show/"
+  },
+  {
+   "id": "de0066eb-4549-5dc3-8d82-b8d943311bcb",
+   "eventId": "e07820cb-bb0e-59d1-8c2a-dbe486967e65",
+   "slug": "twitchcon-san-diego",
+   "name": "TwitchCon San Diego",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "streaming",
+    "creators",
+    "convention"
+   ],
+   "start": "2027-10-08",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Diego",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -117.161,
+    "latitude": 32.706,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.twitchcon.com/",
+   "evidence": [
+    {
+     "url": "https://www.twitchcon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/twitchcon-san-diego/"
+  },
+  {
+   "id": "057b4f0b-be1a-5a29-8d0c-979a075f678b",
+   "eventId": "07638bf6-8347-5caf-869c-b4be340e81eb",
+   "slug": "sailgp-rio",
+   "name": "Rio Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-10-09",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Rio de Janeiro",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -43.2,
+    "latitude": -22.91,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-rio/"
   },
   {
    "id": "368ef5ee-baaf-5436-81cb-0012f6e72ab0",
@@ -19149,6 +24814,92 @@
    "page": "https://civ.fm/sport/traditional/world-conker-championships/"
   },
   {
+   "id": "d2aefe09-586c-56e5-8763-2930e1847238",
+   "eventId": "53b9919a-b1d6-5f8c-874e-3103fd71cb2d",
+   "slug": "barcolana",
+   "name": "Barcolana",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "mass start"
+   ],
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Trieste",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 13.77,
+    "latitude": 45.65,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.barcolana.it/",
+   "evidence": [
+    {
+     "url": "https://www.barcolana.it/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/barcolana/"
+  },
+  {
+   "id": "224bebde-f5b3-5c3c-8c6b-35d56ea171b6",
+   "eventId": "f6b498de-746b-5b2d-8360-8954f9002731",
+   "slug": "devcon",
+   "name": "Devcon",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "ethereum",
+    "crypto",
+    "developer conference"
+   ],
+   "start": "2027-10-12",
+   "end": "2027-10-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Lisbon",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -9.14,
+    "latitude": 38.72,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://devcon.org/",
+   "evidence": [
+    {
+     "url": "https://devcon.org/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/devcon/"
+  },
+  {
    "id": "85b97729-5402-525b-8212-501a2c7296f6",
    "eventId": "bf699cfd-1dec-5275-89aa-49c9e93e4644",
    "slug": "sao-paulo-fashion-week",
@@ -19320,6 +25071,49 @@
    "page": "https://civ.fm/music/festivals/iii-points/"
   },
   {
+   "id": "1b07985b-3e98-53a7-853d-558e227e07f9",
+   "eventId": "18b3af6e-ee4f-5c9d-8a16-1f2cb850579a",
+   "slug": "rolex-middle-sea-race",
+   "name": "Rolex Middle Sea Race",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "yacht race"
+   ],
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Valletta",
+    "country": "MT",
+    "countryName": "Malta",
+    "longitude": 14.51,
+    "latitude": 35.9,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rolexmiddlesearace.com/",
+   "evidence": [
+    {
+     "url": "https://www.rolexmiddlesearace.com/race-programme/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/rolex-middle-sea-race/"
+  },
+  {
    "id": "cbf99dd3-18d8-55f5-84a6-4a69d6272686",
    "eventId": "7ab12509-57e0-5897-81ae-5b744cbe8eb4",
    "slug": "when-we-were-young",
@@ -19406,6 +25200,91 @@
    "page": "https://civ.fm/music/festivals/amsterdam-dance-event/"
   },
   {
+   "id": "4ba745fb-dd7e-5734-8b9a-ddd386855fc6",
+   "eventId": "9ca00633-6b63-5684-8dc7-5e78869fc46c",
+   "slug": "gamescom-asia",
+   "name": "Gamescom Asia x Thailand Game Show",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "expo"
+   ],
+   "start": "2027-10-21",
+   "end": "2027-10-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bangkok",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 100.559,
+    "latitude": 13.724,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://gamescom.asia/",
+   "evidence": [
+    {
+     "url": "https://gamescom.asia/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/gamescom-asia/"
+  },
+  {
+   "id": "e91d77f0-4545-5322-88a1-db0be6559228",
+   "eventId": "e0fa7694-509a-56b2-863c-fb087c94543c",
+   "slug": "spiel-essen",
+   "name": "SPIEL Essen",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "board games",
+    "tabletop",
+    "trade fair"
+   ],
+   "start": "2027-10-21",
+   "end": "2027-10-24",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Essen",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.994,
+    "latitude": 51.428,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.spiel-essen.com/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Spiel",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/spiel-essen/"
+  },
+  {
    "id": "ebe80feb-9b09-50e2-801d-58b12af8945b",
    "eventId": "3417031a-3677-5b60-836e-7d9d45f90337",
    "slug": "dubai-fashion-week-ss28",
@@ -19447,6 +25326,49 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/dubai-fashion-week-ss28/"
+  },
+  {
+   "id": "1629ade3-0ba4-5f13-8c8a-ca82cea3b607",
+   "eventId": "430e27d8-0b5f-5fdd-8ea1-04bd696d73e6",
+   "slug": "mcm-london-comic-con-october",
+   "name": "MCM London Comic Con (October)",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "comics",
+    "pop culture",
+    "convention"
+   ],
+   "start": "2027-10-22",
+   "end": "2027-10-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": 0.03,
+    "latitude": 51.508,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mcmcomiccon.com/",
+   "evidence": [
+    {
+     "url": "https://www.mcmcomiccon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/mcm-london-comic-con-october/"
   },
   {
    "id": "2c8ca55e-4b0f-5332-8b15-5918da10128f",
@@ -19535,6 +25457,49 @@
    "page": "https://civ.fm/arts/art-design/art-basel-paris/"
   },
   {
+   "id": "944cf1c7-28e5-57cc-80c4-bb4f3a668278",
+   "eventId": "8e3d8eac-2d01-56eb-895b-a80e19dc7bef",
+   "slug": "earth-frequency-festival",
+   "name": "Earth Frequency Festival",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "alternative",
+   "format": "gathering",
+   "genres": [
+    "transformational",
+    "music",
+    "art"
+   ],
+   "start": "2027-10-22",
+   "end": "2027-10-25",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Woodford",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 152.78,
+    "latitude": -26.95,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.earthfrequency.com.au/",
+   "evidence": [
+    {
+     "url": "https://www.earthfrequency.com.au/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/alternative/earth-frequency-festival/"
+  },
+  {
    "id": "2606fc6e-6fce-57e9-84c9-dc9afacca3bc",
    "eventId": "f6686c31-3d69-5f93-83c9-d2f3e8c687b6",
    "slug": "dutch-design-week",
@@ -19619,6 +25584,49 @@
    "page": "https://civ.fm/arts/film/tokyo-international-film-festival/"
   },
   {
+   "id": "22950e08-3aff-50d2-8ab6-b24a4a0be1ab",
+   "eventId": "6289c6aa-e213-572e-843c-49a61bb29577",
+   "slug": "fort-lauderdale-boat-show",
+   "name": "Fort Lauderdale International Boat Show",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "boat show",
+    "yachts",
+    "exhibition"
+   ],
+   "start": "2027-10-27",
+   "end": "2027-10-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Fort Lauderdale",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -80.14,
+    "latitude": 26.12,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.flibs.com/",
+   "evidence": [
+    {
+     "url": "https://www.flibs.com/en/home.html",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/fort-lauderdale-boat-show/"
+  },
+  {
    "id": "57028a4f-6204-5fa1-8b47-ecc9cc0b6807",
    "eventId": "f3f76b3c-14fc-5281-8397-90798a10d4b2",
    "slug": "lagos-fashion-week",
@@ -19659,6 +25667,49 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/lagos-fashion-week/"
+  },
+  {
+   "id": "386e58e0-1517-575c-86fe-dd8f3fea4882",
+   "eventId": "ae48c017-8866-5f04-8686-27a765ef62b3",
+   "slug": "lucca-comics-and-games",
+   "name": "Lucca Comics & Games",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "comics",
+    "gaming",
+    "festival"
+   ],
+   "start": "2027-10-28",
+   "end": "2027-11-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Lucca",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 10.5,
+    "latitude": 43.8,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.luccacomicsandgames.com/en/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Lucca_Comics_%26_Games",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/lucca-comics-and-games/"
   },
   {
    "id": "56eded9e-e94d-5d75-8e6b-599b0b5e5438",
@@ -19702,6 +25753,48 @@
     }
    ],
    "page": "https://civ.fm/food/festivals/hong-kong-wine-and-dine-festival/"
+  },
+  {
+   "id": "6323d4cf-75ba-5a5b-8b97-45e132868b3d",
+   "eventId": "27512385-a1b7-5c37-82e8-35d685124070",
+   "slug": "paris-games-week",
+   "name": "Paris Games Week",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "expo"
+   ],
+   "start": "2027-10-28",
+   "end": "2027-10-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.286,
+    "latitude": 48.83,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.parisgamesweek.com/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Paris_Games_Week",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/paris-games-week/"
   },
   {
    "id": "7f70aaaa-367a-5114-8afe-370e7c75ce76",
@@ -20000,6 +26093,49 @@
    "page": "https://civ.fm/celebrations/carnivals/dia-de-muertos-oaxaca/"
   },
   {
+   "id": "b05ecc79-36e3-5409-8b5f-8b471730ce88",
+   "eventId": "258b85aa-a806-5927-8a61-29ee62406e17",
+   "slug": "transat-cafe-l-or",
+   "name": "Transat Café L'Or",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "transatlantic"
+   ],
+   "start": "2027-10-31",
+   "end": "2027-10-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Le Havre",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 0.11,
+    "latitude": 49.49,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.transatcafelor.org/",
+   "evidence": [
+    {
+     "url": "https://www.transatcafelor.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/transat-cafe-l-or/"
+  },
+  {
    "id": "eb70ebbc-18f3-5b2a-86d5-e5bd0de029e1",
    "eventId": "0ebb5bbc-9d2b-5e8f-839f-123eb7810849",
    "slug": "islamic-arts-biennale",
@@ -20040,6 +26176,92 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/islamic-arts-biennale/"
+  },
+  {
+   "id": "d18317f6-7aa9-5f96-8079-777a0e064f95",
+   "eventId": "3f41e545-bf77-520e-8932-f6766cceae13",
+   "slug": "vidcon",
+   "name": "VidCon",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "creators",
+    "online video",
+    "convention"
+   ],
+   "start": "2027-11-02",
+   "end": "2027-11-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Nashville",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -86.774,
+    "latitude": 36.162,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.vidcon.com/",
+   "evidence": [
+    {
+     "url": "https://www.vidcon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/vidcon/"
+  },
+  {
+   "id": "7ddb204a-b168-5bf3-8c73-8302ebce8719",
+   "eventId": "6b4f0082-c613-5da0-874e-65d94a590e58",
+   "slug": "dubai-boat-show",
+   "name": "Dubai International Boat Show",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "boat show",
+    "yachts",
+    "exhibition"
+   ],
+   "start": "2027-11-03",
+   "end": "2027-11-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Dubai",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "longitude": 55.14,
+    "latitude": 25.09,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.boatshowdubai.com/",
+   "evidence": [
+    {
+     "url": "https://www.boatshowdubai.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/dubai-boat-show/"
   },
   {
    "id": "3f676a77-8764-5223-8f78-4a16a4347515",
@@ -20381,6 +26603,92 @@
    "page": "https://civ.fm/sport/endurance/new-york-city-marathon/"
   },
   {
+   "id": "37e4cc7a-b53d-5dbb-82f4-db9b764599cc",
+   "eventId": "76b6d7b8-f347-5ac6-86ec-6b2e38090c04",
+   "slug": "web-summit-lisbon",
+   "name": "Web Summit",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "startup",
+    "tech conference",
+    "investors"
+   ],
+   "start": "2027-11-08",
+   "end": "2027-11-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Lisbon",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -9.09,
+    "latitude": 38.77,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://websummit.com/",
+   "evidence": [
+    {
+     "url": "https://websummit.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/web-summit-lisbon/"
+  },
+  {
+   "id": "569ec891-7a52-5039-88a2-18b062a7c968",
+   "eventId": "98248c78-ea51-51bd-8a91-207043eede3b",
+   "slug": "kubecon-north-america",
+   "name": "KubeCon + CloudNativeCon North America",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "cloud native",
+    "open source",
+    "developer conference"
+   ],
+   "start": "2027-11-08",
+   "end": "2027-11-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "New Orleans",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -90.07,
+    "latitude": 29.95,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/",
+   "evidence": [
+    {
+     "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/kubecon-north-america/"
+  },
+  {
    "id": "0e1a3196-c610-5ec5-8879-ecacbbc1432d",
    "eventId": "b1c018b7-a8f8-5e2a-8280-e434e7c9bc7a",
    "slug": "cairo-international-film-festival",
@@ -20680,6 +26988,48 @@
    "page": "https://civ.fm/celebrations/carnivals/yi-peng-chiang-mai/"
   },
   {
+   "id": "b79affbd-e3ec-509d-85e9-f19a704281fa",
+   "eventId": "eeba7b74-3851-5da2-87ab-a82d7e2fd24e",
+   "slug": "lol-worlds-final",
+   "name": "League of Legends World Championship Final",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "esports",
+    "final"
+   ],
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Seoul",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 126.99,
+    "latitude": 37.56,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://lolesports.com/",
+   "evidence": [
+    {
+     "url": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/lol-worlds-final/"
+  },
+  {
    "id": "cb9caa3f-d4ff-5408-821f-ea6602e1d111",
    "eventId": "e4736b6e-5cf4-57a7-8a07-632d0606331b",
    "slug": "sumo-kyushu-basho",
@@ -20721,6 +27071,49 @@
     }
    ],
    "page": "https://civ.fm/sport/traditional/sumo-kyushu-basho/"
+  },
+  {
+   "id": "78f19a3c-0686-5968-816f-9802020cce67",
+   "eventId": "7e8bb053-3f5f-530e-8731-3e1b5e3ed64e",
+   "slug": "africa-tech-festival",
+   "name": "Africa Tech Festival",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "tech",
+    "telecom",
+    "conference"
+   ],
+   "start": "2027-11-16",
+   "end": "2027-11-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cape Town",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 18.43,
+    "latitude": -33.92,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://africatechfestival.com/",
+   "evidence": [
+    {
+     "url": "https://africatechfestival.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/africa-tech-festival/"
   },
   {
    "id": "7fe02ee3-f4e9-550f-8c14-90a1f12c9043",
@@ -20809,6 +27202,48 @@
    "page": "https://civ.fm/sport/motorsport/f1-las-vegas-grand-prix/"
   },
   {
+   "id": "e92327c3-5f26-5891-87cb-9fcfec76a90b",
+   "eventId": "174ef224-9f0d-5335-8b0f-1568c1415b66",
+   "slug": "g-star",
+   "name": "G-Star",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "expo"
+   ],
+   "start": "2027-11-18",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Busan",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 129.136,
+    "latitude": 35.169,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.gstar.or.kr/",
+   "evidence": [
+    {
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%8A%A4%ED%83%80",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/g-star/"
+  },
+  {
    "id": "ee1e8d28-deba-55c4-8379-394fd6a32cd2",
    "eventId": "61383273-75b8-5616-87e6-a4507672ed9e",
    "slug": "macau-grand-prix",
@@ -20850,6 +27285,49 @@
     }
    ],
    "page": "https://civ.fm/sport/motorsport/macau-grand-prix/"
+  },
+  {
+   "id": "62823cfc-e9d8-5fdb-8885-0375fa422520",
+   "eventId": "7b8da759-4136-593e-8c7a-321e4367bf6a",
+   "slug": "pax-unplugged-philadelphia",
+   "name": "PAX Unplugged Philadelphia",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "tabletop",
+    "board games",
+    "convention"
+   ],
+   "start": "2027-11-19",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Philadelphia",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -75.16,
+    "latitude": 39.955,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.paxsite.com/",
+   "evidence": [
+    {
+     "url": "https://www.paxsite.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/pax-unplugged-philadelphia/"
   },
   {
    "id": "6ad13d04-8752-5424-865e-43f8c7312c42",
@@ -20979,6 +27457,91 @@
    "page": "https://civ.fm/arts/film/marrakech-international-film-festival/"
   },
   {
+   "id": "aac6438d-ab77-597e-8155-31dac68a91c8",
+   "eventId": "85e823eb-c29c-5d50-8828-80398ecbfa64",
+   "slug": "sailgp-dubai",
+   "name": "Dubai Sail Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "foiling",
+    "grand prix"
+   ],
+   "start": "2027-11-20",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Dubai",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "longitude": 55.27,
+    "latitude": 25.2,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sailgp.com/",
+   "evidence": [
+    {
+     "url": "https://sailgp.com/general/2027/calendar/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sailgp-dubai/"
+  },
+  {
+   "id": "7a7f4ded-74e9-54ce-81aa-45cfb6befb1a",
+   "eventId": "57ea91d0-d115-5401-8dc4-9c781ea2b312",
+   "slug": "cs-major-shanghai",
+   "name": "Counter-Strike Major Shanghai",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "esports",
+    "counter-strike",
+    "tournament"
+   ],
+   "start": "2027-11-22",
+   "end": "2027-12-12",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Shanghai",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 121.469,
+    "latitude": 31.233,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Counter-Strike_Major_Championships",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/cs-major-shanghai/"
+  },
+  {
    "id": "9cf723dc-85c8-5dd2-853f-50525324a927",
    "eventId": "c942717b-b14e-5eca-8c4a-c4434c8ba954",
    "slug": "motogp-valencia",
@@ -21020,6 +27583,92 @@
     }
    ],
    "page": "https://civ.fm/sport/motorsport/motogp-valencia/"
+  },
+  {
+   "id": "97ae5a67-56be-5f7b-8440-da172b60dc4e",
+   "eventId": "2a15d9fd-d41d-512b-8b8b-aacd612ef6ae",
+   "slug": "aws-reinvent",
+   "name": "AWS re:Invent",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "cloud",
+    "developer conference",
+    "ai"
+   ],
+   "start": "2027-11-29",
+   "end": "2027-12-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Las Vegas",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -115.17,
+    "latitude": 36.12,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://aws.amazon.com/events/reinvent/",
+   "evidence": [
+    {
+     "url": "https://aws.amazon.com/events/reinvent/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/aws-reinvent/"
+  },
+  {
+   "id": "7fe86015-6837-5acd-89f8-5109250adb89",
+   "eventId": "ea8ef7b0-dcec-5a7f-8906-cf887f386607",
+   "slug": "slush",
+   "name": "Slush",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "startup",
+    "investors",
+    "tech conference"
+   ],
+   "start": "2027-12-01",
+   "end": "2027-12-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Helsinki",
+    "country": "FI",
+    "countryName": "Finland",
+    "longitude": 24.94,
+    "latitude": 60.2,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.slush.org/",
+   "evidence": [
+    {
+     "url": "https://www.slush.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/slush/"
   },
   {
    "id": "ea8290ab-2ac8-57d3-8fb3-d02f4549f3ef",
@@ -21104,6 +27753,49 @@
      "dateFound": false
     }
    ]
+  },
+  {
+   "id": "a55781ce-8135-57aa-8b9e-8b0ca2d79866",
+   "eventId": "95aa3f12-1d02-5a88-88b7-d08c623374e5",
+   "slug": "ccxp",
+   "name": "CCXP",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "comics",
+    "pop culture",
+    "convention"
+   ],
+   "start": "2027-12-02",
+   "end": "2027-12-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.633,
+    "latitude": -23.55,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ccxp.com.br/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/CCXP",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/ccxp/"
   },
   {
    "id": "dfe7d7da-1682-586c-8308-b90af78ad8fa",
@@ -21276,6 +27968,92 @@
    "page": "https://civ.fm/arts/art-design/art-basel-miami-beach/"
   },
   {
+   "id": "c8267833-5fc6-589d-85dc-0958edcd25c9",
+   "eventId": "cb0b2cd1-3bf5-5465-863b-6a27d4754521",
+   "slug": "dreamhack-stockholm",
+   "name": "DreamHack Stockholm",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "esports",
+    "festival"
+   ],
+   "start": "2027-12-03",
+   "end": "2027-12-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Stockholm",
+    "country": "SE",
+    "countryName": "Sweden",
+    "longitude": 18.069,
+    "latitude": 59.329,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://dreamhack.com/",
+   "evidence": [
+    {
+     "url": "https://dreamhack.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/dreamhack-stockholm/"
+  },
+  {
+   "id": "631491cc-c1d2-506d-8e0a-98f3aafa7fbd",
+   "eventId": "cb233f4a-86f3-56cc-8cc9-9b1435acc0cf",
+   "slug": "phuket-kings-cup-regatta",
+   "name": "Phuket King's Cup Regatta",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "regatta",
+    "asia"
+   ],
+   "start": "2027-12-04",
+   "end": "2027-12-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Phuket",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 98.39,
+    "latitude": 7.88,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.kingscup.com/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Phuket_King%27s_Cup_Regatta",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/phuket-kings-cup-regatta/"
+  },
+  {
    "id": "72bc5091-71ac-5acb-8096-85f008ee11d0",
    "eventId": "0e859c5b-9e5a-5f46-8197-f08101cf8d7b",
    "slug": "valencia-marathon",
@@ -21316,6 +28094,92 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/valencia-marathon/"
+  },
+  {
+   "id": "3fdd229d-0046-5643-8ca2-efd4cfc6a7c8",
+   "eventId": "fabca6e9-28e5-5ebf-8bc8-6623cd693e88",
+   "slug": "gitex-global",
+   "name": "GITEX Global",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "tech",
+    "trade show",
+    "startup"
+   ],
+   "start": "2027-12-06",
+   "end": "2027-12-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Dubai",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "longitude": 55.27,
+    "latitude": 25.2,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.gitex.com/",
+   "evidence": [
+    {
+     "url": "https://www.gitex.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/gitex-global/"
+  },
+  {
+   "id": "e8a84bbd-319c-51b2-856c-9dcde2fdd2a1",
+   "eventId": "c554c432-bd0e-5116-8092-1c4b0158ca9a",
+   "slug": "techcrunch-disrupt",
+   "name": "TechCrunch Disrupt",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "startup",
+    "tech conference",
+    "investors"
+   ],
+   "start": "2027-12-06",
+   "end": "2027-12-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Francisco",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.4,
+    "latitude": 37.78,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://techcrunch.com/events/techcrunch-disrupt/",
+   "evidence": [
+    {
+     "url": "https://techcrunch.com/events/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/techcrunch-disrupt/"
   },
   {
    "id": "1240bc0d-3c27-5002-8a07-6ad336de3540",
@@ -21565,6 +28429,49 @@
    "page": "https://civ.fm/gatherings/wellness/virgen-de-guadalupe/"
   },
   {
+   "id": "5df3d9be-edb4-559c-842d-e04298865b42",
+   "eventId": "8d65ea1c-dcd9-5a97-844f-16094f667654",
+   "slug": "dreamhack-orlando",
+   "name": "DreamHack Orlando",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "gaming",
+    "esports",
+    "festival"
+   ],
+   "start": "2027-12-17",
+   "end": "2027-12-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Orlando",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -81.379,
+    "latitude": 28.542,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://dreamhack.com/",
+   "evidence": [
+    {
+     "url": "https://dreamhack.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/dreamhack-orlando/"
+  },
+  {
    "id": "921004f1-75fc-558b-8f60-34bb59faebeb",
    "eventId": "971e56ca-9d01-514f-8c7a-11838269f93f",
    "slug": "sunburn-festival",
@@ -21603,6 +28510,135 @@
      "dateFound": false
     }
    ]
+  },
+  {
+   "id": "8e80b092-356a-5ad6-8527-f7df77147510",
+   "eventId": "ecdad58e-c77b-5291-86b8-fd95645c41fe",
+   "slug": "sydney-hobart",
+   "name": "Rolex Sydney Hobart Yacht Race",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "sailing",
+   "format": "event",
+   "genres": [
+    "sailing",
+    "offshore race",
+    "yacht race"
+   ],
+   "start": "2027-12-26",
+   "end": "2027-12-26",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.21,
+    "latitude": -33.87,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rolexsydneyhobart.com/",
+   "evidence": [
+    {
+     "url": "https://www.rolexsydneyhobart.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/sailing/sydney-hobart/"
+  },
+  {
+   "id": "d39fca3e-f29d-524e-80eb-db0205c27731",
+   "eventId": "78142db3-288c-53e4-83d3-ac5c61de4764",
+   "slug": "chaos-communication-congress",
+   "name": "Chaos Communication Congress",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "conferences",
+   "format": "conference",
+   "genres": [
+    "hacking",
+    "security",
+    "community"
+   ],
+   "start": "2027-12-27",
+   "end": "2027-12-30",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Hamburg",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 9.98,
+    "latitude": 53.56,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://events.ccc.de/en/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Chaos_Communication_Congress",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/conferences/chaos-communication-congress/"
+  },
+  {
+   "id": "d1380c96-d81d-5fd7-8afd-7c902c87be2b",
+   "eventId": "2c05bc4a-bef0-57cb-814f-f6a3933530b7",
+   "slug": "comiket-winter",
+   "name": "Comiket 111 (Winter)",
+   "edition": "2027",
+   "category": "tech",
+   "subcategory": "gaming",
+   "format": "event",
+   "genres": [
+    "doujinshi",
+    "manga",
+    "fan market"
+   ],
+   "start": "2027-12-30",
+   "end": "2027-12-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.797,
+    "latitude": 35.631,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.comiket.co.jp/",
+   "evidence": [
+    {
+     "url": "https://www.comiket.co.jp/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/tech/gaming/comiket-winter/"
   },
   {
    "id": "abd713b6-7335-513e-8cb7-a02ba2fd1246",

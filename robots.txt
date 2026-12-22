@@ -6,6 +6,7 @@ Sitemap: https://civ.fm/sitemap.xml
 Sitemap: https://civ.fm/music/festivals/sitemap.xml
 Sitemap: https://civ.fm/sport/motorsport/sitemap.xml
 Sitemap: https://civ.fm/sport/endurance/sitemap.xml
+Sitemap: https://civ.fm/sport/sailing/sitemap.xml
 Sitemap: https://civ.fm/sport/traditional/sitemap.xml
 Sitemap: https://civ.fm/celebrations/carnivals/sitemap.xml
 Sitemap: https://civ.fm/celebrations/pride/sitemap.xml
@@ -13,4 +14,7 @@ Sitemap: https://civ.fm/arts/art-design/sitemap.xml
 Sitemap: https://civ.fm/arts/film/sitemap.xml
 Sitemap: https://civ.fm/arts/fashion/sitemap.xml
 Sitemap: https://civ.fm/food/festivals/sitemap.xml
+Sitemap: https://civ.fm/tech/conferences/sitemap.xml
+Sitemap: https://civ.fm/tech/gaming/sitemap.xml
 Sitemap: https://civ.fm/gatherings/wellness/sitemap.xml
+Sitemap: https://civ.fm/gatherings/alternative/sitemap.xml

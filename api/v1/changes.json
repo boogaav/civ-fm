@@ -2815,6 +2815,1154 @@
    "slug": "la-tomatina",
    "name": "La Tomatina",
    "type": "withdrawn"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b9fe158c-5c23-55f8-80be-b66487b01839",
+   "slug": "ces",
+   "name": "CES",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8941562f-90ae-5348-8655-5b18728bcac5",
+   "slug": "ocean-race-alicante",
+   "name": "The Ocean Race 2027: Alicante Grand Start",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9ef8454f-b657-50be-813f-c10c87ebe896",
+   "slug": "evo-singapore",
+   "name": "Evo Singapore",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7163518c-1bb0-59f0-8824-37f52ce7caba",
+   "slug": "boot-dusseldorf",
+   "name": "boot Düsseldorf",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "83dcac5f-4d20-50b8-81bf-4f4f5ae48a5d",
+   "slug": "sailgp-hong-kong",
+   "name": "American Express Hong Kong Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "380fc21b-0d8a-5bd7-8c5a-03110c2c3148",
+   "slug": "kiwiburn",
+   "name": "Kiwiburn",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3b4a4b9d-522e-5109-8328-41282c9ec045",
+   "slug": "fosdem",
+   "name": "FOSDEM",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "09440dd7-a902-5a21-8748-b9ad4794fd79",
+   "slug": "web-summit-qatar",
+   "name": "Web Summit Qatar",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e849b067-4c36-574e-8914-f550626d85a2",
+   "slug": "consensus-hong-kong",
+   "name": "Consensus Hong Kong",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6391e68c-ae26-5643-86b1-048acdb59904",
+   "slug": "iem-krakow",
+   "name": "IEM Kraków",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0674a3d6-6a98-55b5-8525-32daf6ccedf7",
+   "slug": "miami-boat-show",
+   "name": "Miami International Boat Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cbad1300-ad77-5426-8bbe-ebf6e108f776",
+   "slug": "frostburn",
+   "name": "Frostburn",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "11dddde2-3011-5573-8ab2-30f1aad81f6a",
+   "slug": "sailgp-perth",
+   "name": "Perth Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ce97d740-4d1c-5213-8ee8-d4f973d7a31e",
+   "slug": "ocean-race-auckland",
+   "name": "The Ocean Race 2027: Auckland stopover",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0c64f0fc-8ce5-5191-84bd-8c75b537cddd",
+   "slug": "rorc-caribbean-600",
+   "name": "RORC Caribbean 600",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2df92609-9954-5532-83e3-3c0aa3eb422e",
+   "slug": "black-hat-asia",
+   "name": "Black Hat Asia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4d8ec4d6-de13-5836-8f72-3e98af115b98",
+   "slug": "ted",
+   "name": "TED2027",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "71238b15-bcd1-51a0-8953-bb15559f0513",
+   "slug": "mwc-barcelona",
+   "name": "MWC Barcelona",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e692798c-ad04-58a7-8f6c-bd28abd27f53",
+   "slug": "gdc-festival-of-gaming",
+   "name": "GDC Festival of Gaming",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0a6438af-010e-52fb-8fbb-7d616f74498d",
+   "slug": "def-con-singapore",
+   "name": "DEF CON Singapore",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6ccc79df-7989-5978-8d69-917864b9dcb8",
+   "slug": "st-maarten-heineken-regatta",
+   "name": "St. Maarten Heineken Regatta",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5c089569-8c89-5f77-81b3-04a698a9bc7f",
+   "slug": "rainbow-spirit-festival",
+   "name": "Rainbow Spirit Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "729dab51-69b3-58c6-8c64-3b27b8e91f37",
+   "slug": "sxsw",
+   "name": "SXSW",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b557915a-b0f6-592c-87eb-bc7dbe837478",
+   "slug": "kubecon-europe",
+   "name": "KubeCon + CloudNativeCon Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "dedd6eaa-d5a4-5f05-81aa-e5aa8cb96401",
+   "slug": "nvidia-gtc",
+   "name": "NVIDIA GTC",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4acf9da1-c5bd-5643-8d37-907f01706986",
+   "slug": "blazing-swan",
+   "name": "Blazing Swan",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "bc8ee274-50cd-5fee-8586-6496c8d9ee8d",
+   "slug": "ethdenver",
+   "name": "ETHDenver",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f0f5bfe8-be7e-56b6-89cc-c01554815236",
+   "slug": "evo-brazil",
+   "name": "Evo Brazil",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b4fc411d-0386-5322-82e6-cab02b916227",
+   "slug": "animejapan",
+   "name": "AnimeJapan",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "15762188-e579-5db5-8bd8-67d8b08fa6db",
+   "slug": "bvi-spring-regatta",
+   "name": "BVI Spring Regatta & Sailing Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4cec4cb1-b105-532f-8946-84f442ddc472",
+   "slug": "ocean-race-itajai",
+   "name": "The Ocean Race 2027: Itajaí stopover",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3d336da7-31ff-5420-8483-00a4f0101858",
+   "slug": "star-wars-celebration",
+   "name": "Star Wars Celebration",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "396b8a67-c1fa-5866-8d5c-5e4737f1c5d4",
+   "slug": "dreamhack-birmingham",
+   "name": "DreamHack Birmingham",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "07f27b25-3c39-5ff5-8816-d2f1170c830a",
+   "slug": "sailgp-san-francisco",
+   "name": "San Francisco Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9365b7cd-4553-5453-8300-ad63d42fb62a",
+   "slug": "rsa-conference",
+   "name": "RSAC Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cd82f900-c392-5218-87ed-0d70245dc718",
+   "slug": "hannover-messe",
+   "name": "Hannover Messe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4cf8fdf5-700c-5395-8a80-1e194ce62be8",
+   "slug": "the-boat-race",
+   "name": "The Boat Race",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0266ac00-3b60-54d9-878c-53127efb9377",
+   "slug": "ethcc",
+   "name": "EthCC",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "feabde72-d22a-521d-86b6-63879045877b",
+   "slug": "leap",
+   "name": "LEAP",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2f59055f-1096-56cc-83e5-f39d7e1943a7",
+   "slug": "token2049-dubai",
+   "name": "TOKEN2049 Dubai",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6c3d2c1c-62e6-540c-8339-259bddc39907",
+   "slug": "saguaro-man",
+   "name": "Saguaro Man",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "eb337852-0c80-5fd3-8302-734e567cc56d",
+   "slug": "antigua-sailing-week",
+   "name": "Antigua Sailing Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "193d0a23-8614-50ed-8f7c-bdd98d82b617",
+   "slug": "gamescom-latam",
+   "name": "Gamescom Latam",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5b62044f-4503-5a88-8d8b-fd1d539a1d17",
+   "slug": "pax-east",
+   "name": "PAX East",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2af1dc18-6eda-5460-89f1-0719e3a7cd32",
+   "slug": "gitex-africa",
+   "name": "GITEX Africa",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c3c3d9cf-21e1-5518-8ab6-841e67d79b70",
+   "slug": "sailgp-bermuda",
+   "name": "Bermuda Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "82d175c1-5ef4-53bc-83b5-d2e373595bcb",
+   "slug": "semaine-du-golfe-du-morbihan",
+   "name": "La Semaine du Golfe du Morbihan",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1dfba99e-5c57-51f7-80c0-c383b83bc067",
+   "slug": "consensus-miami",
+   "name": "Consensus",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d72635b8-f07c-5191-87fc-d5cf8f6e74e0",
+   "slug": "ocean-race-st-pete-clearwater",
+   "name": "The Ocean Race 2027: St. Pete-Clearwater stopover",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0ff27440-faf0-511b-8ab8-8a7eb3e371ef",
+   "slug": "iem-rio",
+   "name": "IEM Rio",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7e11f63b-a00f-53ad-8aa9-03566157f262",
+   "slug": "sailgp-halifax",
+   "name": "Halifax Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7c1a406b-8854-50a5-89ba-d4c2a817e0f2",
+   "slug": "google-io",
+   "name": "Google I/O",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "bf705c74-6b9b-5908-89a7-3d6f6d6d76d0",
+   "slug": "latitude59",
+   "name": "Latitude59",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e3d0b650-8e54-5041-80c0-6b2d7549da7a",
+   "slug": "sushi-tech-tokyo",
+   "name": "SusHi Tech Tokyo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c3fe4180-d8a7-5fb5-88ba-b12774ee49b7",
+   "slug": "bitsummit",
+   "name": "BitSummit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "fc893803-69dd-5d6e-8367-72a0ed31b0bb",
+   "slug": "twitchcon-europe",
+   "name": "TwitchCon Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "182990c1-fbe5-5033-86fb-94a7049afef3",
+   "slug": "sxsw-london",
+   "name": "SXSW London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3d340fbe-71c7-57b4-8b5c-9cfe4f61b633",
+   "slug": "burning-nest",
+   "name": "Burning Nest",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ced430ab-3f6a-533d-82b4-cd0f5aab80c0",
+   "slug": "web-summit-vancouver",
+   "name": "Web Summit Vancouver",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "abaa857d-357b-59fc-8119-97887a28ca52",
+   "slug": "ocean-race-cascais",
+   "name": "The Ocean Race 2027: Cascais stopover",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9ee4c9e3-7d87-5382-8d86-d2eb9873a27d",
+   "slug": "playa-del-fuego",
+   "name": "Playa del Fuego",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "62fbdb75-71b9-5d49-8496-4aaeb49dabf6",
+   "slug": "mcm-london-comic-con-may",
+   "name": "MCM London Comic Con (May)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "39c88c7c-f8c0-5734-8356-e6d0c9ad8c25",
+   "slug": "cs-major-buenos-aires",
+   "name": "Counter-Strike Major Buenos Aires",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2fd04aff-4ecd-50a6-8f1f-413c093c5111",
+   "slug": "computex-taipei",
+   "name": "COMPUTEX Taipei",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0a247f9f-b530-5a65-8706-a6d0ef5f800f",
+   "slug": "summer-game-fest",
+   "name": "Summer Game Fest",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "54ae48d0-1e60-5fcf-8cb5-1e13c06d127b",
+   "slug": "uk-games-expo",
+   "name": "UK Games Expo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7c607124-4d20-5fa3-8db8-7b5c7a90abc1",
+   "slug": "sailgp-new-york",
+   "name": "New York Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6df00552-753f-553b-85b0-7324fec37881",
+   "slug": "apple-wwdc",
+   "name": "Apple WWDC",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b585f1a5-9810-5f87-8563-03ea6ac4d563",
+   "slug": "microsoft-build",
+   "name": "Microsoft Build",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f66cceb1-c29e-5224-8a4b-f67c39c48c1d",
+   "slug": "ocean-race-imperia",
+   "name": "The Ocean Race 2027: Imperia stopover",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "40710637-a47f-51dc-8633-0d450cf5a2be",
+   "slug": "web-summit-rio",
+   "name": "Web Summit Rio",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0ac4dc24-567f-550c-8485-d9991a6d2de6",
+   "slug": "vivatech",
+   "name": "VivaTech",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ef81e0da-e408-5a63-8723-0e9106d15183",
+   "slug": "armada-rouen",
+   "name": "L'Armada de Rouen",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7fc1cf49-e92a-5f75-8bda-0f6c382701fd",
+   "slug": "dreamhack-anaheim",
+   "name": "DreamHack Anaheim",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c7b335a8-a41f-5e18-880e-24af164c1979",
+   "slug": "kieler-woche",
+   "name": "Kieler Woche (Kiel Week)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6d63c09b-d9b9-5a88-8bcd-f0c40a480558",
+   "slug": "cvpr",
+   "name": "CVPR",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "67dbe580-3512-5254-8132-174cdc9380a7",
+   "slug": "mwc-shanghai",
+   "name": "MWC Shanghai",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4f5a4fa4-c81f-5779-8233-ba9daafe582f",
+   "slug": "pax-unplugged-houston",
+   "name": "PAX Unplugged Houston",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "fc1a235e-da63-5048-8084-2eb8674be5b4",
+   "slug": "d23-asia",
+   "name": "D23 Asia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "eaf635bd-2388-591a-81b1-5c75400726ac",
+   "slug": "henley-royal-regatta",
+   "name": "Henley Royal Regatta",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "80e3b46c-692a-51e2-8195-90c433ff9c0b",
+   "slug": "ocean-race-amaala",
+   "name": "The Ocean Race 2027: AMAALA Grand Finale",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c4c5abce-c1c3-59fe-85c1-b0367fce7e8d",
+   "slug": "anime-expo",
+   "name": "Anime Expo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "54d57287-dc42-5a5f-8626-70ed43401d73",
+   "slug": "transpac",
+   "name": "Transpac (Transpacific Yacht Race)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5ac5b891-17ff-5d9b-83cf-6e4feb43a9bd",
+   "slug": "nowhere",
+   "name": "Nowhere",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0d68b0a9-a321-544f-854c-0b11f93969d8",
+   "slug": "tall-ships-races-bordeaux",
+   "name": "The Tall Ships Races 2027: Bordeaux",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2f4f8a8f-e9c7-500f-86fb-ae43d26e6c82",
+   "slug": "japan-expo-paris",
+   "name": "Japan Expo Paris",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7e9d7778-a056-5979-87c4-d5d8321da525",
+   "slug": "oregon-country-fair",
+   "name": "Oregon Country Fair",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "904eaab6-0f1d-59cf-85e5-1c88c12de76e",
+   "slug": "americas-cup-match",
+   "name": "Louis Vuitton 38th America's Cup Match",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "da41e57a-a656-54f2-8b74-62d877e5bd28",
+   "slug": "round-the-island-race",
+   "name": "Round the Island Race",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e8d0081e-0582-5b0e-82b2-0d58f08c2eff",
+   "slug": "admirals-cup",
+   "name": "Admiral's Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "514be74f-0cdb-5fe0-8c4a-5fc561ce4e75",
+   "slug": "bitcoin-conference",
+   "name": "Bitcoin 2027",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "dd373d80-042d-5db2-860e-1bed022bf4c8",
+   "slug": "tall-ships-races-a-coruna",
+   "name": "The Tall Ships Races 2027: A Coruña",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9adfcd9e-c89b-5aba-8fda-c3716f5c5a33",
+   "slug": "boom-festival",
+   "name": "Boom Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "839849f8-7d30-50ad-8687-f7c709b50cb1",
+   "slug": "san-diego-comic-con",
+   "name": "San Diego Comic-Con",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7a1bd319-56df-54b0-87c3-57c5f8d830ee",
+   "slug": "rolex-fastnet-race",
+   "name": "Rolex Fastnet Race",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9a7a1688-00f5-5a87-81ff-d5afade41591",
+   "slug": "sailgp-portsmouth",
+   "name": "Great Britain Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "fc4efcb7-8103-57db-8cb6-8a12884545d5",
+   "slug": "tall-ships-races-sines",
+   "name": "The Tall Ships Races 2027: Sines",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "33d66912-3db5-5d1a-8007-410e73fcd14d",
+   "slug": "chinajoy",
+   "name": "ChinaJoy",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4993f469-38fc-5713-8799-3c6bd774340d",
+   "slug": "mcm-birmingham-comic-con",
+   "name": "MCM Birmingham Comic Con",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "75f19fc0-dfb5-5f33-88cb-cb0463ee6fa0",
+   "slug": "cowes-week",
+   "name": "Cowes Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8c49919c-5e8d-5fc4-8c95-9aa2e24219dd",
+   "slug": "black-hat-usa",
+   "name": "Black Hat USA",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9de1aec2-8a3a-5ae6-80f6-09487e60036c",
+   "slug": "icml",
+   "name": "ICML",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4767cde5-5b12-55f5-85a0-c4844bdaf4c3",
+   "slug": "gen-con",
+   "name": "Gen Con",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5678f3b2-d7aa-5ea9-88b5-c6ae26a76d95",
+   "slug": "hanse-sail-rostock",
+   "name": "Hanse Sail Rostock",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "aa4760af-af01-53fd-860e-ab80a4021b66",
+   "slug": "def-con",
+   "name": "DEF CON",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "57446d9d-5d37-5eb9-8811-80368dad2acb",
+   "slug": "iem-cologne",
+   "name": "IEM Cologne",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c0aeb85e-d22a-580d-8589-10ae0b04a25f",
+   "slug": "sailgp-sassnitz",
+   "name": "Germany Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c3e0a38a-37ba-57a0-84cd-69365e212a2b",
+   "slug": "comiket-summer",
+   "name": "Comiket 110 (Summer)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5cdf6c7b-649d-54f5-80f0-7582f92a239a",
+   "slug": "hamilton-island-race-week",
+   "name": "Hamilton Island Race Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "68922d29-793c-547d-87e0-d20f19ee10de",
+   "slug": "gamescom",
+   "name": "Gamescom",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "685c2c11-1302-52b7-8761-76515c492992",
+   "slug": "hadra-trance-festival",
+   "name": "Hadra Trance Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e168dfc1-ca86-5cea-8509-ead06a18d53d",
+   "slug": "bitcoin-hong-kong",
+   "name": "Bitcoin Hong Kong",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "43c19d0c-5aa8-58a0-83fb-6761e5d5d8db",
+   "slug": "dragon-con",
+   "name": "Dragon Con",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5a72fbdf-f3c1-5f96-8ed7-a12c44bff160",
+   "slug": "pax-west",
+   "name": "PAX West",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c428a130-99b1-5379-865e-be2a1fc777cd",
+   "slug": "ifa-berlin",
+   "name": "IFA Berlin",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "68eb09e6-1cad-515c-8f91-6060c7c45b94",
+   "slug": "sailgp-valencia",
+   "name": "Spain Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "616a7f9d-875c-5af4-8d61-f32414e14bda",
+   "slug": "cannes-yachting-festival",
+   "name": "Cannes Yachting Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6e91a34b-6339-5c6c-8182-328982ecf6f6",
+   "slug": "sailgp-rome",
+   "name": "Rome Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "21421a73-b740-51ac-8ff4-f993f5f3d3e8",
+   "slug": "rolex-big-boat-series",
+   "name": "Rolex Big Boat Series",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9ea4dd8e-5712-5c7b-81c6-fd4e0548889f",
+   "slug": "tokyo-game-show",
+   "name": "Tokyo Game Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a94a3b7d-fe25-53b2-8d54-c5985500ed28",
+   "slug": "genoa-boat-show",
+   "name": "Genoa International Boat Show (Salone Nautico)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "06e92e57-93ce-5220-89f3-3b78a4c80d3c",
+   "slug": "southampton-boat-show",
+   "name": "Southampton International Boat Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7e226036-c191-541a-8a2d-34576130f822",
+   "slug": "dreamforce",
+   "name": "Dreamforce",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6df76da4-6f1f-5a03-84cf-cd7e0c86022d",
+   "slug": "monaco-yacht-show",
+   "name": "Monaco Yacht Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ec8fc8b2-a4a9-5531-8731-10aaeb6b9212",
+   "slug": "voiles-de-saint-tropez",
+   "name": "Les Voiles de Saint-Tropez",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7cf4a541-fa1e-5406-831f-a6378de897ce",
+   "slug": "token2049-singapore",
+   "name": "TOKEN2049 Singapore",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e07b0c3c-2b46-57b2-83c6-755705098278",
+   "slug": "new-york-comic-con",
+   "name": "New York Comic Con",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e1b22ddf-109d-5dca-8ef6-55f0643f2de6",
+   "slug": "burning-japan",
+   "name": "Burning Japan",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4fd4a200-47ca-5ed8-8f02-c89e9c266798",
+   "slug": "pax-aus",
+   "name": "PAX Aus",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ccd3b138-6092-5b3a-857e-ae6ded775c5d",
+   "slug": "brasil-game-show",
+   "name": "Brasil Game Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "de0066eb-4549-5dc3-8d82-b8d943311bcb",
+   "slug": "twitchcon-san-diego",
+   "name": "TwitchCon San Diego",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "057b4f0b-be1a-5a29-8d0c-979a075f678b",
+   "slug": "sailgp-rio",
+   "name": "Rio Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d2aefe09-586c-56e5-8763-2930e1847238",
+   "slug": "barcolana",
+   "name": "Barcolana",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "224bebde-f5b3-5c3c-8c6b-35d56ea171b6",
+   "slug": "devcon",
+   "name": "Devcon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1b07985b-3e98-53a7-853d-558e227e07f9",
+   "slug": "rolex-middle-sea-race",
+   "name": "Rolex Middle Sea Race",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4ba745fb-dd7e-5734-8b9a-ddd386855fc6",
+   "slug": "gamescom-asia",
+   "name": "Gamescom Asia x Thailand Game Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e91d77f0-4545-5322-88a1-db0be6559228",
+   "slug": "spiel-essen",
+   "name": "SPIEL Essen",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1629ade3-0ba4-5f13-8c8a-ca82cea3b607",
+   "slug": "mcm-london-comic-con-october",
+   "name": "MCM London Comic Con (October)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "944cf1c7-28e5-57cc-80c4-bb4f3a668278",
+   "slug": "earth-frequency-festival",
+   "name": "Earth Frequency Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "22950e08-3aff-50d2-8ab6-b24a4a0be1ab",
+   "slug": "fort-lauderdale-boat-show",
+   "name": "Fort Lauderdale International Boat Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "386e58e0-1517-575c-86fe-dd8f3fea4882",
+   "slug": "lucca-comics-and-games",
+   "name": "Lucca Comics & Games",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6323d4cf-75ba-5a5b-8b97-45e132868b3d",
+   "slug": "paris-games-week",
+   "name": "Paris Games Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b05ecc79-36e3-5409-8b5f-8b471730ce88",
+   "slug": "transat-cafe-l-or",
+   "name": "Transat Café L'Or",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d18317f6-7aa9-5f96-8079-777a0e064f95",
+   "slug": "vidcon",
+   "name": "VidCon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7ddb204a-b168-5bf3-8c73-8302ebce8719",
+   "slug": "dubai-boat-show",
+   "name": "Dubai International Boat Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "37e4cc7a-b53d-5dbb-82f4-db9b764599cc",
+   "slug": "web-summit-lisbon",
+   "name": "Web Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "569ec891-7a52-5039-88a2-18b062a7c968",
+   "slug": "kubecon-north-america",
+   "name": "KubeCon + CloudNativeCon North America",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b79affbd-e3ec-509d-85e9-f19a704281fa",
+   "slug": "lol-worlds-final",
+   "name": "League of Legends World Championship Final",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "78f19a3c-0686-5968-816f-9802020cce67",
+   "slug": "africa-tech-festival",
+   "name": "Africa Tech Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e92327c3-5f26-5891-87cb-9fcfec76a90b",
+   "slug": "g-star",
+   "name": "G-Star",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "62823cfc-e9d8-5fdb-8885-0375fa422520",
+   "slug": "pax-unplugged-philadelphia",
+   "name": "PAX Unplugged Philadelphia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "aac6438d-ab77-597e-8155-31dac68a91c8",
+   "slug": "sailgp-dubai",
+   "name": "Dubai Sail Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7a7f4ded-74e9-54ce-81aa-45cfb6befb1a",
+   "slug": "cs-major-shanghai",
+   "name": "Counter-Strike Major Shanghai",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "97ae5a67-56be-5f7b-8440-da172b60dc4e",
+   "slug": "aws-reinvent",
+   "name": "AWS re:Invent",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7fe86015-6837-5acd-89f8-5109250adb89",
+   "slug": "slush",
+   "name": "Slush",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a55781ce-8135-57aa-8b9e-8b0ca2d79866",
+   "slug": "ccxp",
+   "name": "CCXP",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c8267833-5fc6-589d-85dc-0958edcd25c9",
+   "slug": "dreamhack-stockholm",
+   "name": "DreamHack Stockholm",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "631491cc-c1d2-506d-8e0a-98f3aafa7fbd",
+   "slug": "phuket-kings-cup-regatta",
+   "name": "Phuket King's Cup Regatta",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3fdd229d-0046-5643-8ca2-efd4cfc6a7c8",
+   "slug": "gitex-global",
+   "name": "GITEX Global",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e8a84bbd-319c-51b2-856c-9dcde2fdd2a1",
+   "slug": "techcrunch-disrupt",
+   "name": "TechCrunch Disrupt",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5df3d9be-edb4-559c-842d-e04298865b42",
+   "slug": "dreamhack-orlando",
+   "name": "DreamHack Orlando",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8e80b092-356a-5ad6-8527-f7df77147510",
+   "slug": "sydney-hobart",
+   "name": "Rolex Sydney Hobart Yacht Race",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d39fca3e-f29d-524e-80eb-db0205c27731",
+   "slug": "chaos-communication-congress",
+   "name": "Chaos Communication Congress",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d1380c96-d81d-5fd7-8afd-7c902c87be2b",
+   "slug": "comiket-winter",
+   "name": "Comiket 111 (Winter)",
+   "type": "added"
   }
  ]
 }

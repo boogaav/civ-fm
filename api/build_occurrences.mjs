@@ -28,6 +28,7 @@ for (const category of read("v1/taxonomy.json").categories) for (const sub of ca
   // festival ids predate the taxonomy and must not change
   const ns = path === "music/festivals" ? "festival" : path;
   for (const r of files.flatMap(f => JSON.parse(readFileSync(new URL(f, dir), "utf8")))) {
+    if (typeof r.lat !== "number" || typeof r.lng !== "number" || !r.city) continue;   // no place read from a page: not published
     const slug = r.slug.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     if (slugs.has(slug)) throw new Error("Slug used twice across subcategories: " + slug);
     slugs.add(slug);
