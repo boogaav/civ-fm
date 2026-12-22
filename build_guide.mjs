@@ -145,8 +145,8 @@ ${Object.entries(subs).map(([id, label]) => `- [${label}](${SITE}/?ch=${ch}&sub=
 
 ## Tools
 
-- [Kitesurfing spots](${SITE}/kitesurfing/): 120 well-known kite spots worldwide with windy months, water type and level, plus OpenStreetMap kite places; data at ${SITE}/kitesurfing/data.json
-- [Music festivals](${SITE}/festivals/): world map and 12-month calendar of major music festivals, one page per festival with dates (confirmed or estimated), place, capacity and travel context; data at ${SITE}/festivals/data.json
+- [Sport › Kitesurfing](${SITE}/sport/kitesurfing/): 120 well-known kite spots worldwide with windy months, water type and level, plus OpenStreetMap kite places; data at ${SITE}/sport/kitesurfing/data.json
+- [Music › Festivals](${SITE}/music/festivals/): world map and 12-month calendar of major music festivals, one page per festival with dates (confirmed or estimated), place, capacity and travel context; data at ${SITE}/music/festivals/data.json
 
 ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- [${label}](${SITE}/${href}): ${d}`).join("\n")}
 - [About](${SITE}/about/): who builds CIV FM
@@ -161,7 +161,7 @@ Free, no key. Every answer names its sources and links back to the globe.
 - [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
 - [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
 - [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
-- MCP (Model Context Protocol, Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp with tools get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, search_events, get_occurrence, get_coverage, get_changes
+- MCP (Model Context Protocol, Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp with tools get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, get_coverage, get_changes
 
 ## Optional
 
@@ -169,8 +169,29 @@ Free, no key. Every answer names its sources and links back to the globe.
 - [Constitution reader](${SITE}/civic/constitution/?c=USA): any national constitution, full text, by ISO3 code
 `);
 
+/* ---------- category hubs: /music/, /sport/ ---------- */
+// api/v1/taxonomy.json is the one list of categories; hubs, llms.txt and the API all read it
+const taxonomy = JSON.parse(fs.readFileSync("api/v1/taxonomy.json", "utf8"));
+for (const c of taxonomy.categories) {
+  const url = SITE + c.path;
+  const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: c.name + " on CIV FM", url, hasPart: c.subcategories.map((s) => ({ "@type": "WebPage", name: s.name, url: SITE + s.path })) };
+  fs.writeFileSync(c.path.slice(1) + "index.html", [
+    '<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    "<title>" + c.name + ": " + c.subcategories.map((s) => s.name.toLowerCase()).join(", ") + " around the world · CIV FM</title>",
+    '<meta name="description" content="' + c.about + " " + c.subcategories.map((s) => s.about).join(" ") + '">',
+    '<link rel="canonical" href="' + url + '">', '<meta property="og:title" content="' + c.name + ' · CIV FM">', '<meta property="og:url" content="' + url + '">',
+    '<script type="application/ld+json">' + JSON.stringify(ld) + "</script>",
+    "<style>body{margin:0 auto;max-width:820px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}nav a{margin-right:14px}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 4px}.lead{color:#556;margin:0 0 24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.card{display:block;border:1px solid #e6e6ea;border-radius:10px;padding:16px 18px;text-decoration:none;color:#111}.card:hover,.card:focus-visible{border-color:#111}.card b{font-size:20px}.card span{display:block;color:#556;font-size:15px;margin-top:4px}footer{margin-top:34px;color:#556;font-size:14px}</style>",
+    "</head>", "<body>",
+    '<nav><a href="/"><b>CIV FM</b></a>' + taxonomy.categories.map((x) => '<a href="' + x.path + '">' + x.name + "</a>").join("") + "</nav>",
+    "<h1>" + c.name + "</h1>", '<p class="lead">' + c.about + "</p>",
+    '<div class="cards">' + c.subcategories.map((s) => '<a class="card" href="' + s.path + '"><b>' + s.name + "</b><span>" + s.about + "</span></a>").join("") + "</div>",
+    '<footer>More sections are on the way. The same list as data: <a href="/api/v1/taxonomy.json">taxonomy.json</a> · <a href="/">CIV FM globe</a></footer>',
+    '<script src="/track.js" defer></script>', "</body>", "</html>", ""].join("\n"));
+}
+
 /* ---------- sitemap.xml + robots.txt ---------- */
-const pages = ["", "guide/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "kitesurfing/", "about/"];
+const pages = ["", "guide/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "music/", "sport/", "sport/kitesurfing/", "about/"];
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${policy.sitemap(pages).map((p) => `  <url><loc>${SITE}/${p}</loc></url>`).join("\n")}
@@ -182,6 +203,6 @@ Allow: /
 Disallow: /projects/
 
 Sitemap: ${SITE}/sitemap.xml
-Sitemap: ${SITE}/festivals/sitemap.xml
+Sitemap: ${SITE}/music/festivals/sitemap.xml
 `);
 console.log("guide/index.html, llms.txt, sitemap.xml, robots.txt");

@@ -280,11 +280,11 @@ async function uaSearch(qs, limit = 20) {
 
 const festOut = (f) => ({ name: f.name, slug: f.slug, city: f.city, country: f.country, iso3: f.iso3, start: f.start, end: f.end,
   dates_confirmed: f.confirmed, genres: f.genres, daily_capacity: f.capacity, founded: f.founded ?? null, note: f.note ?? null,
-  official_site: f.website, dates_source: f.source ?? null, lat: f.lat, lng: f.lng, guide: `${SITE}/festivals/${f.slug}/` });
+  official_site: f.website, dates_source: f.source ?? null, lat: f.lat, lng: f.lng, guide: `${SITE}/music/festivals/${f.slug}/` });
 const FEST_REGION = { europe: "europe", us: "na", usa: "na", "north america": "na", canada: "na", "latin america": "latam", latam: "latam", "south america": "latam",
   asia: "asia", oceania: "oceania", australia: "oceania", africa: "mea", "middle east": "mea" };
 async function festivals({ region, country, month, genre, q, from, to, confirmed_only, limit } = {}) {
-  let rows = await site("/festivals/data.json", 3600);
+  let rows = await site("/music/festivals/data.json", 3600);
   const c = country ? await need(country) : null;
   const reg = region ? FEST_REGION[norm(region)] : null;
   if (region && !reg) throw fail(400, `Unknown region. Use one of: ${[...new Set(Object.keys(FEST_REGION))].join(", ")}.`);
@@ -296,10 +296,10 @@ async function festivals({ region, country, month, genre, q, from, to, confirmed
     (!from || f.end >= from) && (!to || f.start <= to) && (!confirmed_only || f.confirmed));
   return { count: rows.length, festivals: rows.slice(0, Math.min(200, Number(limit) || 50)).map(festOut),
     note: "dates_confirmed false means the organiser has not announced dates yet; the dates are estimated from past editions.",
-    map_and_timeline: `${SITE}/festivals/`, source: "CIV FM festival guide, each festival's dates_source" };
+    map_and_timeline: `${SITE}/music/festivals/`, source: "CIV FM festival guide, each festival's dates_source" };
 }
 async function festival(slug) {
-  const rows = await site("/festivals/data.json", 3600), n = norm(slug);
+  const rows = await site("/music/festivals/data.json", 3600), n = norm(slug);
   const f = rows.find((x) => x.slug === String(slug).toLowerCase()) || rows.find((x) => norm(x.name) === n) || rows.find((x) => norm(x.name).includes(n));
   if (!f) throw fail(404, `No festival matches "${slug}". List them with /v1/festivals.`);
   const d = (a, b) => { const p = Math.PI / 180, h = Math.sin((b.lat - a.lat) * p / 2) ** 2 + Math.cos(a.lat * p) * Math.cos(b.lat * p) * Math.sin((b.lng - a.lng) * p / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
@@ -343,8 +343,11 @@ const TOOLS = [
   { name: "get_festival", description: "One music festival by name or slug: dates and whether they are confirmed, place and coordinates, capacity, official site, festivals on the same dates, the nearest festivals, and visa and safety links for the country.",
     inputSchema: { type: "object", properties: { festival: { type: "string", description: "Name or slug, e.g. 'Glastonbury', 'tomorrowland'" } }, required: ["festival"] },
     run: (env, a) => festival(a.festival) },
+  { name: "list_categories", description: "The categories and subcategories CIV FM covers (music/festivals, sport/kitesurfing, ...), what kind of record each holds, and where its page and data live.",
+    inputSchema: { type: "object", properties: {} },
+    run: () => site("/api/v1/taxonomy.json", 3600) },
   { name: "search_events", description: "Dated events near a place or in a country (first vertical: major music festivals). Returns stable ids, local dates (from inclusive, to exclusive; default the next 90 days), date certainty, cancellations, the cited source and when it was checked, plus a coverage block: an empty list with coverage 'none' means no data for that area, not that nothing is happening.",
-    inputSchema: { type: "object", properties: { ...AREA, from: { type: "string", description: "YYYY-MM-DD" }, to: { type: "string", description: "YYYY-MM-DD, exclusive" }, genre: { type: "string" }, certainty: { type: "string", enum: ["confirmed"] }, q: { type: "string", description: "event name or city" }, limit: { type: "integer", default: 20, maximum: 100 }, cursor: { type: "string", description: "nextCursor from the previous page" } } },
+    inputSchema: { type: "object", properties: { ...AREA, from: { type: "string", description: "YYYY-MM-DD" }, to: { type: "string", description: "YYYY-MM-DD, exclusive" }, category: { type: "string", description: "category id from list_categories, e.g. music" }, subcategory: { type: "string", description: "e.g. festivals" }, genre: { type: "string" }, certainty: { type: "string", enum: ["confirmed"] }, q: { type: "string", description: "event name or city" }, limit: { type: "integer", default: 20, maximum: 100 }, cursor: { type: "string", description: "nextCursor from the previous page" } } },
     run: async (env, a) => searchOccurrences(await occurrenceData(), params(a), today()) },
   { name: "get_occurrence", description: "One dated event edition by its stable id or slug: dates, certainty, status, place, official link and evidence.",
     inputSchema: { type: "object", properties: { id: { type: "string", description: "Occurrence id or slug, e.g. 'sonar'" } }, required: ["id"] },
@@ -409,7 +412,8 @@ const INDEX = {
     "GET /v1/links/{country}?type=trade|migration": "strongest partners",
     "GET /v1/constitution/{country}?q=freedom of speech": "search the constitution's text",
     "GET /v1/topic?q=right to health": "which constitutions cover a topic",
-    "GET /v1/occurrences?country=ES&from=2027-06-01&to=2027-07-01": "dated events with stable ids, certainty, evidence and coverage; also near=lat,lng, radius_km, genre, certainty, q, limit, cursor",
+    "GET /v1/taxonomy": "categories and subcategories, with the page and data address of each",
+    "GET /v1/occurrences?country=ES&from=2027-06-01&to=2027-07-01": "dated events with stable ids, certainty, evidence and coverage; also near=lat,lng, radius_km, category, subcategory, genre, certainty, q, limit, cursor",
     "GET /v1/occurrences/{id or slug}": "one event edition",
     "GET /v1/coverage?near=52.37,4.90&radius_km=150": "what we hold for an area and when it was last checked",
     "GET /v1/changes?since=2026-12-01": "events added, cancelled, re-dated or withdrawn",
@@ -441,6 +445,7 @@ export default {
       if (p === "/v1/rank") return json(await rank(env, { indicator: q.get("indicator"), order: q.get("order") || "desc", limit: q.get("limit"), region: q.get("region") }), 200, 3600);
       if ((m = p.match(/^\/v1\/links\/(.+)$/))) return json(await links(m[1], q.get("type") || "trade"), 200, 3600);
       if ((m = p.match(/^\/v1\/constitution\/(.+)$/))) return json(await constitutionSearch(m[1], q.get("q") || "", Math.min(30, Number(q.get("limit")) || 8)), 200, 3600);
+      if (p === "/v1/taxonomy") return json(await site("/api/v1/taxonomy.json", 3600), 200, 3600);
       if (p === "/v1/occurrences") return json(searchOccurrences(await occurrenceData(), q, today()), 200, 900);
       if ((m = p.match(/^\/v1\/occurrences\/([^/]+)$/))) return json(getOccurrence(await occurrenceData(), m[1]), 200, 900);
       if (p === "/v1/coverage") return json(getCoverage(await occurrenceData(), q, today()), 200, 900);

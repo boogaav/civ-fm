@@ -1,7 +1,7 @@
 // Writes api/v1/occurrences.json (the public projection) and appends to
 // api/v1/changes.json when a rebuild differs from the tracked projection.
-// Inputs: festivals/raw_*.json, festivals/data.json (published confirmation
-// flag and page), festivals/evidence.json, festivals/policy.json.
+// Inputs: music/festivals/raw_*.json, data.json (published confirmation
+// flag and page), evidence.json and policy.json in the same folder.
 // Usage: node api/build_occurrences.mjs   (deterministic: no clock, no network)
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -15,8 +15,8 @@ export function stableId(key) {
 }
 
 const countries = new Map(read("../vendor/world-countries.json").map(c => [c.cca3, c]));
-const published = new Map(read("../festivals/data.json").map(f => [f.slug, f]));
-const dir = new URL("../festivals/", import.meta.url);
+const published = new Map(read("../music/festivals/data.json").map(f => [f.slug, f]));
+const dir = new URL("../music/festivals/", import.meta.url);
 const rows = readdirSync(dir).filter(f => /^raw_.*\.json$/.test(f)).sort()
   .flatMap(f => JSON.parse(readFileSync(new URL(f, dir), "utf8"))).map(r => {
     const slug = r.slug.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -27,11 +27,11 @@ const rows = readdirSync(dir).filter(f => /^raw_.*\.json$/.test(f)).sort()
       // the published hub already downgrades thinly sourced dates; stay in step with it
       confirmed: live ? live.confirmed : r.date_status === "confirmed",
       city: r.city, country: c?.cca2, countryName: c?.name.common, latitude: r.lat, longitude: r.lng,
-      website: r.website, source: r.source, ...(live ? {page: "https://civ.fm/festivals/" + slug + "/"} : {})
+      website: r.website, source: r.source, ...(live ? {page: "https://civ.fm/music/festivals/" + slug + "/"} : {})
     };
   });
 
-const data = project(rows, read("../festivals/evidence.json"), read("../festivals/policy.json"));
+const data = project(rows, read("../music/festivals/evidence.json"), read("../music/festivals/policy.json"));
 const out = new URL("v1/occurrences.json", import.meta.url), logFile = new URL("v1/changes.json", import.meta.url);
 const log = existsSync(logFile) ? JSON.parse(readFileSync(logFile, "utf8")) : {schemaVersion: data.schemaVersion, results: []};
 if (existsSync(out)) log.results.push(...diff(JSON.parse(readFileSync(out, "utf8")).results, data.results, data.retrieved));

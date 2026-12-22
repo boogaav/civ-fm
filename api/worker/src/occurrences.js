@@ -39,7 +39,7 @@ export function project(rows, checks, policy) {
     const seen = check.source.date_found || (official && check.official.date_found);
     ids.add(id);
     results.push({
-      id, eventId, slug, name, edition: start.slice(0, 4), category: "music", format: "festival",
+      id, eventId, slug, name, edition: start.slice(0, 4), category: "music", subcategory: "festivals", format: "festival",
       genres: [...row.genres], start, end, datePrecision: "day",
       // "confirmed" is what the cited source says; "verified" is our own dated check of that claim
       certainty: row.confirmed ? "confirmed" : "estimated", status: row.status,
@@ -55,7 +55,7 @@ export function project(rows, checks, policy) {
   return {schemaVersion: SCHEMA, retrieved: checks.checked, scope: SCOPE, results};
 }
 
-const FILTERS = ["country", "near", "radius_km", "from", "to", "genre", "certainty", "q", "limit", "cursor"];
+const FILTERS = ["country", "near", "radius_km", "from", "to", "category", "subcategory", "genre", "certainty", "q", "limit", "cursor"];
 function area(data, query) {
   for (const key of query.keys())
     if (!FILTERS.includes(key) || query.getAll(key).length !== 1) throw bad("Expected one value per supported filter: " + FILTERS.join(", "));
@@ -86,6 +86,8 @@ export function searchOccurrences(data, query, today) {
   const from = query.get("from") ?? today, to = query.get("to") ?? addDays(from, 90);
   if (!validDate(from) || !validDate(to) || to <= from || to > addDays(from, 732)) throw bad("from and to are YYYY-MM-DD, to after from, at most two years apart");
   const certainty = query.get("certainty"), genre = query.get("genre"), q = query.get("q") ?? "";
+  const category = query.get("category"), subcategory = query.get("subcategory");
+  if ([category, subcategory].some(v => v !== null && !/^[a-z-]{1,30}$/.test(v))) throw bad("category and subcategory are lowercase ids from /v1/taxonomy");
   if (certainty !== null && certainty !== "confirmed") throw bad("certainty accepts confirmed");
   if (q.length > 100 || (genre ?? "").length > 40) throw bad("q up to 100 characters, genre up to 40");
   const limit = Number(query.get("limit") ?? 20);
@@ -95,6 +97,7 @@ export function searchOccurrences(data, query, today) {
   const key = o => o.start + "_" + o.id;
   const hits = rows.filter(o => o.start < to && o.end >= from
     && (!certainty || o.certainty === "confirmed")
+    && (!category || o.category === category) && (!subcategory || o.subcategory === subcategory)
     && (!genre || o.genres.some(g => fold(g).includes(fold(genre))))
     && [o.name, o.place.name].some(v => fold(v).includes(fold(q)))
     && (!cursor || key(o) > cursor));

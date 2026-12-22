@@ -14,3 +14,7 @@
 - Added a source-checked projection of festival editions with stable IDs.
 - Added occurrence, coverage and change reads, four MCP tools and an embeddable list.
 - Branch only. No merge, Worker deployment or indexing change.
+
+# Categories · 2026-12-23
+- Festivals moved to /music/festivals/ and kitesurfing to /sport/kitesurfing/. Old addresses redirect.
+- Added /music/ and /sport/ hubs, a taxonomy file, category and subcategory filters and the list_categories tool.

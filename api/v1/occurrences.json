@@ -10,6 +10,7 @@
    "name": "Rhythm and Vines",
    "edition": "2026",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -43,7 +44,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/rhythm-and-vines/"
+   "page": "https://civ.fm/music/festivals/rhythm-and-vines/"
   },
   {
    "id": "3a9ec6ac-bf37-5ec6-8e15-1a3dddcc76cd",
@@ -52,6 +53,7 @@
    "name": "Beyond The Valley",
    "edition": "2026",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -85,7 +87,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/beyond-the-valley/"
+   "page": "https://civ.fm/music/festivals/beyond-the-valley/"
   },
   {
    "id": "0684179b-c7f8-54a3-8455-c5b21b960b15",
@@ -94,6 +96,7 @@
    "name": "Lollapalooza India",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -127,7 +130,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/lollapalooza-india/"
+   "page": "https://civ.fm/music/festivals/lollapalooza-india/"
   },
   {
    "id": "fa890276-21d4-5671-8751-a6cd9d54920a",
@@ -136,6 +139,7 @@
    "name": "Cosquín Rock",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -168,7 +172,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/cosquin-rock/"
+   "page": "https://civ.fm/music/festivals/cosquin-rock/"
   },
   {
    "id": "cb53f7c7-d89c-5aeb-8780-b4a49b20c485",
@@ -177,6 +181,7 @@
    "name": "Laneway Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -210,7 +215,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/laneway-festival/"
+   "page": "https://civ.fm/music/festivals/laneway-festival/"
   },
   {
    "id": "cfc86831-7f77-53da-812f-e598737aabd5",
@@ -219,6 +224,7 @@
    "name": "EDC Mexico",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -250,7 +256,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/edc-mexico/"
+   "page": "https://civ.fm/music/festivals/edc-mexico/"
   },
   {
    "id": "03bb235e-1d63-53c2-868a-be2d07a9647f",
@@ -259,6 +265,7 @@
    "name": "Viña del Mar International Song Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "latin",
@@ -291,7 +298,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/vina-del-mar-international-song-festival/"
+   "page": "https://civ.fm/music/festivals/vina-del-mar-international-song-festival/"
   },
   {
    "id": "3298d839-df20-5d76-8fb4-985835afa78f",
@@ -300,6 +307,7 @@
    "name": "Cape Town International Jazz Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "jazz",
@@ -333,7 +341,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/cape-town-international-jazz-festival/"
+   "page": "https://civ.fm/music/festivals/cape-town-international-jazz-festival/"
   },
   {
    "id": "1c6ae09e-42d0-5cc6-84dd-0611239ef479",
@@ -342,6 +350,7 @@
    "name": "WOMADelaide",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "world",
@@ -375,7 +384,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/womadelaide/"
+   "page": "https://civ.fm/music/festivals/womadelaide/"
   },
   {
    "id": "0845125f-df18-5f1a-8436-bea85db6d66b",
@@ -384,6 +393,7 @@
    "name": "Lollapalooza Chile",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -417,7 +427,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/lollapalooza-chile/"
+   "page": "https://civ.fm/music/festivals/lollapalooza-chile/"
   },
   {
    "id": "750f3ed7-78c8-594a-8c4e-80c7bce2d38a",
@@ -426,6 +436,7 @@
    "name": "Lollapalooza Argentina",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -459,7 +470,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/lollapalooza-argentina/"
+   "page": "https://civ.fm/music/festivals/lollapalooza-argentina/"
   },
   {
    "id": "05871027-b79f-524e-820d-514ca9c1853c",
@@ -468,6 +479,7 @@
    "name": "Vive Latino",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -501,7 +513,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/vive-latino/"
+   "page": "https://civ.fm/music/festivals/vive-latino/"
   },
   {
    "id": "88333187-35ee-5ddd-8a5c-b25b132a4f10",
@@ -510,6 +522,7 @@
    "name": "SXSW Music Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -543,7 +556,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/sxsw-music-festival/"
+   "page": "https://civ.fm/music/festivals/sxsw-music-festival/"
   },
   {
    "id": "684e31c4-56c5-5023-89b0-c2b5aaa0a2b0",
@@ -552,6 +565,7 @@
    "name": "Festival Estéreo Picnic",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -585,7 +599,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/festival-estereo-picnic/"
+   "page": "https://civ.fm/music/festivals/festival-estereo-picnic/"
   },
   {
    "id": "bd71a9c7-c83a-5c7b-83ac-ca326106b7eb",
@@ -594,6 +608,7 @@
    "name": "Lollapalooza Brasil",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -627,7 +642,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/lollapalooza-brasil/"
+   "page": "https://civ.fm/music/festivals/lollapalooza-brasil/"
   },
   {
    "id": "c0d2616a-d52f-5b7f-8914-bd4a0dcb418c",
@@ -636,6 +651,7 @@
    "name": "Tomorrowland Winter",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "EDM",
@@ -668,7 +684,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/tomorrowland-winter/"
+   "page": "https://civ.fm/music/festivals/tomorrowland-winter/"
   },
   {
    "id": "bcf68cce-9949-5d51-8aad-cbe500b21dec",
@@ -677,6 +693,7 @@
    "name": "Bluesfest Byron Bay",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "blues",
@@ -710,7 +727,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/bluesfest-byron-bay/"
+   "page": "https://civ.fm/music/festivals/bluesfest-byron-bay/"
   },
   {
    "id": "3b7bf694-926d-5d1b-8b5f-38ca7d2089af",
@@ -719,6 +736,7 @@
    "name": "Ultra Music Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -750,7 +768,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/ultra-music-festival/"
+   "page": "https://civ.fm/music/festivals/ultra-music-festival/"
   },
   {
    "id": "b89ff710-2a18-576e-80e4-a1e950c68e17",
@@ -759,6 +777,7 @@
    "name": "Tecate Pa'l Norte",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -792,7 +811,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/tecate-pal-norte/"
+   "page": "https://civ.fm/music/festivals/tecate-pal-norte/"
   },
   {
    "id": "325d3df5-1d63-5cd8-8b84-8b8771c5d38c",
@@ -801,6 +820,7 @@
    "name": "Time Warp",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "techno",
@@ -833,7 +853,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/time-warp/"
+   "page": "https://civ.fm/music/festivals/time-warp/"
   },
   {
    "id": "80392f32-fede-54ae-85de-897816ad37b4",
@@ -842,6 +862,7 @@
    "name": "Coachella",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -875,7 +896,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/coachella/"
+   "page": "https://civ.fm/music/festivals/coachella/"
   },
   {
    "id": "6a6c481f-2a4d-5856-8101-4ae48bf6ac58",
@@ -884,6 +905,7 @@
    "name": "S2O Songkran Music Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -915,7 +937,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/s2o-songkran-music-festival/"
+   "page": "https://civ.fm/music/festivals/s2o-songkran-music-festival/"
   },
   {
    "id": "5cad3c04-3dd1-5b1b-817a-6ed12c7426be",
@@ -924,6 +946,7 @@
    "name": "New Orleans Jazz & Heritage Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "jazz",
@@ -957,7 +980,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/new-orleans-jazz-heritage-festival/"
+   "page": "https://civ.fm/music/festivals/new-orleans-jazz-heritage-festival/"
   },
   {
    "id": "94376319-9c0f-5f23-82f3-1d8619072714",
@@ -966,6 +989,7 @@
    "name": "Stagecoach",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "country"
@@ -997,7 +1021,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/stagecoach/"
+   "page": "https://civ.fm/music/festivals/stagecoach/"
   },
   {
    "id": "5cb83bae-7e68-5f7f-8b21-a26b68e339a9",
@@ -1006,6 +1030,7 @@
    "name": "AfrikaBurn",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "arts",
@@ -1038,7 +1063,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/afrikaburn/"
+   "page": "https://civ.fm/music/festivals/afrikaburn/"
   },
   {
    "id": "f3b5b337-7530-5b48-8b80-581ee71a5e09",
@@ -1047,6 +1072,7 @@
    "name": "Tomorrowland Brasil",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -1078,7 +1104,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/tomorrowland-brasil/"
+   "page": "https://civ.fm/music/festivals/tomorrowland-brasil/"
   },
   {
    "id": "82b098f2-2652-5c6d-80ec-64f20157b89f",
@@ -1087,6 +1113,7 @@
    "name": "Strawberry Music Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -1120,7 +1147,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/strawberry-music-festival/"
+   "page": "https://civ.fm/music/festivals/strawberry-music-festival/"
   },
   {
    "id": "df0027fc-72e7-50a7-825d-222395774ac5",
@@ -1129,6 +1156,7 @@
    "name": "Welcome to Rockville",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -1161,7 +1189,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/welcome-to-rockville/"
+   "page": "https://civ.fm/music/festivals/welcome-to-rockville/"
   },
   {
    "id": "bc482b4c-1fc0-59ee-8f8f-90c3ee839f63",
@@ -1170,6 +1198,7 @@
    "name": "Rolling Loud Florida",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "hip-hop"
@@ -1201,7 +1230,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/rolling-loud-florida/"
+   "page": "https://civ.fm/music/festivals/rolling-loud-florida/"
   },
   {
    "id": "d6860bb8-4410-55e5-8efd-88bb4b905f8d",
@@ -1210,6 +1239,7 @@
    "name": "Eurovision Song Contest 2027",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop"
@@ -1241,7 +1271,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/eurovision-song-contest-2027/"
+   "page": "https://civ.fm/music/festivals/eurovision-song-contest-2027/"
   },
   {
    "id": "1de5d6fc-5f9c-51e9-8676-a905a36747fb",
@@ -1250,6 +1280,7 @@
    "name": "Sonic Temple",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -1282,7 +1313,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/sonic-temple/"
+   "page": "https://civ.fm/music/festivals/sonic-temple/"
   },
   {
    "id": "f38b480b-d44a-5fb9-8f9c-4516ac1f7834",
@@ -1291,6 +1322,7 @@
    "name": "EDC Las Vegas",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -1322,7 +1354,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/edc-las-vegas/"
+   "page": "https://civ.fm/music/festivals/edc-las-vegas/"
   },
   {
    "id": "62b07fb6-b94a-507e-8f36-95689059fa1b",
@@ -1331,6 +1363,7 @@
    "name": "Sand In My Boots",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "country",
@@ -1363,7 +1396,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/sand-in-my-boots/"
+   "page": "https://civ.fm/music/festivals/sand-in-my-boots/"
   },
   {
    "id": "5ddd5fc2-5bc2-5671-88f7-300acd093467",
@@ -1372,6 +1405,7 @@
    "name": "Lightning in a Bottle",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -1404,7 +1438,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/lightning-in-a-bottle/"
+   "page": "https://civ.fm/music/festivals/lightning-in-a-bottle/"
   },
   {
    "id": "f2c14a40-9f28-5af3-84d6-7b2dd7a50f66",
@@ -1413,6 +1447,7 @@
    "name": "Jakarta International Java Jazz Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "jazz",
@@ -1446,7 +1481,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/jakarta-international-java-jazz-festival/"
+   "page": "https://civ.fm/music/festivals/jakarta-international-java-jazz-festival/"
   },
   {
    "id": "2ee121a2-03b5-52e5-8ec8-0dccf65dd020",
@@ -1455,6 +1490,7 @@
    "name": "Field Day",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -1487,7 +1523,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/field-day/"
+   "page": "https://civ.fm/music/festivals/field-day/"
   },
   {
    "id": "32a84979-c70a-51d8-8c2b-2f5365b7e2a1",
@@ -1496,6 +1532,7 @@
    "name": "Movement",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "techno",
@@ -1528,7 +1565,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/movement/"
+   "page": "https://civ.fm/music/festivals/movement/"
   },
   {
    "id": "9bd16b4a-97ad-5e00-8208-5d01dd7ffc0d",
@@ -1537,6 +1574,7 @@
    "name": "Primavera Sound Barcelona",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -1570,7 +1608,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/primavera-sound-barcelona/"
+   "page": "https://civ.fm/music/festivals/primavera-sound-barcelona/"
   },
   {
    "id": "43e503e3-e5a7-57a0-8144-b337e8311cb2",
@@ -1579,6 +1617,7 @@
    "name": "Rock am Ring",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -1612,7 +1651,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/rock-am-ring/"
+   "page": "https://civ.fm/music/festivals/rock-am-ring/"
   },
   {
    "id": "7ea35fe7-f094-55b2-83f6-3550005b3b10",
@@ -1621,6 +1660,7 @@
    "name": "Governors Ball",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -1654,7 +1694,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/governors-ball/"
+   "page": "https://civ.fm/music/festivals/governors-ball/"
   },
   {
    "id": "e61b01d4-f903-5af6-891f-867a84e60190",
@@ -1663,6 +1703,7 @@
    "name": "We Love Green",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -1696,7 +1737,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/we-love-green/"
+   "page": "https://civ.fm/music/festivals/we-love-green/"
   },
   {
    "id": "eaec8ee0-45f6-55aa-88b4-7bd9d2135c74",
@@ -1705,6 +1746,7 @@
    "name": "Rock im Park",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -1738,7 +1780,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/rock-im-park/"
+   "page": "https://civ.fm/music/festivals/rock-im-park/"
   },
   {
    "id": "c8636f11-ef0c-589c-80ef-2a6c0c982815",
@@ -1747,6 +1789,7 @@
    "name": "Download Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -1779,7 +1822,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/download-festival/"
+   "page": "https://civ.fm/music/festivals/download-festival/"
   },
   {
    "id": "5c24ad7c-579f-59b2-87e3-855623bbadca",
@@ -1788,6 +1831,7 @@
    "name": "Nova Rock",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -1821,7 +1865,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/nova-rock/"
+   "page": "https://civ.fm/music/festivals/nova-rock/"
   },
   {
    "id": "8b4c53ce-d315-536c-85cd-9befcaca66a0",
@@ -1830,6 +1874,7 @@
    "name": "Bonnaroo",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -1871,6 +1916,7 @@
    "name": "CMA Fest",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "country"
@@ -1902,7 +1948,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/cma-fest/"
+   "page": "https://civ.fm/music/festivals/cma-fest/"
   },
   {
    "id": "845113cf-9b5c-5a70-893d-d82f458ad38a",
@@ -1911,6 +1957,7 @@
    "name": "Hellfest",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "metal",
@@ -1944,7 +1991,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/hellfest/"
+   "page": "https://civ.fm/music/festivals/hellfest/"
   },
   {
    "id": "91e476ee-dcd5-53c7-8608-3e828dcabc41",
@@ -1953,6 +2000,7 @@
    "name": "Isle of Wight Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -1985,7 +2033,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/isle-of-wight-festival/"
+   "page": "https://civ.fm/music/festivals/isle-of-wight-festival/"
   },
   {
    "id": "c29887f9-9022-56d7-86e4-59d3d622397c",
@@ -1994,6 +2042,7 @@
    "name": "Sónar",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -2026,7 +2075,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/sonar/"
+   "page": "https://civ.fm/music/festivals/sonar/"
   },
   {
    "id": "c7327bdf-e9c5-50cc-896f-fe2aecc7c175",
@@ -2035,6 +2084,7 @@
    "name": "Graspop Metal Meeting",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "metal",
@@ -2067,7 +2117,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/graspop-metal-meeting/"
+   "page": "https://civ.fm/music/festivals/graspop-metal-meeting/"
   },
   {
    "id": "51037bdc-87ad-55e3-8523-54464aaceaff",
@@ -2076,6 +2126,7 @@
    "name": "Mawazine",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -2109,7 +2160,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/mawazine/"
+   "page": "https://civ.fm/music/festivals/mawazine/"
   },
   {
    "id": "5f6f2664-04ad-5dc2-836e-f73d5e985db1",
@@ -2118,6 +2169,7 @@
    "name": "Pinkpop",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2150,7 +2202,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/pinkpop/"
+   "page": "https://civ.fm/music/festivals/pinkpop/"
   },
   {
    "id": "302b2019-071e-5ae1-8fcd-39492fd422c8",
@@ -2159,6 +2211,7 @@
    "name": "Glastonbury Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2192,7 +2245,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/glastonbury/"
+   "page": "https://civ.fm/music/festivals/glastonbury/"
   },
   {
    "id": "45973de0-713f-54bb-8bc0-33e346036a67",
@@ -2201,6 +2254,7 @@
    "name": "Summerfest",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2234,7 +2288,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/summerfest/"
+   "page": "https://civ.fm/music/festivals/summerfest/"
   },
   {
    "id": "74274baf-7246-53dd-8633-01bef7628f33",
@@ -2243,6 +2297,7 @@
    "name": "Defqon.1",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "hardstyle",
@@ -2275,7 +2330,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/defqon-1/"
+   "page": "https://civ.fm/music/festivals/defqon-1/"
   },
   {
    "id": "9c341790-e49b-5257-8d92-01ae2cc6aaf5",
@@ -2284,6 +2339,7 @@
    "name": "Electric Forest",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -2316,7 +2372,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/electric-forest/"
+   "page": "https://civ.fm/music/festivals/electric-forest/"
   },
   {
    "id": "8b91cb8d-7122-528c-8064-c238a72cdd54",
@@ -2325,6 +2381,7 @@
    "name": "Montreal International Jazz Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "jazz",
@@ -2358,7 +2415,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/montreal-international-jazz-festival/"
+   "page": "https://civ.fm/music/festivals/montreal-international-jazz-festival/"
   },
   {
    "id": "d7c248b2-d717-57b6-8a43-67247f6cd30a",
@@ -2367,6 +2424,7 @@
    "name": "Roskilde Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2400,7 +2458,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/roskilde/"
+   "page": "https://civ.fm/music/festivals/roskilde/"
   },
   {
    "id": "4450069e-d76f-5c7f-8999-75ea4ec32ee1",
@@ -2409,6 +2467,7 @@
    "name": "Fusion Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -2450,6 +2509,7 @@
    "name": "Open'er Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2483,7 +2543,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/opener-festival/"
+   "page": "https://civ.fm/music/festivals/opener-festival/"
   },
   {
    "id": "06746ecd-7496-58c1-8d9f-50088bf40bac",
@@ -2492,6 +2552,7 @@
    "name": "EXIT Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -2525,7 +2586,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/exit-festival/"
+   "page": "https://civ.fm/music/festivals/exit-festival/"
   },
   {
    "id": "8416648e-4129-558e-882c-1597fca7709e",
@@ -2534,6 +2595,7 @@
    "name": "Rock Werchter",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2567,7 +2629,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/rock-werchter/"
+   "page": "https://civ.fm/music/festivals/rock-werchter/"
   },
   {
    "id": "a025fc28-efd0-5540-8584-f0c49dd36c40",
@@ -2576,6 +2638,7 @@
    "name": "Essence Festival of Culture",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "r&b",
@@ -2609,7 +2672,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/essence-festival-of-culture/"
+   "page": "https://civ.fm/music/festivals/essence-festival-of-culture/"
   },
   {
    "id": "6df2e681-8dd3-5c14-8f02-47dcd8c2d223",
@@ -2618,6 +2681,7 @@
    "name": "Les Eurockéennes de Belfort",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2651,7 +2715,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/eurockeennes/"
+   "page": "https://civ.fm/music/festivals/eurockeennes/"
   },
   {
    "id": "94660511-fdff-52ea-8c27-52d159be4eba",
@@ -2660,6 +2724,7 @@
    "name": "Montreux Jazz Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "jazz",
@@ -2693,7 +2758,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/montreux-jazz-festival/"
+   "page": "https://civ.fm/music/festivals/montreux-jazz-festival/"
   },
   {
    "id": "d83d1490-5eab-5ca6-85e5-27750637035c",
@@ -2702,6 +2767,7 @@
    "name": "Mad Cool",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2735,7 +2801,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/mad-cool/"
+   "page": "https://civ.fm/music/festivals/mad-cool/"
   },
   {
    "id": "487afb88-4452-52cf-8e23-813f253cd34e",
@@ -2744,6 +2810,7 @@
    "name": "NOS Alive",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2777,7 +2844,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/nos-alive/"
+   "page": "https://civ.fm/music/festivals/nos-alive/"
   },
   {
    "id": "81120914-4494-53c1-8590-19e8c0e02819",
@@ -2786,6 +2853,7 @@
    "name": "Melt Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -2826,6 +2894,7 @@
    "name": "Openair Frauenfeld",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "hip-hop",
@@ -2858,7 +2927,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/openair-frauenfeld/"
+   "page": "https://civ.fm/music/festivals/openair-frauenfeld/"
   },
   {
    "id": "c67cc2ac-5944-596f-8c96-9dbb3ed756a6",
@@ -2867,6 +2936,7 @@
    "name": "Bilbao BBK Live",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2900,7 +2970,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/bilbao-bbk-live/"
+   "page": "https://civ.fm/music/festivals/bilbao-bbk-live/"
   },
   {
    "id": "def5b43c-6e9c-5963-89b6-bf1ec7288e2c",
@@ -2909,6 +2979,7 @@
    "name": "Festival d'été de Québec",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -2942,7 +3013,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/festival-dete-de-quebec/"
+   "page": "https://civ.fm/music/festivals/festival-dete-de-quebec/"
   },
   {
    "id": "5f890ea2-e869-59ef-8bb5-d9e39d6e7ed9",
@@ -2951,6 +3022,7 @@
    "name": "Ultra Europe",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "EDM",
@@ -2984,7 +3056,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/ultra-europe/"
+   "page": "https://civ.fm/music/festivals/ultra-europe/"
   },
   {
    "id": "8d595037-2ae4-5613-8922-4e2cfb088fba",
@@ -2993,6 +3065,7 @@
    "name": "Awakenings Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "techno",
@@ -3025,7 +3098,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/awakenings/"
+   "page": "https://civ.fm/music/festivals/awakenings/"
   },
   {
    "id": "c907baa5-1362-5047-8d2b-fe80f2ef8150",
@@ -3034,6 +3107,7 @@
    "name": "Ruisrock",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -3067,7 +3141,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/ruisrock/"
+   "page": "https://civ.fm/music/festivals/ruisrock/"
   },
   {
    "id": "105b17de-f441-57fd-8d87-981f5f96489f",
@@ -3076,6 +3150,7 @@
    "name": "Parklife",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -3109,7 +3184,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/parklife/"
+   "page": "https://civ.fm/music/festivals/parklife/"
   },
   {
    "id": "557ff589-13b5-5687-8bd0-c48958b6c54c",
@@ -3118,6 +3193,7 @@
    "name": "Electric Castle",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -3151,7 +3227,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/electric-castle/"
+   "page": "https://civ.fm/music/festivals/electric-castle/"
   },
   {
    "id": "9ded9b4f-9ff7-5e4d-8054-6756aa0bcfc0",
@@ -3160,6 +3236,7 @@
    "name": "Les Vieilles Charrues",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -3193,7 +3270,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/vieilles-charrues/"
+   "page": "https://civ.fm/music/festivals/vieilles-charrues/"
   },
   {
    "id": "e5c42e2f-e9b6-5490-83bf-6df882142134",
@@ -3202,6 +3279,7 @@
    "name": "FIB Benicàssim",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -3235,7 +3313,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/fib-benicassim/"
+   "page": "https://civ.fm/music/festivals/fib-benicassim/"
   },
   {
    "id": "2ad7e6c9-fe1e-5d83-8769-aaa4ec70964a",
@@ -3244,6 +3322,7 @@
    "name": "Parookaville",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "EDM",
@@ -3277,7 +3356,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/parookaville/"
+   "page": "https://civ.fm/music/festivals/parookaville/"
   },
   {
    "id": "4737caed-4d07-5674-865d-84218f3d631f",
@@ -3286,6 +3365,7 @@
    "name": "Pitchfork Music Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -3327,6 +3407,7 @@
    "name": "Tomorrowland",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "EDM",
@@ -3360,7 +3441,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/tomorrowland/"
+   "page": "https://civ.fm/music/festivals/tomorrowland/"
   },
   {
    "id": "94ec4ec0-a111-59b5-8b35-72f6e918d080",
@@ -3369,6 +3450,7 @@
    "name": "Lollapalooza Berlin",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -3402,7 +3484,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/lollapalooza-berlin/"
+   "page": "https://civ.fm/music/festivals/lollapalooza-berlin/"
   },
   {
    "id": "a845a12d-13a4-5196-8a00-46049c428fb1",
@@ -3411,6 +3493,7 @@
    "name": "Paléo Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -3444,7 +3527,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/paleo-festival/"
+   "page": "https://civ.fm/music/festivals/paleo-festival/"
   },
   {
    "id": "6271443b-f564-5ae0-8f60-04320e6396f9",
@@ -3453,6 +3536,7 @@
    "name": "Colours of Ostrava",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -3486,7 +3570,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/colours-of-ostrava/"
+   "page": "https://civ.fm/music/festivals/colours-of-ostrava/"
   },
   {
    "id": "02de225f-597a-56c5-8ec8-1f405e9d5fc1",
@@ -3495,6 +3579,7 @@
    "name": "Newport Folk Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "folk",
@@ -3527,7 +3612,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/newport-folk-festival/"
+   "page": "https://civ.fm/music/festivals/newport-folk-festival/"
   },
   {
    "id": "2b3b52cb-1e14-561b-876b-2c14e881a4fd",
@@ -3536,6 +3621,7 @@
    "name": "Fuji Rock Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -3569,7 +3655,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/fuji-rock-festival/"
+   "page": "https://civ.fm/music/festivals/fuji-rock-festival/"
   },
   {
    "id": "fa8f6b88-2ecc-5b62-8ec3-ea4750d5c9d0",
@@ -3578,6 +3664,7 @@
    "name": "Shambhala Music Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -3610,7 +3697,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/shambhala-music-festival/"
+   "page": "https://civ.fm/music/festivals/shambhala-music-festival/"
   },
   {
    "id": "28563ffd-7b83-5d25-8a6d-2d8ea127f338",
@@ -3619,6 +3706,7 @@
    "name": "Wacken Open Air",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "metal",
@@ -3651,7 +3739,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/wacken-open-air/"
+   "page": "https://civ.fm/music/festivals/wacken-open-air/"
   },
   {
    "id": "0353ce7d-35e0-5c9f-884f-2d65b100c7a5",
@@ -3660,6 +3748,7 @@
    "name": "Pol'and'Rock Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -3693,7 +3782,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/poland-rock-festival/"
+   "page": "https://civ.fm/music/festivals/poland-rock-festival/"
   },
   {
    "id": "57f38217-376a-50bf-84ab-f6557a802ba1",
@@ -3702,6 +3791,7 @@
    "name": "Lollapalooza",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -3735,7 +3825,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/lollapalooza/"
+   "page": "https://civ.fm/music/festivals/lollapalooza/"
   },
   {
    "id": "328971ea-dbe9-55b4-894e-6315ce6fce23",
@@ -3744,6 +3834,7 @@
    "name": "Osheaga",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -3777,7 +3868,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/osheaga/"
+   "page": "https://civ.fm/music/festivals/osheaga/"
   },
   {
    "id": "abdd4c0c-8e77-5684-86a0-a633ba6259dc",
@@ -3786,6 +3877,7 @@
    "name": "Incheon Pentaport Rock Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -3818,7 +3910,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/incheon-pentaport-rock-festival/"
+   "page": "https://civ.fm/music/festivals/incheon-pentaport-rock-festival/"
   },
   {
    "id": "e7438398-21ab-58cd-8163-aa1829de1973",
@@ -3827,6 +3919,7 @@
    "name": "Newport Jazz Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "jazz"
@@ -3858,7 +3951,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/newport-jazz-festival/"
+   "page": "https://civ.fm/music/festivals/newport-jazz-festival/"
   },
   {
    "id": "e497d716-2439-5698-8c3e-5dc5a73465c4",
@@ -3867,6 +3960,7 @@
    "name": "UNTOLD",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "EDM",
@@ -3900,7 +3994,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/untold/"
+   "page": "https://civ.fm/music/festivals/untold/"
   },
   {
    "id": "e7455d17-2a81-5bb7-8957-d8c246da931e",
@@ -3909,6 +4003,7 @@
    "name": "Outside Lands",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -3942,7 +4037,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/outside-lands/"
+   "page": "https://civ.fm/music/festivals/outside-lands/"
   },
   {
    "id": "f2755d3c-ba4a-5cad-8746-06bfb7df475a",
@@ -3951,6 +4046,7 @@
    "name": "Sziget Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -3984,7 +4080,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/sziget/"
+   "page": "https://civ.fm/music/festivals/sziget/"
   },
   {
    "id": "9e251b47-a1bd-5aef-8c87-565d7dd0b0e1",
@@ -3993,6 +4089,7 @@
    "name": "Øyafestivalen",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -4026,7 +4123,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/oya-festival/"
+   "page": "https://civ.fm/music/festivals/oya-festival/"
   },
   {
    "id": "ce09fd40-01bd-56a2-8546-e0b46c6b9ebc",
@@ -4035,6 +4132,7 @@
    "name": "Boomtown",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -4068,7 +4166,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/boomtown/"
+   "page": "https://civ.fm/music/festivals/boomtown/"
   },
   {
    "id": "2a173e9d-e813-54eb-8f43-03f03b1e8f00",
@@ -4077,6 +4175,7 @@
    "name": "Way Out West",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -4110,7 +4209,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/way-out-west/"
+   "page": "https://civ.fm/music/festivals/way-out-west/"
   },
   {
    "id": "72bd5c8f-af19-5c1a-8e4d-d84ac602f670",
@@ -4119,6 +4218,7 @@
    "name": "Flow Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -4152,7 +4252,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/flow-festival/"
+   "page": "https://civ.fm/music/festivals/flow-festival/"
   },
   {
    "id": "7fb1c86c-b1e2-52d3-8b72-7c5497fd077c",
@@ -4161,6 +4261,7 @@
    "name": "Summer Sonic",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4193,7 +4294,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/summer-sonic/"
+   "page": "https://civ.fm/music/festivals/summer-sonic/"
   },
   {
    "id": "8eab8ded-968d-5942-81ee-106055ca586d",
@@ -4202,6 +4303,7 @@
    "name": "Pukkelpop",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4235,7 +4337,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/pukkelpop/"
+   "page": "https://civ.fm/music/festivals/pukkelpop/"
   },
   {
    "id": "e56ebbb6-c2f0-5a63-82a2-f91a68010eaf",
@@ -4244,6 +4346,7 @@
    "name": "FM4 Frequency Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4277,7 +4380,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/frequency-festival/"
+   "page": "https://civ.fm/music/festivals/frequency-festival/"
   },
   {
    "id": "205ec33f-afcc-533b-8a1e-5d17badb3edb",
@@ -4286,6 +4389,7 @@
    "name": "Lowlands",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4319,7 +4423,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/lowlands/"
+   "page": "https://civ.fm/music/festivals/lowlands/"
   },
   {
    "id": "b64bad8b-f7b9-5b82-8ff5-98d4e2eb14a5",
@@ -4328,6 +4432,7 @@
    "name": "All Points East",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -4361,7 +4466,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/all-points-east/"
+   "page": "https://civ.fm/music/festivals/all-points-east/"
   },
   {
    "id": "ed76d9f1-e5d8-5b09-8b5d-4afb03cba8fe",
@@ -4370,6 +4475,7 @@
    "name": "Rock en Seine",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4411,6 +4517,7 @@
    "name": "Reading Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4444,7 +4551,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/reading-festival/"
+   "page": "https://civ.fm/music/festivals/reading-festival/"
   },
   {
    "id": "944a052a-a69b-5f7f-8689-c66bcd0046f0",
@@ -4453,6 +4560,7 @@
    "name": "Leeds Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4486,7 +4594,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/leeds-festival/"
+   "page": "https://civ.fm/music/festivals/leeds-festival/"
   },
   {
    "id": "d6fcea0c-693a-5a8c-8dae-1ee4c08ab4f0",
@@ -4495,6 +4603,7 @@
    "name": "Creamfields",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "EDM",
@@ -4528,7 +4637,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/creamfields/"
+   "page": "https://civ.fm/music/festivals/creamfields/"
   },
   {
    "id": "72de3fef-01c4-594a-8cbc-098d8fc1cf6e",
@@ -4537,6 +4646,7 @@
    "name": "Mysteryland",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "EDM",
@@ -4570,7 +4680,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/mysteryland/"
+   "page": "https://civ.fm/music/festivals/mysteryland/"
   },
   {
    "id": "4aa3aa14-be13-51f9-8382-bbaca4ec2664",
@@ -4579,6 +4689,7 @@
    "name": "Burning Man",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "arts",
@@ -4611,7 +4722,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/burning-man/"
+   "page": "https://civ.fm/music/festivals/burning-man/"
   },
   {
    "id": "6a9a8398-cd9d-5b8d-8b86-6388813b4af5",
@@ -4620,6 +4731,7 @@
    "name": "The Town",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "pop",
@@ -4652,7 +4764,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/the-town/"
+   "page": "https://civ.fm/music/festivals/the-town/"
   },
   {
    "id": "c94788c8-99bb-567b-8264-5cf4b25cc2e9",
@@ -4661,6 +4773,7 @@
    "name": "Rock in Japan Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "j-rock",
@@ -4693,7 +4806,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/rock-in-japan-festival/"
+   "page": "https://civ.fm/music/festivals/rock-in-japan-festival/"
   },
   {
    "id": "e554fa50-1bd5-59ab-8881-ab2610552fb0",
@@ -4702,6 +4815,7 @@
    "name": "Louder Than Life",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4734,7 +4848,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/louder-than-life/"
+   "page": "https://civ.fm/music/festivals/louder-than-life/"
   },
   {
    "id": "8cec49a3-8389-517f-836f-2c72ca188b17",
@@ -4743,6 +4857,7 @@
    "name": "Riot Fest",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "punk",
@@ -4776,7 +4891,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/riot-fest/"
+   "page": "https://civ.fm/music/festivals/riot-fest/"
   },
   {
    "id": "d576af56-3364-5372-8788-5b806bc89825",
@@ -4785,6 +4900,7 @@
    "name": "Shaky Knees",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4817,7 +4933,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/shaky-knees/"
+   "page": "https://civ.fm/music/festivals/shaky-knees/"
   },
   {
    "id": "8fde3d4f-13dd-50f8-8577-eea7efa6d0a2",
@@ -4826,6 +4942,7 @@
    "name": "Ultra Japan",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -4857,7 +4974,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/ultra-japan/"
+   "page": "https://civ.fm/music/festivals/ultra-japan/"
   },
   {
    "id": "b2cb5722-623b-5e11-8041-0db99145acd3",
@@ -4866,6 +4983,7 @@
    "name": "Ultra Korea",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -4897,7 +5015,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/ultra-korea/"
+   "page": "https://civ.fm/music/festivals/ultra-korea/"
   },
   {
    "id": "57102af9-1bff-54fc-83cd-ec1a7c5d6ee5",
@@ -4906,6 +5024,7 @@
    "name": "Portola",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -4937,7 +5056,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/portola/"
+   "page": "https://civ.fm/music/festivals/portola/"
   },
   {
    "id": "8538c747-ae85-5c4f-801a-2deec19a5733",
@@ -4946,6 +5065,7 @@
    "name": "Aftershock",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -4979,7 +5099,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/aftershock/"
+   "page": "https://civ.fm/music/festivals/aftershock/"
   },
   {
    "id": "b4ff7fe2-e41a-5fd3-8c7d-fd711874a2c3",
@@ -4988,6 +5108,7 @@
    "name": "Austin City Limits Music Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
@@ -5021,7 +5142,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/austin-city-limits-music-festival/"
+   "page": "https://civ.fm/music/festivals/austin-city-limits-music-festival/"
   },
   {
    "id": "9875578b-208a-50e5-8b3a-8bcbb834c5f5",
@@ -5030,6 +5151,7 @@
    "name": "III Points",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -5063,7 +5185,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/iii-points/"
+   "page": "https://civ.fm/music/festivals/iii-points/"
   },
   {
    "id": "cbf99dd3-18d8-55f5-84a6-4a69d6272686",
@@ -5072,6 +5194,7 @@
    "name": "When We Were Young",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "emo",
@@ -5105,7 +5228,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/when-we-were-young/"
+   "page": "https://civ.fm/music/festivals/when-we-were-young/"
   },
   {
    "id": "0a96abbb-1658-5c43-825f-2362976a0e94",
@@ -5114,6 +5237,7 @@
    "name": "Amsterdam Dance Event",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -5147,7 +5271,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/amsterdam-dance-event/"
+   "page": "https://civ.fm/music/festivals/amsterdam-dance-event/"
   },
   {
    "id": "bc3ac308-d33d-5fb7-8551-1d21ad3c68b0",
@@ -5156,6 +5280,7 @@
    "name": "EDC Orlando",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -5187,7 +5312,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/edc-orlando/"
+   "page": "https://civ.fm/music/festivals/edc-orlando/"
   },
   {
    "id": "c0950ba2-3672-5a07-8909-8bdbc9333ca5",
@@ -5196,6 +5321,7 @@
    "name": "Iceland Airwaves",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -5229,7 +5355,7 @@
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/festivals/iceland-airwaves/"
+   "page": "https://civ.fm/music/festivals/iceland-airwaves/"
   },
   {
    "id": "8d91fa8d-34c2-5880-8ec7-f4d31c07618f",
@@ -5238,6 +5364,7 @@
    "name": "Corona Capital",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -5271,7 +5398,7 @@
      "dateFound": false
     }
    ],
-   "page": "https://civ.fm/festivals/corona-capital/"
+   "page": "https://civ.fm/music/festivals/corona-capital/"
   },
   {
    "id": "85d42995-06f7-523e-8187-0aa4f6708ac8",
@@ -5280,6 +5407,7 @@
    "name": "Wonderfruit",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic",
@@ -5321,6 +5449,7 @@
    "name": "Clockenflap",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "indie",
@@ -5362,6 +5491,7 @@
    "name": "Djakarta Warehouse Project",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -5401,6 +5531,7 @@
    "name": "Tomorrowland Thailand",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -5440,6 +5571,7 @@
    "name": "Rolling Loud California",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "hip-hop"
@@ -5479,6 +5611,7 @@
    "name": "Sunburn Festival",
    "edition": "2027",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "electronic"
@@ -5518,6 +5651,7 @@
    "name": "Rock in Rio Lisboa",
    "edition": "2028",
    "category": "music",
+   "subcategory": "festivals",
    "format": "festival",
    "genres": [
     "rock",
