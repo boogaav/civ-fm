@@ -17,7 +17,7 @@ writeFileSync(new URL("events/index.html", import.meta.url), `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <title>Upcoming events · CIV FM</title>
-<link rel="canonical" href="https://civ.fm/festivals/">
+<link rel="canonical" href="https://civ.fm/music/festivals/">
 <style>
 :root{--bg:#fff;--fg:#111;--mut:#667;--line:#e6e6ea;--acc:#0a58ca;--warn:#8a5a00;--bad:#b3261e}
 html[data-theme=dark]{--bg:#111;--fg:#f2f2f2;--mut:#a0a0aa;--line:#2a2a30;--acc:#8ab4ff;--warn:#e0b050;--bad:#ff8a80}
@@ -46,7 +46,7 @@ footer{margin-top:10px;color:var(--mut);font-size:12px}
 <ol id="list">
 ${list(results)}
 </ol>
-<footer>Dates come from the linked sources, last checked <span id="checked">${data.retrieved}</span>. <a href="https://civ.fm/festivals/" target="_blank" rel="noopener">Powered by CIV FM</a></footer>
+<footer>Dates come from the linked sources, last checked <span id="checked">${data.retrieved}</span>. <a href="https://civ.fm/music/festivals/" target="_blank" rel="noopener">Powered by CIV FM</a></footer>
 <script type="module">
 import { searchOccurrences } from "../../api/worker/src/occurrences.js";
 import { list } from "./render.js";

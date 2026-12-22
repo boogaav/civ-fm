@@ -1,0 +1,12 @@
+{
+ "schemaVersion": "1.0.0",
+ "note": "Categories and subcategories on civ.fm. kind events: dated editions, queryable at /v1/occurrences. kind seasons: places with months when they work.",
+ "categories": [
+  {"id": "music", "name": "Music", "path": "/music/", "about": "Where the world gathers for music.", "subcategories": [
+   {"id": "festivals", "name": "Festivals", "kind": "events", "path": "/music/festivals/", "data": "/music/festivals/data.json", "about": "Major music festivals worldwide on a globe and a timeline, one page per festival."}
+  ]},
+  {"id": "sport", "name": "Sport", "path": "/sport/", "about": "Where and when to play outdoors.", "subcategories": [
+   {"id": "kitesurfing", "name": "Kitesurfing", "kind": "seasons", "path": "/sport/kitesurfing/", "data": "/sport/kitesurfing/data.json", "about": "Kite spots worldwide with their windy months, water type and level."}
+  ]}
+ ]
+}

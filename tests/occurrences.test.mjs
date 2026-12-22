@@ -144,3 +144,27 @@ test("Worker REST, MCP and the widget return the same records for one query", as
   assert.equal((html.match(/<li[ >]/g) ?? []).length, prebuilt.length);
   assert.ok(html.includes('content="noindex,follow"') && html.includes("<noscript>"));
 });
+
+test("taxonomy paths exist, old addresses redirect, and category filters use its ids", async t => {
+  const taxonomy = JSON.parse(readFileSync("api/v1/taxonomy.json", "utf8"));
+  for (const c of taxonomy.categories) {
+    assert.ok(readFileSync("." + c.path + "index.html", "utf8").includes('rel="canonical" href="https://civ.fm' + c.path + '"'));
+    for (const s of c.subcategories) {
+      assert.ok(readFileSync("." + s.path + "index.html", "utf8").includes("https://civ.fm" + s.path), s.path);
+      const rows = JSON.parse(readFileSync("." + s.data, "utf8"));
+      assert.deepEqual([(rows[0] ?? rows).category, (rows[0] ?? rows).subcategory], [c.id, s.id]);
+    }
+  }
+  for (const [old, now] of [["festivals/", "music/festivals/"], ["festivals/coachella/", "music/festivals/coachella/"], ["kitesurfing/", "sport/kitesurfing/"]]) {
+    const stub = readFileSync(old + "index.html", "utf8");
+    assert.ok(stub.includes('rel="canonical" href="https://civ.fm/' + now + '"') && stub.includes("0;url=https://civ.fm/" + now), old);
+    assert.match(readFileSync(now + "index.html", "utf8"), /<title>/);
+  }
+  assert.ok(!readFileSync("sitemap.xml", "utf8").includes("civ.fm/festivals/") && !readFileSync("music/festivals/sitemap.xml", "utf8").includes("civ.fm/festivals/"));
+  const year = {from: "2027-01-01", to: "2028-01-01", limit: "100"};
+  assert.equal(find({...year, category: "music", subcategory: "festivals"}).results.length, find(year).results.length);
+  assert.equal(find({...year, category: "sport"}).results.length, 0);
+  assert.throws(() => find({category: "Music"}), {status: 400});
+  t.mock.method(globalThis, "fetch", async () => new Response(readFileSync("api/v1/taxonomy.json")));
+  assert.deepEqual(await (await worker.fetch(new Request("https://local.invalid/v1/taxonomy"), {})).json(), taxonomy);
+});

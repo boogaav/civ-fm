@@ -86,8 +86,8 @@ All of it is moving. The last layer asks where a place is heading this century. 
 
 ## Tools
 
-- [Kitesurfing spots](https://civ.fm/kitesurfing/): 120 well-known kite spots worldwide with windy months, water type and level, plus OpenStreetMap kite places; data at https://civ.fm/kitesurfing/data.json
-- [Music festivals](https://civ.fm/festivals/): world map and 12-month calendar of major music festivals, one page per festival with dates (confirmed or estimated), place, capacity and travel context; data at https://civ.fm/festivals/data.json
+- [Sport › Kitesurfing](https://civ.fm/sport/kitesurfing/): 120 well-known kite spots worldwide with windy months, water type and level, plus OpenStreetMap kite places; data at https://civ.fm/sport/kitesurfing/data.json
+- [Music › Festivals](https://civ.fm/music/festivals/): world map and 12-month calendar of major music festivals, one page per festival with dates (confirmed or estimated), place, capacity and travel context; data at https://civ.fm/music/festivals/data.json
 
 - [Relief](https://civ.fm/relief/): The shape of the land and where rivers flood.
 - [Survival plan](https://civ.fm/plan/): Your country's threats, ranked, and what to do before, during and after each.
@@ -108,7 +108,7 @@ Free, no key. Every answer names its sources and links back to the globe.
 - [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
 - [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
 - [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
-- MCP (Model Context Protocol, Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp with tools get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, search_events, get_occurrence, get_coverage, get_changes
+- MCP (Model Context Protocol, Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp with tools get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, get_coverage, get_changes
 
 ## Optional
 

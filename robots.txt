@@ -3,4 +3,4 @@ Allow: /
 Disallow: /projects/
 
 Sitemap: https://civ.fm/sitemap.xml
-Sitemap: https://civ.fm/festivals/sitemap.xml
+Sitemap: https://civ.fm/music/festivals/sitemap.xml
