@@ -88,10 +88,16 @@ All of it is moving. The last layer asks where a place is heading this century. 
 
 - [Music › Festivals](https://civ.fm/music/festivals/): Major music festivals worldwide on a globe and a timeline, one page per festival. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/music/festivals/data.json
 - [Sport › Kitesurfing](https://civ.fm/sport/kitesurfing/): Kite spots worldwide with their windy months, water type and level. Data at https://civ.fm/sport/kitesurfing/data.json
+- [Sport › Motorsport](https://civ.fm/sport/motorsport/): Formula 1, MotoGP, endurance classics and rallies on one calendar. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/sport/motorsport/data.json
 - [Sport › Marathons and endurance](https://civ.fm/sport/endurance/): City marathons, ultras, triathlons and ski marathons to train for. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/sport/endurance/data.json
+- [Sport › Traditional and unusual](https://civ.fm/sport/traditional/): Highland games, cheese rolling, sumo and other contests you will not see elsewhere. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/sport/traditional/data.json
+- [Celebrations › Carnivals](https://civ.fm/celebrations/carnivals/): Carnivals, religious and seasonal celebrations worth travelling for, on a globe and a timeline. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/celebrations/carnivals/data.json
+- [Celebrations › Pride](https://civ.fm/celebrations/pride/): Pride marches and festivals in the world's cities, with dates and places. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/celebrations/pride/data.json
 - [Arts › Art and design](https://civ.fm/arts/art-design/): Art fairs, biennials and design weeks around the world. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/arts/art-design/data.json
 - [Arts › Film festivals](https://civ.fm/arts/film/): The film festival circuit, from Sundance to Busan. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/arts/film/data.json
 - [Arts › Fashion weeks](https://civ.fm/arts/fashion/): The fashion calendar city by city and season by season. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/arts/fashion/data.json
+- [Food › Food and wine festivals](https://civ.fm/food/festivals/): Food, wine and beer festivals by season. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/food/festivals/data.json
+- [Gatherings › Wellness and spiritual](https://civ.fm/gatherings/wellness/): Pilgrimages, yoga festivals and spiritual gatherings with their dates. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/gatherings/wellness/data.json
 
 - [Relief](https://civ.fm/relief/): The shape of the land and where rivers flood.
 - [Survival plan](https://civ.fm/plan/): Your country's threats, ranked, and what to do before, during and after each.

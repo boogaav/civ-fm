@@ -1974,6 +1974,847 @@
    "slug": "f1-abu-dhabi-grand-prix",
    "name": "Abu Dhabi Grand Prix",
    "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "864aea29-e7a5-5645-8c15-128ddd1f6733",
+   "slug": "genna-lalibela",
+   "name": "Genna in Lalibela",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b8b4762e-2100-56a1-859e-1d7af73b5e09",
+   "slug": "black-nazarene-traslacion",
+   "name": "Feast of the Black Nazarene (Traslación)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "38ae88ef-e1e3-531f-88e2-cc4b048af661",
+   "slug": "gangasagar-mela",
+   "name": "Gangasagar Mela",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "46846069-d25f-5af9-896c-727e1028b9bd",
+   "slug": "timkat-gondar",
+   "name": "Timkat in Gondar",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6d8d979a-a0bb-5ab9-81f9-295d81d40d52",
+   "slug": "thaipusam-batu-caves",
+   "name": "Thaipusam at Batu Caves",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3ce14088-e37b-5feb-84b2-ff0de79efed3",
+   "slug": "lourdes-feast",
+   "name": "Feast of Our Lady of Lourdes",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c190c78e-83b0-5d81-8706-40af984cc95b",
+   "slug": "sydney-mardi-gras",
+   "name": "Sydney Gay and Lesbian Mardi Gras",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b6e212d2-7eb2-5579-8c58-bbaf43ef28b7",
+   "slug": "frieze-los-angeles",
+   "name": "Frieze Los Angeles",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "afdcaae1-fb51-516a-87d0-96d3e09dc058",
+   "slug": "mindbodyspirit-brisbane",
+   "name": "MindBodySpirit Festival Brisbane",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "73cdd687-1463-522c-841e-e5ad05ce012b",
+   "slug": "cape-town-pride",
+   "name": "Cape Town Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e9831588-c553-5c45-892b-440560154ad6",
+   "slug": "art-fair-tokyo",
+   "name": "Art Fair Tokyo",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cb6dfb68-c139-51ac-8b00-94aa421d7062",
+   "slug": "mindbodyspirit-sydney",
+   "name": "MindBodySpirit Festival Sydney",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "57477595-c151-5814-8f8d-28bf4c9c2beb",
+   "slug": "easter-jerusalem",
+   "name": "Holy Week and Easter in Jerusalem",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "586f9734-381f-5a80-8a48-ecefe23c6f66",
+   "slug": "semana-santa-seville",
+   "name": "Semana Santa in Seville",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c755dfe9-87d5-5138-866d-2c5bf5134f17",
+   "slug": "balispirit-festival",
+   "name": "BaliSpirit Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "278dbc64-ad0e-59c2-80be-1086d781e023",
+   "slug": "sedona-yoga-festival",
+   "name": "Sedona Yoga Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5ddc94a7-f878-5f53-8286-dbb7ff4432ee",
+   "slug": "holy-fire-jerusalem",
+   "name": "Holy Fire Ceremony",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "bb88ff83-5b40-5c72-83dc-683bc2d00b82",
+   "slug": "fatima-may-pilgrimage",
+   "name": "Fátima International Anniversary Pilgrimage (May)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "da257ea8-aac8-5a22-8c89-8cc261fe34a6",
+   "slug": "frieze-new-york",
+   "name": "Frieze New York",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "440c471a-d992-5ecb-87dc-f2f11d25784a",
+   "slug": "hajj",
+   "name": "Hajj",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "748dd5ea-e498-5d68-8b15-2b0feb24a93e",
+   "slug": "romeria-el-rocio",
+   "name": "Romería de El Rocío",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b8af4b50-0f3b-5938-87c0-95dfb4a11bca",
+   "slug": "vesak-borobudur",
+   "name": "Vesak at Borobudur",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "63ec0f9b-79a0-5018-886d-eb438630740d",
+   "slug": "lag-baomer-meron",
+   "name": "Lag BaOmer at Mount Meron",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0c4a427e-194d-5b26-8fb0-ecf6a380b0d5",
+   "slug": "mind-body-spirit-london",
+   "name": "Mind Body Spirit Festival London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9284d632-452b-5db1-8852-85589dc5f2b2",
+   "slug": "bangkok-pride",
+   "name": "Bangkok Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "93e92ebd-e137-5920-8b44-df1a2e4fc6e4",
+   "slug": "sao-paulo-pride",
+   "name": "São Paulo LGBT+ Pride Parade",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "17b0920a-2696-509c-8f62-984b03f591bb",
+   "slug": "tokyo-pride",
+   "name": "Tokyo Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1e5430b6-46ec-5928-8197-1d8ff173136e",
+   "slug": "prague-quadrennial",
+   "name": "Prague Quadrennial",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2fc1561a-6f11-5ef0-839d-84633cfa5d30",
+   "slug": "zurich-pride",
+   "name": "Zurich Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3039f5b5-fc76-5666-8673-2117a5cd0c6b",
+   "slug": "mindbodyspirit-melbourne",
+   "name": "MindBodySpirit Festival Melbourne",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "35c1b693-a185-5b2d-8050-51c4c32b2980",
+   "slug": "tel-aviv-pride",
+   "name": "Tel Aviv Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f35088b3-b8c3-5227-8d8e-d97211940933",
+   "slug": "ashura-karbala",
+   "name": "Ashura in Karbala",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5940457e-8539-5f1a-8397-b4015f678d74",
+   "slug": "saga-dawa-kailash",
+   "name": "Saga Dawa at Mount Kailash",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "82b4c35b-36fb-547f-8e28-046d227b8f10",
+   "slug": "europride-turin",
+   "name": "EuroPride Turin",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9eb1a770-0f42-54c8-8e1d-49bdf53cefa4",
+   "slug": "roma-pride",
+   "name": "Roma Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3e004b0a-2ec9-5f0f-8d1f-330ca3d0df73",
+   "slug": "summer-solstice-stonehenge",
+   "name": "Summer Solstice at Stonehenge",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "613c9caa-769b-58d6-8d81-7b82da409ec8",
+   "slug": "la-pride",
+   "name": "LA Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "67c91a8d-0163-575a-8c71-da242d7c0b66",
+   "slug": "dublin-pride",
+   "name": "Dublin Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "12d34538-9c91-5a11-8c49-dc0df9cb051c",
+   "slug": "telluride-yoga-festival",
+   "name": "Telluride Yoga Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "aa2127b8-60fe-5cfc-8167-1eee1a08cb97",
+   "slug": "inti-raymi",
+   "name": "Inti Raymi",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "770570d5-84dd-5bc4-8b5f-24bdd02a4e9d",
+   "slug": "pride-toronto",
+   "name": "Pride Toronto",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "81db46eb-c92e-5988-8b4e-3ac4db91cc94",
+   "slug": "mexico-city-pride",
+   "name": "Mexico City Pride March",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d8b0b578-eb62-5785-86c8-0e69cd265f37",
+   "slug": "paris-pride",
+   "name": "Marche des Fiertés de Paris",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "dd1518e3-e0a3-5905-8b2f-dbef45345719",
+   "slug": "san-francisco-pride",
+   "name": "San Francisco Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "26c2eb94-3e6d-5ac9-83b7-8f2ec88d571f",
+   "slug": "nyc-pride-march",
+   "name": "NYC Pride March",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ed70d3df-e978-553f-8eec-ffc2a14483e8",
+   "slug": "chicago-pride-parade",
+   "name": "Chicago Pride Parade",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5ffc1b38-1fa6-53dd-854c-05373ccebf59",
+   "slug": "madrid-orgullo",
+   "name": "Madrid Orgullo (MADO)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e59788c0-d452-5640-8b81-ede3145bc939",
+   "slug": "cologne-pride",
+   "name": "Cologne Pride (CSD Köln)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "270b6d81-f4ef-5292-85dc-957076dd48be",
+   "slug": "pride-in-london",
+   "name": "Pride in London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "64665b91-2673-5d73-80a8-a67565260bbe",
+   "slug": "rath-yatra-puri",
+   "name": "Rath Yatra",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9ef85566-f637-5f18-8714-e0340ae2acff",
+   "slug": "grand-magal-touba",
+   "name": "Grand Magal of Touba",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "db57bea6-dba5-553d-8831-3f0a877dcf24",
+   "slug": "arbaeen-karbala",
+   "name": "Arba'een Pilgrimage",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e3b421d0-8a92-58c1-801a-695d8f5f3edf",
+   "slug": "csd-berlin",
+   "name": "CSD Berlin",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "233a784a-1f8a-5c7d-8ff6-b82abf8a9306",
+   "slug": "reek-sunday",
+   "name": "Reek Sunday",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "dbb802a1-6cb0-5408-8a53-25b9d7502957",
+   "slug": "st-james-day-santiago",
+   "name": "Feast of St James, Compostela Holy Year",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d92b4167-b04b-54fa-8d3f-3c49a4a10dac",
+   "slug": "fierte-montreal",
+   "name": "Fierté Montréal",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "022f12fa-7a66-5a7a-88b8-4af7295d0bd4",
+   "slug": "brighton-pride",
+   "name": "Brighton & Hove Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0dfd4c8a-4eb5-5cf6-8e42-2065cf4aff9c",
+   "slug": "pride-amsterdam",
+   "name": "Pride Amsterdam",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0b88353c-0ba8-50ab-869c-3aac70ac5530",
+   "slug": "vancouver-pride",
+   "name": "Vancouver Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "509b0128-6c1a-5b61-8ed3-73c8ad1ed073",
+   "slug": "stockholm-pride",
+   "name": "Stockholm Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "78403a5e-d4e1-5b31-84ab-b3bb8a67f9af",
+   "slug": "nashik-simhastha-kumbh",
+   "name": "Nashik-Trimbakeshwar Simhastha Kumbh Mela",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "63fa2f85-9c3d-5380-8a20-834bce853b5e",
+   "slug": "reykjavik-pride",
+   "name": "Reykjavik Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d4e4de8b-e10e-5217-816f-e8a775943077",
+   "slug": "world-youth-day-seoul",
+   "name": "World Youth Day Seoul",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "515b0414-f71c-5b00-8651-74223b551bd9",
+   "slug": "kandy-esala-perahera",
+   "name": "Kandy Esala Perahera",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "600cc165-8b61-5ba1-8c11-618b589b0e26",
+   "slug": "copenhagen-pride",
+   "name": "Copenhagen Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d77bc4b7-4bb9-580d-8e10-6252178d2474",
+   "slug": "air-guitar-world-championships",
+   "name": "Air Guitar World Championships",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "077f240a-e333-5be0-8b37-e0221a9218c6",
+   "slug": "cowal-highland-gathering",
+   "name": "Cowal Highland Gathering",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0779c19d-e1c1-5769-8f81-a55baccfe7a3",
+   "slug": "frieze-seoul",
+   "name": "Frieze Seoul",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "82925b50-c17a-55a1-8294-535d97f42c76",
+   "slug": "istanbul-biennial",
+   "name": "Istanbul Biennial",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b2dd590c-c5de-5f3f-80cb-af17f6361b1b",
+   "slug": "artbo",
+   "name": "ARTBO",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7085d07b-d100-514d-8cab-e94e738a031e",
+   "slug": "cirio-de-nazare",
+   "name": "Círio de Nazaré",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ca53809c-43f4-51b6-8820-d2efd72886cd",
+   "slug": "fatima-october-pilgrimage",
+   "name": "Fátima Anniversary Pilgrimage (October)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d6bb07f4-f7ac-5b4d-8c66-5b32571ca9e6",
+   "slug": "frieze-london",
+   "name": "Frieze London and Frieze Masters",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b7c0fb7d-07fd-5424-825d-cf692511a34d",
+   "slug": "taiwan-pride",
+   "name": "Taiwan LGBT+ Pride",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "eb70ebbc-18f3-5b2a-86d5-e5bd0de029e1",
+   "slug": "islamic-arts-biennale",
+   "name": "Islamic Arts Biennale",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "bdb62d95-e662-5fd8-8cbd-07306ee87255",
+   "slug": "buenos-aires-pride",
+   "name": "Buenos Aires Pride March",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "09b2708e-f8da-503c-82da-0fb5a23511f5",
+   "slug": "pushkar-fair",
+   "name": "Pushkar Fair",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8a875501-7998-5eec-8b9f-1a55aff43686",
+   "slug": "virgen-de-guadalupe",
+   "name": "Feast of Our Lady of Guadalupe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1f4d3bd3-09da-5a2e-80c4-12370e1a3a6b",
+   "slug": "cape-town-minstrel-carnival",
+   "name": "Cape Town Minstrel Carnival (Tweede Nuwe Jaar)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4e709bd3-bf43-5e94-8311-b47e84faf407",
+   "slug": "vodun-days",
+   "name": "Vodun Days",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c6f730d0-b0fb-5771-84f8-62bde6f5667a",
+   "slug": "harbin-ice-and-snow-festival",
+   "name": "Harbin International Ice and Snow Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cfc36bdb-2827-5285-86cc-f7659caacb89",
+   "slug": "sinulog-festival",
+   "name": "Sinulog Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c59bb450-3673-5560-8989-9b36ad1f0a22",
+   "slug": "venice-carnival",
+   "name": "Venice Carnival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "66e225dc-9ae9-552b-8746-13b11c893008",
+   "slug": "up-helly-aa",
+   "name": "Up Helly Aa",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7e7033f9-15df-5dee-8d8f-d05555747877",
+   "slug": "sapporo-snow-festival",
+   "name": "Sapporo Snow Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a12613c5-21b6-5a8e-8713-ac002f86f5b7",
+   "slug": "cologne-carnival",
+   "name": "Cologne Carnival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3e23243d-25e0-5a98-89b6-8382aab70f9a",
+   "slug": "rio-carnival",
+   "name": "Rio Carnival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9379102a-483d-516c-8647-7b694c2ef4d5",
+   "slug": "oruro-carnival",
+   "name": "Carnaval de Oruro",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e3137efe-e40f-5e81-8f58-4f84315cb880",
+   "slug": "quebec-winter-carnival",
+   "name": "Québec Winter Carnival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4bf6b3ef-b65f-55dd-813f-28678381d559",
+   "slug": "barranquilla-carnival",
+   "name": "Carnaval de Barranquilla",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b24d505a-47ed-5e4d-8abf-86277280baba",
+   "slug": "chinese-new-year-hong-kong",
+   "name": "Chinese New Year in Hong Kong",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9320e875-81ec-5aa8-8127-93d68007707e",
+   "slug": "binche-carnival",
+   "name": "Carnival of Binche",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5995f766-2df0-536b-8b49-ed9ed71d83f3",
+   "slug": "trinidad-carnival",
+   "name": "Trinidad and Tobago Carnival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7274a07a-d8ff-5ea2-8fd5-e126963d12b3",
+   "slug": "mardi-gras-new-orleans",
+   "name": "Mardi Gras New Orleans",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "bb494344-3701-5776-8e43-5b35bba0d774",
+   "slug": "nice-carnival",
+   "name": "Nice Carnival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cb5ba2ed-919d-5c8a-868d-6c766b3317d3",
+   "slug": "basel-fasnacht",
+   "name": "Basel Fasnacht",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "482da79c-6f5f-5aa5-837a-cd729e0a2d95",
+   "slug": "chingay-parade",
+   "name": "Chingay Parade",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c5edcf61-4608-5d08-8b30-61169dbaa3bc",
+   "slug": "santa-cruz-de-tenerife-carnival",
+   "name": "Carnival of Santa Cruz de Tenerife",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "126b53fa-c8e5-5e05-8667-61ac798113be",
+   "slug": "st-patricks-festival-dublin",
+   "name": "St. Patrick's Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ebe7289e-c70b-54a4-8e7f-aad8031d769e",
+   "slug": "las-fallas",
+   "name": "Las Fallas",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "61c01812-1bb1-59bd-8022-9f8a51de380f",
+   "slug": "holi-mathura-vrindavan",
+   "name": "Holi (Braj Rangotsav)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e4cdadc3-31ee-5cdb-88e1-a8ada2dfef80",
+   "slug": "feria-de-abril",
+   "name": "Feria de Abril",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e6c36790-9277-581b-8e2b-ba4aa98021d1",
+   "slug": "songkran-chiang-mai",
+   "name": "Songkran",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3074d7af-50d1-551e-8045-fd84a29e1f47",
+   "slug": "inti-raymi",
+   "name": "Inti Raymi",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "14bc6903-f9bb-5da3-8b0e-54e867a51afb",
+   "slug": "gion-matsuri",
+   "name": "Gion Matsuri",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4423bd15-3103-5766-8091-c4cd73dfe9b9",
+   "slug": "san-fermin",
+   "name": "San Fermín",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3d3da7c0-969c-594a-8b4c-b19da94fba3c",
+   "slug": "toronto-caribbean-carnival",
+   "name": "Toronto Caribbean Carnival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3d7812e6-d72f-5900-8a43-4f28db129430",
+   "slug": "aomori-nebuta-matsuri",
+   "name": "Aomori Nebuta Matsuri",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b34213d2-807f-5546-8932-375e27e689ba",
+   "slug": "crop-over-grand-kadooment",
+   "name": "Crop Over (Grand Kadooment)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5c699388-7d32-599f-85ef-6ca338cd3299",
+   "slug": "awa-odori",
+   "name": "Awa Odori",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ee3ccf26-469a-5bd2-8649-f818b35d9395",
+   "slug": "la-tomatina",
+   "name": "La Tomatina",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "afd6580c-5b21-51f3-87b5-3d7899730921",
+   "slug": "notting-hill-carnival",
+   "name": "Notting Hill Carnival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f460a904-2af9-53a9-8952-4d0625f5de99",
+   "slug": "diwali-ayodhya",
+   "name": "Diwali (Deepotsav)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "429c96bd-9245-51b6-8485-19ed614e3cc4",
+   "slug": "dia-de-muertos-oaxaca",
+   "name": "Día de Muertos",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3ea08967-024c-5b74-86d6-873a8cb13a4c",
+   "slug": "yi-peng-chiang-mai",
+   "name": "Yi Peng and Loy Krathong",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "aa2127b8-60fe-5cfc-8167-1eee1a08cb97",
+   "slug": "inti-raymi",
+   "name": "Inti Raymi",
+   "type": "withdrawn"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "024f52dc-99b2-56f0-8555-5ed8d50aaea5",
+   "slug": "la-tomatina",
+   "name": "La Tomatina",
+   "type": "withdrawn"
   }
  ]
 }

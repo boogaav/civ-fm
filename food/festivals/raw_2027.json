@@ -482,29 +482,6 @@
   "note": "80th festival, at Harbor Park. Entry to the grounds is free; food, drinks and rides are paid for separately."
  },
  {
-  "name": "La Tomatina",
-  "slug": "la-tomatina",
-  "city": "Buñol",
-  "country": "Spain",
-  "iso3": "ESP",
-  "lat": 39.419,
-  "lng": -0.791,
-  "start": "2027-08-25",
-  "end": "2027-08-25",
-  "date_status": "estimated",
-  "status": "scheduled",
-  "genres": [
-   "food fight",
-   "tomato",
-   "tradition"
-  ],
-  "capacity": null,
-  "founded": null,
-  "website": null,
-  "source": "https://icalendario.net/fiestas-populares/tomatina",
-  "note": "Held on the last Wednesday of August, which is 25 August in 2027; the town council has not yet published the programme."
- },
- {
   "name": "Singapore Food Festival",
   "slug": "singapore-food-festival",
   "city": "Singapore",

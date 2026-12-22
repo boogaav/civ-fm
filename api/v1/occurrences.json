@@ -90,6 +90,174 @@
    "page": "https://civ.fm/music/festivals/beyond-the-valley/"
   },
   {
+   "id": "1f4d3bd3-09da-5a2e-80c4-12370e1a3a6b",
+   "eventId": "65679b17-3c87-5837-8018-34c6dc7ebb5e",
+   "slug": "cape-town-minstrel-carnival",
+   "name": "Cape Town Minstrel Carnival (Tweede Nuwe Jaar)",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "minstrels"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cape Town",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 18.41,
+    "latitude": -33.91,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://riotimesonline.com/cape-town-minstrel-carnival-tweede-nuwe-jaar-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/cape-town-minstrel-carnival/"
+  },
+  {
+   "id": "4e709bd3-bf43-5e94-8311-b47e84faf407",
+   "eventId": "b23bdeb4-f213-553f-8138-cd8baa368e4a",
+   "slug": "vodun-days",
+   "name": "Vodun Days",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "vodun",
+    "ceremony",
+    "heritage"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-09",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Ouidah",
+    "country": "BJ",
+    "countryName": "Benin",
+    "longitude": 2.09,
+    "latitude": 6.36,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/vodun-days/"
+  },
+  {
+   "id": "c6f730d0-b0fb-5771-84f8-62bde6f5667a",
+   "eventId": "b26a82c9-e0c8-5ee7-82c3-6dfc0758bf02",
+   "slug": "harbin-ice-and-snow-festival",
+   "name": "Harbin International Ice and Snow Festival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "winter",
+    "ice sculpture",
+    "lights"
+   ],
+   "start": "2027-01-05",
+   "end": "2027-02-15",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Harbin",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 126.53,
+    "latitude": 45.8,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.chinahighlights.com/harbin/attraction/harbin-international-ice-and-snow-festival.htm",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/harbin-ice-and-snow-festival/"
+  },
+  {
+   "id": "864aea29-e7a5-5645-8c15-128ddd1f6733",
+   "eventId": "0bdd00cd-c1d0-5857-8433-1300023a8b65",
+   "slug": "genna-lalibela",
+   "name": "Genna in Lalibela",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "orthodox",
+    "christmas",
+    "pilgrimage"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Lalibela",
+    "country": "ET",
+    "countryName": "Ethiopia",
+    "longitude": 39.04,
+    "latitude": 12.03,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.officeholidays.com/countries/ethiopia/2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/genna-lalibela/"
+  },
+  {
    "id": "866aecf7-6c66-5ce8-8401-df4dca148048",
    "eventId": "dd0f57e9-8e46-5e06-86c5-218ccfc9066d",
    "slug": "dakar-rally",
@@ -133,6 +301,48 @@
    "page": "https://civ.fm/sport/motorsport/dakar-rally/"
   },
   {
+   "id": "b8b4762e-2100-56a1-859e-1d7af73b5e09",
+   "eventId": "7cf8f76a-a260-5ced-8e5c-33dc97a36578",
+   "slug": "black-nazarene-traslacion",
+   "name": "Feast of the Black Nazarene (Traslación)",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "procession",
+    "catholic",
+    "pilgrimage"
+   ],
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Manila",
+    "country": "PH",
+    "countryName": "Philippines",
+    "longitude": 120.98,
+    "latitude": 14.6,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Feast_of_the_Black_Nazarene",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/black-nazarene-traslacion/"
+  },
+  {
    "id": "5e1240f1-a7f9-5548-8785-9ff5c49e2949",
    "eventId": "620c904c-4c98-52d8-8d00-fff1dc3fd4c4",
    "slug": "sumo-hatsu-basho",
@@ -169,11 +379,53 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
    "page": "https://civ.fm/sport/traditional/sumo-hatsu-basho/"
+  },
+  {
+   "id": "cfc36bdb-2827-5285-86cc-f7659caacb89",
+   "eventId": "b3ebf516-2a15-5503-8902-730b2e23e796",
+   "slug": "sinulog-festival",
+   "name": "Sinulog Festival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "religious",
+    "parade",
+    "street dance"
+   ],
+   "start": "2027-01-10",
+   "end": "2027-01-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cebu City",
+    "country": "PH",
+    "countryName": "Philippines",
+    "longitude": 123.9,
+    "latitude": 10.3,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://sinulogfoundationinc.com/festival/2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/sinulog-festival/"
   },
   {
    "id": "f6c8ba81-48d7-5de7-872e-820416f5018c",
@@ -217,6 +469,48 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/pitti-uomo-111/"
+  },
+  {
+   "id": "38ae88ef-e1e3-531f-88e2-cc4b048af661",
+   "eventId": "fd2b8c36-a84f-53f6-8c7a-787d7ff27f5b",
+   "slug": "gangasagar-mela",
+   "name": "Gangasagar Mela",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "hindu",
+    "pilgrimage",
+    "holy dip"
+   ],
+   "start": "2027-01-14",
+   "end": "2027-01-15",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sagar Island",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 88.08,
+    "latitude": 21.65,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gangasagar_Mela",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/gangasagar-mela/"
   },
   {
    "id": "a43d0cc6-6b81-5520-8f25-e7895e562edc",
@@ -389,6 +683,48 @@
    "page": "https://civ.fm/arts/fashion/paris-fashion-week-menswear-fw27/"
   },
   {
+   "id": "46846069-d25f-5af9-896c-727e1028b9bd",
+   "eventId": "4c6ba654-c367-52a4-8725-36ece0694e90",
+   "slug": "timkat-gondar",
+   "name": "Timkat in Gondar",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "orthodox",
+    "epiphany",
+    "ceremony"
+   ],
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Gondar",
+    "country": "ET",
+    "countryName": "Ethiopia",
+    "longitude": 37.47,
+    "latitude": 12.6,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.officeholidays.com/countries/ethiopia/2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/timkat-gondar/"
+  },
+  {
    "id": "3a7c4e21-267c-566b-89e9-1a47f4336824",
    "eventId": "216fc333-0e54-541d-8bff-0267e723b406",
    "slug": "sundance-film-festival",
@@ -535,7 +871,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Sharjah",
     "country": "AE",
@@ -553,11 +889,53 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/sharjah-biennial/"
+  },
+  {
+   "id": "6d8d979a-a0bb-5ab9-81f9-295d81d40d52",
+   "eventId": "45432df8-7595-5f2d-89f5-329030d98465",
+   "slug": "thaipusam-batu-caves",
+   "name": "Thaipusam at Batu Caves",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "hindu",
+    "pilgrimage",
+    "procession"
+   ],
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Batu Caves (Kuala Lumpur)",
+    "country": "MY",
+    "countryName": "Malaysia",
+    "longitude": 101.68,
+    "latitude": 3.24,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.officeholidays.com/countries/malaysia/2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/thaipusam-batu-caves/"
   },
   {
    "id": "7718f640-fa42-592d-80b3-7d436b768e12",
@@ -577,7 +955,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Singapore",
     "country": "SG",
@@ -595,8 +973,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-sg/"
@@ -645,6 +1023,49 @@
    "page": "https://civ.fm/music/festivals/lollapalooza-india/"
   },
   {
+   "id": "c59bb450-3673-5560-8989-9b36ad1f0a22",
+   "eventId": "921b31bf-c359-5a1e-87a7-a91a201ea4b0",
+   "slug": "venice-carnival",
+   "name": "Venice Carnival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "masks",
+    "costume"
+   ],
+   "start": "2027-01-23",
+   "end": "2027-02-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Venice",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 12.34,
+    "latitude": 45.43,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.carnevale.venezia.it/en/",
+   "evidence": [
+    {
+     "url": "https://www.carnevale.venezia.it/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/venice-carnival/"
+  },
+  {
    "id": "8b2cbc1e-d0c5-50c0-8dcf-df9ce05a1e46",
    "eventId": "d7892ce4-fbb4-5d2d-852b-05e1c6f3270e",
    "slug": "paris-haute-couture-week-ss27",
@@ -688,6 +1109,49 @@
    "page": "https://civ.fm/arts/fashion/paris-haute-couture-week-ss27/"
   },
   {
+   "id": "66e225dc-9ae9-552b-8746-13b11c893008",
+   "eventId": "c0850bfa-a26c-5ab9-847a-0d78f14dff4a",
+   "slug": "up-helly-aa",
+   "name": "Up Helly Aa",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "fire festival",
+    "viking",
+    "procession"
+   ],
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Lerwick",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.15,
+    "latitude": 60.15,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.uphellyaa.org/",
+   "evidence": [
+    {
+     "url": "https://www.uphellyaa.org/up-helly-aa-2027/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/up-helly-aa/"
+  },
+  {
    "id": "545bbc2f-ecd8-5e40-87b2-823e3dceed6a",
    "eventId": "782dfeb4-220d-556a-89d4-a85ec276f184",
    "slug": "art-basel-qatar",
@@ -705,7 +1169,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Doha",
     "country": "QA",
@@ -722,8 +1186,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-basel-qatar/"
@@ -1089,7 +1553,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Mexico City",
     "country": "MX",
@@ -1106,8 +1570,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/zonamaco/"
@@ -1131,7 +1595,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "New Delhi",
     "country": "IN",
@@ -1149,11 +1613,307 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/india-art-fair/"
+  },
+  {
+   "id": "7e7033f9-15df-5dee-8d8f-d05555747877",
+   "eventId": "97f9bac3-c11b-554b-870b-02145144c345",
+   "slug": "sapporo-snow-festival",
+   "name": "Sapporo Snow Festival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "winter",
+    "snow sculpture",
+    "lights"
+   ],
+   "start": "2027-02-04",
+   "end": "2027-02-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Sapporo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 141.35,
+    "latitude": 43.06,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.snowfes.com/english/",
+   "evidence": [
+    {
+     "url": "https://www.japan-guide.com/event/?aMONTH=2&aYEAR=2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/sapporo-snow-festival/"
+  },
+  {
+   "id": "a12613c5-21b6-5a8e-8713-ac002f86f5b7",
+   "eventId": "73acdcb4-51d6-57da-8c9f-f9c0cba22d65",
+   "slug": "cologne-carnival",
+   "name": "Cologne Carnival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "street party"
+   ],
+   "start": "2027-02-04",
+   "end": "2027-02-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cologne",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.96,
+    "latitude": 50.94,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.koeln.de/karneval/wann-ist-karneval/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/cologne-carnival/"
+  },
+  {
+   "id": "3e23243d-25e0-5a98-89b6-8382aab70f9a",
+   "eventId": "53689115-3833-5686-8e54-04eeb5434c00",
+   "slug": "rio-carnival",
+   "name": "Rio Carnival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "samba"
+   ],
+   "start": "2027-02-05",
+   "end": "2027-02-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rio de Janeiro",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -43.2,
+    "latitude": -22.91,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.rio.com/rio-carnival/carnival-parades",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/rio-carnival/"
+  },
+  {
+   "id": "9379102a-483d-516c-8647-7b694c2ef4d5",
+   "eventId": "f31f717a-e033-5cce-8fbe-cc2751e0d485",
+   "slug": "oruro-carnival",
+   "name": "Carnaval de Oruro",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "folk dance",
+    "pilgrimage"
+   ],
+   "start": "2027-02-05",
+   "end": "2027-02-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Oruro",
+    "country": "BO",
+    "countryName": "Bolivia",
+    "longitude": -67.11,
+    "latitude": -17.97,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Carnaval_de_Oruro",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/oruro-carnival/"
+  },
+  {
+   "id": "e3137efe-e40f-5e81-8f58-4f84315cb880",
+   "eventId": "c9b3f5b5-8993-56d9-8994-86354d9e0cba",
+   "slug": "quebec-winter-carnival",
+   "name": "Québec Winter Carnival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "winter",
+    "carnival",
+    "parade"
+   ],
+   "start": "2027-02-05",
+   "end": "2027-02-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Québec City",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -71.21,
+    "latitude": 46.81,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://carnaval.qc.ca/en",
+   "evidence": [
+    {
+     "url": "https://carnaval.qc.ca/en",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/quebec-winter-carnival/"
+  },
+  {
+   "id": "4bf6b3ef-b65f-55dd-813f-28678381d559",
+   "eventId": "694ad585-8a02-552f-8f30-1d62a5cd5ed4",
+   "slug": "barranquilla-carnival",
+   "name": "Carnaval de Barranquilla",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "folk dance"
+   ],
+   "start": "2027-02-06",
+   "end": "2027-02-09",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Barranquilla",
+    "country": "CO",
+    "countryName": "Colombia",
+    "longitude": -74.8,
+    "latitude": 10.97,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://radionacional.co/actualidad/convocatoria-carnaval-barranquilla",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/barranquilla-carnival/"
+  },
+  {
+   "id": "b24d505a-47ed-5e4d-8abf-86277280baba",
+   "eventId": "26633495-c38e-5f4e-8439-8a216315261a",
+   "slug": "chinese-new-year-hong-kong",
+   "name": "Chinese New Year in Hong Kong",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "lunar new year",
+    "parade",
+    "fireworks"
+   ],
+   "start": "2027-02-06",
+   "end": "2027-02-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hong Kong",
+    "country": "HK",
+    "countryName": "Hong Kong",
+    "longitude": 114.17,
+    "latitude": 22.3,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.officeholidays.com/holidays/hong-kong/chinese-new-year",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/chinese-new-year-hong-kong/"
   },
   {
    "id": "fa890276-21d4-5671-8751-a6cd9d54920a",
@@ -1196,6 +1956,91 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/cosquin-rock/"
+  },
+  {
+   "id": "9320e875-81ec-5aa8-8127-93d68007707e",
+   "eventId": "c062be3e-61bc-5f18-8438-58dad31c78a5",
+   "slug": "binche-carnival",
+   "name": "Carnival of Binche",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "folklore",
+    "procession"
+   ],
+   "start": "2027-02-07",
+   "end": "2027-02-09",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Binche",
+    "country": "BE",
+    "countryName": "Belgium",
+    "longitude": 4.17,
+    "latitude": 50.41,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.carnavaldebinche.be/",
+   "evidence": [
+    {
+     "url": "https://www.carnavaldebinche.be/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/binche-carnival/"
+  },
+  {
+   "id": "5995f766-2df0-536b-8b49-ed9ed71d83f3",
+   "eventId": "c09e4b4e-673d-57c7-8584-14557ec40582",
+   "slug": "trinidad-carnival",
+   "name": "Trinidad and Tobago Carnival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "mas",
+    "soca"
+   ],
+   "start": "2027-02-08",
+   "end": "2027-02-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Port of Spain",
+    "country": "TT",
+    "countryName": "Trinidad and Tobago",
+    "longitude": -61.51,
+    "latitude": 10.66,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://visittrinidad.tt/things-to-do/carnival/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/trinidad-carnival/"
   },
   {
    "id": "3289a71f-dfbd-5c60-8a5d-6dc38b37e260",
@@ -1241,6 +2086,92 @@
    "page": "https://civ.fm/arts/fashion/new-york-fashion-week-fw27/"
   },
   {
+   "id": "7274a07a-d8ff-5ea2-8fd5-e126963d12b3",
+   "eventId": "b9d7292a-8cd6-5e62-88cd-61c5f7effb5b",
+   "slug": "mardi-gras-new-orleans",
+   "name": "Mardi Gras New Orleans",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "mardi gras"
+   ],
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "New Orleans",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -90.07,
+    "latitude": 29.95,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mardigrasneworleans.com/",
+   "evidence": [
+    {
+     "url": "https://www.mardigrasneworleans.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/mardi-gras-new-orleans/"
+  },
+  {
+   "id": "bb494344-3701-5776-8e43-5b35bba0d774",
+   "eventId": "312b7c0a-81c1-5bdd-895b-adb0bec6a6ed",
+   "slug": "nice-carnival",
+   "name": "Nice Carnival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "flower battle"
+   ],
+   "start": "2027-02-09",
+   "end": "2027-02-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Nice",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 7.27,
+    "latitude": 43.7,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.nicecarnaval.com/",
+   "evidence": [
+    {
+     "url": "https://www.explorenicecotedazur.com/en/event/carnaval-de-nice-2027-vive-lamour/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/nice-carnival/"
+  },
+  {
    "id": "f912c0d7-cd18-578f-86c7-225bee998073",
    "eventId": "c2597b0f-c45a-5f13-80d6-db552b7c4f97",
    "slug": "stockholm-furniture-fair",
@@ -1259,7 +2190,7 @@
    "datePrecision": "day",
    "certainty": "estimated",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Stockholm",
     "country": "SE",
@@ -1276,8 +2207,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/stockholm-furniture-fair/"
@@ -1301,7 +2232,7 @@
    "datePrecision": "day",
    "certainty": "estimated",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Ashbourne",
     "country": "GB",
@@ -1318,8 +2249,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/royal-shrovetide-football/"
@@ -1366,6 +2297,92 @@
     }
    ],
    "page": "https://civ.fm/arts/film/berlinale/"
+  },
+  {
+   "id": "3ce14088-e37b-5feb-84b2-ff0de79efed3",
+   "eventId": "9887839b-df35-58b5-8839-68b04182be63",
+   "slug": "lourdes-feast",
+   "name": "Feast of Our Lady of Lourdes",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "catholic",
+    "marian"
+   ],
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Lourdes",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": -0.06,
+    "latitude": 43.1,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lourdes-france.com/en/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Lourdes",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/lourdes-feast/"
+  },
+  {
+   "id": "c190c78e-83b0-5d81-8706-40af984cc95b",
+   "eventId": "e16d4511-62d7-5297-8dde-d56a2b9fee49",
+   "slug": "sydney-mardi-gras",
+   "name": "Sydney Gay and Lesbian Mardi Gras",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-02-12",
+   "end": "2027-03-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.22,
+    "latitude": -33.88,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mardigras.org.au/",
+   "evidence": [
+    {
+     "url": "https://www.mardigras.org.au/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/sydney-mardi-gras/"
   },
   {
    "id": "cb53f7c7-d89c-5aeb-8780-b4a49b20c485",
@@ -1494,6 +2511,49 @@
    "page": "https://civ.fm/sport/endurance/tarawera-ultra-trail/"
   },
   {
+   "id": "cb5ba2ed-919d-5c8a-868d-6c766b3317d3",
+   "eventId": "5ed042e8-32f3-591b-8512-785f792bc7eb",
+   "slug": "basel-fasnacht",
+   "name": "Basel Fasnacht",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "lanterns"
+   ],
+   "start": "2027-02-15",
+   "end": "2027-02-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Basel",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 7.59,
+    "latitude": 47.56,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.basel.com/de/veranstaltungen/basler-fasnacht",
+   "evidence": [
+    {
+     "url": "https://www.myswitzerland.com/en/experiences/events/carnival-in-basel/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/basel-fasnacht/"
+  },
+  {
    "id": "389b340a-1d5d-5aa3-8d9f-ad141a666947",
    "eventId": "938a59ef-2db7-516a-88e0-7fc471eee994",
    "slug": "chinchilla-melon-festival",
@@ -1597,7 +2657,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Cape Town",
     "country": "ZA",
@@ -1615,11 +2675,96 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/investec-cape-town-art-fair/"
+  },
+  {
+   "id": "482da79c-6f5f-5aa5-837a-cd729e0a2d95",
+   "eventId": "0ded2537-e594-544f-88e5-ea019b609f21",
+   "slug": "chingay-parade",
+   "name": "Chingay Parade",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "lunar new year",
+    "parade",
+    "floats"
+   ],
+   "start": "2027-02-19",
+   "end": "2027-02-20",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Singapore",
+    "country": "SG",
+    "countryName": "Singapore",
+    "longitude": 103.86,
+    "latitude": 1.29,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.chingay.gov.sg/",
+   "evidence": [
+    {
+     "url": "https://www.chingay.gov.sg/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/chingay-parade/"
+  },
+  {
+   "id": "c5edcf61-4608-5d08-8b30-61169dbaa3bc",
+   "eventId": "aa67ebdf-d1ae-5ae3-8601-f950efc605d6",
+   "slug": "santa-cruz-de-tenerife-carnival",
+   "name": "Carnival of Santa Cruz de Tenerife",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "street party"
+   ],
+   "start": "2027-02-19",
+   "end": "2027-02-28",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Santa Cruz de Tenerife",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -16.25,
+    "latitude": 28.47,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://rtvc.es/santa-cruz-retrasa-dos-semanas-inicio-actividades-carnaval-2027-23-marzo-2026/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/santa-cruz-de-tenerife-carnival/"
   },
   {
    "id": "cfc86831-7f77-53da-812f-e598737aabd5",
@@ -1806,7 +2951,7 @@
    "start": "2027-02-25",
    "end": "2027-02-28",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -1874,6 +3019,49 @@
     }
    ],
    "page": "https://civ.fm/food/festivals/south-beach-wine-food-festival/"
+  },
+  {
+   "id": "afdcaae1-fb51-516a-87d0-96d3e09dc058",
+   "eventId": "0fa8b840-8ab7-54d9-84b9-61449c40d9bd",
+   "slug": "mindbodyspirit-brisbane",
+   "name": "MindBodySpirit Festival Brisbane",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "wellness",
+    "expo",
+    "spirituality"
+   ],
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Brisbane",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 153.02,
+    "latitude": -27.48,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mbsfestival.com.au/",
+   "evidence": [
+    {
+     "url": "https://www.mbsfestival.com.au/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/mindbodyspirit-brisbane/"
   },
   {
    "id": "801430fa-24e9-5f22-8f27-61e3e06363f8",
@@ -2063,7 +3251,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Madrid",
     "country": "ES",
@@ -2081,8 +3269,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/arco-madrid/"
@@ -2106,7 +3294,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Masterton",
     "country": "NZ",
@@ -2124,8 +3312,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/golden-shears/"
@@ -2278,7 +3466,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Anchorage",
     "country": "US",
@@ -2296,8 +3484,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/iditarod/"
@@ -2342,6 +3530,48 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/ironman-new-zealand/"
+  },
+  {
+   "id": "73cdd687-1463-522c-841e-e5ad05ce012b",
+   "eventId": "7e6a5129-9418-5496-823d-7e1680ffdcde",
+   "slug": "cape-town-pride",
+   "name": "Cape Town Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Cape Town",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 18.42,
+    "latitude": -33.915,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Cape_Town_Pride",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/cape-town-pride/"
   },
   {
    "id": "f72fdc40-d8a6-5a84-8edb-88e13bc9df49",
@@ -2659,7 +3889,7 @@
    "start": "2027-03-12",
    "end": "2027-03-14",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -2679,7 +3909,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -2772,6 +4002,49 @@
    "page": "https://civ.fm/music/festivals/vive-latino/"
   },
   {
+   "id": "126b53fa-c8e5-5e05-8667-61ac798113be",
+   "eventId": "627a6866-a6ca-5027-8cf8-3cd2d6b51108",
+   "slug": "st-patricks-festival-dublin",
+   "name": "St. Patrick's Festival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "national day",
+    "parade",
+    "culture"
+   ],
+   "start": "2027-03-13",
+   "end": "2027-03-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Dublin",
+    "country": "IE",
+    "countryName": "Ireland",
+    "longitude": -6.26,
+    "latitude": 53.35,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://stpatricksfestival.ie/",
+   "evidence": [
+    {
+     "url": "https://stpatricksfestival.ie/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/st-patricks-festival-dublin/"
+  },
+  {
    "id": "7fe626f8-279e-5196-8ebf-f4f872da107c",
    "eventId": "3f01aff5-16cb-56dd-8a6b-4b25c77ce0bd",
    "slug": "tefaf-maastricht",
@@ -2790,7 +4063,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Maastricht",
     "country": "NL",
@@ -2808,8 +4081,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/tefaf-maastricht/"
@@ -2936,7 +4209,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -3198,6 +4471,133 @@
    "page": "https://civ.fm/arts/fashion/rakuten-fashion-week-tokyo-aw27/"
   },
   {
+   "id": "ebe7289e-c70b-54a4-8e7f-aad8031d769e",
+   "eventId": "45b4ce5d-d8fd-5e8e-8c75-3732c5638c13",
+   "slug": "las-fallas",
+   "name": "Las Fallas",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "fire festival",
+    "fireworks",
+    "monuments"
+   ],
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Valencia",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -0.38,
+    "latitude": 39.47,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.visitvalencia.com/en/events-valencia/fallas-2027-programme",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/las-fallas/"
+  },
+  {
+   "id": "61c01812-1bb1-59bd-8022-9f8a51de380f",
+   "eventId": "c69c9c54-7b6d-57a7-86cb-8129a7cf8b8e",
+   "slug": "holi-mathura-vrindavan",
+   "name": "Holi (Braj Rangotsav)",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "holi",
+    "religious",
+    "colours"
+   ],
+   "start": "2027-03-16",
+   "end": "2027-03-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Mathura",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 77.67,
+    "latitude": 27.49,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/holi-mathura-vrindavan/"
+  },
+  {
+   "id": "cb6dfb68-c139-51ac-8b00-94aa421d7062",
+   "eventId": "ae6dd3cf-b3fe-5397-8546-1e36a047467a",
+   "slug": "mindbodyspirit-sydney",
+   "name": "MindBodySpirit Festival Sydney",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "wellness",
+    "expo",
+    "spirituality"
+   ],
+   "start": "2027-03-18",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.2,
+    "latitude": -33.87,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mbsfestival.com.au/",
+   "evidence": [
+    {
+     "url": "https://www.mbsfestival.com.au/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/mindbodyspirit-sydney/"
+  },
+  {
    "id": "684e31c4-56c5-5023-89b0-c2b5aaa0a2b0",
    "eventId": "8c6f9c1d-5957-51c0-82b3-4dc92b5f3f1f",
    "slug": "festival-estereo-picnic",
@@ -3411,6 +4811,90 @@
    "page": "https://civ.fm/sport/endurance/birkebeinerrennet/"
   },
   {
+   "id": "57477595-c151-5814-8f8d-28bf4c9c2beb",
+   "eventId": "14d7b958-29f0-525e-8332-5d674025a510",
+   "slug": "easter-jerusalem",
+   "name": "Holy Week and Easter in Jerusalem",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "holy week",
+    "pilgrimage",
+    "christian"
+   ],
+   "start": "2027-03-21",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Jerusalem",
+    "country": "IL",
+    "countryName": "Israel",
+    "longitude": 35.23,
+    "latitude": 31.78,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_dates_for_Easter",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/easter-jerusalem/"
+  },
+  {
+   "id": "586f9734-381f-5a80-8a48-ecefe23c6f66",
+   "eventId": "f49e4e3e-3442-5bf0-8399-f20737cb23e6",
+   "slug": "semana-santa-seville",
+   "name": "Semana Santa in Seville",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "holy week",
+    "procession",
+    "catholic"
+   ],
+   "start": "2027-03-21",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Seville",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -5.99,
+    "latitude": 37.39,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Holy_Week_in_Seville",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/semana-santa-seville/"
+  },
+  {
    "id": "a17f9e78-fd1e-502b-8561-d20c534fea93",
    "eventId": "86f38199-3ad2-56a9-8b83-8fa142492953",
    "slug": "cape-epic",
@@ -3553,7 +5037,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Hong Kong",
     "country": "HK",
@@ -3571,8 +5055,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-basel-hong-kong/"
@@ -3936,7 +5420,7 @@
    "datePrecision": "day",
    "certainty": "estimated",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "São Paulo",
     "country": "BR",
@@ -3953,8 +5437,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/sp-arte/"
@@ -3977,7 +5461,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Dubai",
     "country": "AE",
@@ -3994,8 +5478,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-dubai/"
@@ -4130,6 +5614,48 @@
    "page": "https://civ.fm/food/festivals/vinitaly/"
   },
   {
+   "id": "e4cdadc3-31ee-5cdb-88e1-a8ada2dfef80",
+   "eventId": "0ad13662-396e-5f30-8aae-daa6c1197a59",
+   "slug": "feria-de-abril",
+   "name": "Feria de Abril",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "fair",
+    "flamenco",
+    "horses"
+   ],
+   "start": "2027-04-12",
+   "end": "2027-04-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Seville",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -6,
+    "latitude": 37.37,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://sevillasecreta.co/cuando-empieza-feria-de-abril-sevilla-2027-fechas-calendario/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/feria-de-abril/"
+  },
+  {
    "id": "320fea73-991b-5d37-8828-92c0731d72e0",
    "eventId": "ca632bcc-13be-5696-87ea-88f2913b2744",
    "slug": "salone-del-mobile-milano",
@@ -4148,7 +5674,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Milan",
     "country": "IT",
@@ -4166,8 +5692,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/salone-del-mobile-milano/"
@@ -4256,6 +5782,48 @@
    "page": "https://civ.fm/music/festivals/s2o-songkran-music-festival/"
   },
   {
+   "id": "e6c36790-9277-581b-8e2b-ba4aa98021d1",
+   "eventId": "39bf3678-0e4c-5b3b-839c-40cfcc66d8ad",
+   "slug": "songkran-chiang-mai",
+   "name": "Songkran",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "new year",
+    "water festival",
+    "religious"
+   ],
+   "start": "2027-04-13",
+   "end": "2027-04-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Chiang Mai",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 98.99,
+    "latitude": 18.79,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.officeholidays.com/holidays/thailand/songkran-festival",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/songkran-chiang-mai/"
+  },
+  {
    "id": "19c5a47c-dcd0-5dca-8c05-0e66d8e320b4",
    "eventId": "e9076fb6-a74c-5371-8457-baf645fd68cb",
    "slug": "art-brussels",
@@ -4273,7 +5841,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Brussels",
     "country": "BE",
@@ -4291,8 +5859,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-brussels/"
@@ -4427,6 +5995,49 @@
    "page": "https://civ.fm/music/festivals/new-orleans-jazz-heritage-festival/"
   },
   {
+   "id": "c755dfe9-87d5-5138-866d-2c5bf5134f17",
+   "eventId": "cb926c24-0471-5dcb-8f92-d0b047c06025",
+   "slug": "balispirit-festival",
+   "name": "BaliSpirit Festival",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "yoga",
+    "music",
+    "wellness"
+   ],
+   "start": "2027-04-22",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Ubud",
+    "country": "ID",
+    "countryName": "Indonesia",
+    "longitude": 115.26,
+    "latitude": -8.51,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.balispiritfestival.com/",
+   "evidence": [
+    {
+     "url": "https://www.balispiritfestival.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/balispirit-festival/"
+  },
+  {
    "id": "94376319-9c0f-5f23-82f3-1d8619072714",
    "eventId": "ffef49c0-cae1-5f70-8752-cc53e88ba25f",
    "slug": "stagecoach",
@@ -4528,7 +6139,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Yokohama",
     "country": "JP",
@@ -4546,8 +6157,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/yokohama-triennale/"
@@ -4636,6 +6247,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/afrikaburn/"
+  },
+  {
+   "id": "278dbc64-ad0e-59c2-80be-1086d781e023",
+   "eventId": "856ecd3c-1dee-5824-8160-e2c13bef0fdc",
+   "slug": "sedona-yoga-festival",
+   "name": "Sedona Yoga Festival",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "yoga",
+    "wellness",
+    "meditation"
+   ],
+   "start": "2027-04-29",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Sedona",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -111.76,
+    "latitude": 34.87,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sedonayogafestival.com/",
+   "evidence": [
+    {
+     "url": "https://sedonayogafestival.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/sedona-yoga-festival/"
   },
   {
    "id": "24e0ecea-6d68-5705-890c-6ed0d2087d30",
@@ -4806,6 +6460,48 @@
     }
    ],
    "page": "https://civ.fm/sport/motorsport/formula-e-monaco-e-prix/"
+  },
+  {
+   "id": "5ddc94a7-f878-5f53-8286-dbb7ff4432ee",
+   "eventId": "bb9236b6-fd18-55d6-81d7-c8e1b66b4351",
+   "slug": "holy-fire-jerusalem",
+   "name": "Holy Fire Ceremony",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "orthodox",
+    "ceremony"
+   ],
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Jerusalem",
+    "country": "IL",
+    "countryName": "Israel",
+    "longitude": 35.23,
+    "latitude": 31.78,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Holy_Fire",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/holy-fire-jerusalem/"
   },
   {
    "id": "82b098f2-2652-5c6d-80ec-64f20157b89f",
@@ -5080,7 +6776,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Venice",
     "country": "IT",
@@ -5098,8 +6794,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/venice-architecture-biennale/"
@@ -5141,7 +6837,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -5275,6 +6971,49 @@
    "page": "https://civ.fm/music/festivals/eurovision-song-contest-2027/"
   },
   {
+   "id": "bb88ff83-5b40-5c72-83dc-683bc2d00b82",
+   "eventId": "4c65670d-505f-503b-87da-6418a6bda44a",
+   "slug": "fatima-may-pilgrimage",
+   "name": "Fátima International Anniversary Pilgrimage (May)",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "catholic",
+    "marian"
+   ],
+   "start": "2027-05-12",
+   "end": "2027-05-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Fátima",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -8.67,
+    "latitude": 39.63,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fatima.pt/en",
+   "evidence": [
+    {
+     "url": "https://www.fatima.pt/en/events/24",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/fatima-may-pilgrimage/"
+  },
+  {
    "id": "da257ea8-aac8-5a22-8c89-8cc261fe34a6",
    "eventId": "3fbb46dc-d98c-512b-8ad6-edab42b1432a",
    "slug": "frieze-new-york",
@@ -5290,7 +7029,7 @@
    "start": "2027-05-12",
    "end": "2027-05-16",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -5402,6 +7141,47 @@
    "page": "https://civ.fm/sport/motorsport/motogp-france/"
   },
   {
+   "id": "440c471a-d992-5ecb-87dc-f2f11d25784a",
+   "eventId": "d94d10ef-c1c5-5308-83e7-b43a94ec5ce2",
+   "slug": "hajj",
+   "name": "Hajj",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "islam"
+   ],
+   "start": "2027-05-14",
+   "end": "2027-05-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mecca",
+    "country": "SA",
+    "countryName": "Saudi Arabia",
+    "longitude": 39.83,
+    "latitude": 21.42,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Hajj",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/hajj/"
+  },
+  {
    "id": "e6cd2398-6593-53c1-8706-e763161cce68",
    "eventId": "70214fbe-2685-507d-8051-7ab4553987d0",
    "slug": "tefaf-new-york",
@@ -5420,7 +7200,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "New York",
     "country": "US",
@@ -5438,8 +7218,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/tefaf-new-york/"
@@ -5484,6 +7264,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/edc-las-vegas/"
+  },
+  {
+   "id": "748dd5ea-e498-5d68-8b15-2b0feb24a93e",
+   "eventId": "69d16e19-aa97-5bd2-82d0-ed16262199ea",
+   "slug": "romeria-el-rocio",
+   "name": "Romería de El Rocío",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "catholic",
+    "procession"
+   ],
+   "start": "2027-05-15",
+   "end": "2027-05-17",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "El Rocío (Almonte)",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -6.48,
+    "latitude": 37.13,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Romer%C3%ADa_de_El_Roc%C3%ADo",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/romeria-el-rocio/"
   },
   {
    "id": "a5f6ab59-1369-56e9-8c58-69c83f45a4a6",
@@ -5544,7 +7366,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Melbourne",
     "country": "AU",
@@ -5562,11 +7384,53 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/melbourne-design-week/"
+  },
+  {
+   "id": "b8af4b50-0f3b-5938-87c0-95dfb4a11bca",
+   "eventId": "7ce92ed1-5f8e-5dde-8dec-95123f8093c0",
+   "slug": "vesak-borobudur",
+   "name": "Vesak at Borobudur",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "buddhist",
+    "vesak",
+    "procession"
+   ],
+   "start": "2027-05-20",
+   "end": "2027-05-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Magelang",
+    "country": "ID",
+    "countryName": "Indonesia",
+    "longitude": 110.2,
+    "latitude": -7.61,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.officeholidays.com/countries/indonesia/2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/vesak-borobudur/"
   },
   {
    "id": "27a870e4-e347-52e6-8549-a9ef2c0215bb",
@@ -5697,6 +7561,48 @@
    "page": "https://civ.fm/sport/endurance/cape-town-marathon/"
   },
   {
+   "id": "63ec0f9b-79a0-5018-886d-eb438630740d",
+   "eventId": "c5c93c9e-a2ac-56f3-8a77-3d1194a64db6",
+   "slug": "lag-baomer-meron",
+   "name": "Lag BaOmer at Mount Meron",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "jewish",
+    "bonfires"
+   ],
+   "start": "2027-05-24",
+   "end": "2027-05-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Meron",
+    "country": "IL",
+    "countryName": "Israel",
+    "longitude": 35.44,
+    "latitude": 32.98,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.hebcal.com/holidays/lag-baomer-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/lag-baomer-meron/"
+  },
+  {
    "id": "5ddd5fc2-5bc2-5671-88f7-300acd093467",
    "eventId": "2bf02c19-75e1-5fef-8a7f-f797f910092e",
    "slug": "lightning-in-a-bottle",
@@ -5824,6 +7730,49 @@
    "page": "https://civ.fm/sport/motorsport/nurburgring-24-hours/"
   },
   {
+   "id": "0c4a427e-194d-5b26-8fb0-ecf6a380b0d5",
+   "eventId": "87ff3c83-7d8d-5a5f-844b-6c57bcc2e58f",
+   "slug": "mind-body-spirit-london",
+   "name": "Mind Body Spirit Festival London",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "wellness",
+    "talks",
+    "spirituality"
+   ],
+   "start": "2027-05-28",
+   "end": "2027-05-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.21,
+    "latitude": 51.5,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mindbodyspirit.co.uk/",
+   "evidence": [
+    {
+     "url": "https://www.mindbodyspirit.co.uk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/mind-body-spirit-london/"
+  },
+  {
    "id": "5140a6cb-242d-5f67-801d-5de19276292d",
    "eventId": "e06a4d56-5469-5f48-8b0e-5b884f9b03b1",
    "slug": "vivid-sydney",
@@ -5842,7 +7791,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Sydney",
     "country": "AU",
@@ -5860,8 +7809,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/vivid-sydney/"
@@ -6080,6 +8029,90 @@
    "page": "https://civ.fm/sport/motorsport/formula-e-london-e-prix/"
   },
   {
+   "id": "9284d632-452b-5db1-8852-85589dc5f2b2",
+   "eventId": "12661ccc-e733-555c-8e1c-5c957566a68c",
+   "slug": "bangkok-pride",
+   "name": "Bangkok Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bangkok",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 100.534,
+    "latitude": 13.729,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://bangkokpride.org/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Bangkok_Pride",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/bangkok-pride/"
+  },
+  {
+   "id": "93e92ebd-e137-5920-8b44-df1a2e4fc6e4",
+   "eventId": "f991358f-4612-5889-8eb5-c72e1a5cc141",
+   "slug": "sao-paulo-pride",
+   "name": "São Paulo LGBT+ Pride Parade",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade"
+   ],
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.656,
+    "latitude": -23.561,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Gay_Pride_Parade",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/sao-paulo-pride/"
+  },
+  {
    "id": "dbf10e63-7eef-57d0-8461-aa94fdcaf7f4",
    "eventId": "9262d63a-c8d4-5a79-8f0f-1835e45c3e4b",
    "slug": "indianapolis-500",
@@ -6184,7 +8217,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Brockworth",
     "country": "GB",
@@ -6201,8 +8234,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/coopers-hill-cheese-rolling/"
@@ -6459,7 +8492,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -6552,6 +8585,49 @@
    "page": "https://civ.fm/music/festivals/rock-im-park/"
   },
   {
+   "id": "17b0920a-2696-509c-8f62-984b03f591bb",
+   "eventId": "c2e51e8a-f7fe-5735-8a9b-b3f620071db9",
+   "slug": "tokyo-pride",
+   "name": "Tokyo Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.695,
+    "latitude": 35.67,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://pride.tokyo/",
+   "evidence": [
+    {
+     "url": "https://pride.tokyo/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/tokyo-pride/"
+  },
+  {
    "id": "e117b280-7544-5fb6-8d26-48702975a985",
    "eventId": "ac8eb864-dbd8-54c5-842b-8087ff0cdb82",
    "slug": "liverpool-biennial",
@@ -6570,7 +8646,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Liverpool",
     "country": "GB",
@@ -6588,8 +8664,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/liverpool-biennial/"
@@ -6653,7 +8729,7 @@
    "start": "2027-06-08",
    "end": "2027-06-17",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -6673,7 +8749,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -6783,7 +8859,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Copenhagen",
     "country": "DK",
@@ -6801,8 +8877,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/3daysofdesign/"
@@ -6977,6 +9053,133 @@
    "page": "https://civ.fm/music/festivals/cma-fest/"
   },
   {
+   "id": "2fc1561a-6f11-5ef0-839d-84633cfa5d30",
+   "eventId": "f45784cc-9f67-507c-8aba-cfeac0e01c8d",
+   "slug": "zurich-pride",
+   "name": "Zurich Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "demonstration",
+    "festival"
+   ],
+   "start": "2027-06-11",
+   "end": "2027-06-12",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Zurich",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 8.54,
+    "latitude": 47.377,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://zurichpridefestival.ch/",
+   "evidence": [
+    {
+     "url": "https://zurichpridefestival.ch/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/zurich-pride/"
+  },
+  {
+   "id": "3039f5b5-fc76-5666-8673-2117a5cd0c6b",
+   "eventId": "9034f366-403f-50c1-84ad-b6e797922983",
+   "slug": "mindbodyspirit-melbourne",
+   "name": "MindBodySpirit Festival Melbourne",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "wellness",
+    "expo",
+    "spirituality"
+   ],
+   "start": "2027-06-11",
+   "end": "2027-06-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Melbourne",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 144.95,
+    "latitude": -37.83,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.mbsfestival.com.au/",
+   "evidence": [
+    {
+     "url": "https://www.mbsfestival.com.au/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/mindbodyspirit-melbourne/"
+  },
+  {
+   "id": "35c1b693-a185-5b2d-8050-51c4c32b2980",
+   "eventId": "b4beb8ef-52f0-5475-887f-62d5f80726ec",
+   "slug": "tel-aviv-pride",
+   "name": "Tel Aviv Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade"
+   ],
+   "start": "2027-06-11",
+   "end": "2027-06-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tel Aviv",
+    "country": "IL",
+    "countryName": "Israel",
+    "longitude": 34.78,
+    "latitude": 32.08,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tel_Aviv_Pride",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/tel-aviv-pride/"
+  },
+  {
    "id": "10cc1d18-f3fb-5f29-8986-05b346861eef",
    "eventId": "32caefe7-86f0-510c-8493-c5f2fdb07e31",
    "slug": "documenta",
@@ -6995,7 +9198,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Kassel",
     "country": "DE",
@@ -7013,8 +9216,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/documenta/"
@@ -7038,7 +9241,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Llanwrtyd Wells",
     "country": "GB",
@@ -7056,8 +9259,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/man-versus-horse-marathon/"
@@ -7081,7 +9284,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Münster",
     "country": "DE",
@@ -7099,8 +9302,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/skulptur-projekte-muenster/"
@@ -7231,6 +9434,48 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/pitti-uomo-112/"
+  },
+  {
+   "id": "f35088b3-b8c3-5227-8d8e-d97211940933",
+   "eventId": "8a99f1e6-d8ee-5563-877d-83d0e725c014",
+   "slug": "ashura-karbala",
+   "name": "Ashura in Karbala",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "islam",
+    "commemoration"
+   ],
+   "start": "2027-06-15",
+   "end": "2027-06-15",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Karbala",
+    "country": "IQ",
+    "countryName": "Iraq",
+    "longitude": 44.02,
+    "latitude": 32.62,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.officeholidays.com/countries/iraq/2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/ashura-karbala/"
   },
   {
    "id": "845113cf-9b5c-5a70-893d-d82f458ad38a",
@@ -7420,7 +9665,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Basel",
     "country": "CH",
@@ -7438,8 +9683,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-basel/"
@@ -7530,6 +9775,48 @@
    "page": "https://civ.fm/food/festivals/food-and-wine-classic-in-aspen/"
   },
   {
+   "id": "5940457e-8539-5f1a-8397-b4015f678d74",
+   "eventId": "2ebbeabb-9ceb-538e-8130-f5f2165419dc",
+   "slug": "saga-dawa-kailash",
+   "name": "Saga Dawa at Mount Kailash",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "buddhist",
+    "tibetan",
+    "pilgrimage"
+   ],
+   "start": "2027-06-18",
+   "end": "2027-06-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Darchen",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 81.28,
+    "latitude": 30.97,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.tibettravel.org/tibetan-festivals/saga-dawa-festival.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/saga-dawa-kailash/"
+  },
+  {
    "id": "5f6f2664-04ad-5dc2-836e-f73d5e985db1",
    "eventId": "82e39043-d598-53b1-8e8c-e1e24a7bec1d",
    "slug": "pinkpop",
@@ -7570,6 +9857,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/pinkpop/"
+  },
+  {
+   "id": "82b4c35b-36fb-547f-8e28-046d227b8f10",
+   "eventId": "d0e1a418-e4eb-5cb2-8607-7a3f3f3fcaea",
+   "slug": "europride-turin",
+   "name": "EuroPride Turin",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-06-18",
+   "end": "2027-06-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Turin",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 7.69,
+    "latitude": 45.07,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://epoa.eu/europride/europride-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/europride-turin/"
   },
   {
    "id": "d8c938fd-8a45-57bc-8150-6f4f1619b3fc",
@@ -7656,6 +9985,133 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/milan-fashion-week-mens-ss28/"
+  },
+  {
+   "id": "9eb1a770-0f42-54c8-8e1d-49bdf53cefa4",
+   "eventId": "e4735b86-1642-5a70-84da-06596e9f8c79",
+   "slug": "roma-pride",
+   "name": "Roma Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade"
+   ],
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Rome",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 12.495,
+    "latitude": 41.896,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.romapride.it/",
+   "evidence": [
+    {
+     "url": "https://www.romapride.it/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/roma-pride/"
+  },
+  {
+   "id": "3e004b0a-2ec9-5f0f-8d1f-330ca3d0df73",
+   "eventId": "07cacd73-bff4-5b89-8d73-f2cd7cb524d7",
+   "slug": "summer-solstice-stonehenge",
+   "name": "Summer Solstice at Stonehenge",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "solstice",
+    "pagan",
+    "sunrise"
+   ],
+   "start": "2027-06-20",
+   "end": "2027-06-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Amesbury",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.83,
+    "latitude": 51.18,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.english-heritage.org.uk/visit/places/stonehenge/",
+   "evidence": [
+    {
+     "url": "https://www.timeanddate.com/calendar/seasons.html?year=2027&n=136",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/summer-solstice-stonehenge/"
+  },
+  {
+   "id": "613c9caa-769b-58d6-8d81-7b82da409ec8",
+   "eventId": "61bbfe34-0e1a-56d0-8819-4ba7cb74f538",
+   "slug": "la-pride",
+   "name": "LA Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade"
+   ],
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Los Angeles",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -118.33,
+    "latitude": 34.1,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://lapride.org/",
+   "evidence": [
+    {
+     "url": "https://lapride.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/la-pride/"
   },
   {
    "id": "72346735-3350-5deb-8ad5-1e6e2381a216",
@@ -7785,6 +10241,135 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/glastonbury/"
+  },
+  {
+   "id": "67c91a8d-0163-575a-8c71-da242d7c0b66",
+   "eventId": "31d51377-4941-5ab0-8dcf-1ab440fadb6b",
+   "slug": "dublin-pride",
+   "name": "Dublin Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-06-23",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Dublin",
+    "country": "IE",
+    "countryName": "Ireland",
+    "longitude": -6.26,
+    "latitude": 53.35,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://dublinpride.ie/",
+   "evidence": [
+    {
+     "url": "https://dublinpride.ie/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/dublin-pride/"
+  },
+  {
+   "id": "12d34538-9c91-5a11-8c49-dc0df9cb051c",
+   "eventId": "a34a3625-abfc-5b14-8c7a-27eca7a46548",
+   "slug": "telluride-yoga-festival",
+   "name": "Telluride Yoga Festival",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "yoga",
+    "wellness",
+    "mountain"
+   ],
+   "start": "2027-06-24",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Telluride",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -107.81,
+    "latitude": 37.94,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tellurideyogafestival.com/",
+   "evidence": [
+    {
+     "url": "https://www.tellurideyogafestival.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/telluride-yoga-festival/"
+  },
+  {
+   "id": "3074d7af-50d1-551e-8045-fd84a29e1f47",
+   "eventId": "2da37d4a-04c6-5704-859d-554607691d31",
+   "slug": "inti-raymi",
+   "name": "Inti Raymi",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "inca",
+    "ceremony",
+    "heritage"
+   ],
+   "start": "2027-06-24",
+   "end": "2027-06-24",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Cusco",
+    "country": "PE",
+    "countryName": "Peru",
+    "longitude": -71.97,
+    "latitude": -13.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.emufec.gob.pe/",
+   "evidence": [
+    {
+     "url": "https://www.emufec.gob.pe/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/inti-raymi/"
   },
   {
    "id": "45973de0-713f-54bb-8bc0-33e346036a67",
@@ -7949,11 +10534,54 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
    "page": "https://civ.fm/sport/traditional/calcio-storico-fiorentino/"
+  },
+  {
+   "id": "770570d5-84dd-5bc4-8b5f-24bdd02a4e9d",
+   "eventId": "5f96e6ad-8e1a-5761-8d9e-886d9b4d185a",
+   "slug": "pride-toronto",
+   "name": "Pride Toronto",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Toronto",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -79.381,
+    "latitude": 43.665,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.pridetoronto.com/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pride_Toronto",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/pride-toronto/"
   },
   {
    "id": "8b91cb8d-7122-528c-8064-c238a72cdd54",
@@ -8042,6 +10670,47 @@
    "page": "https://civ.fm/sport/motorsport/motogp-netherlands-assen/"
   },
   {
+   "id": "81db46eb-c92e-5988-8b4e-3ac4db91cc94",
+   "eventId": "d5cd6426-6402-5458-895b-1c6b52e963ec",
+   "slug": "mexico-city-pride",
+   "name": "Mexico City Pride March",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "march"
+   ],
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mexico City",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -99.133,
+    "latitude": 19.433,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mexico_City_Pride",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/mexico-city-pride/"
+  },
+  {
    "id": "d7c248b2-d717-57b6-8a43-67247f6cd30a",
    "eventId": "9d095c19-50ef-51d2-8106-dd023894f6ec",
    "slug": "roskilde",
@@ -8083,6 +10752,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/roskilde/"
+  },
+  {
+   "id": "d8b0b578-eb62-5785-86c8-0e69cd265f37",
+   "eventId": "de8a602c-c492-5760-8d97-6f2bcb79a41f",
+   "slug": "paris-pride",
+   "name": "Marche des Fiertés de Paris",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "march"
+   ],
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.352,
+    "latitude": 48.857,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.inter-lgbt.org/",
+   "evidence": [
+    {
+     "url": "https://www.inter-lgbt.org/marche-des-fiertes/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/paris-pride/"
   },
   {
    "id": "d919b954-da88-5711-8ff1-1d91d3c489e0",
@@ -8128,6 +10839,91 @@
    "page": "https://civ.fm/sport/endurance/western-states-100/"
   },
   {
+   "id": "dd1518e3-e0a3-5905-8b2f-dbef45345719",
+   "eventId": "ff71b581-df2b-52eb-87e1-829a139ad759",
+   "slug": "san-francisco-pride",
+   "name": "San Francisco Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "San Francisco",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -122.418,
+    "latitude": 37.779,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sfpride.org/",
+   "evidence": [
+    {
+     "url": "https://sfpride.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/san-francisco-pride/"
+  },
+  {
+   "id": "26c2eb94-3e6d-5ac9-83b7-8f2ec88d571f",
+   "eventId": "35c299a1-05d6-5554-8c10-128f206afeea",
+   "slug": "nyc-pride-march",
+   "name": "NYC Pride March",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "march"
+   ],
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -74.002,
+    "latitude": 40.734,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.nycpride.org/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/NYC_Pride_March",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/nyc-pride-march/"
+  },
+  {
    "id": "cc3fbab9-caa3-586e-874a-068cee4cc871",
    "eventId": "19be4685-820d-54e4-863c-2e49616c8181",
    "slug": "ironman-frankfurt",
@@ -8167,6 +10963,47 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/ironman-frankfurt/"
+  },
+  {
+   "id": "ed70d3df-e978-553f-8eec-ffc2a14483e8",
+   "eventId": "bffd0ac4-5f58-5029-869c-bd7c9a7b3772",
+   "slug": "chicago-pride-parade",
+   "name": "Chicago Pride Parade",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade"
+   ],
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Chicago",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -87.649,
+    "latitude": 41.944,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Chicago_Pride_Parade",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/chicago-pride-parade/"
   },
   {
    "id": "33f0e7d9-5bea-50f5-831b-40772ff2047f",
@@ -8251,6 +11088,48 @@
      "dateFound": false
     }
    ]
+  },
+  {
+   "id": "5ffc1b38-1fa6-53dd-854c-05373ccebf59",
+   "eventId": "f4144219-f573-5910-8eb5-561c661711c1",
+   "slug": "madrid-orgullo",
+   "name": "Madrid Orgullo (MADO)",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-06-30",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Madrid",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -3.697,
+    "latitude": 40.423,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Madrid_Pride",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/madrid-orgullo/"
   },
   {
    "id": "674fba83-fbcd-5b87-8d26-d6a45df1b5db",
@@ -8339,6 +11218,48 @@
    "page": "https://civ.fm/music/festivals/exit-festival/"
   },
   {
+   "id": "14bc6903-f9bb-5da3-8b0e-54e867a51afb",
+   "eventId": "604cd0d6-a01e-5d40-84fb-4577b15ebc13",
+   "slug": "gion-matsuri",
+   "name": "Gion Matsuri",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "shinto",
+    "float procession",
+    "tradition"
+   ],
+   "start": "2027-07-01",
+   "end": "2027-07-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Kyoto",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 135.77,
+    "latitude": 35,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://kyoto.travel/en/season_festivals/gion_matsuri.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/gion-matsuri/"
+  },
+  {
    "id": "1c136674-73c2-5662-8c14-d41a74c6a4fd",
    "eventId": "e9f7b6b1-fdef-5fc6-8dec-b81db9ad45b0",
    "slug": "hakata-gion-yamakasa",
@@ -8375,7 +11296,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -8589,7 +11510,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -8657,7 +11578,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Sonkajärvi",
     "country": "FI",
@@ -8675,8 +11596,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/wife-carrying-world-championships/"
@@ -8811,6 +11732,49 @@
    "page": "https://civ.fm/arts/film/karlovy-vary-film-festival/"
   },
   {
+   "id": "e59788c0-d452-5640-8b81-ede3145bc939",
+   "eventId": "c56ebbf8-f788-5dd4-84d3-f5a0d61b6f5c",
+   "slug": "cologne-pride",
+   "name": "Cologne Pride (CSD Köln)",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "street festival"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cologne",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.96,
+    "latitude": 50.938,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.colognepride.de/",
+   "evidence": [
+    {
+     "url": "https://www.colognepride.de/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/cologne-pride/"
+  },
+  {
    "id": "e777bae7-0c69-5a9b-86e5-d8f695b9e3aa",
    "eventId": "410b2b21-3279-521e-8efa-6cf8b47c90de",
    "slug": "palio-di-siena-provenzano",
@@ -8829,7 +11793,7 @@
    "datePrecision": "day",
    "certainty": "estimated",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Siena",
     "country": "IT",
@@ -8846,8 +11810,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/palio-di-siena-provenzano/"
@@ -8893,6 +11857,48 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/tour-de-france/"
+  },
+  {
+   "id": "270b6d81-f4ef-5292-85dc-957076dd48be",
+   "eventId": "835fa873-40a9-5397-8399-1c15f0d0498b",
+   "slug": "pride-in-london",
+   "name": "Pride in London",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade"
+   ],
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.128,
+    "latitude": 51.507,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://prideinlondon.org/",
+   "evidence": [
+    {
+     "url": "https://prideinlondon.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/pride-in-london/"
   },
   {
    "id": "6afce28b-f60b-52ac-8248-1c738d585b80",
@@ -8997,7 +12003,7 @@
    "datePrecision": "day",
    "certainty": "estimated",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Arles",
     "country": "FR",
@@ -9014,8 +12020,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/rencontres-d-arles/"
@@ -9062,6 +12068,90 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/paris-haute-couture-week-fw27/"
+  },
+  {
+   "id": "64665b91-2673-5d73-80a8-a67565260bbe",
+   "eventId": "26115a8f-5374-5b08-8993-08b48913b571",
+   "slug": "rath-yatra-puri",
+   "name": "Rath Yatra",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "hindu",
+    "chariot festival",
+    "pilgrimage"
+   ],
+   "start": "2027-07-05",
+   "end": "2027-07-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Puri",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 85.82,
+    "latitude": 19.8,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ratha_Yatra_(Puri)",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/rath-yatra-puri/"
+  },
+  {
+   "id": "4423bd15-3103-5766-8091-c4cd73dfe9b9",
+   "eventId": "a8798da5-5449-5e50-8376-5ca766ef2083",
+   "slug": "san-fermin",
+   "name": "San Fermín",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "fiesta",
+    "bull run",
+    "religious"
+   ],
+   "start": "2027-07-06",
+   "end": "2027-07-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Pamplona",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -1.64,
+    "latitude": 42.82,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.pamplona.es/en/node/78482",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/san-fermin/"
   },
   {
    "id": "b8da7abc-19e8-5d3d-89f0-d9da154c5919",
@@ -9338,7 +12428,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Linville",
     "country": "US",
@@ -9356,8 +12446,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/grandfather-mountain-highland-games/"
@@ -9722,7 +12812,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Calgary",
     "country": "CA",
@@ -9740,8 +12830,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/calgary-stampede/"
@@ -9868,7 +12958,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -9911,7 +13001,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -10432,6 +13522,48 @@
    "page": "https://civ.fm/music/festivals/colours-of-ostrava/"
   },
   {
+   "id": "9ef85566-f637-5f18-8714-e0340ae2acff",
+   "eventId": "c5349630-b4c5-54a1-8f29-a9f680ab78de",
+   "slug": "grand-magal-touba",
+   "name": "Grand Magal of Touba",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "islam",
+    "sufi"
+   ],
+   "start": "2027-07-22",
+   "end": "2027-07-22",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Touba",
+    "country": "SN",
+    "countryName": "Senegal",
+    "longitude": -15.88,
+    "latitude": 14.85,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Grand_Magal_of_Touba",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/grand-magal-touba/"
+  },
+  {
    "id": "c02dba31-d6ce-5bc3-8e04-80c7f5139e51",
    "eventId": "ed288826-4475-521f-8720-4997c6251ea5",
    "slug": "lumberjack-world-championships",
@@ -10450,7 +13582,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Hayward",
     "country": "US",
@@ -10468,8 +13600,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/lumberjack-world-championships/"
@@ -10535,7 +13667,7 @@
    "datePrecision": "day",
    "certainty": "estimated",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Cheyenne",
     "country": "US",
@@ -10553,7 +13685,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -10731,6 +13863,91 @@
    "page": "https://civ.fm/music/festivals/shambhala-music-festival/"
   },
   {
+   "id": "db57bea6-dba5-553d-8831-3f0a877dcf24",
+   "eventId": "7deedea2-7f02-5471-8cad-d63c2a05b7a5",
+   "slug": "arbaeen-karbala",
+   "name": "Arba'een Pilgrimage",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "islam",
+    "walk"
+   ],
+   "start": "2027-07-24",
+   "end": "2027-07-24",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Karbala",
+    "country": "IQ",
+    "countryName": "Iraq",
+    "longitude": 44.02,
+    "latitude": 32.62,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Arba%27in",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/arbaeen-karbala/"
+  },
+  {
+   "id": "e3b421d0-8a92-58c1-801a-695d8f5f3edf",
+   "eventId": "f042406f-79f1-5334-83ba-b6877eb0d47c",
+   "slug": "csd-berlin",
+   "name": "CSD Berlin",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "demonstration"
+   ],
+   "start": "2027-07-24",
+   "end": "2027-07-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Berlin",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.378,
+    "latitude": 52.516,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://csd-berlin.de/",
+   "evidence": [
+    {
+     "url": "https://csd-berlin.de/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/csd-berlin/"
+  },
+  {
    "id": "f567de48-1b8d-5f1e-879b-7458c4b0a4fd",
    "eventId": "b352ab96-2fb0-599a-8655-63076e8b932c",
    "slug": "formula-e-tokyo-e-prix",
@@ -10772,6 +13989,90 @@
     }
    ],
    "page": "https://civ.fm/sport/motorsport/formula-e-tokyo-e-prix/"
+  },
+  {
+   "id": "233a784a-1f8a-5c7d-8ff6-b82abf8a9306",
+   "eventId": "bbe60e71-5e2c-5b66-8a75-da2e688f6787",
+   "slug": "reek-sunday",
+   "name": "Reek Sunday",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "catholic",
+    "mountain"
+   ],
+   "start": "2027-07-25",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Croagh Patrick (Westport)",
+    "country": "IE",
+    "countryName": "Ireland",
+    "longitude": -9.66,
+    "latitude": 53.76,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Reek_Sunday",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/reek-sunday/"
+  },
+  {
+   "id": "dbb802a1-6cb0-5408-8a53-25b9d7502957",
+   "eventId": "82ef778b-e627-53ea-8cd6-58179ceee9ee",
+   "slug": "st-james-day-santiago",
+   "name": "Feast of St James, Compostela Holy Year",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "catholic",
+    "camino"
+   ],
+   "start": "2027-07-25",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Santiago de Compostela",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -8.54,
+    "latitude": 42.88,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/st-james-day-santiago/"
   },
   {
    "id": "28563ffd-7b83-5d25-8a6d-2d8ea127f338",
@@ -10900,6 +14201,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/lollapalooza/"
+  },
+  {
+   "id": "d92b4167-b04b-54fa-8d3f-3c49a4a10dac",
+   "eventId": "d8895ab5-86a0-5f1d-893d-19c0a70a164e",
+   "slug": "fierte-montreal",
+   "name": "Fierté Montréal",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-07-29",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Montreal",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -73.556,
+    "latitude": 45.519,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fiertemontreal.com/en",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Fiert%C3%A9_Montr%C3%A9al",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/fierte-montreal/"
   },
   {
    "id": "328971ea-dbe9-55b4-894e-6315ce6fce23",
@@ -11071,6 +14415,347 @@
    "page": "https://civ.fm/music/festivals/newport-jazz-festival/"
   },
   {
+   "id": "022f12fa-7a66-5a7a-88b8-4af7295d0bd4",
+   "eventId": "7257beb2-84d7-5027-8008-57c306accc9f",
+   "slug": "brighton-pride",
+   "name": "Brighton & Hove Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-07-31",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Brighton",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.138,
+    "latitude": 50.823,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.brighton-pride.org/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Brighton_Pride",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/brighton-pride/"
+  },
+  {
+   "id": "0dfd4c8a-4eb5-5cf6-8e42-2065cf4aff9c",
+   "eventId": "2b77f86c-972c-564e-8ede-4d6caddbdbf2",
+   "slug": "pride-amsterdam",
+   "name": "Pride Amsterdam",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "canal parade",
+    "festival"
+   ],
+   "start": "2027-07-31",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Amsterdam",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 4.89,
+    "latitude": 52.37,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://pride.amsterdam/",
+   "evidence": [
+    {
+     "url": "https://pride.amsterdam/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/pride-amsterdam/"
+  },
+  {
+   "id": "3d3da7c0-969c-594a-8b4c-b19da94fba3c",
+   "eventId": "92e71531-41a0-53e8-88dd-df31402e7390",
+   "slug": "toronto-caribbean-carnival",
+   "name": "Toronto Caribbean Carnival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "soca"
+   ],
+   "start": "2027-07-31",
+   "end": "2027-07-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Toronto",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -79.42,
+    "latitude": 43.63,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.torontocarnival.ca/",
+   "evidence": [
+    {
+     "url": "https://www.torontocarnival.ca/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/toronto-caribbean-carnival/"
+  },
+  {
+   "id": "0b88353c-0ba8-50ab-869c-3aac70ac5530",
+   "eventId": "6ef45ed5-6c0c-5a32-806e-cccfe56f5e56",
+   "slug": "vancouver-pride",
+   "name": "Vancouver Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Vancouver",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -123.133,
+    "latitude": 49.283,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.vancouverpride.ca/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Vancouver_Pride_Festival",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/vancouver-pride/"
+  },
+  {
+   "id": "3d7812e6-d72f-5900-8a43-4f28db129430",
+   "eventId": "8b511634-5e6a-502d-895a-be3b9a4e75f4",
+   "slug": "aomori-nebuta-matsuri",
+   "name": "Aomori Nebuta Matsuri",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "lantern floats",
+    "parade",
+    "tradition"
+   ],
+   "start": "2027-08-02",
+   "end": "2027-08-07",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Aomori",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 140.75,
+    "latitude": 40.82,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.japan-guide.com/event/?aMONTH=8&aYEAR=2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/aomori-nebuta-matsuri/"
+  },
+  {
+   "id": "509b0128-6c1a-5b61-8ed3-73c8ad1ed073",
+   "eventId": "8efeaa86-8f77-55ce-8747-1c7db95a2d05",
+   "slug": "stockholm-pride",
+   "name": "Stockholm Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-08-02",
+   "end": "2027-08-07",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Stockholm",
+    "country": "SE",
+    "countryName": "Sweden",
+    "longitude": 18.069,
+    "latitude": 59.329,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.stockholmpride.org/en/",
+   "evidence": [
+    {
+     "url": "https://www.stockholmpride.org/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/stockholm-pride/"
+  },
+  {
+   "id": "78403a5e-d4e1-5b31-84ab-b3bb8a67f9af",
+   "eventId": "b99d538a-2b87-5dce-8d4e-b84183d5eee8",
+   "slug": "nashik-simhastha-kumbh",
+   "name": "Nashik-Trimbakeshwar Simhastha Kumbh Mela",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "hindu",
+    "kumbh mela",
+    "pilgrimage"
+   ],
+   "start": "2027-08-02",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Nashik",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 73.79,
+    "latitude": 20,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Nashik-Trimbakeshwar_Simhastha",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/nashik-simhastha-kumbh/"
+  },
+  {
+   "id": "b34213d2-807f-5546-8932-375e27e689ba",
+   "eventId": "786e831d-94aa-527d-8e0c-80a0977a8724",
+   "slug": "crop-over-grand-kadooment",
+   "name": "Crop Over (Grand Kadooment)",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "soca"
+   ],
+   "start": "2027-08-02",
+   "end": "2027-08-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bridgetown",
+    "country": "BB",
+    "countryName": "Barbados",
+    "longitude": -59.61,
+    "latitude": 13.1,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.officeholidays.com/holidays/barbados/kadooment-day",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/crop-over-grand-kadooment/"
+  },
+  {
    "id": "dbcefc06-2c2b-55c6-8fa9-5dba5555c55a",
    "eventId": "f0e676cb-1d91-5132-8154-deaf8cb3ed83",
    "slug": "copenhagen-fashion-week-ss28",
@@ -11112,6 +14797,92 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/copenhagen-fashion-week-ss28/"
+  },
+  {
+   "id": "63fa2f85-9c3d-5380-8a20-834bce853b5e",
+   "eventId": "97c9690e-dee5-54a7-8c78-6520519a039e",
+   "slug": "reykjavik-pride",
+   "name": "Reykjavik Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-08-03",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Reykjavik",
+    "country": "IS",
+    "countryName": "Iceland",
+    "longitude": -21.942,
+    "latitude": 64.146,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://hinsegindagar.is/en/",
+   "evidence": [
+    {
+     "url": "https://hinsegindagar.is/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/reykjavik-pride/"
+  },
+  {
+   "id": "d4e4de8b-e10e-5217-816f-e8a775943077",
+   "eventId": "7964e2a5-bc61-58d9-8eaa-83c2226aceb6",
+   "slug": "world-youth-day-seoul",
+   "name": "World Youth Day Seoul",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "catholic",
+    "youth",
+    "pilgrimage"
+   ],
+   "start": "2027-08-03",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Seoul",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 126.98,
+    "latitude": 37.57,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://wydseoul.org/en",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/World_Youth_Day_2027",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/world-youth-day-seoul/"
   },
   {
    "id": "769df44e-1199-5bba-88cc-39d06dc8ebfc",
@@ -11329,6 +15100,49 @@
    "page": "https://civ.fm/music/festivals/outside-lands/"
   },
   {
+   "id": "515b0414-f71c-5b00-8651-74223b551bd9",
+   "eventId": "b117e483-9d8c-54c5-83ef-5b37e0b8a1d8",
+   "slug": "kandy-esala-perahera",
+   "name": "Kandy Esala Perahera",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "buddhist",
+    "procession",
+    "perahera"
+   ],
+   "start": "2027-08-07",
+   "end": "2027-08-16",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Kandy",
+    "country": "LK",
+    "countryName": "Sri Lanka",
+    "longitude": 80.64,
+    "latitude": 7.29,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.kandyesalaperahera.com/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Kandy_Esala_Perahera",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/kandy-esala-perahera/"
+  },
+  {
    "id": "f2755d3c-ba4a-5cad-8746-06bfb7df475a",
    "eventId": "3f156c9d-a772-54ff-8771-245888440c52",
    "slug": "sziget",
@@ -11543,6 +15357,48 @@
    "page": "https://civ.fm/music/festivals/way-out-west/"
   },
   {
+   "id": "5c699388-7d32-599f-85ef-6ca338cd3299",
+   "eventId": "ee7fc3fb-14ca-5ab1-889d-6ca1dbfa7b7e",
+   "slug": "awa-odori",
+   "name": "Awa Odori",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "folk dance",
+    "obon",
+    "parade"
+   ],
+   "start": "2027-08-12",
+   "end": "2027-08-15",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Tokushima",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 134.55,
+    "latitude": 34.07,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.japan-guide.com/event/?aMONTH=8&aYEAR=2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/awa-odori/"
+  },
+  {
    "id": "72bd5c8f-af19-5c1a-8e4d-d84ac602f670",
    "eventId": "e594b393-8d48-5fc0-8d79-fd458d635677",
    "slug": "flow-festival",
@@ -11628,6 +15484,48 @@
    "page": "https://civ.fm/music/festivals/summer-sonic/"
   },
   {
+   "id": "600cc165-8b61-5ba1-8c11-618b589b0e26",
+   "eventId": "be45f41c-41bb-51e7-8ce1-0c5085acff74",
+   "slug": "copenhagen-pride",
+   "name": "Copenhagen Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade",
+    "festival"
+   ],
+   "start": "2027-08-14",
+   "end": "2027-08-22",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Copenhagen",
+    "country": "DK",
+    "countryName": "Denmark",
+    "longitude": 12.568,
+    "latitude": 55.676,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Copenhagen_Pride",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/copenhagen-pride/"
+  },
+  {
    "id": "303a24a1-6440-51c1-8c0f-8275f571def1",
    "eventId": "9a213136-cf4c-5c7e-8cc9-a3d2404bd48e",
    "slug": "palio-di-siena-assunta",
@@ -11646,7 +15544,7 @@
    "datePrecision": "day",
    "certainty": "estimated",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Siena",
     "country": "IT",
@@ -11663,8 +15561,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/palio-di-siena-assunta/"
@@ -11860,7 +15758,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Alice Springs",
     "country": "AU",
@@ -11878,8 +15776,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/henley-on-todd-regatta/"
@@ -11928,48 +15826,6 @@
    "page": "https://civ.fm/sport/endurance/utmb-mont-blanc/"
   },
   {
-   "id": "024f52dc-99b2-56f0-8555-5ed8d50aaea5",
-   "eventId": "0fe5a536-f7c9-5b33-80e4-fc4ab8d172e1",
-   "slug": "la-tomatina",
-   "name": "La Tomatina",
-   "edition": "2027",
-   "category": "food",
-   "subcategory": "festivals",
-   "format": "festival",
-   "genres": [
-    "food fight",
-    "tomato",
-    "tradition"
-   ],
-   "start": "2027-08-25",
-   "end": "2027-08-25",
-   "datePrecision": "day",
-   "certainty": "estimated",
-   "status": "scheduled",
-   "verified": "2026-12-22",
-   "place": {
-    "name": "Buñol",
-    "country": "ES",
-    "countryName": "Spain",
-    "longitude": -0.791,
-    "latitude": 39.419,
-    "precision": "approximate"
-   },
-   "evidence": [
-    {
-     "url": "https://icalendario.net/fiestas-populares/tomatina",
-     "kind": "press",
-     "supports": [
-      "dates"
-     ],
-     "checked": "2026-12-22",
-     "reachable": true,
-     "dateFound": true
-    }
-   ],
-   "page": "https://civ.fm/food/festivals/la-tomatina/"
-  },
-  {
    "id": "d77bc4b7-4bb9-580d-8e10-6252178d2474",
    "eventId": "af3834f9-9b8f-598a-8af8-3665faf1a81c",
    "slug": "air-guitar-world-championships",
@@ -11986,7 +15842,7 @@
    "start": "2027-08-25",
    "end": "2027-08-27",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -12006,7 +15862,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -12053,6 +15909,49 @@
      "dateFound": false
     }
    ]
+  },
+  {
+   "id": "ee3ccf26-469a-5bd2-8649-f818b35d9395",
+   "eventId": "3e2b343f-a18f-5b29-883a-8ba9b2035d9b",
+   "slug": "la-tomatina",
+   "name": "La Tomatina",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "fiesta",
+    "tomato fight",
+    "tradition"
+   ],
+   "start": "2027-08-25",
+   "end": "2027-08-25",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Buñol",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -0.79,
+    "latitude": 39.42,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://latomatina.info/",
+   "evidence": [
+    {
+     "url": "https://latomatina.info/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/la-tomatina/"
   },
   {
    "id": "04b3af41-d124-55a1-8728-bc9fd37bf7a4",
@@ -12114,7 +16013,7 @@
    "start": "2027-08-26",
    "end": "2027-08-28",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -12134,7 +16033,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -12415,7 +16314,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Llanwrtyd Wells",
     "country": "GB",
@@ -12433,11 +16332,54 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/world-bog-snorkelling-championships/"
+  },
+  {
+   "id": "afd6580c-5b21-51f3-87b5-3d7899730921",
+   "eventId": "c9692b44-5852-5d72-8424-462dcf124a2c",
+   "slug": "notting-hill-carnival",
+   "name": "Notting Hill Carnival",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "carnival",
+    "parade",
+    "sound systems"
+   ],
+   "start": "2027-08-29",
+   "end": "2027-08-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.2,
+    "latitude": 51.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://nhcarnival.org/",
+   "evidence": [
+    {
+     "url": "https://nhcarnival.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/notting-hill-carnival/"
   },
   {
    "id": "b015821d-5508-5324-88a6-4d6c4bb015a6",
@@ -12561,7 +16503,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -12799,7 +16741,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Birdsville",
     "country": "AU",
@@ -12817,8 +16759,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/birdsville-races/"
@@ -12926,7 +16868,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Braemar",
     "country": "GB",
@@ -12944,8 +16886,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/braemar-gathering/"
@@ -12966,7 +16908,7 @@
    "start": "2027-09-08",
    "end": "2027-09-12",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -13010,7 +16952,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Sydney",
     "country": "AU",
@@ -13028,8 +16970,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/sydney-contemporary/"
@@ -13369,7 +17311,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -13690,7 +17632,7 @@
    "datePrecision": "day",
    "certainty": "estimated",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "London",
     "country": "GB",
@@ -13708,8 +17650,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/london-design-festival/"
@@ -13731,7 +17673,7 @@
    "start": "2027-09-18",
    "end": "2027-11-14",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -13919,7 +17861,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -14069,7 +18011,7 @@
    "start": "2027-09-23",
    "end": "2027-09-26",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -15079,6 +19021,48 @@
    "page": "https://civ.fm/food/festivals/alba-white-truffle-fair/"
   },
   {
+   "id": "7085d07b-d100-514d-8cab-e94e738a031e",
+   "eventId": "0c965cc9-4d71-535b-8ba0-00c41e485a87",
+   "slug": "cirio-de-nazare",
+   "name": "Círio de Nazaré",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "procession",
+    "catholic",
+    "pilgrimage"
+   ],
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Belém",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -48.5,
+    "latitude": -1.46,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/C%C3%ADrio_de_Nazar%C3%A9",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/cirio-de-nazare/"
+  },
+  {
    "id": "95417b90-a521-534d-8cf6-c45b97bc3d8b",
    "eventId": "f706d658-d0d1-56a3-8c6a-e1d618980eda",
    "slug": "chicago-marathon",
@@ -15140,7 +19124,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Southwick",
     "country": "GB",
@@ -15158,8 +19142,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/sport/traditional/world-conker-championships/"
@@ -15207,6 +19191,49 @@
    "page": "https://civ.fm/arts/fashion/sao-paulo-fashion-week/"
   },
   {
+   "id": "ca53809c-43f4-51b6-8820-d2efd72886cd",
+   "eventId": "2fd36614-a042-5716-8c63-3164d73af52a",
+   "slug": "fatima-october-pilgrimage",
+   "name": "Fátima Anniversary Pilgrimage (October)",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "catholic",
+    "marian"
+   ],
+   "start": "2027-10-12",
+   "end": "2027-10-13",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Fátima",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -8.67,
+    "latitude": 39.63,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fatima.pt/en",
+   "evidence": [
+    {
+     "url": "https://www.fatima.pt/en/events/96",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/fatima-october-pilgrimage/"
+  },
+  {
    "id": "d6bb07f4-f7ac-5b4d-8c66-5b32571ca9e6",
    "eventId": "9742bbc8-83bb-55a3-8786-6b31d93179da",
    "slug": "frieze-london",
@@ -15223,7 +19250,7 @@
    "start": "2027-10-13",
    "end": "2027-10-17",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -15483,7 +19510,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Paris",
     "country": "FR",
@@ -15501,8 +19528,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-basel-paris/"
@@ -15525,7 +19552,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Eindhoven",
     "country": "NL",
@@ -15543,8 +19570,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/dutch-design-week/"
@@ -15720,6 +19747,48 @@
    "page": "https://civ.fm/food/festivals/salon-du-chocolat-paris/"
   },
   {
+   "id": "f460a904-2af9-53a9-8952-4d0625f5de99",
+   "eventId": "fa176c18-7b7a-5f14-86f0-4f7bca08ca90",
+   "slug": "diwali-ayodhya",
+   "name": "Diwali (Deepotsav)",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "diwali",
+    "religious",
+    "lights"
+   ],
+   "start": "2027-10-28",
+   "end": "2027-10-29",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Ayodhya",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 82.2,
+    "latitude": 26.8,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.officeholidays.com/holidays/india/diwali",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/diwali-ayodhya/"
+  },
+  {
    "id": "9dcfb9fd-ffb7-5d04-8a64-f8e4658c2d9d",
    "eventId": "948259eb-c43c-5004-8535-d5acc49f6140",
    "slug": "f1-mexico-grand-prix",
@@ -15781,7 +19850,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Palm Springs",
     "country": "US",
@@ -15798,8 +19867,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/desert-x/"
@@ -15847,6 +19916,90 @@
    "page": "https://civ.fm/sport/endurance/amsterdam-marathon/"
   },
   {
+   "id": "b7c0fb7d-07fd-5424-825d-cf692511a34d",
+   "eventId": "6f33c97e-ec75-562a-8672-643aa56641ed",
+   "slug": "taiwan-pride",
+   "name": "Taiwan LGBT+ Pride",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "parade"
+   ],
+   "start": "2027-10-30",
+   "end": "2027-10-30",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Taipei",
+    "country": "TW",
+    "countryName": "Taiwan",
+    "longitude": 121.564,
+    "latitude": 25.038,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.taiwanpride.lgbt/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Taiwan_Pride",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/taiwan-pride/"
+  },
+  {
+   "id": "429c96bd-9245-51b6-8485-19ed614e3cc4",
+   "eventId": "228e56b2-49b1-51f5-8068-2ef96c599743",
+   "slug": "dia-de-muertos-oaxaca",
+   "name": "Día de Muertos",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "day of the dead",
+    "altars",
+    "processions"
+   ],
+   "start": "2027-10-31",
+   "end": "2027-11-02",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Oaxaca",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -96.72,
+    "latitude": 17.06,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.mexicodesconocido.com.mx/oaxaca-fiesta-dia-de-muertos.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/dia-de-muertos-oaxaca/"
+  },
+  {
    "id": "eb70ebbc-18f3-5b2a-86d5-e5bd0de029e1",
    "eventId": "0ebb5bbc-9d2b-5e8f-839f-123eb7810849",
    "slug": "islamic-arts-biennale",
@@ -15863,7 +20016,7 @@
    "start": "2027-11-01",
    "end": "2028-03-01",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -15907,7 +20060,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Lagos",
     "country": "NG",
@@ -15925,8 +20078,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-x-lagos/"
@@ -16102,6 +20255,89 @@
    "page": "https://civ.fm/music/festivals/edc-orlando/"
   },
   {
+   "id": "bdb62d95-e662-5fd8-8cbd-07306ee87255",
+   "eventId": "68f10a18-e198-5ca6-84e8-6f22db9e409e",
+   "slug": "buenos-aires-pride",
+   "name": "Buenos Aires Pride March",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "pride",
+   "format": "pride event",
+   "genres": [
+    "pride",
+    "march"
+   ],
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Buenos Aires",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -58.372,
+    "latitude": -34.608,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Buenos_Aires_Pride",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/celebrations/pride/buenos-aires-pride/"
+  },
+  {
+   "id": "09b2708e-f8da-503c-82da-0fb5a23511f5",
+   "eventId": "3aba87b6-ce93-5f88-8314-6432b6a183c6",
+   "slug": "pushkar-fair",
+   "name": "Pushkar Fair",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "hindu",
+    "fair",
+    "pilgrimage"
+   ],
+   "start": "2027-11-07",
+   "end": "2027-11-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Pushkar",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 74.55,
+    "latitude": 26.49,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pushkar_Fair",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/pushkar-fair/"
+  },
+  {
    "id": "b99eba66-f37e-5f03-8bbb-3b280ac0b702",
    "eventId": "810bc36d-11c2-52ea-848a-0bb08cebdbc0",
    "slug": "new-york-city-marathon",
@@ -16223,7 +20459,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -16402,6 +20638,48 @@
    "page": "https://civ.fm/food/festivals/eurochocolate/"
   },
   {
+   "id": "3ea08967-024c-5b74-86d6-873a8cb13a4c",
+   "eventId": "108d4f03-38af-5f7e-8e77-89131a4fa8f1",
+   "slug": "yi-peng-chiang-mai",
+   "name": "Yi Peng and Loy Krathong",
+   "edition": "2027",
+   "category": "celebrations",
+   "subcategory": "carnivals",
+   "format": "celebration",
+   "genres": [
+    "lanterns",
+    "religious",
+    "full moon"
+   ],
+   "start": "2027-11-13",
+   "end": "2027-11-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Chiang Mai",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 98.99,
+    "latitude": 18.79,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.umetravel.com/loy-krathong-festival/yi-peng.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/celebrations/carnivals/yi-peng-chiang-mai/"
+  },
+  {
    "id": "cb9caa3f-d4ff-5408-821f-ea6602e1d111",
    "eventId": "e4736b6e-5cf4-57a7-8a07-632d0606331b",
    "slug": "sumo-kyushu-basho",
@@ -16438,7 +20716,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -16973,7 +21251,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Miami Beach",
     "country": "US",
@@ -16991,8 +21269,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-basel-miami-beach/"
@@ -17243,6 +21521,48 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/honolulu-marathon/"
+  },
+  {
+   "id": "8a875501-7998-5eec-8b9f-1a55aff43686",
+   "eventId": "dfbd0bcd-191e-5743-8fb8-a1e948ae77ff",
+   "slug": "virgen-de-guadalupe",
+   "name": "Feast of Our Lady of Guadalupe",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "wellness",
+   "format": "gathering",
+   "genres": [
+    "pilgrimage",
+    "catholic",
+    "marian"
+   ],
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mexico City",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -99.12,
+    "latitude": 19.48,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/wellness/virgen-de-guadalupe/"
   },
   {
    "id": "921004f1-75fc-558b-8f60-34bb59faebeb",
