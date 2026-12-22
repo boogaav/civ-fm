@@ -1,0 +1,466 @@
+{
+ "checked": "2026-12-22",
+ "method": "automated fetch, date string match",
+ "records": {
+  "24-hours-of-le-mans": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "bathurst-1000": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 403,
+    "date_found": false
+   }
+  },
+  "dakar-rally": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "daytona-500": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 403,
+    "date_found": false
+   }
+  },
+  "f1-abu-dhabi-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-australia-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-austria-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-azerbaijan-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-bahrain-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-belgium-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-brazil-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-british-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-canada-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-china-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-hungary-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-italy-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-japan-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-las-vegas-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "f1-mexico-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-miami-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-monaco-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-portugal-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-qatar-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-saudi-arabia-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-singapore-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-spain-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-turkish-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "f1-united-states-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "formula-e-london-e-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "formula-e-monaco-e-prix": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "formula-e-tokyo-e-prix": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "goodwood-festival-of-speed": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "indianapolis-500": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "isle-of-man-tt": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "macau-grand-prix": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "motogp-australia-adelaide": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "motogp-france": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "motogp-italy-mugello": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "motogp-netherlands-assen": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "motogp-spain-jerez": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "motogp-thailand": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "motogp-valencia": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "nurburgring-24-hours": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "rallye-monte-carlo": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "wrc-rally-italia-rome": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "wrc-rally-us": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  }
+ }
+}

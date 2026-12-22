@@ -80,7 +80,11 @@ def span(r, long=False):
     if s.year == e.year: return f"{s.day} {m(s)} – {e.day} {m(e)} {s.year}"
     return f"{s.day} {m(s)} {s.year} – {e.day} {m(e)} {e.year}"
 days = lambda r: (r["_e"] - r["_s"]).days + 1
-conf = lambda r: r.get("date_status") == "confirmed"
+# For the researched-in-bulk sections a date counts as confirmed only when our own fetch
+# found it on the cited page or the official site (verify_events.py). Run that first.
+_ev = os.path.join(HERE, "evidence.json")
+SEEN = {k for k, v in json.load(open(_ev))["records"].items() if v["source"]["date_found"] or v["official"]["date_found"]} if os.path.exists(_ev) else None
+conf = lambda r: r.get("date_status") == "confirmed" and (SEEN is None or "year" not in CFG or r["slug"] in SEEN)
 
 GENRE_COL = [("electronic", "#7a5cd6"), ("edm", "#7a5cd6"), ("techno", "#7a5cd6"), ("dance", "#7a5cd6"), ("metal", "#c43c3c"), ("rock", "#e8590c"),
              ("jazz", "#d9a21b"), ("folk", "#5aa02c"), ("country", "#5aa02c"), ("hip", "#c2417a"), ("rap", "#c2417a"), ("pop", "#2f6fdf")]

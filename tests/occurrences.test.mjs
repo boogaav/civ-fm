@@ -26,7 +26,7 @@ test("published projection is the generator's output and carries evidence on eve
   assert.ok(data.results.length >= 100);
   assert.equal(new Set(data.results.map(o => o.id)).size, data.results.length);
   for (const o of data.results) {
-    assert.equal(o.id, stableId("festival:" + o.slug + ":" + o.edition));
+    assert.equal(o.id, stableId((o.subcategory === "festivals" && o.category === "music" ? "festival" : o.category + "/" + o.subcategory) + ":" + o.slug + ":" + o.edition));
     assert.ok(o.evidence.length && o.evidence.every(e => e.url.startsWith("https://")));
     assert.ok(["confirmed", "estimated"].includes(o.certainty) && ["scheduled", "cancelled"].includes(o.status));
     assert.ok(o.verified === null || o.evidence[0].dateFound || o.officialUrl);

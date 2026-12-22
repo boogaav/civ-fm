@@ -1085,6 +1085,895 @@
    "slug": "art-basel-miami-beach",
    "name": "Art Basel Miami Beach",
    "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "866aecf7-6c66-5ce8-8401-df4dca148048",
+   "slug": "dakar-rally",
+   "name": "Dakar Rally",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5e1240f1-a7f9-5548-8785-9ff5c49e2949",
+   "slug": "sumo-hatsu-basho",
+   "name": "Grand Sumo January Tournament (Hatsu Basho)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a43d0cc6-6b81-5520-8f25-e7895e562edc",
+   "slug": "milan-fashion-week-mens-fw27",
+   "name": "Milan Fashion Week Men's Autumn/Winter 2027-28",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b7e3ec9e-b7dd-5f83-8f40-4f9cb35bf358",
+   "slug": "mumbai-marathon",
+   "name": "Tata Mumbai Marathon",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "66258cd3-f409-50a9-8633-5618b3e1e018",
+   "slug": "sirha-lyon-bocuse-d-or",
+   "name": "Sirha Lyon and Bocuse d'Or",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "80dd53c8-067b-5e70-86e0-5382478caf55",
+   "slug": "rallye-monte-carlo",
+   "name": "Rallye Monte-Carlo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b55f06cb-c532-59f2-88dd-247b9624f5b6",
+   "slug": "madrid-fusion",
+   "name": "Madrid Fusión",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "fcfb0354-352e-5c21-8970-fae4644fd9fd",
+   "slug": "royal-shrovetide-football",
+   "name": "Royal Shrovetide Football",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1dec23df-7858-5ac9-836c-35df3ab78bbd",
+   "slug": "marlborough-wine-food-festival",
+   "name": "Marlborough Wine & Food Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "389b340a-1d5d-5aa3-8d9f-ad141a666947",
+   "slug": "chinchilla-melon-festival",
+   "name": "Chinchilla Melon Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d706a647-9afb-56ac-83a8-cd259af1ae7e",
+   "slug": "daytona-500",
+   "name": "Daytona 500",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d638fee3-835d-537d-80b6-d4d059b0b153",
+   "slug": "south-beach-wine-food-festival",
+   "name": "South Beach Wine & Food Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "87948f37-76a7-5bde-8a8a-1f547d2d68e7",
+   "slug": "fiesta-nacional-de-la-vendimia",
+   "name": "Fiesta Nacional de la Vendimia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "15985f7b-ac36-5981-838d-ec288eca4fdf",
+   "slug": "golden-shears",
+   "name": "Golden Shears",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c47d37b7-d4d9-5d49-81b5-1b37b4902deb",
+   "slug": "melbourne-food-and-wine-festival",
+   "name": "Melbourne Food & Wine Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e2273329-3c60-5021-83e1-6c1f8d37ebf4",
+   "slug": "motogp-thailand",
+   "name": "MotoGP Thailand Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0026e151-d0b4-5193-8450-0f40b62431b1",
+   "slug": "iditarod",
+   "name": "Iditarod Trail Sled Dog Race",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f72fdc40-d8a6-5a84-8edb-88e13bc9df49",
+   "slug": "ficg-guadalajara",
+   "name": "Guadalajara International Film Festival (FICG)",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a82fefd4-b63b-5f72-8584-f3f6cadedc5b",
+   "slug": "prowein",
+   "name": "ProWein",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "fae44bce-29b0-5001-88ff-96ff2a53313c",
+   "slug": "f1-bahrain-grand-prix",
+   "name": "Bahrain Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d6b4ef16-a453-59b5-809d-3339e3e79416",
+   "slug": "hokitika-wildfoods-festival",
+   "name": "Hokitika Wildfoods Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "28d46998-3c24-562a-8232-f215c8933236",
+   "slug": "sumo-haru-basho",
+   "name": "Grand Sumo March Tournament (Haru Basho)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "52ae0520-cc59-5060-84f3-dcd01e0d64d8",
+   "slug": "engadin-skimarathon",
+   "name": "Engadin Skimarathon",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f28ea196-2d32-5a5a-85f6-e23296e13400",
+   "slug": "f1-saudi-arabia-grand-prix",
+   "name": "Saudi Arabian Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "29f7c256-eea9-53ca-8d3e-9b83f602a1b3",
+   "slug": "f1-australia-grand-prix",
+   "name": "Australian Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "dda67666-3500-57a0-8848-21e08aaeeca0",
+   "slug": "f1-japan-grand-prix",
+   "name": "Japanese Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4944786e-31f0-56db-8500-8c749abcb1c1",
+   "slug": "vinitaly",
+   "name": "Vinitaly",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6607e8d7-5158-591c-8fae-461fe7f1ba91",
+   "slug": "f1-china-grand-prix",
+   "name": "Chinese Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "24e0ecea-6d68-5705-890c-6ed0d2087d30",
+   "slug": "tasting-australia",
+   "name": "Tasting Australia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f6e29cf1-0c4f-5a3c-8829-9e3ec2942dfb",
+   "slug": "f1-miami-grand-prix",
+   "name": "Miami Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "462a3f0a-8df8-5f1c-8b8b-697a8c9331f7",
+   "slug": "formula-e-monaco-e-prix",
+   "name": "Monaco E-Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9b7d4cc4-3173-53ca-8810-793c27bf0de3",
+   "slug": "motogp-spain-jerez",
+   "name": "MotoGP Spanish Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8cdacdf3-1b8d-54b4-8e8d-bca9450ca06e",
+   "slug": "sumo-natsu-basho",
+   "name": "Grand Sumo May Tournament (Natsu Basho)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "29f1945d-2ca6-5f17-8c3c-ee46467ab5c8",
+   "slug": "motogp-france",
+   "name": "MotoGP French Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "27a870e4-e347-52e6-8549-a9ef2c0215bb",
+   "slug": "f1-canada-grand-prix",
+   "name": "Canadian Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "eb5a84b1-7600-56de-8186-2269a2749999",
+   "slug": "nurburgring-24-hours",
+   "name": "Nürburgring 24 Hours",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c73fd3c0-94d5-5f79-8bde-cebdc172bda4",
+   "slug": "motogp-italy-mugello",
+   "name": "MotoGP Italian Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e069af99-1021-58db-8a3d-fdededb39ca2",
+   "slug": "formula-e-london-e-prix",
+   "name": "London E-Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "dbf10e63-7eef-57d0-8461-aa94fdcaf7f4",
+   "slug": "indianapolis-500",
+   "name": "Indianapolis 500",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "762de210-b3fc-5cc8-84af-612a530c3650",
+   "slug": "isle-of-man-tt",
+   "name": "Isle of Man TT",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "77ceaeb4-285f-5152-812e-aaa818f1ef44",
+   "slug": "coopers-hill-cheese-rolling",
+   "name": "Cooper's Hill Cheese-Rolling",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "865f3579-c43e-5eb0-8a1c-fafda4ae7029",
+   "slug": "f1-monaco-grand-prix",
+   "name": "Monaco Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8c5ad333-7679-5dd8-801a-be81edef7691",
+   "slug": "cotswold-olimpick-games",
+   "name": "Cotswold Olimpick Games",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5c5d6a85-ae65-5be0-88d9-da8943b15f0e",
+   "slug": "sydney-film-festival",
+   "name": "Sydney Film Festival",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "efb76fa0-8f29-5a9c-89a3-15e26ad3a2a8",
+   "slug": "24-hours-of-le-mans",
+   "name": "24 Hours of Le Mans",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "af7bddc4-8a04-5c46-89af-6ba6c2d9c54a",
+   "slug": "man-versus-horse-marathon",
+   "name": "Man versus Horse Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a709f90b-33eb-5c01-8bd2-683e91baedc0",
+   "slug": "annecy-animation-festival",
+   "name": "Annecy International Animation Film Festival",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "544099bd-e55d-5fd6-8880-088f5337ddb2",
+   "slug": "food-and-wine-classic-in-aspen",
+   "name": "Food & Wine Classic in Aspen",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d8c938fd-8a45-57bc-8150-6f4f1619b3fc",
+   "slug": "f1-portugal-grand-prix",
+   "name": "Portuguese Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f64332ea-ef8d-595a-8a18-435d9b5982fe",
+   "slug": "calcio-storico-fiorentino",
+   "name": "Calcio Storico Fiorentino Final",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b7b0c7f8-38e3-57d5-8984-ae8b34d22e40",
+   "slug": "motogp-netherlands-assen",
+   "name": "MotoGP Dutch TT",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "33f0e7d9-5bea-50f5-831b-40772ff2047f",
+   "slug": "haro-wine-battle",
+   "name": "Haro Wine Battle",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1c136674-73c2-5662-8c14-d41a74c6a4fd",
+   "slug": "hakata-gion-yamakasa",
+   "name": "Hakata Gion Yamakasa",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "159b6fea-a242-5950-829a-84160ad103e6",
+   "slug": "f1-british-grand-prix",
+   "name": "British Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "571410e5-8a90-5840-853a-20252af8baae",
+   "slug": "kirkpinar-oil-wrestling",
+   "name": "Kırkpınar Oil Wrestling",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "78a824f7-a38f-5593-8cf4-9e384d8fa092",
+   "slug": "wife-carrying-world-championships",
+   "name": "Wife Carrying World Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a913df1c-39f9-51b2-8895-ac49060224f5",
+   "slug": "knysna-oyster-festival",
+   "name": "Knysna Oyster Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e777bae7-0c69-5a9b-86e5-d8f695b9e3aa",
+   "slug": "palio-di-siena-provenzano",
+   "name": "Palio di Siena (Palio di Provenzano)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b8da7abc-19e8-5d3d-89f0-d9da154c5919",
+   "slug": "pizza-village-napoli",
+   "name": "Pizza Village Napoli",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "900e30ab-f052-5d7b-8b11-e35d15aaac14",
+   "slug": "bordeaux-fete-le-vin",
+   "name": "Bordeaux Fête le Vin",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "93728e98-da0b-5d6d-89c2-a0c1d3c62ff3",
+   "slug": "taste-of-chicago",
+   "name": "Taste of Chicago",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "81d1607b-97fa-5af1-807c-530fe05d04ee",
+   "slug": "grandfather-mountain-highland-games",
+   "name": "Grandfather Mountain Highland Games",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8483f550-d30b-52ee-83fd-721875bc2c76",
+   "slug": "wrc-rally-italia-rome",
+   "name": "Rally d'Italia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e85b0364-28f1-56d8-859b-fe5c4ee7d7c5",
+   "slug": "calgary-stampede",
+   "name": "Calgary Stampede",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f64120f5-9532-52f7-801d-9b0e4bea2139",
+   "slug": "f1-austria-grand-prix",
+   "name": "Austrian Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ad0f56ee-f277-5fff-8105-9419546f02e8",
+   "slug": "naadam",
+   "name": "Naadam",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c124b87b-f9ba-5a88-83ad-497c210a0d8f",
+   "slug": "sumo-nagoya-basho",
+   "name": "Grand Sumo July Tournament (Nagoya Basho)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3be91ffa-0d3b-5c53-88d5-f7c78eedecaa",
+   "slug": "goodwood-festival-of-speed",
+   "name": "Goodwood Festival of Speed",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d53ff217-a820-502a-8ef4-4db0cd9ea262",
+   "slug": "qingdao-international-beer-festival",
+   "name": "Qingdao International Beer Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c02dba31-d6ce-5bc3-8e04-80c7f5139e51",
+   "slug": "lumberjack-world-championships",
+   "name": "Lumberjack World Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0aa21841-cffa-5c11-88fd-940d24c1390d",
+   "slug": "cheyenne-frontier-days",
+   "name": "Cheyenne Frontier Days",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7171797e-8f67-555b-858c-d3691d5b6337",
+   "slug": "gilroy-garlic-festival",
+   "name": "Gilroy Garlic Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cfdd5f65-540d-551e-8801-8f629a096c31",
+   "slug": "f1-belgium-grand-prix",
+   "name": "Belgian Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f567de48-1b8d-5f1e-879b-7458c4b0a4fd",
+   "slug": "formula-e-tokyo-e-prix",
+   "name": "Tokyo E-Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e605e7aa-7b0c-5694-889c-0beb88d071cb",
+   "slug": "f1-hungary-grand-prix",
+   "name": "Hungarian Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "769df44e-1199-5bba-88cc-39d06dc8ebfc",
+   "slug": "maine-lobster-festival",
+   "name": "Maine Lobster Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "303a24a1-6440-51c1-8c0f-8275f571def1",
+   "slug": "palio-di-siena-assunta",
+   "name": "Palio di Siena (Palio dell'Assunta)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cdd09084-b6e5-5d39-89c1-72edb5fa8c0e",
+   "slug": "henley-on-todd-regatta",
+   "name": "Henley-on-Todd Regatta",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "024f52dc-99b2-56f0-8555-5ed8d50aaea5",
+   "slug": "la-tomatina",
+   "name": "La Tomatina",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d77bc4b7-4bb9-580d-8e10-6252178d2474",
+   "slug": "air-guitar-world-championships",
+   "name": "Air Guitar World Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "04b3af41-d124-55a1-8728-bc9fd37bf7a4",
+   "slug": "wrc-rally-us",
+   "name": "Rally US",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "077f240a-e333-5be0-8b37-e0221a9218c6",
+   "slug": "cowal-highland-gathering",
+   "name": "Cowal Highland Gathering",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5fded975-10e9-5566-885e-1dd98c083258",
+   "slug": "world-bog-snorkelling-championships",
+   "name": "World Bog Snorkelling Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "db4ecd8b-01fa-50c7-873b-f4453907e254",
+   "slug": "singapore-food-festival",
+   "name": "Singapore Food Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "751487f4-f94a-5638-8472-b305f0e97d15",
+   "slug": "belgian-beer-weekend",
+   "name": "Belgian Beer Weekend",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c7321460-b4c0-5356-88a9-5e536b1b748e",
+   "slug": "f1-italy-grand-prix",
+   "name": "Italian Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e36f74f1-8ea2-55ce-8415-bca7b25d73fa",
+   "slug": "birdsville-races",
+   "name": "Birdsville Races",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b69049a1-9ac5-5df0-8b67-9afafab9e1f8",
+   "slug": "braemar-gathering",
+   "name": "Braemar Gathering",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "32d9d88f-73f4-5ee7-8e39-6c16d2377777",
+   "slug": "f1-spain-grand-prix",
+   "name": "Spanish Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6f545b83-aff6-5bab-8252-3693947c2993",
+   "slug": "durkheimer-wurstmarkt",
+   "name": "Dürkheimer Wurstmarkt",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a5f12e2c-fef1-5c1b-8a4a-fa0d4ef5f871",
+   "slug": "sapporo-autumn-fest",
+   "name": "Sapporo Autumn Fest",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "364d6582-726d-5f0f-89b9-d62ae885294f",
+   "slug": "onam",
+   "name": "Onam",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "17a0b340-36b9-5d9a-8cef-f76a1e463b76",
+   "slug": "sumo-aki-basho",
+   "name": "Grand Sumo September Tournament (Aki Basho)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d99e249c-34ec-5102-8d2c-7de964b905d8",
+   "slug": "oktoberfest",
+   "name": "Oktoberfest",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e06f61e8-c666-55e6-8e04-9248db1b58cc",
+   "slug": "egremont-crab-fair",
+   "name": "Egremont Crab Fair and World Gurning Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7bf550e3-fb4a-5af8-842d-a88b3b7714a9",
+   "slug": "milan-fashion-week-womens-ss28",
+   "name": "Milan Fashion Week Women's Spring/Summer 2028",
+   "type": "certainty_changed",
+   "from": "confirmed",
+   "to": "estimated"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "294bcf2a-ef7c-5377-8acf-5c183264e6a6",
+   "slug": "galway-international-oyster-seafood-festival",
+   "name": "Galway International Oyster & Seafood Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "614f54d1-c65b-5f19-8fdb-0ec0b4cb809a",
+   "slug": "fete-des-vendanges-neuchatel",
+   "name": "Fête des Vendanges de Neuchâtel",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "94114eaa-9edc-5700-8dee-b4661e3e5e24",
+   "slug": "f1-azerbaijan-grand-prix",
+   "name": "Azerbaijan Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d648bac0-fc6a-567c-87de-eb8366d04089",
+   "slug": "kitchener-waterloo-oktoberfest",
+   "name": "Kitchener-Waterloo Oktoberfest",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ed5b96ee-cdd3-5033-8ff1-9d886a28f9d5",
+   "slug": "cannstatter-volksfest",
+   "name": "Cannstatter Volksfest",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6886b3ec-6ea7-54e2-8294-a6b7d96b6ad0",
+   "slug": "f1-turkish-grand-prix",
+   "name": "Turkish Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9096a507-3a19-5aac-8c8d-cbf5e05b9389",
+   "slug": "fete-des-vendanges-de-montmartre",
+   "name": "Fête des Vendanges de Montmartre",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ded5c529-b9ea-50a2-8d13-06f4044ae6f5",
+   "slug": "oktoberfest-blumenau",
+   "name": "Oktoberfest Blumenau",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2b27a9b8-d17f-5423-8f46-94df1573eb2a",
+   "slug": "bathurst-1000",
+   "name": "Bathurst 1000",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5fb0d2de-246f-5687-8b48-0b725be57c46",
+   "slug": "f1-singapore-grand-prix",
+   "name": "Singapore Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "368ef5ee-baaf-5436-81cb-0012f6e72ab0",
+   "slug": "great-american-beer-festival",
+   "name": "Great American Beer Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8afe7c36-a79e-5f2b-8580-a4c6cc9490f3",
+   "slug": "alba-white-truffle-fair",
+   "name": "Alba International White Truffle Fair",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b8e6f277-a24b-5f03-89cd-e8d4bfdb324b",
+   "slug": "world-conker-championships",
+   "name": "World Conker Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2c8ca55e-4b0f-5332-8b15-5918da10128f",
+   "slug": "f1-united-states-grand-prix",
+   "name": "United States Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "56eded9e-e94d-5d75-8e6b-599b0b5e5438",
+   "slug": "hong-kong-wine-and-dine-festival",
+   "name": "Hong Kong Wine & Dine Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7f70aaaa-367a-5114-8afe-370e7c75ce76",
+   "slug": "salon-du-chocolat-paris",
+   "name": "Salon du Chocolat Paris",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9dcfb9fd-ffb7-5d04-8a64-f8e4658c2d9d",
+   "slug": "f1-mexico-grand-prix",
+   "name": "Mexico City Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8bb4f2b4-f653-5918-8158-495b565a26c6",
+   "slug": "f1-brazil-grand-prix",
+   "name": "São Paulo Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "185efce4-0efd-522c-8827-31d388d4e32b",
+   "slug": "pushkar-camel-fair",
+   "name": "Pushkar Camel Fair",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "43ca18d6-93fe-5c8f-8ac1-bf9a3ea9bbe0",
+   "slug": "motogp-australia-adelaide",
+   "name": "MotoGP Australian Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e6318bed-b605-53a7-8c06-cb6a1be1b1d4",
+   "slug": "eurochocolate",
+   "name": "Eurochocolate",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cb9caa3f-d4ff-5408-821f-ea6602e1d111",
+   "slug": "sumo-kyushu-basho",
+   "name": "Grand Sumo November Tournament (Kyushu Basho)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7fe02ee3-f4e9-550f-8c14-90a1f12c9043",
+   "slug": "sarmentelles-de-beaujeu",
+   "name": "Les Sarmentelles de Beaujeu",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "29d26500-8632-5f9e-89ad-e4da79596406",
+   "slug": "f1-las-vegas-grand-prix",
+   "name": "Las Vegas Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ee1e8d28-deba-55c4-8379-394fd6a32cd2",
+   "slug": "macau-grand-prix",
+   "name": "Macau Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6ad13d04-8752-5424-865e-43f8c7312c42",
+   "slug": "hospices-de-beaune-wine-auction",
+   "name": "Hospices de Beaune Wine Auction",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9cf723dc-85c8-5dd2-853f-50525324a927",
+   "slug": "motogp-valencia",
+   "name": "MotoGP Valencia Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a0394a25-0999-5feb-8b36-3459b295089a",
+   "slug": "f1-qatar-grand-prix",
+   "name": "Qatar Grand Prix",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "43229004-a6b2-5f59-8447-f1de7f4b35c8",
+   "slug": "f1-abu-dhabi-grand-prix",
+   "name": "Abu Dhabi Grand Prix",
+   "type": "added"
   }
  ]
 }

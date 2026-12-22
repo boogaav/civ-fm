@@ -90,6 +90,92 @@
    "page": "https://civ.fm/music/festivals/beyond-the-valley/"
   },
   {
+   "id": "866aecf7-6c66-5ce8-8401-df4dca148048",
+   "eventId": "dd0f57e9-8e46-5e06-86c5-218ccfc9066d",
+   "slug": "dakar-rally",
+   "name": "Dakar Rally",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "rally-raid",
+    "off-road",
+    "endurance"
+   ],
+   "start": "2027-01-09",
+   "end": "2027-01-23",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Faro",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -7.975,
+    "latitude": 37.088,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.dakar.com/en",
+   "evidence": [
+    {
+     "url": "https://www.cyclenews.com/2026/10/article/dakar-rally-confirms-2027-route/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/dakar-rally/"
+  },
+  {
+   "id": "5e1240f1-a7f9-5548-8785-9ff5c49e2949",
+   "eventId": "620c904c-4c98-52d8-8d00-fff1dc3fd4c4",
+   "slug": "sumo-hatsu-basho",
+   "name": "Grand Sumo January Tournament (Hatsu Basho)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "sumo",
+    "wrestling",
+    "grand tournament"
+   ],
+   "start": "2027-01-10",
+   "end": "2027-01-24",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.793,
+    "latitude": 35.697,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sumo.or.jp/En/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Honbasho",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/sumo-hatsu-basho/"
+  },
+  {
    "id": "f6c8ba81-48d7-5de7-872e-820416f5018c",
    "eventId": "4fc15baf-e020-5373-883d-95ece762b80c",
    "slug": "pitti-uomo-111",
@@ -108,7 +194,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Florence",
     "country": "IT",
@@ -126,8 +212,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/pitti-uomo-111/"
@@ -149,7 +235,7 @@
    "start": "2027-01-15",
    "end": "2027-01-19",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -169,7 +255,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -233,7 +319,7 @@
    "start": "2027-01-17",
    "end": "2027-01-17",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -278,7 +364,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Paris",
     "country": "FR",
@@ -296,8 +382,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/paris-fashion-week-menswear-fw27/"
@@ -344,6 +430,91 @@
     }
    ],
    "page": "https://civ.fm/arts/film/sundance-film-festival/"
+  },
+  {
+   "id": "66258cd3-f409-50a9-8633-5618b3e1e018",
+   "eventId": "b6aa2f77-2078-5510-822a-ad047ce18c30",
+   "slug": "sirha-lyon-bocuse-d-or",
+   "name": "Sirha Lyon and Bocuse d'Or",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "gastronomy",
+    "trade fair",
+    "competition"
+   ],
+   "start": "2027-01-21",
+   "end": "2027-01-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Lyon",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 4.951,
+    "latitude": 45.73,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.tendancehotellerie.fr/agenda/26215-article/sirha-lyon-du-21-au-25-janvier-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/sirha-lyon-bocuse-d-or/"
+  },
+  {
+   "id": "80dd53c8-067b-5e70-86e0-5382478caf55",
+   "eventId": "620ddf7e-93dc-5e08-8ce2-0fd55903941e",
+   "slug": "rallye-monte-carlo",
+   "name": "Rallye Monte-Carlo",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "wrc",
+    "rally",
+    "stage-rally"
+   ],
+   "start": "2027-01-21",
+   "end": "2027-01-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Monaco",
+    "country": "MC",
+    "countryName": "Monaco",
+    "longitude": 7.428,
+    "latitude": 43.732,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://acm.mc/en/epreuves",
+   "evidence": [
+    {
+     "url": "https://www.wrc.com/en/calendar",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/rallye-monte-carlo/"
   },
   {
    "id": "d441988c-e9eb-54e8-80c2-46040b51bcc0",
@@ -492,7 +663,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Paris",
     "country": "FR",
@@ -510,8 +681,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/paris-haute-couture-week-ss27/"
@@ -619,7 +790,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Berlin",
     "country": "DE",
@@ -637,8 +808,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/berlin-fashion-week-aw27/"
@@ -790,7 +961,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Copenhagen",
     "country": "DK",
@@ -808,11 +979,54 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/copenhagen-fashion-week-aw27/"
+  },
+  {
+   "id": "b55f06cb-c532-59f2-88dd-247b9624f5b6",
+   "eventId": "f3fa7939-f3e4-5b55-86a5-f673ba717b21",
+   "slug": "madrid-fusion",
+   "name": "Madrid Fusión",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "gastronomy",
+    "congress",
+    "chefs"
+   ],
+   "start": "2027-02-01",
+   "end": "2027-02-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Madrid",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -3.617,
+    "latitude": 40.466,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ifema.es/madrid-fusion",
+   "evidence": [
+    {
+     "url": "https://www.ifema.es/madrid-fusion",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/madrid-fusion/"
   },
   {
    "id": "c1de737a-606b-5480-8b69-d4cd6e6dd7fe",
@@ -850,7 +1064,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -1002,7 +1216,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "New York",
     "country": "US",
@@ -1020,8 +1234,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/new-york-fashion-week-fw27/"
@@ -1067,6 +1281,48 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/stockholm-furniture-fair/"
+  },
+  {
+   "id": "fcfb0354-352e-5c21-8970-fae4644fd9fd",
+   "eventId": "67da3a8a-433f-577e-87ed-f8168e82190b",
+   "slug": "royal-shrovetide-football",
+   "name": "Royal Shrovetide Football",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "mob football",
+    "folk tradition",
+    "medieval football"
+   ],
+   "start": "2027-02-09",
+   "end": "2027-02-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Ashbourne",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.731,
+    "latitude": 53.017,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Shrove_Tuesday",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/royal-shrovetide-football/"
   },
   {
    "id": "1956ffad-3420-5bd7-850d-263f98d6cda5",
@@ -1155,6 +1411,47 @@
    "page": "https://civ.fm/music/festivals/laneway-festival/"
   },
   {
+   "id": "1dec23df-7858-5ac9-836c-35df3ab78bbd",
+   "eventId": "069b86d0-c4ae-5beb-8448-75f561adc3b6",
+   "slug": "marlborough-wine-food-festival",
+   "name": "Marlborough Wine & Food Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "food",
+    "festival"
+   ],
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "cancelled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Blenheim",
+    "country": "NZ",
+    "countryName": "New Zealand",
+    "longitude": 173.955,
+    "latitude": -41.512,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.marlboroughwinenz.com/press-releases/mwff-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ]
+  },
+  {
    "id": "39da1f53-fbf7-5e07-89b0-c8a21503284a",
    "eventId": "b3a81249-0358-576d-8395-63deb7ee7772",
    "slug": "tarawera-ultra-trail",
@@ -1197,6 +1494,48 @@
    "page": "https://civ.fm/sport/endurance/tarawera-ultra-trail/"
   },
   {
+   "id": "389b340a-1d5d-5aa3-8d9f-ad141a666947",
+   "eventId": "938a59ef-2db7-516a-88e0-7fc471eee994",
+   "slug": "chinchilla-melon-festival",
+   "name": "Chinchilla Melon Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "food",
+    "harvest",
+    "festival"
+   ],
+   "start": "2027-02-18",
+   "end": "2027-02-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Chinchilla",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 150.623,
+    "latitude": -26.75,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.queensland.com/things-to-do/events/food-and-drink/queensland-food-festivals.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/chinchilla-melon-festival/"
+  },
+  {
    "id": "a2180462-320c-5730-841a-5f093c58d4ba",
    "eventId": "3ed9c709-661d-5dce-8717-01efe27ead9a",
    "slug": "london-fashion-week-fw27",
@@ -1233,7 +1572,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -1324,6 +1663,49 @@
    "page": "https://civ.fm/music/festivals/edc-mexico/"
   },
   {
+   "id": "d706a647-9afb-56ac-83a8-cd259af1ae7e",
+   "eventId": "fd82e835-449f-523c-85f6-d4ca8d543cc9",
+   "slug": "daytona-500",
+   "name": "Daytona 500",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "nascar",
+    "stock-cars",
+    "oval-racing"
+   ],
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Daytona Beach",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -81.07,
+    "latitude": 29.184,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.daytonainternationalspeedway.com",
+   "evidence": [
+    {
+     "url": "https://www.si.com/onsi/racing-america/news/the-daytona-500-has-a-new-date-for-2027-nascar-cup-season",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/daytona-500/"
+  },
+  {
    "id": "03bb235e-1d63-53c2-868a-be2d07a9647f",
    "eventId": "f0d2355d-0ed6-583e-86ef-34cdb021787d",
    "slug": "vina-del-mar-international-song-festival",
@@ -1384,7 +1766,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Milan",
     "country": "IT",
@@ -1402,8 +1784,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/milan-fashion-week-womens-fw27/"
@@ -1438,8 +1820,8 @@
    "officialUrl": "https://www.frieze.com/fairs/frieze-los-angeles",
    "evidence": [
     {
-     "url": "https://theartnewspaper.com/2026/11/24/frieze-los-angeles-announces-102-exhibitors-for-2027-edition-amid-challenging-local-art-market",
-     "kind": "press",
+     "url": "https://www.frieze.com/fairs/frieze-los-angeles",
+     "kind": "official",
      "supports": [
       "dates"
      ],
@@ -1449,6 +1831,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/frieze-los-angeles/"
+  },
+  {
+   "id": "d638fee3-835d-537d-80b6-d4d059b0b153",
+   "eventId": "283a3851-e076-59ff-8026-55ca90db1573",
+   "slug": "south-beach-wine-food-festival",
+   "name": "South Beach Wine & Food Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "food",
+    "chefs"
+   ],
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Miami Beach",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -80.135,
+    "latitude": 25.793,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sobewff.org",
+   "evidence": [
+    {
+     "url": "https://corporate.sobewff.org/about-the-festival",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/south-beach-wine-food-festival/"
   },
   {
    "id": "801430fa-24e9-5f22-8f27-61e3e06363f8",
@@ -1491,6 +1916,48 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/american-birkebeiner/"
+  },
+  {
+   "id": "87948f37-76a7-5bde-8a8a-1f547d2d68e7",
+   "eventId": "df5072cf-4830-5181-86f2-185fed14af1a",
+   "slug": "fiesta-nacional-de-la-vendimia",
+   "name": "Fiesta Nacional de la Vendimia",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "harvest",
+    "parade"
+   ],
+   "start": "2027-02-27",
+   "end": "2027-03-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Mendoza",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -68.845,
+    "latitude": -32.889,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.argentina.travel/en/news/what-to-do-in-mendoza-during-the-2027-grape-harvest-festival",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/fiesta-nacional-de-la-vendimia/"
   },
   {
    "id": "3298d839-df20-5d76-8fb4-985835afa78f",
@@ -1554,7 +2021,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Paris",
     "country": "FR",
@@ -1572,8 +2039,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/paris-fashion-week-womenswear-fw27/"
@@ -1621,6 +2088,49 @@
    "page": "https://civ.fm/arts/art-design/arco-madrid/"
   },
   {
+   "id": "15985f7b-ac36-5981-838d-ec288eca4fdf",
+   "eventId": "3edb2abc-e99e-5d41-8d50-915b23eca7d1",
+   "slug": "golden-shears",
+   "name": "Golden Shears",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "sheep shearing",
+    "wool handling",
+    "championship"
+   ],
+   "start": "2027-03-04",
+   "end": "2027-03-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Masterton",
+    "country": "NZ",
+    "countryName": "New Zealand",
+    "longitude": 175.66,
+    "latitude": -40.95,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.goldenshears.co.nz/",
+   "evidence": [
+    {
+     "url": "https://www.goldenshears.co.nz/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/golden-shears/"
+  },
+  {
    "id": "1c6ae09e-42d0-5cc6-84dd-0611239ef479",
    "eventId": "385221d3-0211-59e9-8ac0-815048b3bb37",
    "slug": "womadelaide",
@@ -1662,6 +2172,135 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/womadelaide/"
+  },
+  {
+   "id": "c47d37b7-d4d9-5d49-81b5-1b37b4902deb",
+   "eventId": "2fc11890-fe5e-56a4-840c-50657620dd04",
+   "slug": "melbourne-food-and-wine-festival",
+   "name": "Melbourne Food & Wine Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "food",
+    "wine",
+    "festival"
+   ],
+   "start": "2027-03-05",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Melbourne",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 144.963,
+    "latitude": -37.814,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.melbournefoodandwine.com.au",
+   "evidence": [
+    {
+     "url": "https://www.broadsheet.com.au/melbourne/food-and-drink/article/phil-rosenthal-la-diner-melbourne-food-wine-festival-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/melbourne-food-and-wine-festival/"
+  },
+  {
+   "id": "e2273329-3c60-5021-83e1-6c1f8d37ebf4",
+   "eventId": "9ef48dab-7865-5018-8ef1-c4b3d57e3997",
+   "slug": "motogp-thailand",
+   "name": "MotoGP Thailand Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "motogp",
+    "motorcycle-racing",
+    "grand-prix"
+   ],
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Buriram",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 103.085,
+    "latitude": 14.962,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.motogp.com/en/calendar",
+   "evidence": [
+    {
+     "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/motogp-thailand/"
+  },
+  {
+   "id": "0026e151-d0b4-5193-8450-0f40b62431b1",
+   "eventId": "a1b8ef95-d52a-57a3-8033-debcf6e37bbd",
+   "slug": "iditarod",
+   "name": "Iditarod Trail Sled Dog Race",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "sled dog race",
+    "endurance race",
+    "winter sport"
+   ],
+   "start": "2027-03-06",
+   "end": "2027-03-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Anchorage",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -149.9,
+    "latitude": 61.22,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://iditarod.com/",
+   "evidence": [
+    {
+     "url": "https://iditarod.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/iditarod/"
   },
   {
    "id": "3a9d4428-3863-5036-8a0f-58efb970d695",
@@ -1721,7 +2360,7 @@
    "start": "2027-03-06",
    "end": "2027-03-13",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -1788,6 +2427,49 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/tokyo-marathon/"
+  },
+  {
+   "id": "a82fefd4-b63b-5f72-8584-f3f6cadedc5b",
+   "eventId": "3e169a4c-7fd3-5d14-8052-eb9d0e78a113",
+   "slug": "prowein",
+   "name": "ProWein",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "spirits",
+    "trade fair"
+   ],
+   "start": "2027-03-07",
+   "end": "2027-03-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Düsseldorf",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.742,
+    "latitude": 51.26,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.prowein.com",
+   "evidence": [
+    {
+     "url": "https://www.prowein.com/en/Media_News/Press/Press_Releases/ProWein_2027_%E2%80%9CThe_Industry_Needs_Positive_Signals%E2%80%9D",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/prowein/"
   },
   {
    "id": "b5806c9c-c6df-5489-8acd-3d2d6c15e212",
@@ -2004,6 +2686,49 @@
    "page": "https://civ.fm/arts/art-design/art-fair-tokyo/"
   },
   {
+   "id": "fae44bce-29b0-5001-88ff-96ff2a53313c",
+   "eventId": "44f39b07-2866-53ed-804a-0830f1c32511",
+   "slug": "f1-bahrain-grand-prix",
+   "name": "Bahrain Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Sakhir",
+    "country": "BH",
+    "countryName": "Bahrain",
+    "longitude": 50.514,
+    "latitude": 26.031,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/bahrain",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-bahrain-grand-prix/"
+  },
+  {
    "id": "05871027-b79f-524e-820d-514ca9c1853c",
    "eventId": "1202fc02-ef70-51a0-8bff-b377677d5f97",
    "slug": "vive-latino",
@@ -2090,6 +2815,48 @@
    "page": "https://civ.fm/arts/art-design/tefaf-maastricht/"
   },
   {
+   "id": "d6b4ef16-a453-59b5-809d-3339e3e79416",
+   "eventId": "07fab02d-0305-57a0-8161-b69c067d12c6",
+   "slug": "hokitika-wildfoods-festival",
+   "name": "Hokitika Wildfoods Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "food",
+    "wild food",
+    "festival"
+   ],
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hokitika",
+    "country": "NZ",
+    "countryName": "New Zealand",
+    "longitude": 170.973,
+    "latitude": -42.913,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://westlanddc.govt.nz/notices-news-and-events/hokitika-wildfoods-festival-2027-date-confirmed/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/hokitika-wildfoods-festival/"
+  },
+  {
    "id": "1acbd9b9-f67d-5a86-86b0-7bb11398f125",
    "eventId": "fb9e0bd3-7cfe-5e40-8769-d458fe7342c7",
    "slug": "cape-town-cycle-tour",
@@ -2131,6 +2898,49 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/cape-town-cycle-tour/"
+  },
+  {
+   "id": "28d46998-3c24-562a-8232-f215c8933236",
+   "eventId": "78669545-b6ba-537b-8f46-955a3808cb6d",
+   "slug": "sumo-haru-basho",
+   "name": "Grand Sumo March Tournament (Haru Basho)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "sumo",
+    "wrestling",
+    "grand tournament"
+   ],
+   "start": "2027-03-14",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Osaka",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 135.5,
+    "latitude": 34.66,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sumo.or.jp/En/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Honbasho",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/sumo-haru-basho/"
   },
   {
    "id": "4a1f2165-6a5f-5e84-870c-361ac7f3aa59",
@@ -2190,7 +3000,7 @@
    "start": "2027-03-14",
    "end": "2027-03-14",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -2234,7 +3044,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Madrid",
     "country": "ES",
@@ -2252,8 +3062,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/mbfw-madrid-fw27/"
@@ -2363,7 +3173,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Tokyo",
     "country": "JP",
@@ -2381,8 +3191,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/rakuten-fashion-week-tokyo-aw27/"
@@ -2472,6 +3282,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/lollapalooza-brasil/"
+  },
+  {
+   "id": "f28ea196-2d32-5a5a-85f6-e23296e13400",
+   "eventId": "e861ee2c-936a-554a-8dd9-a613e376235d",
+   "slug": "f1-saudi-arabia-grand-prix",
+   "name": "Saudi Arabian Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "street-circuit"
+   ],
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Jeddah",
+    "country": "SA",
+    "countryName": "Saudi Arabia",
+    "longitude": 39.104,
+    "latitude": 21.634,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/saudi-arabia",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-saudi-arabia-grand-prix/"
   },
   {
    "id": "c0d2616a-d52f-5b7f-8914-bd4a0dcb418c",
@@ -2634,7 +3487,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -2659,7 +3512,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Mumbai",
     "country": "IN",
@@ -2676,8 +3529,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/lakme-fashion-week-mumbai/"
@@ -2850,6 +3703,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/tecate-pal-norte/"
+  },
+  {
+   "id": "29f7c256-eea9-53ca-8d3e-9b83f602a1b3",
+   "eventId": "144ee8de-7285-50d0-8cdc-75fb353b6c81",
+   "slug": "f1-australia-grand-prix",
+   "name": "Australian Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "street-circuit"
+   ],
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Melbourne",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 144.957,
+    "latitude": -37.845,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/australia",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-australia-grand-prix/"
   },
   {
    "id": "e9e42b0c-964c-52b8-8b82-7509faafa58a",
@@ -3148,6 +4044,92 @@
    "page": "https://civ.fm/music/festivals/coachella/"
   },
   {
+   "id": "dda67666-3500-57a0-8848-21e08aaeeca0",
+   "eventId": "4257c8c0-0cbf-5a64-8dea-486a001295ff",
+   "slug": "f1-japan-grand-prix",
+   "name": "Japanese Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Suzuka",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 136.534,
+    "latitude": 34.844,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/japan",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-japan-grand-prix/"
+  },
+  {
+   "id": "4944786e-31f0-56db-8500-8c749abcb1c1",
+   "eventId": "62e3fb3c-52e8-5b11-8152-4be205f53472",
+   "slug": "vinitaly",
+   "name": "Vinitaly",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "spirits",
+    "trade fair"
+   ],
+   "start": "2027-04-11",
+   "end": "2027-04-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Verona",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 10.986,
+    "latitude": 45.442,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.vinitaly.com",
+   "evidence": [
+    {
+     "url": "https://www.vinitaly.com/en",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/vinitaly/"
+  },
+  {
    "id": "320fea73-991b-5d37-8828-92c0731d72e0",
    "eventId": "ca632bcc-13be-5696-87ea-88f2913b2744",
    "slug": "salone-del-mobile-milano",
@@ -3226,7 +4208,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -3314,6 +4296,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/art-brussels/"
+  },
+  {
+   "id": "6607e8d7-5158-591c-8fae-461fe7f1ba91",
+   "eventId": "99f6e855-1e2d-53cf-870f-f87b5d5df06f",
+   "slug": "f1-china-grand-prix",
+   "name": "Chinese Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Shanghai",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 121.22,
+    "latitude": 31.34,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/china",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-china-grand-prix/"
   },
   {
    "id": "3399694d-5c3d-51ad-8e83-15b2ee566f58",
@@ -3613,6 +4638,49 @@
    "page": "https://civ.fm/music/festivals/afrikaburn/"
   },
   {
+   "id": "24e0ecea-6d68-5705-890c-6ed0d2087d30",
+   "eventId": "2311057a-fee3-5419-88e8-7fec6f54f69e",
+   "slug": "tasting-australia",
+   "name": "Tasting Australia",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "food",
+    "wine",
+    "chefs"
+   ],
+   "start": "2027-04-30",
+   "end": "2027-05-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Adelaide",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 138.6,
+    "latitude": -34.928,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://tastingaustralia.com.au",
+   "evidence": [
+    {
+     "url": "https://tastingaustralia.com.au/news/pull-up-a-chair-at-tasting-australia-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/tasting-australia/"
+  },
+  {
    "id": "f3b5b337-7530-5b48-8b80-581ee71a5e09",
    "eventId": "14451c61-4054-54a9-8fce-bbda9242a2c0",
    "slug": "tomorrowland-brasil",
@@ -3652,6 +4720,92 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/tomorrowland-brasil/"
+  },
+  {
+   "id": "f6e29cf1-0c4f-5a3c-8829-9e3ec2942dfb",
+   "eventId": "1766e51d-4f06-520a-859b-00fef8f4f7a2",
+   "slug": "f1-miami-grand-prix",
+   "name": "Miami Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "street-circuit"
+   ],
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Miami Gardens",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -80.239,
+    "latitude": 25.958,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/miami",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-miami-grand-prix/"
+  },
+  {
+   "id": "462a3f0a-8df8-5f1c-8b8b-697a8c9331f7",
+   "eventId": "689cf072-41ad-5230-80c8-e124edd3597a",
+   "slug": "formula-e-monaco-e-prix",
+   "name": "Monaco E-Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-e",
+    "electric-racing",
+    "street-circuit"
+   ],
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Monaco",
+    "country": "MC",
+    "countryName": "Monaco",
+    "longitude": 7.428,
+    "latitude": 43.732,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fiaformulae.com/en",
+   "evidence": [
+    {
+     "url": "https://fiaformulae.com/en/news/1081405",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/formula-e-monaco-e-prix/"
   },
   {
    "id": "82b098f2-2652-5c6d-80ec-64f20157b89f",
@@ -3715,7 +4869,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "New York",
     "country": "US",
@@ -3732,8 +4886,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/met-gala/"
@@ -3779,6 +4933,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/welcome-to-rockville/"
+  },
+  {
+   "id": "9b7d4cc4-3173-53ca-8810-793c27bf0de3",
+   "eventId": "e8183eb6-2ea3-58f8-825e-a6fe1254ed96",
+   "slug": "motogp-spain-jerez",
+   "name": "MotoGP Spanish Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "motogp",
+    "motorcycle-racing",
+    "grand-prix"
+   ],
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Jerez de la Frontera",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -6.033,
+    "latitude": 36.708,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.motogp.com/en/calendar",
+   "evidence": [
+    {
+     "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/motogp-spain-jerez/"
   },
   {
    "id": "bc482b4c-1fc0-59ee-8f8f-90c3ee839f63",
@@ -3908,6 +5105,49 @@
    "page": "https://civ.fm/arts/art-design/venice-architecture-biennale/"
   },
   {
+   "id": "8cdacdf3-1b8d-54b4-8e8d-bca9450ca06e",
+   "eventId": "82a29c6c-dc18-55ba-84ff-53649008fdff",
+   "slug": "sumo-natsu-basho",
+   "name": "Grand Sumo May Tournament (Natsu Basho)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "sumo",
+    "wrestling",
+    "grand tournament"
+   ],
+   "start": "2027-05-09",
+   "end": "2027-05-23",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.793,
+    "latitude": 35.697,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sumo.or.jp/En/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Honbasho",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/sumo-natsu-basho/"
+  },
+  {
    "id": "ea5787ec-d5d4-542d-8080-2812482adf16",
    "eventId": "a149d7b6-3117-527d-82ec-cb5eabcf2bfe",
    "slug": "australian-fashion-week",
@@ -3926,7 +5166,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Sydney",
     "country": "AU",
@@ -3944,8 +5184,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/australian-fashion-week/"
@@ -4119,6 +5359,49 @@
    "page": "https://civ.fm/music/festivals/sonic-temple/"
   },
   {
+   "id": "29f1945d-2ca6-5f17-8c3c-ee46467ab5c8",
+   "eventId": "67b24521-03c3-558e-86eb-86cdaa782e55",
+   "slug": "motogp-france",
+   "name": "MotoGP French Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "motogp",
+    "motorcycle-racing",
+    "grand-prix"
+   ],
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Le Mans",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 0.208,
+    "latitude": 47.943,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.motogp.com/en/calendar",
+   "evidence": [
+    {
+     "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/motogp-france/"
+  },
+  {
    "id": "e6cd2398-6593-53c1-8706-e763161cce68",
    "eventId": "70214fbe-2685-507d-8051-7ab4553987d0",
    "slug": "tefaf-new-york",
@@ -4284,6 +5567,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/melbourne-design-week/"
+  },
+  {
+   "id": "27a870e4-e347-52e6-8549-a9ef2c0215bb",
+   "eventId": "4e31e7ef-08bc-5818-86e8-525d2c1a3d79",
+   "slug": "f1-canada-grand-prix",
+   "name": "Canadian Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Montreal",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -73.53,
+    "latitude": 45.504,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/canada",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-canada-grand-prix/"
   },
   {
    "id": "62b07fb6-b94a-507e-8f36-95689059fa1b",
@@ -4455,6 +5781,49 @@
    "page": "https://civ.fm/sport/endurance/rio-marathon/"
   },
   {
+   "id": "eb5a84b1-7600-56de-8186-2269a2749999",
+   "eventId": "9c1c2288-299f-53ce-8977-a7139478f772",
+   "slug": "nurburgring-24-hours",
+   "name": "Nürburgring 24 Hours",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "endurance-racing",
+    "gt-racing",
+    "touring-cars"
+   ],
+   "start": "2027-05-27",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Nürburg",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.941,
+    "latitude": 50.331,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.nuerburgring.de/en",
+   "evidence": [
+    {
+     "url": "https://www.nuerburgring.de/en/news.html?n=572",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/nurburgring-24-hours/"
+  },
+  {
    "id": "5140a6cb-242d-5f67-801d-5de19276292d",
    "eventId": "e06a4d56-5469-5f48-8b0e-5b884f9b03b1",
    "slug": "vivid-sydney",
@@ -4496,6 +5865,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/vivid-sydney/"
+  },
+  {
+   "id": "c73fd3c0-94d5-5f79-8bde-cebdc172bda4",
+   "eventId": "e1a30966-cd8d-50ed-8180-17a6095bdb1f",
+   "slug": "motogp-italy-mugello",
+   "name": "MotoGP Italian Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "motogp",
+    "motorcycle-racing",
+    "grand-prix"
+   ],
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Scarperia e San Piero",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 11.372,
+    "latitude": 43.999,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.motogp.com/en/calendar",
+   "evidence": [
+    {
+     "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/motogp-italy-mugello/"
   },
   {
    "id": "f2c14a40-9f28-5af3-84d6-7b2dd7a50f66",
@@ -4623,6 +6035,177 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/movement/"
+  },
+  {
+   "id": "e069af99-1021-58db-8a3d-fdededb39ca2",
+   "eventId": "4c925651-5663-5a0a-80a0-ff1e7dd0c895",
+   "slug": "formula-e-london-e-prix",
+   "name": "London E-Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-e",
+    "electric-racing",
+    "circuit-racing"
+   ],
+   "start": "2027-05-29",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Fawkham",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": 0.26,
+    "latitude": 51.357,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fiaformulae.com/en",
+   "evidence": [
+    {
+     "url": "https://fiaformulae.com/en/news/1081405",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/formula-e-london-e-prix/"
+  },
+  {
+   "id": "dbf10e63-7eef-57d0-8461-aa94fdcaf7f4",
+   "eventId": "9262d63a-c8d4-5a79-8f0f-1835e45c3e4b",
+   "slug": "indianapolis-500",
+   "name": "Indianapolis 500",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "indycar",
+    "oval-racing",
+    "open-wheel"
+   ],
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Indianapolis",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -86.235,
+    "latitude": 39.796,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.indycar.com",
+   "evidence": [
+    {
+     "url": "https://www.indycar.com/news/2026/08/08-12-early-2027-sked",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/indianapolis-500/"
+  },
+  {
+   "id": "762de210-b3fc-5cc8-84af-612a530c3650",
+   "eventId": "f78945ba-28a3-5f22-8b45-27fdc2cd5eb8",
+   "slug": "isle-of-man-tt",
+   "name": "Isle of Man TT",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "motorcycle-racing",
+    "road-racing",
+    "time-trial"
+   ],
+   "start": "2027-05-31",
+   "end": "2027-06-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Douglas",
+    "country": "IM",
+    "countryName": "Isle of Man",
+    "longitude": -4.478,
+    "latitude": 54.15,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.iomttraces.com",
+   "evidence": [
+    {
+     "url": "https://www.iomttraces.com/latest/news/tt-2027-dates-isle-of-man-tt-races/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/isle-of-man-tt/"
+  },
+  {
+   "id": "77ceaeb4-285f-5152-812e-aaa818f1ef44",
+   "eventId": "b3f21c08-86d5-5804-8e54-25ce14059961",
+   "slug": "coopers-hill-cheese-rolling",
+   "name": "Cooper's Hill Cheese-Rolling",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "cheese rolling",
+    "downhill race",
+    "folk tradition"
+   ],
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Brockworth",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -2.158,
+    "latitude": 51.83,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.gov.uk/bank-holidays",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/coopers-hill-cheese-rolling/"
   },
   {
    "id": "9bd16b4a-97ad-5e00-8208-5d01dd7ffc0d",
@@ -4797,6 +6380,92 @@
    "page": "https://civ.fm/music/festivals/governors-ball/"
   },
   {
+   "id": "865f3579-c43e-5eb0-8a1c-fafda4ae7029",
+   "eventId": "b8d5907c-a326-5bee-89ca-0d45092d38e7",
+   "slug": "f1-monaco-grand-prix",
+   "name": "Monaco Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "street-circuit"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Monte Carlo",
+    "country": "MC",
+    "countryName": "Monaco",
+    "longitude": 7.428,
+    "latitude": 43.732,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/monaco",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-monaco-grand-prix/"
+  },
+  {
+   "id": "8c5ad333-7679-5dd8-801a-be81edef7691",
+   "eventId": "c9b57d2e-9de1-5445-884b-6346976e1738",
+   "slug": "cotswold-olimpick-games",
+   "name": "Cotswold Olimpick Games",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "shin kicking",
+    "rural games",
+    "folk tradition"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-04",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Chipping Campden",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.8,
+    "latitude": 52.05,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.olimpickgames.co.uk/",
+   "evidence": [
+    {
+     "url": "https://www.olimpickgames.co.uk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/cotswold-olimpick-games/"
+  },
+  {
    "id": "e61b01d4-f903-5af6-891f-867a84e60190",
    "eventId": "d5e1a1b6-5c4f-5ea7-88cf-fc4e938c5340",
    "slug": "we-love-green",
@@ -4913,8 +6582,8 @@
    "officialUrl": "https://www.biennial.com/",
    "evidence": [
     {
-     "url": "https://www.e-flux.com/announcements/6787883/the-age-of-magical-thinking",
-     "kind": "press",
+     "url": "https://www.biennial.com/",
+     "kind": "official",
      "supports": [
       "dates"
      ],
@@ -4961,7 +6630,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -5027,7 +6696,7 @@
    "start": "2027-06-09",
    "end": "2027-06-20",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -5137,6 +6806,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/3daysofdesign/"
+  },
+  {
+   "id": "efb76fa0-8f29-5a9c-89a3-15e26ad3a2a8",
+   "eventId": "4ed7b6a6-8ab9-57e1-8e1f-6154ea72d0c2",
+   "slug": "24-hours-of-le-mans",
+   "name": "24 Hours of Le Mans",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "endurance-racing",
+    "sports-cars",
+    "wec"
+   ],
+   "start": "2027-06-09",
+   "end": "2027-06-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Le Mans",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 0.208,
+    "latitude": 47.943,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.24h-lemans.com/en",
+   "evidence": [
+    {
+     "url": "https://www.24h-lemans.com/en/news/95th-24-hours-of-le-mans-see-you-on-9-13-june-2027-60819",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/24-hours-of-le-mans/"
   },
   {
    "id": "5c24ad7c-579f-59b2-87e3-855623bbadca",
@@ -5308,6 +7020,49 @@
    "page": "https://civ.fm/arts/art-design/documenta/"
   },
   {
+   "id": "af7bddc4-8a04-5c46-89af-6ba6c2d9c54a",
+   "eventId": "91e6919b-2700-5787-82b3-ee7488606d4a",
+   "slug": "man-versus-horse-marathon",
+   "name": "Man versus Horse Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "endurance race",
+    "trail running",
+    "horse racing"
+   ],
+   "start": "2027-06-12",
+   "end": "2027-06-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Llanwrtyd Wells",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -3.638,
+    "latitude": 52.107,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.green-events.co.uk/",
+   "evidence": [
+    {
+     "url": "https://www.green-events.co.uk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/man-versus-horse-marathon/"
+  },
+  {
    "id": "99d762ae-1cde-59c7-8f27-ecef6e673482",
    "eventId": "5de2047a-3ea4-50cb-878b-7984dc466114",
    "slug": "skulptur-projekte-muenster",
@@ -5367,7 +7122,7 @@
    "start": "2027-06-13",
    "end": "2027-06-19",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -5453,7 +7208,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Florence",
     "country": "IT",
@@ -5471,8 +7226,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/pitti-uomo-112/"
@@ -5733,6 +7488,48 @@
    "page": "https://civ.fm/music/festivals/mawazine/"
   },
   {
+   "id": "544099bd-e55d-5fd6-8880-088f5337ddb2",
+   "eventId": "9c40e3a6-d4d1-5ef4-855e-e063ed2ec31e",
+   "slug": "food-and-wine-classic-in-aspen",
+   "name": "Food & Wine Classic in Aspen",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "food",
+    "chefs"
+   ],
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Aspen",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -106.824,
+    "latitude": 39.191,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://aspenchamber.org/events/food-wine-classic",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/food-and-wine-classic-in-aspen/"
+  },
+  {
    "id": "5f6f2664-04ad-5dc2-836e-f73d5e985db1",
    "eventId": "82e39043-d598-53b1-8e8c-e1e24a7bec1d",
    "slug": "pinkpop",
@@ -5775,6 +7572,49 @@
    "page": "https://civ.fm/music/festivals/pinkpop/"
   },
   {
+   "id": "d8c938fd-8a45-57bc-8150-6f4f1619b3fc",
+   "eventId": "a801ed6d-e76f-5935-8a1b-40d8d8a0b3f4",
+   "slug": "f1-portugal-grand-prix",
+   "name": "Portuguese Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Portimão",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -8.627,
+    "latitude": 37.23,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/portugal",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-portugal-grand-prix/"
+  },
+  {
    "id": "e3fdcde2-e9e6-532c-8315-065e9020c280",
    "eventId": "45f2228e-c89f-5cdb-8e62-efbbe888b109",
    "slug": "milan-fashion-week-mens-ss28",
@@ -5793,7 +7633,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Milan",
     "country": "IT",
@@ -5811,8 +7651,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/milan-fashion-week-mens-ss28/"
@@ -5836,7 +7676,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Paris",
     "country": "FR",
@@ -5854,8 +7694,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/paris-fashion-week-menswear-ss28/"
@@ -6074,6 +7914,48 @@
    "page": "https://civ.fm/music/festivals/electric-forest/"
   },
   {
+   "id": "f64332ea-ef8d-595a-8a18-435d9b5982fe",
+   "eventId": "eef77834-88ee-553e-81f8-d84b4422a565",
+   "slug": "calcio-storico-fiorentino",
+   "name": "Calcio Storico Fiorentino Final",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "historic football",
+    "folk tradition",
+    "costume parade"
+   ],
+   "start": "2027-06-24",
+   "end": "2027-06-24",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Florence",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 11.262,
+    "latitude": 43.769,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Calcio_storico_fiorentino",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/calcio-storico-fiorentino/"
+  },
+  {
    "id": "8b91cb8d-7122-528c-8064-c238a72cdd54",
    "eventId": "44ce4d13-bde4-5ada-86e8-601d3ca1635d",
    "slug": "montreal-international-jazz-festival",
@@ -6115,6 +7997,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/montreal-international-jazz-festival/"
+  },
+  {
+   "id": "b7b0c7f8-38e3-57d5-8984-ae8b34d22e40",
+   "eventId": "06d4ff01-fe9f-5147-8c17-046521f8854d",
+   "slug": "motogp-netherlands-assen",
+   "name": "MotoGP Dutch TT",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "motogp",
+    "motorcycle-racing",
+    "grand-prix"
+   ],
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Assen",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 6.524,
+    "latitude": 52.959,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.motogp.com/en/calendar",
+   "evidence": [
+    {
+     "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/motogp-netherlands-assen/"
   },
   {
    "id": "d7c248b2-d717-57b6-8a43-67247f6cd30a",
@@ -6242,6 +8167,48 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/ironman-frankfurt/"
+  },
+  {
+   "id": "33f0e7d9-5bea-50f5-831b-40772ff2047f",
+   "eventId": "e7ccfd58-63dd-54c4-8bb8-d0233145841a",
+   "slug": "haro-wine-battle",
+   "name": "Haro Wine Battle",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "tradition",
+    "festival"
+   ],
+   "start": "2027-06-29",
+   "end": "2027-06-29",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Haro",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -2.847,
+    "latitude": 42.577,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.spain.info/en/que-quieres/agenda/fiestas/rioja_la/batalla_del_vino.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/haro-wine-battle/"
   },
   {
    "id": "4450069e-d76f-5c7f-8999-75ea4ec32ee1",
@@ -6372,6 +8339,49 @@
    "page": "https://civ.fm/music/festivals/exit-festival/"
   },
   {
+   "id": "1c136674-73c2-5662-8c14-d41a74c6a4fd",
+   "eventId": "e9f7b6b1-fdef-5fc6-8dec-b81db9ad45b0",
+   "slug": "hakata-gion-yamakasa",
+   "name": "Hakata Gion Yamakasa",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "float race",
+    "shrine festival",
+    "team race"
+   ],
+   "start": "2027-07-01",
+   "end": "2027-07-15",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Fukuoka",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 130.411,
+    "latitude": 33.593,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.hakatayamakasa.com/",
+   "evidence": [
+    {
+     "url": "https://www.hakatayamakasa.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/hakata-gion-yamakasa/"
+  },
+  {
    "id": "612e0635-120c-5bd4-86a5-47262ab6d9dc",
    "eventId": "6bbb839c-68c4-5718-80bb-811f23d36c07",
    "slug": "berlin-fashion-week-ss28",
@@ -6408,7 +8418,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -6501,6 +8511,91 @@
    "page": "https://civ.fm/music/festivals/essence-festival-of-culture/"
   },
   {
+   "id": "159b6fea-a242-5950-829a-84160ad103e6",
+   "eventId": "6afb0872-ad45-523a-83f4-fb6cbf6603b5",
+   "slug": "f1-british-grand-prix",
+   "name": "British Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Silverstone",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -1.014,
+    "latitude": 52.072,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/great-britain",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-british-grand-prix/"
+  },
+  {
+   "id": "571410e5-8a90-5840-853a-20252af8baae",
+   "eventId": "fa866563-c518-51b5-8d6f-fef7c4d68708",
+   "slug": "kirkpinar-oil-wrestling",
+   "name": "Kırkpınar Oil Wrestling",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "oil wrestling",
+    "traditional wrestling",
+    "folk festival"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Edirne",
+    "country": "TR",
+    "countryName": "Türkiye",
+    "longitude": 26.56,
+    "latitude": 41.68,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/K%C4%B1rkp%C4%B1nar",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/kirkpinar-oil-wrestling/"
+  },
+  {
    "id": "6df2e681-8dd3-5c14-8f02-47dcd8c2d223",
    "eventId": "732efa01-4829-5e77-8be5-3fc3f2c24178",
    "slug": "eurockeennes",
@@ -6542,6 +8637,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/eurockeennes/"
+  },
+  {
+   "id": "78a824f7-a38f-5593-8cf4-9e384d8fa092",
+   "eventId": "df6d37e3-4317-5fc9-81d6-7195d70040c0",
+   "slug": "wife-carrying-world-championships",
+   "name": "Wife Carrying World Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "wife carrying",
+    "novelty sport",
+    "world championship"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sonkajärvi",
+    "country": "FI",
+    "countryName": "Finland",
+    "longitude": 27.52,
+    "latitude": 63.67,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://eukonkanto.fi/en/",
+   "evidence": [
+    {
+     "url": "https://eukonkanto.fi/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/wife-carrying-world-championships/"
   },
   {
    "id": "94660511-fdff-52ea-8c27-52d159be4eba",
@@ -6587,6 +8725,49 @@
    "page": "https://civ.fm/music/festivals/montreux-jazz-festival/"
   },
   {
+   "id": "a913df1c-39f9-51b2-8895-ac49060224f5",
+   "eventId": "0096a9b3-ecdc-58d2-877f-ebc0a2fdc0a0",
+   "slug": "knysna-oyster-festival",
+   "name": "Knysna Oyster Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "seafood",
+    "oysters",
+    "festival"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Knysna",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 23.048,
+    "latitude": -34.036,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.knysnaoysterfestival.co.za",
+   "evidence": [
+    {
+     "url": "https://www.sa-venues.com/events/gardenroute/knysna-oyster-festival/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/knysna-oyster-festival/"
+  },
+  {
    "id": "c5c3bb2b-189a-525f-8a9c-5da260b57a88",
    "eventId": "dca97703-bc8a-5f87-8524-31058c18fe88",
    "slug": "karlovy-vary-film-festival",
@@ -6628,6 +8809,48 @@
     }
    ],
    "page": "https://civ.fm/arts/film/karlovy-vary-film-festival/"
+  },
+  {
+   "id": "e777bae7-0c69-5a9b-86e5-d8f695b9e3aa",
+   "eventId": "410b2b21-3279-521e-8efa-6cf8b47c90de",
+   "slug": "palio-di-siena-provenzano",
+   "name": "Palio di Siena (Palio di Provenzano)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "horse race",
+    "palio",
+    "medieval tradition"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-02",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Siena",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 11.331,
+    "latitude": 43.318,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Palio_di_Siena",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/palio-di-siena-provenzano/"
   },
   {
    "id": "fd9f637b-0af8-5fe5-899d-ef92e9f33914",
@@ -6816,7 +9039,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Paris",
     "country": "FR",
@@ -6834,11 +9057,140 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/paris-haute-couture-week-fw27/"
+  },
+  {
+   "id": "b8da7abc-19e8-5d3d-89f0-d9da154c5919",
+   "eventId": "5a329f97-87ad-5c8f-83df-57c95e30fa90",
+   "slug": "pizza-village-napoli",
+   "name": "Pizza Village Napoli",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "pizza",
+    "food",
+    "festival"
+   ],
+   "start": "2027-07-06",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Naples",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 14.249,
+    "latitude": 40.836,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.pizzavillage.it",
+   "evidence": [
+    {
+     "url": "https://www.visititaly.eu/exhibitions-events-and-shows/pizza-village-2026-pozzuoli-naples",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/pizza-village-napoli/"
+  },
+  {
+   "id": "900e30ab-f052-5d7b-8b11-e35d15aaac14",
+   "eventId": "54d3dbf6-6b2c-5787-82de-5516323f137a",
+   "slug": "bordeaux-fete-le-vin",
+   "name": "Bordeaux Fête le Vin",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "tasting",
+    "tall ships"
+   ],
+   "start": "2027-07-07",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bordeaux",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": -0.58,
+    "latitude": 44.841,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.bordeaux-fete-le-vin.com/",
+   "evidence": [
+    {
+     "url": "https://www.france.fr/fr/evenement/bordeaux-fete-vin/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/bordeaux-fete-le-vin/"
+  },
+  {
+   "id": "93728e98-da0b-5d6d-89c2-a0c1d3c62ff3",
+   "eventId": "104fd49c-11b0-57f5-89c6-da47708dcc53",
+   "slug": "taste-of-chicago",
+   "name": "Taste of Chicago",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "food",
+    "street food",
+    "festival"
+   ],
+   "start": "2027-07-07",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Chicago",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -87.619,
+    "latitude": 41.883,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.chicago.gov/taste",
+   "evidence": [
+    {
+     "url": "https://www.choosechicago.com/events-and-shows/festivals-and-special-events/taste-of-chicago/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/taste-of-chicago/"
   },
   {
    "id": "d83d1490-5eab-5ca6-85e5-27750637035c",
@@ -6966,6 +9318,92 @@
      "dateFound": false
     }
    ]
+  },
+  {
+   "id": "81d1607b-97fa-5af1-807c-530fe05d04ee",
+   "eventId": "81e385b9-9737-5527-847b-4e9643ece6f1",
+   "slug": "grandfather-mountain-highland-games",
+   "name": "Grandfather Mountain Highland Games",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "highland games",
+    "heavy athletics",
+    "clan gathering"
+   ],
+   "start": "2027-07-08",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Linville",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -81.83,
+    "latitude": 36.09,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.gmhg.org/",
+   "evidence": [
+    {
+     "url": "https://www.gmhg.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/grandfather-mountain-highland-games/"
+  },
+  {
+   "id": "8483f550-d30b-52ee-83fd-721875bc2c76",
+   "eventId": "ad786426-018d-5147-8440-a0f5c0b050ac",
+   "slug": "wrc-rally-italia-rome",
+   "name": "Rally d'Italia",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "wrc",
+    "rally",
+    "stage-rally"
+   ],
+   "start": "2027-07-08",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rome",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 12.483,
+    "latitude": 41.893,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.wrc.com/en/calendar",
+   "evidence": [
+    {
+     "url": "https://www.wrc.com/en/calendar",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/wrc-rally-italia-rome/"
   },
   {
    "id": "c583ca9a-c637-570d-87de-c7d3f53ee99f",
@@ -7266,6 +9704,92 @@
    "page": "https://civ.fm/music/festivals/ruisrock/"
   },
   {
+   "id": "e85b0364-28f1-56d8-859b-fe5c4ee7d7c5",
+   "eventId": "e28d028b-5870-5b6b-879b-c5e829a0d2c9",
+   "slug": "calgary-stampede",
+   "name": "Calgary Stampede",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "rodeo",
+    "chuckwagon racing",
+    "exhibition"
+   ],
+   "start": "2027-07-09",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Calgary",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -114.05,
+    "latitude": 51.04,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.calgarystampede.com/",
+   "evidence": [
+    {
+     "url": "https://www.calgarystampede.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/calgary-stampede/"
+  },
+  {
+   "id": "f64120f5-9532-52f7-801d-9b0e4bea2139",
+   "eventId": "4d0534a9-a0a6-59ea-88c4-306d22229b6d",
+   "slug": "f1-austria-grand-prix",
+   "name": "Austrian Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Spielberg",
+    "country": "AT",
+    "countryName": "Austria",
+    "longitude": 14.764,
+    "latitude": 47.222,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/austria",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-austria-grand-prix/"
+  },
+  {
    "id": "105b17de-f441-57fd-8d87-981f5f96489f",
    "eventId": "72dda97a-c556-56a0-8348-651908a69361",
    "slug": "parklife",
@@ -7307,6 +9831,91 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/parklife/"
+  },
+  {
+   "id": "ad0f56ee-f277-5fff-8105-9419546f02e8",
+   "eventId": "ea7fb5a9-4942-5562-8143-81f694e655cd",
+   "slug": "naadam",
+   "name": "Naadam",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "wrestling",
+    "horse racing",
+    "archery"
+   ],
+   "start": "2027-07-11",
+   "end": "2027-07-13",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Ulaanbaatar",
+    "country": "MN",
+    "countryName": "Mongolia",
+    "longitude": 106.92,
+    "latitude": 47.9,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Naadam",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/naadam/"
+  },
+  {
+   "id": "c124b87b-f9ba-5a88-83ad-497c210a0d8f",
+   "eventId": "88f45f26-2552-5e45-8342-441ea35ca5d0",
+   "slug": "sumo-nagoya-basho",
+   "name": "Grand Sumo July Tournament (Nagoya Basho)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "sumo",
+    "wrestling",
+    "grand tournament"
+   ],
+   "start": "2027-07-11",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Nagoya",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 136.9,
+    "latitude": 35.19,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sumo.or.jp/En/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Honbasho",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/sumo-nagoya-basho/"
   },
   {
    "id": "2d48c6fb-35a0-59f5-884d-06cbaed9d2c3",
@@ -7351,6 +9960,49 @@
     }
    ],
    "page": "https://civ.fm/arts/film/fantasia-film-festival/"
+  },
+  {
+   "id": "3be91ffa-0d3b-5c53-88d5-f7c78eedecaa",
+   "eventId": "4e92baeb-f780-5730-827e-cd609942b2f7",
+   "slug": "goodwood-festival-of-speed",
+   "name": "Goodwood Festival of Speed",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "hillclimb",
+    "car-show",
+    "historic-racing"
+   ],
+   "start": "2027-07-15",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Chichester",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.739,
+    "latitude": 50.872,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.goodwood.com/motorsport/festival-of-speed/",
+   "evidence": [
+    {
+     "url": "https://www.goodwood.com/grr/event-coverage/festival-of-speed/2027-fos-dates-revealed/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/goodwood-festival-of-speed/"
   },
   {
    "id": "557ff589-13b5-5687-8bd0-c48958b6c54c",
@@ -7567,6 +10219,47 @@
    ]
   },
   {
+   "id": "d53ff217-a820-502a-8ef4-4db0cd9ea262",
+   "eventId": "7f22cd1b-9b56-51d4-8b41-650860daf497",
+   "slug": "qingdao-international-beer-festival",
+   "name": "Qingdao International Beer Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "beer",
+    "festival"
+   ],
+   "start": "2027-07-16",
+   "end": "2027-08-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Qingdao",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 120.378,
+    "latitude": 36.066,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.people.cn/n3/2026/0718/c90000-20479302.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/qingdao-international-beer-festival/"
+  },
+  {
    "id": "d704d76c-88d4-5425-8094-3d42bf4bd921",
    "eventId": "a2f3ec41-bac0-5c43-801b-daee78f5934f",
    "slug": "tomorrowland",
@@ -7739,6 +10432,49 @@
    "page": "https://civ.fm/music/festivals/colours-of-ostrava/"
   },
   {
+   "id": "c02dba31-d6ce-5bc3-8e04-80c7f5139e51",
+   "eventId": "ed288826-4475-521f-8720-4997c6251ea5",
+   "slug": "lumberjack-world-championships",
+   "name": "Lumberjack World Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "lumberjack sports",
+    "log rolling",
+    "wood chopping"
+   ],
+   "start": "2027-07-22",
+   "end": "2027-07-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Hayward",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -91.48,
+    "latitude": 46.01,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lumberjackworldchampionships.com/",
+   "evidence": [
+    {
+     "url": "https://www.lumberjackworldchampionships.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/lumberjack-world-championships/"
+  },
+  {
    "id": "02de225f-597a-56c5-8ec8-1f405e9d5fc1",
    "eventId": "3d0f609f-e302-50b4-80c0-3597acec8101",
    "slug": "newport-folk-festival",
@@ -7779,6 +10515,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/newport-folk-festival/"
+  },
+  {
+   "id": "0aa21841-cffa-5c11-88fd-940d24c1390d",
+   "eventId": "e98184dd-19ff-5f86-8063-6bdfa8a64a97",
+   "slug": "cheyenne-frontier-days",
+   "name": "Cheyenne Frontier Days",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "rodeo",
+    "western heritage",
+    "concerts"
+   ],
+   "start": "2027-07-23",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Cheyenne",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -104.835,
+    "latitude": 41.155,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://cfdrodeo.com/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Cheyenne_Frontier_Days",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/cheyenne-frontier-days/"
   },
   {
    "id": "2b3b52cb-1e14-561b-876b-2c14e881a4fd",
@@ -7824,6 +10603,92 @@
    "page": "https://civ.fm/music/festivals/fuji-rock-festival/"
   },
   {
+   "id": "7171797e-8f67-555b-858c-d3691d5b6337",
+   "eventId": "2e6242b2-f1e2-59ab-8809-018a1dd68e9d",
+   "slug": "gilroy-garlic-festival",
+   "name": "Gilroy Garlic Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "food",
+    "garlic",
+    "festival"
+   ],
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Gilroy",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -121.563,
+    "latitude": 37.007,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://gilroygarlicfestival.com",
+   "evidence": [
+    {
+     "url": "https://gilroygarlicfestival.com/faqs/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/gilroy-garlic-festival/"
+  },
+  {
+   "id": "cfdd5f65-540d-551e-8801-8f629a096c31",
+   "eventId": "26ef66b0-27a7-5594-857c-44beab33d8fa",
+   "slug": "f1-belgium-grand-prix",
+   "name": "Belgian Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Stavelot",
+    "country": "BE",
+    "countryName": "Belgium",
+    "longitude": 5.97,
+    "latitude": 50.437,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/belgium",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-belgium-grand-prix/"
+  },
+  {
    "id": "fa8f6b88-2ecc-5b62-8ec3-ea4750d5c9d0",
    "eventId": "ea346dcf-70fd-5667-8ff1-dfe00305b13e",
    "slug": "shambhala-music-festival",
@@ -7864,6 +10729,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/shambhala-music-festival/"
+  },
+  {
+   "id": "f567de48-1b8d-5f1e-879b-7458c4b0a4fd",
+   "eventId": "b352ab96-2fb0-599a-8655-63076e8b932c",
+   "slug": "formula-e-tokyo-e-prix",
+   "name": "Tokyo E-Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-e",
+    "electric-racing",
+    "street-circuit"
+   ],
+   "start": "2027-07-24",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.798,
+    "latitude": 35.632,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fiaformulae.com/en",
+   "evidence": [
+    {
+     "url": "https://fiaformulae.com/en/news/1081405",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/formula-e-tokyo-e-prix/"
   },
   {
    "id": "28563ffd-7b83-5d25-8a6d-2d8ea127f338",
@@ -8079,6 +10987,49 @@
    "page": "https://civ.fm/music/festivals/incheon-pentaport-rock-festival/"
   },
   {
+   "id": "e605e7aa-7b0c-5694-889c-0beb88d071cb",
+   "eventId": "e569d602-38ee-54d5-8153-e497b86333f6",
+   "slug": "f1-hungary-grand-prix",
+   "name": "Hungarian Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Mogyoród",
+    "country": "HU",
+    "countryName": "Hungary",
+    "longitude": 19.25,
+    "latitude": 47.583,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/hungary",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-hungary-grand-prix/"
+  },
+  {
    "id": "e7438398-21ab-58cd-8163-aa1829de1973",
    "eventId": "0288a84c-3373-5503-855f-1db03eaad2cd",
    "slug": "newport-jazz-festival",
@@ -8156,11 +11107,54 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
    "page": "https://civ.fm/arts/fashion/copenhagen-fashion-week-ss28/"
+  },
+  {
+   "id": "769df44e-1199-5bba-88cc-39d06dc8ebfc",
+   "eventId": "e9ec165f-9b09-5a94-8151-cf3e57d8ebda",
+   "slug": "maine-lobster-festival",
+   "name": "Maine Lobster Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "seafood",
+    "lobster",
+    "festival"
+   ],
+   "start": "2027-08-04",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rockland",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -69.109,
+    "latitude": 44.105,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mainelobsterfestival.com",
+   "evidence": [
+    {
+     "url": "https://mainelobsterfestival.com/about/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/maine-lobster-festival/"
   },
   {
    "id": "93825d7b-4604-59aa-8757-8833d6030939",
@@ -8634,6 +11628,48 @@
    "page": "https://civ.fm/music/festivals/summer-sonic/"
   },
   {
+   "id": "303a24a1-6440-51c1-8c0f-8275f571def1",
+   "eventId": "9a213136-cf4c-5c7e-8cc9-a3d2404bd48e",
+   "slug": "palio-di-siena-assunta",
+   "name": "Palio di Siena (Palio dell'Assunta)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "horse race",
+    "palio",
+    "medieval tradition"
+   ],
+   "start": "2027-08-16",
+   "end": "2027-08-16",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Siena",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 11.331,
+    "latitude": 43.318,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Palio_di_Siena",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/palio-di-siena-assunta/"
+  },
+  {
    "id": "8eab8ded-968d-5942-81ee-106055ca586d",
    "eventId": "dba8550f-1b9c-541e-8b16-e678c4344fec",
    "slug": "pukkelpop",
@@ -8806,6 +11842,49 @@
    "page": "https://civ.fm/music/festivals/all-points-east/"
   },
   {
+   "id": "cdd09084-b6e5-5d39-89c1-72edb5fa8c0e",
+   "eventId": "8ecb3580-9852-525f-89ef-f6955bc15665",
+   "slug": "henley-on-todd-regatta",
+   "name": "Henley-on-Todd Regatta",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "dry river regatta",
+    "novelty race",
+    "outback"
+   ],
+   "start": "2027-08-21",
+   "end": "2027-08-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Alice Springs",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 133.88,
+    "latitude": -23.7,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://henleyontodd.com.au/",
+   "evidence": [
+    {
+     "url": "https://henleyontodd.com.au/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/henley-on-todd-regatta/"
+  },
+  {
    "id": "d7f54286-f9fc-535c-8a0a-816c2f2c90e4",
    "eventId": "371a6e98-9ecd-5af6-8085-7df56fc86493",
    "slug": "utmb-mont-blanc",
@@ -8849,6 +11928,91 @@
    "page": "https://civ.fm/sport/endurance/utmb-mont-blanc/"
   },
   {
+   "id": "024f52dc-99b2-56f0-8555-5ed8d50aaea5",
+   "eventId": "0fe5a536-f7c9-5b33-80e4-fc4ab8d172e1",
+   "slug": "la-tomatina",
+   "name": "La Tomatina",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "food fight",
+    "tomato",
+    "tradition"
+   ],
+   "start": "2027-08-25",
+   "end": "2027-08-25",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Buñol",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -0.791,
+    "latitude": 39.419,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://icalendario.net/fiestas-populares/tomatina",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/la-tomatina/"
+  },
+  {
+   "id": "d77bc4b7-4bb9-580d-8e10-6252178d2474",
+   "eventId": "af3834f9-9b8f-598a-8af8-3665faf1a81c",
+   "slug": "air-guitar-world-championships",
+   "name": "Air Guitar World Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "air guitar",
+    "novelty competition",
+    "world championship"
+   ],
+   "start": "2027-08-25",
+   "end": "2027-08-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Oulu",
+    "country": "FI",
+    "countryName": "Finland",
+    "longitude": 25.47,
+    "latitude": 65.01,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://airguitarworldchampionships.com/",
+   "evidence": [
+    {
+     "url": "https://airguitarworldchampionships.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/air-guitar-world-championships/"
+  },
+  {
    "id": "ed76d9f1-e5d8-5b09-8b5d-4afb03cba8fe",
    "eventId": "f3ff91c2-7f86-5bfc-8797-0549e159b62a",
    "slug": "rock-en-seine",
@@ -8889,6 +12053,92 @@
      "dateFound": false
     }
    ]
+  },
+  {
+   "id": "04b3af41-d124-55a1-8728-bc9fd37bf7a4",
+   "eventId": "1c361bfb-5e0c-5ad6-8182-35c4d35825bd",
+   "slug": "wrc-rally-us",
+   "name": "Rally US",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "wrc",
+    "rally",
+    "stage-rally"
+   ],
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Knoxville",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -83.921,
+    "latitude": 35.96,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.wrc.com/en/calendar",
+   "evidence": [
+    {
+     "url": "https://www.wrc.com/en/calendar",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/wrc-rally-us/"
+  },
+  {
+   "id": "077f240a-e333-5be0-8b37-e0221a9218c6",
+   "eventId": "6676a497-2113-5c24-87c0-2173cb5bb698",
+   "slug": "cowal-highland-gathering",
+   "name": "Cowal Highland Gathering",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "highland games",
+    "pipe bands",
+    "highland dancing"
+   ],
+   "start": "2027-08-26",
+   "end": "2027-08-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Dunoon",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -4.93,
+    "latitude": 55.95,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.cowalgathering.com/",
+   "evidence": [
+    {
+     "url": "https://www.cowalgathering.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/cowal-highland-gathering/"
   },
   {
    "id": "48cabcca-ae19-540f-8ee9-ae9e9c0be144",
@@ -9147,6 +12397,49 @@
    "page": "https://civ.fm/music/festivals/burning-man/"
   },
   {
+   "id": "5fded975-10e9-5566-885e-1dd98c083258",
+   "eventId": "7737cbf7-09a8-5f4e-8c13-15acc852bbf2",
+   "slug": "world-bog-snorkelling-championships",
+   "name": "World Bog Snorkelling Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "bog snorkelling",
+    "novelty sport",
+    "world championship"
+   ],
+   "start": "2027-08-29",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Llanwrtyd Wells",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -3.638,
+    "latitude": 52.107,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.green-events.co.uk/",
+   "evidence": [
+    {
+     "url": "https://www.green-events.co.uk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/world-bog-snorkelling-championships/"
+  },
+  {
    "id": "b015821d-5508-5324-88a6-4d6c4bb015a6",
    "eventId": "06c75d75-2f4e-57d8-826b-cfca95ba8c9f",
    "slug": "sydney-marathon",
@@ -9225,7 +12518,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -9318,6 +12611,48 @@
    "page": "https://civ.fm/arts/film/venice-film-festival/"
   },
   {
+   "id": "db4ecd8b-01fa-50c7-873b-f4453907e254",
+   "eventId": "bb81a2a4-c39b-5120-8ae6-213f2e2bf854",
+   "slug": "singapore-food-festival",
+   "name": "Singapore Food Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "food",
+    "street food",
+    "festival"
+   ],
+   "start": "2027-09-02",
+   "end": "2027-09-22",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Singapore",
+    "country": "SG",
+    "countryName": "Singapore",
+    "longitude": 103.854,
+    "latitude": 1.278,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.thestar.com.my/lifestyle/travel/2025/08/27/singapore-to-hold-food-festival-in-september",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/singapore-food-festival/"
+  },
+  {
    "id": "2b39c995-9ab6-5a85-876b-21486d57124d",
    "eventId": "1100f878-ccee-5c6e-822f-854697912e46",
    "slug": "telluride-film-festival",
@@ -9359,6 +12694,134 @@
     }
    ],
    "page": "https://civ.fm/arts/film/telluride-film-festival/"
+  },
+  {
+   "id": "751487f4-f94a-5638-8472-b305f0e97d15",
+   "eventId": "ae524d3b-7031-5bbc-8044-9e210d524be9",
+   "slug": "belgian-beer-weekend",
+   "name": "Belgian Beer Weekend",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "beer",
+    "tasting",
+    "festival"
+   ],
+   "start": "2027-09-03",
+   "end": "2027-09-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Brussels",
+    "country": "BE",
+    "countryName": "Belgium",
+    "longitude": 4.353,
+    "latitude": 50.847,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.brussels.be/belgian-beer-weekend",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/belgian-beer-weekend/"
+  },
+  {
+   "id": "c7321460-b4c0-5356-88a9-5e536b1b748e",
+   "eventId": "279ecb88-2039-52ab-82ab-09c3bda2839c",
+   "slug": "f1-italy-grand-prix",
+   "name": "Italian Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-09-03",
+   "end": "2027-09-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Monza",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 9.283,
+    "latitude": 45.619,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/italy",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-italy-grand-prix/"
+  },
+  {
+   "id": "e36f74f1-8ea2-55ce-8415-bca7b25d73fa",
+   "eventId": "3f4c7eaa-a573-5ae9-8bcb-551a9f00c0f4",
+   "slug": "birdsville-races",
+   "name": "Birdsville Races",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "horse racing",
+    "outback",
+    "bush races"
+   ],
+   "start": "2027-09-03",
+   "end": "2027-09-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Birdsville",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 139.35,
+    "latitude": -25.9,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.birdsvilleraces.com/",
+   "evidence": [
+    {
+     "url": "https://www.birdsvilleraces.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/birdsville-races/"
   },
   {
    "id": "6a9a8398-cd9d-5b8d-8b86-6388813b4af5",
@@ -9443,6 +12906,49 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/vuelta-a-espana/"
+  },
+  {
+   "id": "b69049a1-9ac5-5df0-8b67-9afafab9e1f8",
+   "eventId": "ddc2d7f6-24f1-5377-87f4-f87dea6442ae",
+   "slug": "braemar-gathering",
+   "name": "Braemar Gathering",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "highland games",
+    "heavy athletics",
+    "piping"
+   ],
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Braemar",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -3.397,
+    "latitude": 57.006,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.braemargathering.org/",
+   "evidence": [
+    {
+     "url": "https://www.braemargathering.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/braemar-gathering/"
   },
   {
    "id": "0779c19d-e1c1-5769-8f81-a55baccfe7a3",
@@ -9547,7 +13053,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "New York",
     "country": "US",
@@ -9565,8 +13071,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/new-york-fashion-week-ss28/"
@@ -9615,6 +13121,176 @@
    "page": "https://civ.fm/arts/film/toronto-international-film-festival/"
   },
   {
+   "id": "32d9d88f-73f4-5ee7-8e39-6c16d2377777",
+   "eventId": "ccbcd49d-6409-533a-8c32-a9d982e0c183",
+   "slug": "f1-spain-grand-prix",
+   "name": "Spanish Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "street-circuit"
+   ],
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Madrid",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -3.617,
+    "latitude": 40.466,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/spain",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-spain-grand-prix/"
+  },
+  {
+   "id": "6f545b83-aff6-5bab-8252-3693947c2993",
+   "eventId": "ed188381-7dae-5dd2-8df9-dcbb67eecae0",
+   "slug": "durkheimer-wurstmarkt",
+   "name": "Dürkheimer Wurstmarkt",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "folk festival",
+    "fair"
+   ],
+   "start": "2027-09-10",
+   "end": "2027-09-20",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Bad Dürkheim",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 8.171,
+    "latitude": 49.463,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.duerkheimer-wurstmarkt.de",
+   "evidence": [
+    {
+     "url": "https://www.regioactive.de/fest/duerkheimer-wurstmarkt-2026-termine-tickets-b8d1c9d9a605",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/durkheimer-wurstmarkt/"
+  },
+  {
+   "id": "a5f12e2c-fef1-5c1b-8a4a-fa0d4ef5f871",
+   "eventId": "345ffc6d-0733-5661-8b6a-5b863ebb6a96",
+   "slug": "sapporo-autumn-fest",
+   "name": "Sapporo Autumn Fest",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "food",
+    "harvest",
+    "festival"
+   ],
+   "start": "2027-09-10",
+   "end": "2027-10-02",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sapporo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 141.348,
+    "latitude": 43.06,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.visit-hokkaido.jp/en/event/detail_11012.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/sapporo-autumn-fest/"
+  },
+  {
+   "id": "364d6582-726d-5f0f-89b9-d62ae885294f",
+   "eventId": "f775ddfc-8f81-58c9-89d5-5becf2209750",
+   "slug": "onam",
+   "name": "Onam",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "harvest",
+    "feast",
+    "tradition"
+   ],
+   "start": "2027-09-11",
+   "end": "2027-09-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Thiruvananthapuram",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 76.948,
+    "latitude": 8.488,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.drikpanchang.com/festivals/onam/onam-thiruvonam-date.html?year=2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/onam/"
+  },
+  {
    "id": "c94788c8-99bb-567b-8264-5cf4b25cc2e9",
    "eventId": "3568bc73-4b3b-52a0-8113-832cb0c1cb96",
    "slug": "rock-in-japan-festival",
@@ -9655,6 +13331,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/rock-in-japan-festival/"
+  },
+  {
+   "id": "17a0b340-36b9-5d9a-8cef-f76a1e463b76",
+   "eventId": "a15307e3-bf41-55b2-8d09-08911a234e47",
+   "slug": "sumo-aki-basho",
+   "name": "Grand Sumo September Tournament (Aki Basho)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "sumo",
+    "wrestling",
+    "grand tournament"
+   ],
+   "start": "2027-09-12",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.793,
+    "latitude": 35.697,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sumo.or.jp/En/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Honbasho",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/sumo-aki-basho/"
   },
   {
    "id": "5ddcc9c9-8a58-5d58-8cd0-e84347ee9b9d",
@@ -9734,7 +13453,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -9777,7 +13496,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -10121,6 +13840,92 @@
    "page": "https://civ.fm/music/festivals/ultra-korea/"
   },
   {
+   "id": "d99e249c-34ec-5102-8d2c-7de964b905d8",
+   "eventId": "27a5602c-1ded-51cb-806f-64532a42037c",
+   "slug": "oktoberfest",
+   "name": "Oktoberfest",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "beer",
+    "folk festival",
+    "fair"
+   ],
+   "start": "2027-09-18",
+   "end": "2027-10-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Munich",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 11.552,
+    "latitude": 48.136,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.oktoberfest.de/en",
+   "evidence": [
+    {
+     "url": "https://www.oktoberfest.de/en",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/oktoberfest/"
+  },
+  {
+   "id": "e06f61e8-c666-55e6-8e04-9248db1b58cc",
+   "eventId": "3090e230-e03e-5a1a-8848-3d31e800bea0",
+   "slug": "egremont-crab-fair",
+   "name": "Egremont Crab Fair and World Gurning Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "gurning",
+    "country fair",
+    "folk tradition"
+   ],
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Egremont",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -3.53,
+    "latitude": 54.48,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.egremontcrabfair.com/",
+   "evidence": [
+    {
+     "url": "https://www.egremontcrabfair.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/egremont-crab-fair/"
+  },
+  {
    "id": "e3bc0949-700e-5a70-8c88-cd24d347c28d",
    "eventId": "bd3aac14-42ae-50fe-8738-132536617c2a",
    "slug": "buenos-aires-marathon",
@@ -10178,7 +13983,7 @@
    "start": "2027-09-21",
    "end": "2027-09-27",
    "datePrecision": "day",
-   "certainty": "confirmed",
+   "certainty": "estimated",
    "status": "scheduled",
    "verified": null,
    "place": {
@@ -10198,7 +14003,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -10290,6 +14095,135 @@
    "page": "https://civ.fm/arts/art-design/artbo/"
   },
   {
+   "id": "294bcf2a-ef7c-5377-8acf-5c183264e6a6",
+   "eventId": "2a2aea95-618a-5edd-8422-ccdeaf7a2bed",
+   "slug": "galway-international-oyster-seafood-festival",
+   "name": "Galway International Oyster & Seafood Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "seafood",
+    "oysters",
+    "festival"
+   ],
+   "start": "2027-09-24",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Galway",
+    "country": "IE",
+    "countryName": "Ireland",
+    "longitude": -9.049,
+    "latitude": 53.274,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.galwayoysterfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.galwaytourism.ie/events/galway-international-oyster-festival/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/galway-international-oyster-seafood-festival/"
+  },
+  {
+   "id": "614f54d1-c65b-5f19-8fdb-0ec0b4cb809a",
+   "eventId": "01a46204-763f-5345-80dd-5f59fd89451f",
+   "slug": "fete-des-vendanges-neuchatel",
+   "name": "Fête des Vendanges de Neuchâtel",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "harvest",
+    "parade"
+   ],
+   "start": "2027-09-24",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Neuchâtel",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 6.929,
+    "latitude": 46.99,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fete-des-vendanges.ch",
+   "evidence": [
+    {
+     "url": "https://latele.ch/articles/la-fete-des-vendanges-de-neuchatel-celebre-100-ans-durant-une-annee",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/fete-des-vendanges-neuchatel/"
+  },
+  {
+   "id": "94114eaa-9edc-5700-8dee-b4661e3e5e24",
+   "eventId": "27217d56-585e-5886-8e7d-b7c2e3747b38",
+   "slug": "f1-azerbaijan-grand-prix",
+   "name": "Azerbaijan Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "street-circuit"
+   ],
+   "start": "2027-09-24",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Baku",
+    "country": "AZ",
+    "countryName": "Azerbaijan",
+    "longitude": 49.833,
+    "latitude": 40.376,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/azerbaijan",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-azerbaijan-grand-prix/"
+  },
+  {
    "id": "b98e319d-fc08-558c-84c6-87c8589ac24e",
    "eventId": "5fdeeb57-f7ea-5a72-81c4-01e36b7611b6",
    "slug": "new-york-film-festival",
@@ -10331,6 +14265,92 @@
     }
    ],
    "page": "https://civ.fm/arts/film/new-york-film-festival/"
+  },
+  {
+   "id": "d648bac0-fc6a-567c-87de-eb8366d04089",
+   "eventId": "a424be73-7364-5d0f-8694-f0116bfb4762",
+   "slug": "kitchener-waterloo-oktoberfest",
+   "name": "Kitchener-Waterloo Oktoberfest",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "beer",
+    "folk festival",
+    "parade"
+   ],
+   "start": "2027-09-24",
+   "end": "2027-10-16",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Kitchener",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -80.493,
+    "latitude": 43.451,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.oktoberfest.ca",
+   "evidence": [
+    {
+     "url": "https://www.destinationontario.com/en-ca/articles/celebrate-oktoberfest-ontario",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/kitchener-waterloo-oktoberfest/"
+  },
+  {
+   "id": "ed5b96ee-cdd3-5033-8ff1-9d886a28f9d5",
+   "eventId": "923f5f5f-020e-5a38-8929-b2a95264b79b",
+   "slug": "cannstatter-volksfest",
+   "name": "Cannstatter Volksfest",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "beer",
+    "folk festival",
+    "fair"
+   ],
+   "start": "2027-09-24",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Stuttgart",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 9.217,
+    "latitude": 48.797,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://cannstatter-volksfest.de/en",
+   "evidence": [
+    {
+     "url": "https://cannstatter-volksfest.de/en",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/cannstatter-volksfest/"
   },
   {
    "id": "57102af9-1bff-54fc-83cd-ec1a7c5d6ee5",
@@ -10435,7 +14455,7 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Paris",
     "country": "FR",
@@ -10453,8 +14473,8 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/paris-fashion-week-womenswear-ss28/"
@@ -10501,6 +14521,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/aftershock/"
+  },
+  {
+   "id": "6886b3ec-6ea7-54e2-8294-a6b7d96b6ad0",
+   "eventId": "32a1d92a-fc69-531e-8d81-f227345b9f20",
+   "slug": "f1-turkish-grand-prix",
+   "name": "Turkish Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-10-01",
+   "end": "2027-10-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Istanbul",
+    "country": "TR",
+    "countryName": "Türkiye",
+    "longitude": 29.413,
+    "latitude": 40.957,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/turkey",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-turkish-grand-prix/"
   },
   {
    "id": "b4ff7fe2-e41a-5fd3-8c7d-fd711874a2c3",
@@ -10632,6 +14695,134 @@
    "page": "https://civ.fm/arts/film/bfi-london-film-festival/"
   },
   {
+   "id": "9096a507-3a19-5aac-8c8d-cbf5e05b9389",
+   "eventId": "d534abc7-2dd5-50c0-8ae1-bc6404e46b1b",
+   "slug": "fete-des-vendanges-de-montmartre",
+   "name": "Fête des Vendanges de Montmartre",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "harvest",
+    "parade"
+   ],
+   "start": "2027-10-06",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.339,
+    "latitude": 48.885,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://parisjetaime.com/eng/event/grape-harvest-festival-in-montmartre-e043",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/fete-des-vendanges-de-montmartre/"
+  },
+  {
+   "id": "ded5c529-b9ea-50a2-8d13-06f4044ae6f5",
+   "eventId": "3432440e-abe9-5967-81f0-5cd69c2a7b96",
+   "slug": "oktoberfest-blumenau",
+   "name": "Oktoberfest Blumenau",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "beer",
+    "folk festival",
+    "parade"
+   ],
+   "start": "2027-10-06",
+   "end": "2027-10-24",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Blumenau",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -49.066,
+    "latitude": -26.92,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://oktoberfestblumenau.com.br",
+   "evidence": [
+    {
+     "url": "https://www.nsctotal.com.br/turismo/oktoberfest-blumenau-2026",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/oktoberfest-blumenau/"
+  },
+  {
+   "id": "2b27a9b8-d17f-5423-8f46-94df1573eb2a",
+   "eventId": "fd3ae81b-02c7-5fa7-85c4-834c146fe6c9",
+   "slug": "bathurst-1000",
+   "name": "Bathurst 1000",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "supercars",
+    "touring-cars",
+    "endurance-racing"
+   ],
+   "start": "2027-10-07",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Bathurst",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 149.557,
+    "latitude": -33.446,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.supercars.com",
+   "evidence": [
+    {
+     "url": "https://sportsbrackets.net/2026/11/10/2027-supercars-schedule/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/bathurst-1000/"
+  },
+  {
    "id": "7130d66b-6f37-59d9-8fc3-56d984fcc45b",
    "eventId": "118d180d-16fb-5da1-8cd2-a37bccea45fb",
    "slug": "sitges-film-festival",
@@ -10676,6 +14867,49 @@
    "page": "https://civ.fm/arts/film/sitges-film-festival/"
   },
   {
+   "id": "5fb0d2de-246f-5687-8b48-0b725be57c46",
+   "eventId": "8c3f7dbb-3582-5ad3-8d46-94894130451f",
+   "slug": "f1-singapore-grand-prix",
+   "name": "Singapore Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "street-circuit"
+   ],
+   "start": "2027-10-08",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Singapore",
+    "country": "SG",
+    "countryName": "Singapore",
+    "longitude": 103.854,
+    "latitude": 1.278,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/singapore",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-singapore-grand-prix/"
+  },
+  {
    "id": "773dcb4f-6b9c-5738-8801-f151e8c3cc12",
    "eventId": "968e3da5-6954-50e5-8559-e4f3981033d0",
    "slug": "shanghai-fashion-week-ss28",
@@ -10694,7 +14928,7 @@
    "datePrecision": "day",
    "certainty": "estimated",
    "status": "scheduled",
-   "verified": null,
+   "verified": "2026-12-22",
    "place": {
     "name": "Shanghai",
     "country": "CN",
@@ -10711,11 +14945,54 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
-     "dateFound": false
+     "reachable": true,
+     "dateFound": true
     }
    ],
    "page": "https://civ.fm/arts/fashion/shanghai-fashion-week-ss28/"
+  },
+  {
+   "id": "368ef5ee-baaf-5436-81cb-0012f6e72ab0",
+   "eventId": "12094aa3-185a-5331-8f58-87ca8218a89c",
+   "slug": "great-american-beer-festival",
+   "name": "Great American Beer Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "beer",
+    "craft beer",
+    "competition"
+   ],
+   "start": "2027-10-09",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Denver",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -104.985,
+    "latitude": 39.739,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.greatamericanbeerfestival.com",
+   "evidence": [
+    {
+     "url": "https://www.greatamericanbeerfestival.com/news/gabf-2026-tickets-on-sale/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/great-american-beer-festival/"
   },
   {
    "id": "610890e7-8c92-501b-8c1d-e3ed6863ee55",
@@ -10758,6 +15035,48 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/ironman-world-championship/"
+  },
+  {
+   "id": "8afe7c36-a79e-5f2b-8580-a4c6cc9490f3",
+   "eventId": "f3a1bf54-65c4-5ae3-872c-69ef8d5562a2",
+   "slug": "alba-white-truffle-fair",
+   "name": "Alba International White Truffle Fair",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "truffle",
+    "food",
+    "market"
+   ],
+   "start": "2027-10-09",
+   "end": "2027-12-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Alba",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 8.031,
+    "latitude": 44.687,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.visitlmr.it/en/events/top-events/the-international-alba-white-truffle-fair-alba",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/alba-white-truffle-fair/"
   },
   {
    "id": "95417b90-a521-534d-8cf6-c45b97bc3d8b",
@@ -10803,6 +15122,49 @@
    "page": "https://civ.fm/sport/endurance/chicago-marathon/"
   },
   {
+   "id": "b8e6f277-a24b-5f03-89cd-e8d4bfdb324b",
+   "eventId": "f36016e5-fca5-5751-815f-9319ad42ef61",
+   "slug": "world-conker-championships",
+   "name": "World Conker Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "conkers",
+    "novelty sport",
+    "world championship"
+   ],
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Southwick",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.5,
+    "latitude": 52.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.worldconkerchampionships.com/",
+   "evidence": [
+    {
+     "url": "https://www.worldconkerchampionships.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/world-conker-championships/"
+  },
+  {
    "id": "85b97729-5402-525b-8212-501a2c7296f6",
    "eventId": "bf699cfd-1dec-5275-89aa-49c9e93e4644",
    "slug": "sao-paulo-fashion-week",
@@ -10838,7 +15200,7 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
@@ -11053,11 +15415,54 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
    "page": "https://civ.fm/arts/fashion/dubai-fashion-week-ss28/"
+  },
+  {
+   "id": "2c8ca55e-4b0f-5332-8b15-5918da10128f",
+   "eventId": "26f74b32-7c37-5ede-889c-216eb65e8645",
+   "slug": "f1-united-states-grand-prix",
+   "name": "United States Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-10-22",
+   "end": "2027-10-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Austin",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -97.635,
+    "latitude": 30.138,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/united-states",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-united-states-grand-prix/"
   },
   {
    "id": "6b6796e6-7472-58ea-85df-0a92d80acaf9",
@@ -11222,11 +15627,140 @@
       "dates"
      ],
      "checked": "2026-12-22",
-     "reachable": false,
+     "reachable": true,
      "dateFound": false
     }
    ],
    "page": "https://civ.fm/arts/fashion/lagos-fashion-week/"
+  },
+  {
+   "id": "56eded9e-e94d-5d75-8e6b-599b0b5e5438",
+   "eventId": "0cfe914b-90cd-59da-8bd5-f1326f5b2121",
+   "slug": "hong-kong-wine-and-dine-festival",
+   "name": "Hong Kong Wine & Dine Festival",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "food",
+    "festival"
+   ],
+   "start": "2027-10-28",
+   "end": "2027-10-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Hong Kong",
+    "country": "HK",
+    "countryName": "Hong Kong",
+    "longitude": 114.158,
+    "latitude": 22.282,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.discoverhongkong.com/hk-eng/what-s-new/events/wine-dine-festival.html",
+   "evidence": [
+    {
+     "url": "https://www.discoverhongkong.com/hk-eng/what-s-new/events/wine-dine-festival.html",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/hong-kong-wine-and-dine-festival/"
+  },
+  {
+   "id": "7f70aaaa-367a-5114-8afe-370e7c75ce76",
+   "eventId": "a22b1036-8ff7-5b84-8a33-15671906a173",
+   "slug": "salon-du-chocolat-paris",
+   "name": "Salon du Chocolat Paris",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "chocolate",
+    "pastry",
+    "fair"
+   ],
+   "start": "2027-10-28",
+   "end": "2027-11-01",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.289,
+    "latitude": 48.829,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://salon-du-chocolat.com/en/paris",
+   "evidence": [
+    {
+     "url": "https://salon-du-chocolat.com/en/paris",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/salon-du-chocolat-paris/"
+  },
+  {
+   "id": "9dcfb9fd-ffb7-5d04-8a64-f8e4658c2d9d",
+   "eventId": "948259eb-c43c-5004-8535-d5acc49f6140",
+   "slug": "f1-mexico-grand-prix",
+   "name": "Mexico City Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-10-29",
+   "end": "2027-10-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Mexico City",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -99.096,
+    "latitude": 19.405,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/mexico",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-mexico-grand-prix/"
   },
   {
    "id": "a7071133-1470-553d-8666-90bf4e1a54aa",
@@ -11484,6 +16018,49 @@
    "page": "https://civ.fm/arts/film/tallinn-black-nights-film-festival/"
   },
   {
+   "id": "8bb4f2b4-f653-5918-8158-495b565a26c6",
+   "eventId": "efe0733f-4d6e-5a6d-8a76-397d9262e2e8",
+   "slug": "f1-brazil-grand-prix",
+   "name": "São Paulo Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-11-05",
+   "end": "2027-11-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.697,
+    "latitude": -23.702,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/brazil",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-brazil-grand-prix/"
+  },
+  {
    "id": "bc3ac308-d33d-5fb7-8551-1d21ad3c68b0",
    "eventId": "afdaa88e-75a6-59e5-84d4-3c7fbed7a8cd",
    "slug": "edc-orlando",
@@ -11611,6 +16188,48 @@
    "page": "https://civ.fm/arts/film/cairo-international-film-festival/"
   },
   {
+   "id": "185efce4-0efd-522c-8827-31d388d4e32b",
+   "eventId": "3760f978-c475-5280-8c44-5b30429938e7",
+   "slug": "pushkar-camel-fair",
+   "name": "Pushkar Camel Fair",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "camel fair",
+    "livestock fair",
+    "pilgrimage"
+   ],
+   "start": "2027-11-10",
+   "end": "2027-11-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Pushkar",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 74.556,
+    "latitude": 26.488,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Pushkar_Fair",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/pushkar-camel-fair/"
+  },
+  {
    "id": "2a12b7ba-9579-5c2e-8c83-3b890c6396ff",
    "eventId": "7e9bc6e0-7439-5c74-8cad-005d2f85ca9f",
    "slug": "idfa-amsterdam",
@@ -11697,6 +16316,306 @@
    "page": "https://civ.fm/music/festivals/iceland-airwaves/"
   },
   {
+   "id": "43ca18d6-93fe-5c8f-8ac1-bf9a3ea9bbe0",
+   "eventId": "cfbd0382-e6f5-5162-8ab0-eaab4750586c",
+   "slug": "motogp-australia-adelaide",
+   "name": "MotoGP Australian Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "motogp",
+    "motorcycle-racing",
+    "grand-prix"
+   ],
+   "start": "2027-11-12",
+   "end": "2027-11-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Adelaide",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 138.6,
+    "latitude": -34.928,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.motogp.com/en/calendar",
+   "evidence": [
+    {
+     "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/motogp-australia-adelaide/"
+  },
+  {
+   "id": "e6318bed-b605-53a7-8c06-cb6a1be1b1d4",
+   "eventId": "298755a1-c541-5c16-81c6-539ee692ce26",
+   "slug": "eurochocolate",
+   "name": "Eurochocolate",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "chocolate",
+    "food",
+    "festival"
+   ],
+   "start": "2027-11-12",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Perugia",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 12.403,
+    "latitude": 43.107,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.eurochocolate.com",
+   "evidence": [
+    {
+     "url": "https://www.umbriatourism.it/en/-/eurochocolate-event",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/eurochocolate/"
+  },
+  {
+   "id": "cb9caa3f-d4ff-5408-821f-ea6602e1d111",
+   "eventId": "e4736b6e-5cf4-57a7-8a07-632d0606331b",
+   "slug": "sumo-kyushu-basho",
+   "name": "Grand Sumo November Tournament (Kyushu Basho)",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "traditional",
+   "format": "competition",
+   "genres": [
+    "sumo",
+    "wrestling",
+    "grand tournament"
+   ],
+   "start": "2027-11-14",
+   "end": "2027-11-28",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Fukuoka",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 130.4,
+    "latitude": 33.6,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sumo.or.jp/En/",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Honbasho",
+     "kind": "reference",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/traditional/sumo-kyushu-basho/"
+  },
+  {
+   "id": "7fe02ee3-f4e9-550f-8c14-90a1f12c9043",
+   "eventId": "b580ad61-be46-53fa-84e3-ed15e9a4110f",
+   "slug": "sarmentelles-de-beaujeu",
+   "name": "Les Sarmentelles de Beaujeu",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "beaujolais nouveau",
+    "festival"
+   ],
+   "start": "2027-11-17",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Beaujeu",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 4.591,
+    "latitude": 46.153,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sarmentelles.fr",
+   "evidence": [
+    {
+     "url": "https://www.beaujolais-tourisme.com/en/a-ne-pas-manquer/les-sarmentelles-de-beaujeu-192260.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/sarmentelles-de-beaujeu/"
+  },
+  {
+   "id": "29d26500-8632-5f9e-89ad-e4da79596406",
+   "eventId": "e4f6b8b4-9673-5038-86fb-add177795b05",
+   "slug": "f1-las-vegas-grand-prix",
+   "name": "Las Vegas Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "street-circuit"
+   ],
+   "start": "2027-11-18",
+   "end": "2027-11-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Las Vegas",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -115.158,
+    "latitude": 36.144,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/las-vegas",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-las-vegas-grand-prix/"
+  },
+  {
+   "id": "ee1e8d28-deba-55c4-8379-394fd6a32cd2",
+   "eventId": "61383273-75b8-5616-87e6-a4507672ed9e",
+   "slug": "macau-grand-prix",
+   "name": "Macau Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "street-circuit",
+    "gt-racing",
+    "motorcycle-racing"
+   ],
+   "start": "2027-11-18",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Macau",
+    "country": "MO",
+    "countryName": "Macau",
+    "longitude": 113.551,
+    "latitude": 22.176,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.macau.grandprix.gov.mo/en",
+   "evidence": [
+    {
+     "url": "https://www.polepositiontravel.com/road/macau/2027/information",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/macau-grand-prix/"
+  },
+  {
+   "id": "6ad13d04-8752-5424-865e-43f8c7312c42",
+   "eventId": "74971a76-5c05-5d35-8997-caef5141b092",
+   "slug": "hospices-de-beaune-wine-auction",
+   "name": "Hospices de Beaune Wine Auction",
+   "edition": "2027",
+   "category": "food",
+   "subcategory": "festivals",
+   "format": "festival",
+   "genres": [
+    "wine",
+    "auction",
+    "burgundy"
+   ],
+   "start": "2027-11-19",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Beaune",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 4.838,
+    "latitude": 47.024,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.france.fr/fr/evenement/vente-aux-encheres-des-vins-des-hospices-de-beaune/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/food/festivals/hospices-de-beaune-wine-auction/"
+  },
+  {
    "id": "8d91fa8d-34c2-5880-8ec7-f4d31c07618f",
    "eventId": "090a01f8-3b14-5cb8-8f56-50fe153c955b",
    "slug": "corona-capital",
@@ -11780,6 +16699,49 @@
     }
    ],
    "page": "https://civ.fm/arts/film/marrakech-international-film-festival/"
+  },
+  {
+   "id": "9cf723dc-85c8-5dd2-853f-50525324a927",
+   "eventId": "c942717b-b14e-5eca-8c4a-c4434c8ba954",
+   "slug": "motogp-valencia",
+   "name": "MotoGP Valencia Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "motogp",
+    "motorcycle-racing",
+    "grand-prix"
+   ],
+   "start": "2027-11-26",
+   "end": "2027-11-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cheste",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -0.629,
+    "latitude": 39.486,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.motogp.com/en/calendar",
+   "evidence": [
+    {
+     "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/motogp-valencia/"
   },
   {
    "id": "ea8290ab-2ac8-57d3-8fb3-d02f4549f3ef",
@@ -11950,6 +16912,49 @@
    ]
   },
   {
+   "id": "a0394a25-0999-5feb-8b36-3459b295089a",
+   "eventId": "9b14a85a-9676-506a-843d-e730a2122801",
+   "slug": "f1-qatar-grand-prix",
+   "name": "Qatar Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-12-03",
+   "end": "2027-12-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Lusail",
+    "country": "QA",
+    "countryName": "Qatar",
+    "longitude": 51.453,
+    "latitude": 25.49,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/qatar",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-qatar-grand-prix/"
+  },
+  {
    "id": "b8e7fcb4-d952-5aec-8603-99394421bd91",
    "eventId": "907946c6-0247-5bee-8953-beb6f6e40b0a",
    "slug": "art-basel-miami-beach",
@@ -12073,6 +17078,49 @@
      "dateFound": false
     }
    ]
+  },
+  {
+   "id": "43229004-a6b2-5f59-8447-f1de7f4b35c8",
+   "eventId": "630c0657-4275-5bf4-8471-3287eeb01072",
+   "slug": "f1-abu-dhabi-grand-prix",
+   "name": "Abu Dhabi Grand Prix",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "motorsport",
+   "format": "race",
+   "genres": [
+    "formula-1",
+    "grand-prix",
+    "circuit-racing"
+   ],
+   "start": "2027-12-10",
+   "end": "2027-12-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Abu Dhabi",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "longitude": 54.606,
+    "latitude": 24.472,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.formula1.com/en/racing/2027/united-arab-emirates",
+   "evidence": [
+    {
+     "url": "https://www.formula1.com/en/racing/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/motorsport/f1-abu-dhabi-grand-prix/"
   },
   {
    "id": "78e44632-ec31-58ef-8912-ff9493ab36e7",
