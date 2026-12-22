@@ -14,3 +14,13 @@ TCP listener. No production database, credentials or payments changed.
 Require tenant boundary tests, audit redaction, retention policy, revocation
 and abuse throttling before authenticated launch. This review covers the
 foundation diff and public interfaces only.
+
+## Accounts · 2026-12-23
+The Worker checks each Google credential with Google and accepts it only for
+this site's client ID and a verified email address. It stores the person's
+Google subject, name, email address and saved event IDs in a key-value store,
+a random session ID for 30 days and a random calendar-feed key. The session ID
+is kept in the browser's local storage. Anyone holding a feed link can read
+that calendar's saved events, which the page states. A person can delete the
+record, the feed key and the session from the calendar page. No secret, client
+secret or user data belongs in the repository.

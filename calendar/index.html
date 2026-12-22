@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>My calendar · CIV FM</title>
+<link rel="canonical" href="https://civ.fm/calendar/">
+<style>
+body{margin:0 auto;max-width:760px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}
+nav a{margin-right:14px}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 12px}h2{font-size:20px;margin:34px 0 6px}
+ol{list-style:none;margin:0;padding:0;border-top:1px solid #e6e6ea}
+li{display:grid;grid-template-columns:10.5em 1fr auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid #e6e6ea;align-items:start}
+time{color:#556;font-variant-numeric:tabular-nums}li span{display:block;color:#556;font-size:15px}
+.who,.small{color:#556;font-size:14px}code{word-break:break-all;font-size:13px}
+.link{font:inherit;font-size:14px;color:#556;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.cta{display:inline-block;background:#111;color:#fff;border-radius:999px;padding:11px 20px;font-weight:600;font-size:15px;text-decoration:none;margin:0 6px 8px 0}.cta.alt{background:#fff;color:#111;border:1px solid #111}
+.tag{font-size:11px;font-weight:600;color:#8a5a00;border:1px solid currentColor;border-radius:3px;padding:0 4px}.tag.bad{color:#b3261e}
+@media (max-width:520px){li{grid-template-columns:1fr auto}time{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<nav><a href="/"><b>CIV FM</b></a><a href="/events/">Events</a></nav>
+<h1>My calendar</h1>
+<div id="mycal" aria-live="polite"><noscript>This page needs JavaScript to show your saved events.</noscript></div>
+<p class="small" style="margin-top:40px">Signing in stores your Google name and email address with the events you save, so we can show your calendar and email you invitations. Nothing else is read from your Google account. You can delete it all here at any time.</p>
+<script src="/account.js"></script>
+<script src="/track.js" defer></script>
+</body>
+</html>
