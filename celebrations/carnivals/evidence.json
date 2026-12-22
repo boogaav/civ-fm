@@ -1,0 +1,376 @@
+{
+ "checked": "2026-12-22",
+ "method": "automated fetch, date string match",
+ "records": {
+  "aomori-nebuta-matsuri": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "awa-odori": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "barranquilla-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "basel-fasnacht": {
+   "source": {
+    "status": 406,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "binche-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "cape-town-minstrel-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "chinese-new-year-hong-kong": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "chingay-parade": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "cologne-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "crop-over-grand-kadooment": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "dia-de-muertos-oaxaca": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "diwali-ayodhya": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "feria-de-abril": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "gion-matsuri": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "harbin-ice-and-snow-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "holi-mathura-vrindavan": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "inti-raymi": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "la-tomatina": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "las-fallas": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "mardi-gras-new-orleans": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "nice-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "notting-hill-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "oruro-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "quebec-winter-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "rio-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "san-fermin": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "santa-cruz-de-tenerife-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "sapporo-snow-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "sinulog-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "songkran-chiang-mai": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "st-patricks-festival-dublin": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "toronto-caribbean-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "trinidad-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "up-helly-aa": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "venice-carnival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "vodun-days": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "yi-peng-chiang-mai": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  }
+ }
+}

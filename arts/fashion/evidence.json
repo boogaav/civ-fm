@@ -1,0 +1,356 @@
+{
+ "checked": "2026-12-22",
+ "method": "automated fetch, date string match",
+ "records": {
+  "australian-fashion-week": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "berlin-fashion-week-aw27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "berlin-fashion-week-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "copenhagen-fashion-week-aw27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "copenhagen-fashion-week-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "dubai-fashion-week-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "lagos-fashion-week": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "lakme-fashion-week-mumbai": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "london-fashion-week-fw27": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "london-fashion-week-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "mbfw-madrid-fw27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "mbfw-madrid-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "met-gala": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "milan-fashion-week-mens-fw27": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "milan-fashion-week-mens-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "milan-fashion-week-womens-fw27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "milan-fashion-week-womens-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "new-york-fashion-week-fw27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "new-york-fashion-week-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "paris-fashion-week-menswear-fw27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "paris-fashion-week-menswear-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "paris-fashion-week-womenswear-fw27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "paris-fashion-week-womenswear-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "paris-haute-couture-week-fw27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "paris-haute-couture-week-ss27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "pitti-uomo-111": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "pitti-uomo-112": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "rakuten-fashion-week-tokyo-aw27": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "rio-fashion-week": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "sao-paulo-fashion-week": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "seoul-fashion-week-fw27": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "seoul-fashion-week-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "shanghai-fashion-week-aw27": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "shanghai-fashion-week-ss28": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "stockholm-fashion-week": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  }
+ }
+}

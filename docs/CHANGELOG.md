@@ -18,3 +18,8 @@
 # Categories · 2026-12-23
 - Festivals moved to /music/festivals/ and kitesurfing to /sport/kitesurfing/. Old addresses redirect.
 - Added /music/ and /sport/ hubs, a taxonomy file, category and subcategory filters and the list_categories tool.
+
+# Event categories for 2027 · 2026-12-23
+- Added fourteen sections of dated events for 2027 across celebrations, arts, sport, food, tech and gatherings.
+- Added the /events/ index and one shared builder, source check and research guide.
+- A date shows as confirmed only when the source check found it on a cited page.

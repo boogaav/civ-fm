@@ -17,7 +17,7 @@ writeFileSync(new URL("events/index.html", import.meta.url), `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <title>Upcoming events · CIV FM</title>
-<link rel="canonical" href="https://civ.fm/music/festivals/">
+<link rel="canonical" href="https://civ.fm/events/">
 <style>
 :root{--bg:#fff;--fg:#111;--mut:#667;--line:#e6e6ea;--acc:#0a58ca;--warn:#8a5a00;--bad:#b3261e}
 html[data-theme=dark]{--bg:#111;--fg:#f2f2f2;--mut:#a0a0aa;--line:#2a2a30;--acc:#8ab4ff;--warn:#e0b050;--bad:#ff8a80}
@@ -41,12 +41,12 @@ footer{margin-top:10px;color:var(--mut);font-size:12px}
 </head>
 <body>
 <h1 id="title">Upcoming events</h1>
-<p id="status" role="status" aria-live="polite">Major music festivals worldwide, ${data.retrieved} onward. Not a complete local calendar.</p>
+<p id="status" role="status" aria-live="polite">Major events worldwide, ${data.retrieved} onward. Not a complete local calendar.</p>
 <noscript><p>Filters by place and date need JavaScript. This is the full list.</p></noscript>
 <ol id="list">
 ${list(results)}
 </ol>
-<footer>Dates come from the linked sources, last checked <span id="checked">${data.retrieved}</span>. <a href="https://civ.fm/music/festivals/" target="_blank" rel="noopener">Powered by CIV FM</a></footer>
+<footer>Dates come from the linked sources, last checked <span id="checked">${data.retrieved}</span>. <a href="https://civ.fm/events/" target="_blank" rel="noopener">Powered by CIV FM</a></footer>
 <script type="module">
 import { searchOccurrences } from "../../api/worker/src/occurrences.js";
 import { list } from "./render.js";
@@ -70,8 +70,8 @@ try {
   $("checked").textContent = out.coverage.retrieved;
   const stale = out.coverage.warnings.find(w => w.startsWith("Sources"));
   if (out.coverage.status === "none") say("We do not have event data for this area yet, so this list cannot tell you whether anything is on.", true);
-  else if (!out.results.length) say("No listed festivals in these dates. We track major music festivals only." + (stale ? " " + stale : ""), !!stale);
-  else say(out.results.length + (out.nextCursor ? "+" : "") + " major music festivals, " + out.query.from + " to " + out.query.to + ". Not a complete local calendar." + (stale ? " " + stale : ""), !!stale);
+  else if (!out.results.length) say("No listed events in these dates. We track major international events, not every local one." + (stale ? " " + stale : ""), !!stale);
+  else say(out.results.length + (out.nextCursor ? "+" : "") + " major events, " + out.query.from + " to " + out.query.to + ". Not a complete local calendar." + (stale ? " " + stale : ""), !!stale);
 } catch (e) {
   // keep the prebuilt list on a network failure; hide it when the embed code itself is wrong
   if (e.load || e instanceof TypeError) say("Could not refresh this calendar. Showing the list as of " + $("checked").textContent + ".", true);

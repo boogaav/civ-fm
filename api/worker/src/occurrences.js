@@ -5,7 +5,7 @@
 import { uuid, validDate } from "./publication.js";
 
 export const SCHEMA = "1.0.0";
-export const SCOPE = "Major music festivals worldwide. Not a complete local events calendar.";
+export const SCOPE = "Major events worldwide by category (see /v1/taxonomy). Not a complete local events calendar.";
 const bad = message => Object.assign(new Error(message), {status: 400});
 const host = url => new URL(url).hostname.replace(/^www\./, "");
 const https = url => typeof url === "string" && URL.canParse(url) && new URL(url).protocol === "https:"
@@ -30,23 +30,23 @@ export function project(rows, checks, policy) {
         || typeof name !== "string" || !name.trim() || !validDate(start) || !validDate(end) || end < start
         || !/^[A-Z]{2}$/.test(country) || !Number.isFinite(latitude) || Math.abs(latitude) > 90
         || !Number.isFinite(longitude) || Math.abs(longitude) > 180
-        || !https(row.source) || !https(row.website)) throw new Error("Invalid occurrence: " + slug);
-    const official = !gone.has(host(row.website));
+        || !https(row.source) || (row.website != null && !https(row.website))) throw new Error("Invalid occurrence: " + slug);
+    const official = row.website != null && !gone.has(host(row.website));
     if (gone.has(host(row.source))) continue;
-    const check = checks.records[slug] ?? {source: {}, official: {}};
-    const kind = host(row.source) === host(row.website) ? "official"
+    const check = checks.records[row.key ?? slug] ?? {source: {}, official: {}};
+    const kind = row.website != null && host(row.source) === host(row.website) ? "official"
       : /(^|\.)wikipedia\.org$/.test(host(row.source)) ? "reference" : "press";
     const seen = check.source.date_found || (official && check.official.date_found);
     ids.add(id);
     results.push({
-      id, eventId, slug, name, edition: start.slice(0, 4), category: "music", subcategory: "festivals", format: "festival",
+      id, eventId, slug, name, edition: start.slice(0, 4), category: row.category ?? "music", subcategory: row.subcategory ?? "festivals", format: row.format ?? "festival",
       genres: [...row.genres], start, end, datePrecision: "day",
       // "confirmed" is what the cited source says; "verified" is our own dated check of that claim
       certainty: row.confirmed ? "confirmed" : "estimated", status: row.status,
-      verified: seen ? checks.checked : null,
+      verified: seen ? check.checked ?? checks.checked : null,
       place: {name: row.city, country, countryName: row.countryName, longitude, latitude, precision: "approximate"},
       ...(official ? {officialUrl: row.website} : {}),
-      evidence: [{url: row.source, kind, supports: ["dates"], checked: checks.checked,
+      evidence: [{url: row.source, kind, supports: ["dates"], checked: check.checked ?? checks.checked,
         reachable: check.source.status === 200, dateFound: !!check.source.date_found}],
       ...(row.page ? {page: row.page} : {})
     });
