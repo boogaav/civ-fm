@@ -1,21 +1,33 @@
 #!/usr/bin/env python3
-"""Build /festivals: the hub (map + 12-month timeline + cards) and one static
-page per festival, all plain HTML so search engines and AI crawlers read them
-without running JavaScript.
+"""Build one subcategory of dated events: the hub (globe + 12-month timeline +
+cards) and one static page per event, all plain HTML so search engines and AI
+crawlers read them without running JavaScript.
 
-Input:  music/festivals/raw_*.json  (researched lists; see the field list in README)
-        plan/plan.json (emergency numbers), vendor/world-countries.json
-Output: music/festivals/ (hub, one page per festival, data.json, sitemap.xml)
-        and redirect pages at the old /festivals/ addresses
-Usage:  python3 music/festivals/build.py
+Usage:  python3 build_events.py music/festivals
+        python3 build_events.py --all          every "events" subcategory in the taxonomy
+Input:  <path>/raw_*.json (see docs/EVENT_RESEARCH.md), api/v1/taxonomy.json
+        (wording, colour and window for the subcategory), plan/plan.json, vendor/world-countries.json
+Output: <path>/index.html, <path>/<slug>/index.html, <path>/data.json, <path>/sitemap.xml
 """
-import datetime as dt, glob, html, json, math, os, re
+import datetime as dt, glob, html, json, math, os, re, subprocess, sys
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(os.path.dirname(HERE))
+ROOT = os.path.dirname(os.path.abspath(__file__))
+TAX = json.load(open(os.path.join(ROOT, "api", "v1", "taxonomy.json")))
+SUBS = {c["id"] + "/" + s["id"]: (c, s) for c in TAX["categories"] for s in c["subcategories"] if s["kind"] == "events"}
+if sys.argv[1:] == ["--all"]:
+    for path in SUBS:
+        if glob.glob(os.path.join(ROOT, path, "raw_*.json")): subprocess.run([sys.executable, __file__, path], check=True)
+    sys.exit()
+PATH = (sys.argv[1:] or [""])[0].strip("/")
+assert PATH in SUBS, "usage: build_events.py <category>/<subcategory>, one of: " + ", ".join(SUBS)
+CATEGORY, CFG = SUBS[PATH]
+CAT, SUB, P = CATEGORY["id"], CFG["id"], "/" + PATH
+N, NS, T, TAGS, SCHEMA = CFG["noun"], CFG["plural"], CFG["title"], CFG.get("tagsLabel", "Type"), CFG.get("schema", "Event")
+NSC, TL, TL1 = NS[0].upper() + NS[1:], T[0].lower() + T[1:], CFG.get("titleOne", N)
+HERE = os.path.join(ROOT, PATH)
 SITE = "https://civ.fm"
 TODAY = dt.date.today()
-WIN_START = TODAY.replace(day=1)
+WIN_START = dt.date(CFG['year'], 1, 1) if CFG.get('year', 0) > TODAY.year else TODAY.replace(day=1)   # a named year until it begins, then rolling
 WIN_END = (WIN_START.replace(year=WIN_START.year + 1) - dt.timedelta(days=1))  # 12 whole months
 esc = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
@@ -38,10 +50,10 @@ for f in sorted(glob.glob(os.path.join(HERE, "raw_*.json"))):
 
 W = {c["cca3"]: c for c in json.load(open(os.path.join(ROOT, "vendor", "world-countries.json")))}
 PLAN = json.load(open(os.path.join(ROOT, "plan", "plan.json")))
-live = [r for r in rows if r.get("status") not in ("cancelled", "uncertain") and r["_e"] >= TODAY and r["_s"] <= WIN_END]
+live = [r for r in rows if r.get("status") not in ("cancelled", "uncertain") and r["_e"] >= max(TODAY, WIN_START) and r["_s"] <= WIN_END]
 live.sort(key=lambda r: (r["_s"], r["name"]))
 off = [r for r in rows if r not in live]
-assert len(live) >= 20, f"only {len(live)} festivals in the window"
+assert len(live) >= 10, f"only {len(live)} {NS} in the window"
 
 def region(r):
     c = W.get(r.get("iso3"), {})
@@ -74,7 +86,7 @@ GENRE_COL = [("electronic", "#7a5cd6"), ("edm", "#7a5cd6"), ("techno", "#7a5cd6"
              ("jazz", "#d9a21b"), ("folk", "#5aa02c"), ("country", "#5aa02c"), ("hip", "#c2417a"), ("rap", "#c2417a"), ("pop", "#2f6fdf")]
 def colour(r):
     g = " ".join(r.get("genres") or []).lower()
-    return next((c for k, c in GENRE_COL if k in g), "#2aa5b8")
+    return next((c for k, c in GENRE_COL if k in g), "#2aa5b8") if PATH == "music/festivals" else CFG.get("color", "#2aa5b8")
 
 HEAD = """<!doctype html>
 <html lang="en">
@@ -88,7 +100,7 @@ HEAD = """<!doctype html>
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>__EMOJI__</text></svg>">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script>
@@ -141,17 +153,19 @@ footer {{ max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--m
 </style>
 </head>
 <body>
-<header class="bar"><a href="/"><b>CIV FM</b></a><nav><a href="/music/">Music</a><a href="/music/festivals/">Festivals</a><a href="/">Globe</a><a href="/guide/">Guide</a></nav></header>
+<header class="bar"><a href="/"><b>CIV FM</b></a><nav>__NAV__<a href="/">Globe</a><a href="/guide/">Guide</a></nav></header>
 """
-FOOT = """<footer>CIV FM is an independent guide and is not affiliated with any festival. Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked {today}. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/music/festivals/">All festivals</a> · <a href="/">CIV FM globe</a></footer>
+FOOT = """<footer>CIV FM is an independent guide and is not affiliated with any event listed. Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked {today}. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="__P__/">All __NS__</a> · <a href="/">CIV FM globe</a></footer>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/track.js" defer></script>
 </body></html>
 """
+HEAD = HEAD.replace("__NAV__", f'<a href="{CATEGORY["path"]}">{CATEGORY["name"]}</a><a href="{P}/">{CFG["name"]}</a>').replace("__EMOJI__", CFG.get("emoji", "📍"))
+FOOT = FOOT.replace("__P__", P).replace("__NS__", NS)
 ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>"
 status_pill = lambda r: ('<span class="pill off">cancelled</span>' if r.get("status") == "cancelled" else '<span class="pill ok">dates confirmed</span>' if conf(r) else '<span class="pill est">dates estimated</span>')
 
-# ---------- one page per festival ----------
+# ---------- one page per {N} ----------
 def page(r):
     y, c = r["_s"].year, W.get(r.get("iso3"), {})
     cname = r["country"]
@@ -168,48 +182,48 @@ def page(r):
     answer = (f"{r['name']} is not taking place as planned. {r.get('note', '')}" if cancelled else
               f"{r['name']} {y} takes place on {when} in {r['city']}, {cname}. It runs for {days(r)} day{'s' if days(r) != 1 else ''}"
               + (f" and holds about {r['capacity']:,} people a day" if r.get("capacity") else "") + ".")
-    faq = [(f"When is {r['name']} {y}?", f"{r['name']} {y} is on {when}." + ("" if conf(r) else f" The organiser has not announced the dates yet; this estimate follows the festival's usual calendar slot.")),
+    faq = [(f"When is {r['name']} {y}?", f"{r['name']} {y} is on {when}." + ("" if conf(r) else f" The organiser has not announced the dates yet; this estimate follows the {N}'s usual calendar slot.")),
            (f"Where is {r['name']} held?", f"{r['name']} is held in {r['city']}, {cname}, at latitude {r['lat']:.3f}, longitude {r['lng']:.3f}."),
            (f"Are the {r['name']} {y} dates confirmed?", "Yes, the organiser has announced them." if conf(r) else "Not yet. They are estimated from previous editions and will be updated when the organiser announces them.")]
-    if r.get("capacity"): faq.append((f"How big is {r['name']}?", f"About {r['capacity']:,} people a day" + (f", which makes it number {rank} of the {len(bigger)} festivals in this guide with a known capacity." if rank else ".")))
-    if clash: faq.append((f"Which festivals are on at the same time as {r['name']}?", ", ".join(f"{x['name']} ({x['city']}, {span(x)})" for x in clash[:5]) + "."))
+    if r.get("capacity"): faq.append((f"How big is {r['name']}?", f"About {r['capacity']:,} people a day" + (f", which makes it number {rank} of the {len(bigger)} {NS} in this guide with a known capacity." if rank else ".")))
+    if clash: faq.append((f"Which {NS} are on at the same time as {r['name']}?", ", ".join(f"{x['name']} ({x['city']}, {span(x)})" for x in clash[:5]) + "."))
     if nums: faq.append((f"What is the emergency number in {cname}?", f"In {cname} call {' or '.join(nums[:3])}. 112 also works from most mobile phones."))
-    url = f"{SITE}/music/festivals/{r['slug']}/"
+    url = f"{SITE}{P}/{r['slug']}/"
     lds = [ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-              {"@type": "ListItem", "position": 1, "name": "CIV FM", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Music festivals", "item": SITE + "/music/festivals/"},
+              {"@type": "ListItem", "position": 1, "name": "CIV FM", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": T, "item": SITE + P + "/"},
               {"@type": "ListItem", "position": 3, "name": r["name"], "item": url}]}),
            ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})]
     if conf(r):  # Event markup only for dates the organiser has announced
-        lds.append(ld({"@context": "https://schema.org", "@type": "Festival", "name": f"{r['name']} {y}", "startDate": r["start"], "endDate": r["end"],
+        lds.append(ld({"@context": "https://schema.org", "@type": SCHEMA, "name": f"{r['name']} {y}", "startDate": r["start"], "endDate": r["end"],
                        "eventStatus": "https://schema.org/EventCancelled" if cancelled else "https://schema.org/EventScheduled",
                        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "url": url, "sameAs": r.get("website"),
                        "location": {"@type": "Place", "name": r["city"], "address": {"@type": "PostalAddress", "addressLocality": r["city"], "addressCountry": c.get("cca2", cname)},
                                     "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lng"]}},
                        **({"maximumAttendeeCapacity": r["capacity"]} if r.get("capacity") else {})}))
-    li = lambda x, extra="": f'<li><a href="/music/festivals/{x["slug"]}/">{esc(x["name"])}</a> · {esc(x["city"])}, {esc(x["country"])} · {span(x)}{extra}</li>'
+    li = lambda x, extra="": f'<li><a href="{P}/{x["slug"]}/">{esc(x["name"])}</a> · {esc(x["city"])}, {esc(x["country"])} · {span(x)}{extra}</li>'
     tr = lambda k, v: f"<tr><th>{k}</th><td>{v}</td></tr>" if v else ""
     title = f"{r['name']} {y}: dates, location and travel guide"
-    desc = (answer + " Map, nearby festivals, what else is on that weekend, and local emergency numbers.")[:300]
+    desc = (answer + f" Map, nearby {NS}, what else is on that weekend, and local emergency numbers.")[:300]
     h = HEAD.format(title=esc(title), desc=esc(desc), url=url, ld="\n".join(lds))
     h += f"""<main>
-<p class="crumb"><a href="/music/festivals/">Music festivals</a> › {esc(cname)}</p>
+<p class="crumb"><a href="{P}/">{T}</a> › {esc(cname)}</p>
 <h1>{esc(r['name'])} {y}</h1>
 <p class="lede">{esc(answer)}</p>
 <p>{status_pill(r)} {' '.join(f'<span class="pill">{esc(g)}</span>' for g in r.get('genres') or [])}</p>
 <div class="big" style="margin:18px 0">
   <div class="stat"><b>{span(r)}</b><span>{'confirmed dates' if conf(r) else 'estimated dates'}</span></div>
   <div class="stat"><b>{esc(r['city'])}</b><span>{esc(cname)} {c.get('flag', '')}</span></div>
-  <div class="stat"><b>{f"{r['capacity']:,}" if r.get('capacity') else '—'}</b><span>people a day</span></div>
+  <div class="stat"><b>{f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or '—'}</b><span>{'people a day' if r.get('capacity') else 'first held'}</span></div>
   <div class="stat"><b>{'—' if cancelled else (f'{until} days' if until > 0 else 'on now')}</b><span>{'until it starts' if until > 0 else ''}</span></div>
 </div>
 <p><a class="cta" href="{esc(r.get('website') or '#')}" rel="noopener nofollow">Official site and tickets ↗</a></p>
 <h2>Where {esc(r['name'])} takes place</h2>
-<p class="sub">{esc(r['city'])}, {esc(cname)}. Other festivals in this guide are shown as small dots.</p>
+<p class="sub">{esc(r['city'])}, {esc(cname)}. Other {NS} in this guide are shown as small dots.</p>
 <div id="map"></div>
 <h2>Key facts</h2>
 <table>
 {tr('Dates', span(r, True) + ('' if conf(r) else ' (estimated)'))}{tr('Length', f"{days(r)} day{'s' if days(r) != 1 else ''}")}{tr('Location', f"{esc(r['city'])}, {esc(cname)}")}
-{tr('Music', esc(', '.join(r.get('genres') or [])))}{tr('Daily capacity', f"{r['capacity']:,}" if r.get('capacity') else '')}{tr('First held', r.get('founded') or '')}
+{tr(TAGS, esc(', '.join(r.get('genres') or [])))}{tr('Daily capacity', f"{r['capacity']:,}" if r.get('capacity') else '')}{tr('First held', r.get('founded') or '')}
 {tr('Good to know', esc(r.get('note') or ''))}{tr('Local currency', esc(f"{cur[1].get('name')} ({cur[0]})") if cur else '')}{tr('Emergency numbers', esc(' · '.join(nums[:4])) if nums else '')}
 {tr('Official site', f'<a href="{esc(r.get("website"))}" rel="noopener nofollow">{esc(re.sub(r"^https?://(www[.])?|/$", "", r.get("website") or ""))}</a>' if r.get('website') else '')}
 {tr('Dates source', f'<a href="{esc(r.get("source"))}" rel="noopener nofollow">where we checked</a>, {TODAY.isoformat()}' if r.get('source') else '')}
@@ -217,20 +231,20 @@ def page(r):
 <h2>Before you travel to {esc(cname)}</h2>
 <p class="sub">From the rest of CIV FM, for {esc(cname)}:</p>
 <p><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a> · <a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a> · <a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a> · <a href="/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></p>
-{f'<h2>On the same dates</h2><p class="sub">Festivals that overlap with {esc(r["name"])}.</p><ul>' + ''.join(li(x) for x in clash) + '</ul>' if clash else ''}
-<h2>Nearest festivals</h2><ul>{''.join(li(x, f" · {km(r, x):,.0f} km away") for x in near)}</ul>
-{f'<h2>More festivals in {esc(cname)}</h2><ul>' + ''.join(li(x) for x in same_country) + '</ul>' if same_country else ''}
+{f'<h2>On the same dates</h2><p class="sub">{NSC} that overlap with {esc(r["name"])}.</p><ul>' + ''.join(li(x) for x in clash) + '</ul>' if clash else ''}
+<h2>Nearest {NS}</h2><ul>{''.join(li(x, f" · {km(r, x):,.0f} km away") for x in near)}</ul>
+{f'<h2>More {NS} in {esc(cname)}</h2><ul>' + ''.join(li(x) for x in same_country) + '</ul>' if same_country else ''}
 <h2>Questions</h2>
 <div class="faq">{''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in faq)}</div>
 </main>
 <script>
 const m = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [{r['lng']}, {r['lat']}], zoom: 8, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
 m.on("load", async () => {{
-  const all = await fetch("/music/festivals/data.json").then((r) => r.json());
+  const all = await fetch("{P}/data.json").then((r) => r.json());
   m.addSource("f", {{ type: "geojson", data: {{ type: "FeatureCollection", features: all.map((f) => ({{ type: "Feature", geometry: {{ type: "Point", coordinates: [f.lng, f.lat] }}, properties: f }})) }} }});
   m.addLayer({{ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], {json.dumps(r['slug'])}], paint: {{ "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 }} }});
   m.addLayer({{ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], {json.dumps(r['slug'])}], paint: {{ "circle-radius": 11, "circle-color": {json.dumps(colour(r))}, "circle-stroke-color": "#fff", "circle-stroke-width": 3 }} }});
-  m.on("click", "o", (e) => (location.href = "/music/festivals/" + e.features[0].properties.slug + "/"));
+  m.on("click", "o", (e) => (location.href = "{P}/" + e.features[0].properties.slug + "/"));
   m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
 }});
 </script>
@@ -249,25 +263,25 @@ rows_html = "".join(
     f'<i class="gb{"" if conf(r) else " est"}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" title="{esc(r["name"])} · {span(r)}" style="left:{pos(r["_s"]):.2f}%;width:{max(.5, pos(r["_e"] + dt.timedelta(days=1)) - pos(r["_s"])):.2f}%;background:{colour(r)};color:{colour(r)}"></i>'
     for r in live)
 cards = "".join(
-    f'<article class="card" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" style="--c:{colour(r)}"><h3><a href="/music/festivals/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3>'
+    f'<article class="card" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" style="--c:{colour(r)}"><h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3>'
     f'<div class="d">{span(r)} {"" if conf(r) else "<span class=\'pill est\'>est.</span>"}</div><div class="w">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
     f'<div class="g">{esc(" · ".join(r.get("genres") or []))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div></article>'
     for r in live)
 n_conf, countries = sum(conf(r) for r in live), len({r.get("iso3") for r in live})
 first, last = MON[WIN_START.month - 1] + f" {WIN_START.year}", MON[WIN_END.month - 1] + f" {WIN_END.year}"
-title = f"Music festivals {WIN_END.year}: world map and 12-month calendar"
-desc = f"{len(live)} major music festivals in {countries} countries from {first} to {last}, on a world map and a month-by-month timeline, with dates, places and which are officially confirmed."
+title = f"{T} {WIN_END.year}: world map and 12-month calendar"
+desc = f"{len(live)} major {TL} in {countries} countries from {first} to {last}, on a world map and a month-by-month timeline, with dates, places and which are officially confirmed."
 hub_ld = [ld({"@context": "https://schema.org", "@type": "ItemList", "name": title, "numberOfItems": len(live),
-              "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{r['name']} {r['_s'].year}", "url": f"{SITE}/music/festivals/{r['slug']}/"} for i, r in enumerate(live)]})]
-hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + "/music/festivals/", ld="\n".join(hub_ld)) + f"""<main>
-<h1>Music festivals around the world, {first} to {last}</h1>
-<p class="lede">{len(live)} major festivals in {countries} countries, on one map and one calendar. {n_conf} have dates confirmed by the organiser; the rest are estimated from past editions and marked. Tap a dot, a bar or a card: all three are linked.</p>
+              "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{r['name']} {r['_s'].year}", "url": f"{SITE}{P}/{r['slug']}/"} for i, r in enumerate(live)]})]
+hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".join(hub_ld)) + f"""<main>
+<h1>{T} around the world, {first} to {last}</h1>
+<p class="lede">{len(live)} major {NS} in {countries} countries, on one map and one calendar. {n_conf} have dates confirmed by the organiser; the rest are estimated from past editions and marked. Tap a dot, a bar or a card: all three are linked.</p>
 <div class="filters" id="fRegion"><button class="on" data-r="">Everywhere</button>{''.join(f'<button data-r="{k}">{n} <small>{sum(region(r) == k for r in live)}</small></button>' for k, n in REGIONS if any(region(r) == k for r in live))}</div>
 <div class="filters" id="filters"><button class="on" data-m="0">Any month</button>{''.join(f'<button data-m="{m + 1}">{MON[m]}</button>' for m in months)}</div>
 <div class="stage">
 <div id="map"></div>
 <div class="tl">
-  <div class="tl-top"><button id="tlPrev" aria-label="Previous festival">‹</button><div class="tl-now"><b id="tlName">Drag the bar or press › to travel through the year</b><span id="tlWhen"></span></div><a id="tlOpen" class="tl-open" hidden>Open guide →</a><button id="tlNext" aria-label="Next festival">›</button></div>
+  <div class="tl-top"><button id="tlPrev" aria-label="Previous {N}">‹</button><div class="tl-now"><b id="tlName">Drag the bar or press › to travel through the year</b><span id="tlWhen"></span></div><a id="tlOpen" class="tl-open" hidden>Open guide →</a><button id="tlNext" aria-label="Next {N}">›</button></div>
   <div class="tl-scroll" id="tlScroll"><div class="tl-in">
     <div class="tl-track"><div class="tl-months">{''.join(f'<span>{MON[m]}</span>' for m in months)}</div>{rows_html}<div class="now" style="left:{pos(TODAY):.2f}%"></div><div class="tl-cur" id="tlCur"></div></div>
     <input id="tl" type="range" min="0" max="{total - 1}" value="{(TODAY - WIN_START).days}" aria-label="Date in the next 12 months">
@@ -275,15 +289,15 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + "/music/festivals
 </div>
 </div>
 <p class="sub" style="margin-top:10px">Six months show at a time: scroll the line sideways for the rest. Solid bars are confirmed dates, faded ones are estimates, the red line is today.</p>
-<h2>Every festival</h2>
+<h2>Every {N}</h2>
 <p class="sub" id="count"></p>
 <div class="cards" id="cards">{cards}</div>
 {('<h2>Not happening this year</h2><ul>' + ''.join(f'<li>{esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain")) + '</ul>') if any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
 <h2>Questions</h2>
 <div class="faq">
-<h3>What is the biggest music festival in this list?</h3><p>{(lambda b: f"By daily capacity, {b['name']} in {b['city']}, {b['country']}, with about {b['capacity']:,} people a day." if b else "Capacity figures are not available.")(max((r for r in live if r.get('capacity')), key=lambda r: r['capacity'], default=None))}</p>
-<h3>Which month has the most festivals?</h3><p>{(lambda m: f"{dt.date(2000, m[0], 1).strftime('%B')}, with {m[1]} of the {len(live)} festivals starting that month.")(max(((mm, sum(r['_s'].month == mm for r in live)) for mm in range(1, 13)), key=lambda x: x[1]))}</p>
-<h3>How reliable are the dates?</h3><p>Dates marked confirmed were announced by the organiser and checked on {TODAY.isoformat()}. Estimated dates follow each festival's usual weekend and change once the organiser announces them. Each festival page links to its source.</p>
+<h3>What is the biggest {TL1} in this list?</h3><p>{(lambda b: f"By daily capacity, {b['name']} in {b['city']}, {b['country']}, with about {b['capacity']:,} people a day." if b else "Capacity figures are not available.")(max((r for r in live if r.get('capacity')), key=lambda r: r['capacity'], default=None))}</p>
+<h3>Which month has the most {NS}?</h3><p>{(lambda m: f"{dt.date(2000, m[0], 1).strftime('%B')}, with {m[1]} of the {len(live)} {NS} starting that month.")(max(((mm, sum(r['_s'].month == mm for r in live)) for mm in range(1, 13)), key=lambda x: x[1]))}</p>
+<h3>How reliable are the dates?</h3><p>Dates marked confirmed were announced by the organiser and checked on {TODAY.isoformat()}. Estimated dates follow each {N}'s usual weekend and change once the organiser announces them. Each {N} page links to its source.</p>
 </div>
 </main>
 <script>
@@ -297,7 +311,7 @@ map.on("load", async () => {{
   map.addSource("f", {{ type: "geojson", data: {{ type: "FeatureCollection", features: all.map((f) => ({{ type: "Feature", geometry: {{ type: "Point", coordinates: [f.lng, f.lat] }}, properties: f }})) }} }});
   map.addLayer({{ id: "f", type: "circle", source: "f", paint: {{ "circle-radius": ["case", ["==", ["get", "slug"], ""], 12, 6], "circle-color": ["get", "color"], "circle-opacity": .85, "circle-stroke-color": "#fff", "circle-stroke-width": 1.5 }} }});
   const pop = new maplibregl.Popup({{ closeButton: false, offset: 10 }});
-  const show = (f) => pop.setLngLat([f.lng, f.lat]).setHTML(`<b>${{f.name}}</b><br>${{f.when}}<br>${{f.city}}, ${{f.country}}<br><a href="/music/festivals/${{f.slug}}/">Open guide →</a>`).addTo(map);
+  const show = (f) => pop.setLngLat([f.lng, f.lat]).setHTML(`<b>${{f.name}}</b><br>${{f.when}}<br>${{f.city}}, ${{f.country}}<br><a href="{P}/${{f.slug}}/">Open guide →</a>`).addTo(map);
   map.on("mouseenter", "f", () => (map.getCanvas().style.cursor = "pointer")); map.on("mouseleave", "f", () => (map.getCanvas().style.cursor = ""));
   map.on("click", "f", (e) => select(e.features[0].properties.slug, "map"));
   pick = (slug, from) => {{
@@ -316,14 +330,14 @@ function select(slug, from) {{
   bar && bar.classList.add("on"); card && card.classList.add("on");
   if (f) {{
     document.getElementById("tlName").textContent = f.name; document.getElementById("tlWhen").textContent = `${{f.when}} · ${{f.city}}, ${{f.country}}`;
-    const o = document.getElementById("tlOpen"); o.hidden = false; o.href = "/music/festivals/" + f.slug + "/";
+    const o = document.getElementById("tlOpen"); o.hidden = false; o.href = "{P}/" + f.slug + "/";
     if (from !== "time") {{ tl.value = dayOf(f.start); cursor(+tl.value); }}
     const sc = document.getElementById("tlScroll"), x = (+tl.value / {total}) * sc.scrollWidth;
     if (x < sc.scrollLeft + 40 || x > sc.scrollLeft + sc.clientWidth - 40) sc.scrollTo({{ left: x - sc.clientWidth / 3, behavior: "smooth" }});
   }}
   pick(slug, from);
 }}
-// moving the bar: the festival on that date, else the next one to start
+// moving the bar: the {N} on that date, else the next one to start
 tl.addEventListener("input", () => {{
   const d = +tl.value; cursor(d);
   const V = ALL.filter(ok), on = V.filter((f) => dayOf(f.start) <= d && d <= dayOf(f.end));
@@ -345,7 +359,7 @@ function applyFilters() {{
   const vis = ALL.filter(ok), set = new Set(vis.map((f) => f.slug));
   document.querySelectorAll(".gb, .card").forEach((e) => (e.hidden = !set.has(e.dataset.s)));
   if (map.getLayer("f")) map.setFilter("f", ["in", ["get", "slug"], ["literal", [...set]]]);
-  document.getElementById("count").textContent = `${{vis.length}} festival${{vis.length === 1 ? "" : "s"}} shown`;
+  document.getElementById("count").textContent = `${{vis.length}} {N}${{vis.length === 1 ? "" : "s"}} shown`;
   if (vis.length && map.getLayer("f")) {{
     const b = new maplibregl.LngLatBounds(); vis.forEach((f) => b.extend([f.lng, f.lat]));
     F.r || F.m !== "0" ? map.fitBounds(b, {{ padding: {{ top: 60, left: 60, right: 60, bottom: 200 }}, maxZoom: 4.5, duration: 800 }}) : map.easeTo({{ center: [10, 30], zoom: 1.5, duration: 800 }});
@@ -361,20 +375,19 @@ map.on("load", () => setTimeout(applyFilters, 600));
 """ + FOOT.format(today=TODAY.isoformat())
 open(os.path.join(HERE, "index.html"), "w").write(hub)
 
-json.dump([{"category": "music", "subcategory": "festivals", "slug": r["slug"], "name": r["name"], "city": r["city"], "country": r["country"], "iso3": r.get("iso3"), "lat": r["lat"], "lng": r["lng"],
+json.dump([{"category": CAT, "subcategory": SUB, "slug": r["slug"], "name": r["name"], "city": r["city"], "country": r["country"], "iso3": r.get("iso3"), "lat": r["lat"], "lng": r["lng"],
             "start": r["start"], "end": r["end"], "region": region(r), "month": r["_s"].month, "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
             "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    f"  <url><loc>{SITE}/music/festivals/</loc><lastmod>{TODAY}</lastmod></url>\n" +
-    "".join(f"  <url><loc>{SITE}/music/festivals/{r['slug']}/</loc><lastmod>{TODAY}</lastmod></url>\n" for r in live) + "</urlset>\n")
-print(f"festivals: {len(live)} live ({n_conf} confirmed), {len(off)} outside the window or off, {countries} countries")
+    f"  <url><loc>{SITE}{P}/</loc><lastmod>{TODAY}</lastmod></url>\n" +
+    "".join(f"  <url><loc>{SITE}{P}/{r['slug']}/</loc><lastmod>{TODAY}</lastmod></url>\n" for r in live) + "</urlset>\n")
+print(f"{PATH}: {len(live)} live ({n_conf} confirmed), {len(off)} outside the window or off, {countries} countries")
 
 # Old addresses keep working: a page that points browsers and search engines at the new one.
 def moved(old_dir, new_url):
     os.makedirs(old_dir, exist_ok=True)
     open(os.path.join(old_dir, "index.html"), "w").write(f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{new_url}"><meta http-equiv="refresh" content="0;url={new_url}"><p><a href="{new_url}">This page moved to {new_url}</a></p></html>\n')
-OLD = os.path.join(ROOT, "festivals")
-moved(OLD, SITE + "/music/festivals/")
-for r in live: moved(os.path.join(OLD, r["slug"]), f"{SITE}/music/festivals/{r['slug']}/")
-# shortcut: the deployed API still reads the old data address, drop this copy one release after the Worker moves
-open(os.path.join(OLD, "data.json"), "w").write(open(os.path.join(HERE, "data.json")).read())
+if CFG.get("movedFrom"):
+    OLD = os.path.join(ROOT, CFG["movedFrom"])
+    moved(OLD, SITE + P + "/")
+    for r in live: moved(os.path.join(OLD, r["slug"]), f"{SITE}{P}/{r['slug']}/")

@@ -86,8 +86,8 @@ All of it is moving. The last layer asks where a place is heading this century. 
 
 ## Tools
 
-- [Sport › Kitesurfing](https://civ.fm/sport/kitesurfing/): 120 well-known kite spots worldwide with windy months, water type and level, plus OpenStreetMap kite places; data at https://civ.fm/sport/kitesurfing/data.json
-- [Music › Festivals](https://civ.fm/music/festivals/): world map and 12-month calendar of major music festivals, one page per festival with dates (confirmed or estimated), place, capacity and travel context; data at https://civ.fm/music/festivals/data.json
+- [Music › Festivals](https://civ.fm/music/festivals/): Major music festivals worldwide on a globe and a timeline, one page per festival. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/music/festivals/data.json
+- [Sport › Kitesurfing](https://civ.fm/sport/kitesurfing/): Kite spots worldwide with their windy months, water type and level. Data at https://civ.fm/sport/kitesurfing/data.json
 
 - [Relief](https://civ.fm/relief/): The shape of the land and where rivers flood.
 - [Survival plan](https://civ.fm/plan/): Your country's threats, ranked, and what to do before, during and after each.

@@ -8,6 +8,10 @@ import {policy} from "./discover/index-policy.mjs";
 const src = fs.readFileSync("explain.js", "utf8");
 const EXPLAIN = new Function(src.slice(0, src.indexOf("\n};", src.indexOf("const EXPLAIN")) + 3) + ";return EXPLAIN")();
 const SITE = "https://civ.fm";
+// api/v1/taxonomy.json is the one list of categories; hubs, llms.txt, sitemaps and the API all read it.
+// Only subcategories whose page has been built are linked.
+const LIVE = JSON.parse(fs.readFileSync("api/v1/taxonomy.json", "utf8")).categories
+  .map((c) => ({ ...c, subcategories: c.subcategories.filter((x) => fs.existsSync(x.path.slice(1) + "index.html")) })).filter((c) => c.subcategories.length);
 
 // The seven layers in the order an outsider would learn them: each one rests on
 // the one before. `why` is that dependency, said once.
@@ -145,8 +149,7 @@ ${Object.entries(subs).map(([id, label]) => `- [${label}](${SITE}/?ch=${ch}&sub=
 
 ## Tools
 
-- [Sport › Kitesurfing](${SITE}/sport/kitesurfing/): 120 well-known kite spots worldwide with windy months, water type and level, plus OpenStreetMap kite places; data at ${SITE}/sport/kitesurfing/data.json
-- [Music › Festivals](${SITE}/music/festivals/): world map and 12-month calendar of major music festivals, one page per festival with dates (confirmed or estimated), place, capacity and travel context; data at ${SITE}/music/festivals/data.json
+${LIVE.flatMap((c) => c.subcategories.map((x) => "- [" + c.name + " › " + x.name + "](" + SITE + x.path + "): " + x.about + (x.kind === "events" ? " One page per event with dates (confirmed or estimated), place and travel context." : "") + " Data at " + SITE + x.data)).join("\n")}
 
 ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- [${label}](${SITE}/${href}): ${d}`).join("\n")}
 - [About](${SITE}/about/): who builds CIV FM
@@ -170,9 +173,7 @@ Free, no key. Every answer names its sources and links back to the globe.
 `);
 
 /* ---------- category hubs: /music/, /sport/ ---------- */
-// api/v1/taxonomy.json is the one list of categories; hubs, llms.txt and the API all read it
-const taxonomy = JSON.parse(fs.readFileSync("api/v1/taxonomy.json", "utf8"));
-for (const c of taxonomy.categories) {
+for (const c of LIVE) {
   const url = SITE + c.path;
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: c.name + " on CIV FM", url, hasPart: c.subcategories.map((s) => ({ "@type": "WebPage", name: s.name, url: SITE + s.path })) };
   fs.writeFileSync(c.path.slice(1) + "index.html", [
@@ -183,15 +184,29 @@ for (const c of taxonomy.categories) {
     '<script type="application/ld+json">' + JSON.stringify(ld) + "</script>",
     "<style>body{margin:0 auto;max-width:820px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}nav a{margin-right:14px}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 4px}.lead{color:#556;margin:0 0 24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.card{display:block;border:1px solid #e6e6ea;border-radius:10px;padding:16px 18px;text-decoration:none;color:#111}.card:hover,.card:focus-visible{border-color:#111}.card b{font-size:20px}.card span{display:block;color:#556;font-size:15px;margin-top:4px}footer{margin-top:34px;color:#556;font-size:14px}</style>",
     "</head>", "<body>",
-    '<nav><a href="/"><b>CIV FM</b></a>' + taxonomy.categories.map((x) => '<a href="' + x.path + '">' + x.name + "</a>").join("") + "</nav>",
+    '<nav><a href="/"><b>CIV FM</b></a>' + LIVE.map((x) => '<a href="' + x.path + '">' + x.name + "</a>").join("") + "</nav>",
     "<h1>" + c.name + "</h1>", '<p class="lead">' + c.about + "</p>",
     '<div class="cards">' + c.subcategories.map((s) => '<a class="card" href="' + s.path + '"><b>' + s.name + "</b><span>" + s.about + "</span></a>").join("") + "</div>",
     '<footer>More sections are on the way. The same list as data: <a href="/api/v1/taxonomy.json">taxonomy.json</a> · <a href="/">CIV FM globe</a></footer>',
     '<script src="/track.js" defer></script>', "</body>", "</html>", ""].join("\n"));
 }
 
+/* ---------- /events/: every category and subcategory on one page ---------- */
+fs.mkdirSync("events", { recursive: true });
+fs.writeFileSync("events/index.html", [
+  '<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">',
+  "<title>World events calendar by category · CIV FM</title>",
+  '<meta name="description" content="What is happening on Earth, by category: ' + LIVE.flatMap((c) => c.subcategories.map((x) => x.name.toLowerCase())).join(", ") + '. Each on a globe and a timeline, with sourced dates.">',
+  '<link rel="canonical" href="' + SITE + '/events/">',
+  "<style>body{margin:0 auto;max-width:980px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 4px}h2{font-size:20px;margin:28px 0 10px}h2 a{color:#111;text-decoration:none}.lead{color:#556;margin:0 0 8px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{display:block;border:1px solid #e6e6ea;border-radius:10px;padding:14px 16px;text-decoration:none;color:#111}.card:hover,.card:focus-visible{border-color:#111}.card b{font-size:18px}.card span{display:block;color:#556;font-size:14px;margin-top:4px}footer{margin-top:34px;color:#556;font-size:14px}</style>",
+  "</head>", "<body>", '<nav><a href="/"><b>CIV FM</b></a></nav>',
+  "<h1>What is happening on Earth</h1>", '<p class="lead">Pick a kind of event. Each opens on a globe with a timeline, and every date links to its source.</p>',
+  ...LIVE.map((c) => '<h2><a href="' + c.path + '">' + c.name + '</a></h2><div class="cards">' + c.subcategories.map((x) => '<a class="card" href="' + x.path + '"><b>' + (x.emoji ? x.emoji + " " : "") + x.name + "</b><span>" + x.about + "</span></a>").join("") + "</div>"),
+  '<footer>The same list as data: <a href="/api/v1/taxonomy.json">taxonomy.json</a> · <a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a> · <a href="/embed/">Embed a calendar</a> · <a href="/">CIV FM globe</a></footer>',
+  '<script src="/track.js" defer></script>', "</body>", "</html>", ""].join("\n"));
+
 /* ---------- sitemap.xml + robots.txt ---------- */
-const pages = ["", "guide/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "music/", "sport/", "sport/kitesurfing/", "about/"];
+const pages = ["", "guide/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/"];
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${policy.sitemap(pages).map((p) => `  <url><loc>${SITE}/${p}</loc></url>`).join("\n")}
@@ -203,6 +218,6 @@ Allow: /
 Disallow: /projects/
 
 Sitemap: ${SITE}/sitemap.xml
-Sitemap: ${SITE}/music/festivals/sitemap.xml
+${LIVE.flatMap((c) => c.subcategories.filter((x) => x.kind === "events").map((x) => "Sitemap: " + SITE + x.path + "sitemap.xml")).join("\n")}
 `);
 console.log("guide/index.html, llms.txt, sitemap.xml, robots.txt");

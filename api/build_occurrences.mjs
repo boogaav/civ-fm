@@ -1,7 +1,8 @@
 // Writes api/v1/occurrences.json (the public projection) and appends to
 // api/v1/changes.json when a rebuild differs from the tracked projection.
-// Inputs: music/festivals/raw_*.json, data.json (published confirmation
-// flag and page), evidence.json and policy.json in the same folder.
+// Inputs: for each "events" subcategory in v1/taxonomy.json, its raw_*.json,
+// data.json (published confirmation flag and page) and evidence.json; plus
+// music/festivals/policy.json (withdrawals, for every subcategory).
 // Usage: node api/build_occurrences.mjs   (deterministic: no clock, no network)
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -15,23 +16,36 @@ export function stableId(key) {
 }
 
 const countries = new Map(read("../vendor/world-countries.json").map(c => [c.cca3, c]));
-const published = new Map(read("../music/festivals/data.json").map(f => [f.slug, f]));
-const dir = new URL("../music/festivals/", import.meta.url);
-const rows = readdirSync(dir).filter(f => /^raw_.*\.json$/.test(f)).sort()
-  .flatMap(f => JSON.parse(readFileSync(new URL(f, dir), "utf8"))).map(r => {
+// every "events" subcategory in the taxonomy that has researched records
+const policy = read("../music/festivals/policy.json"), checks = {checked: "", records: {}}, slugs = new Set(), rows = [];
+for (const category of read("v1/taxonomy.json").categories) for (const sub of category.subcategories) {
+  const path = category.id + "/" + sub.id, dir = new URL("../" + path + "/", import.meta.url);
+  const files = sub.kind === "events" && existsSync(dir) ? readdirSync(dir).filter(f => /^raw_.*\.json$/.test(f)).sort() : [];
+  if (!files.length) continue;
+  const published = new Map(read("../" + path + "/data.json").map(f => [f.slug, f]));
+  const evidence = existsSync(new URL("evidence.json", dir)) ? read("../" + path + "/evidence.json") : {checked: null, records: {}};
+  if (evidence.checked > checks.checked) checks.checked = evidence.checked;
+  // festival ids predate the taxonomy and must not change
+  const ns = path === "music/festivals" ? "festival" : path;
+  for (const r of files.flatMap(f => JSON.parse(readFileSync(new URL(f, dir), "utf8")))) {
     const slug = r.slug.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const live = published.get(slug), c = countries.get(r.iso3);
-    return {
-      slug, name: r.name, start: r.start, end: r.end, status: r.status, genres: r.genres ?? [],
-      eventId: stableId("festival:" + slug), id: stableId("festival:" + slug + ":" + r.start.slice(0, 4)),
+    if (slugs.has(slug)) throw new Error("Slug used twice across subcategories: " + slug);
+    slugs.add(slug);
+    const live = published.get(slug), c = countries.get(r.iso3), key = path + ":" + slug;
+    if (evidence.records[slug]) checks.records[key] = {...evidence.records[slug], checked: evidence.checked};
+    rows.push({
+      key, slug, name: r.name, start: r.start, end: r.end, status: r.status, genres: r.genres ?? [],
+      category: category.id, subcategory: sub.id, format: sub.noun,
+      eventId: stableId(ns + ":" + slug), id: stableId(ns + ":" + slug + ":" + r.start.slice(0, 4)),
       // the published hub already downgrades thinly sourced dates; stay in step with it
       confirmed: live ? live.confirmed : r.date_status === "confirmed",
       city: r.city, country: c?.cca2, countryName: c?.name.common, latitude: r.lat, longitude: r.lng,
-      website: r.website, source: r.source, ...(live ? {page: "https://civ.fm/music/festivals/" + slug + "/"} : {})
-    };
-  });
+      website: r.website, source: r.source, ...(live ? {page: "https://civ.fm/" + path + "/" + slug + "/"} : {})
+    });
+  }
+}
 
-const data = project(rows, read("../music/festivals/evidence.json"), read("../music/festivals/policy.json"));
+const data = project(rows, checks, policy);
 const out = new URL("v1/occurrences.json", import.meta.url), logFile = new URL("v1/changes.json", import.meta.url);
 const log = existsSync(logFile) ? JSON.parse(readFileSync(logFile, "utf8")) : {schemaVersion: data.schemaVersion, results: []};
 if (existsSync(out)) log.results.push(...diff(JSON.parse(readFileSync(out, "utf8")).results, data.results, data.retrieved));

@@ -2,11 +2,295 @@
  "schemaVersion": "1.0.0",
  "note": "Categories and subcategories on civ.fm. kind events: dated editions, queryable at /v1/occurrences. kind seasons: places with months when they work.",
  "categories": [
-  {"id": "music", "name": "Music", "path": "/music/", "about": "Where the world gathers for music.", "subcategories": [
-   {"id": "festivals", "name": "Festivals", "kind": "events", "path": "/music/festivals/", "data": "/music/festivals/data.json", "about": "Major music festivals worldwide on a globe and a timeline, one page per festival."}
-  ]},
-  {"id": "sport", "name": "Sport", "path": "/sport/", "about": "Where and when to play outdoors.", "subcategories": [
-   {"id": "kitesurfing", "name": "Kitesurfing", "kind": "seasons", "path": "/sport/kitesurfing/", "data": "/sport/kitesurfing/data.json", "about": "Kite spots worldwide with their windy months, water type and level."}
-  ]}
+  {
+   "id": "music",
+   "name": "Music",
+   "path": "/music/",
+   "about": "Where the world gathers for music.",
+   "subcategories": [
+    {
+     "id": "festivals",
+     "name": "Festivals",
+     "kind": "events",
+     "path": "/music/festivals/",
+     "data": "/music/festivals/data.json",
+     "about": "Major music festivals worldwide on a globe and a timeline, one page per festival.",
+     "noun": "festival",
+     "plural": "festivals",
+     "title": "Music festivals",
+     "titleOne": "music festival",
+     "tagsLabel": "Music",
+     "schema": "Festival",
+     "emoji": "🎪",
+     "movedFrom": "festivals"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "path": "/sport/",
+   "about": "Where and when to play outdoors.",
+   "subcategories": [
+    {
+     "id": "kitesurfing",
+     "name": "Kitesurfing",
+     "kind": "seasons",
+     "path": "/sport/kitesurfing/",
+     "data": "/sport/kitesurfing/data.json",
+     "about": "Kite spots worldwide with their windy months, water type and level."
+    },
+    {
+     "id": "motorsport",
+     "name": "Motorsport",
+     "kind": "events",
+     "path": "/sport/motorsport/",
+     "data": "/sport/motorsport/data.json",
+     "about": "Formula 1, MotoGP, endurance classics and rallies on one calendar.",
+     "noun": "race",
+     "plural": "races",
+     "title": "Motorsport races",
+     "emoji": "🏎️",
+     "color": "#c43c3c",
+     "schema": "SportsEvent",
+     "year": 2027
+    },
+    {
+     "id": "endurance",
+     "name": "Marathons and endurance",
+     "kind": "events",
+     "path": "/sport/endurance/",
+     "data": "/sport/endurance/data.json",
+     "about": "City marathons, ultras, triathlons and ski marathons to train for.",
+     "noun": "race",
+     "plural": "races",
+     "title": "Marathons and endurance races",
+     "emoji": "🏃",
+     "color": "#2f6fdf",
+     "schema": "SportsEvent",
+     "year": 2027
+    },
+    {
+     "id": "sailing",
+     "name": "Sailing",
+     "kind": "events",
+     "path": "/sport/sailing/",
+     "data": "/sport/sailing/data.json",
+     "about": "Regattas, sailing weeks and boat shows.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Sailing and yacht events",
+     "emoji": "⛵",
+     "color": "#2aa5b8",
+     "schema": "SportsEvent",
+     "year": 2027
+    },
+    {
+     "id": "traditional",
+     "name": "Traditional and unusual",
+     "kind": "events",
+     "path": "/sport/traditional/",
+     "data": "/sport/traditional/data.json",
+     "about": "Highland games, cheese rolling, sumo and other contests you will not see elsewhere.",
+     "noun": "competition",
+     "plural": "competitions",
+     "title": "Traditional and unusual competitions",
+     "emoji": "🏇",
+     "color": "#5aa02c",
+     "schema": "SportsEvent",
+     "year": 2027
+    }
+   ]
+  },
+  {
+   "id": "celebrations",
+   "name": "Celebrations",
+   "path": "/celebrations/",
+   "about": "When whole cities take to the streets.",
+   "subcategories": [
+    {
+     "id": "carnivals",
+     "name": "Carnivals",
+     "kind": "events",
+     "path": "/celebrations/carnivals/",
+     "data": "/celebrations/carnivals/data.json",
+     "about": "Carnivals, religious and seasonal celebrations worth travelling for, on a globe and a timeline.",
+     "noun": "celebration",
+     "plural": "celebrations",
+     "title": "Carnivals and cultural celebrations",
+     "emoji": "🎭",
+     "color": "#e8590c",
+     "schema": "Event",
+     "year": 2027
+    },
+    {
+     "id": "pride",
+     "name": "Pride",
+     "kind": "events",
+     "path": "/celebrations/pride/",
+     "data": "/celebrations/pride/data.json",
+     "about": "Pride marches and festivals in the world's cities, with dates and places.",
+     "noun": "pride event",
+     "plural": "pride events",
+     "title": "Pride celebrations",
+     "emoji": "🏳️‍🌈",
+     "color": "#c2417a",
+     "schema": "Event",
+     "year": 2027
+    }
+   ]
+  },
+  {
+   "id": "arts",
+   "name": "Arts",
+   "path": "/arts/",
+   "about": "Where art, film and fashion meet their audience.",
+   "subcategories": [
+    {
+     "id": "art-design",
+     "name": "Art and design",
+     "kind": "events",
+     "path": "/arts/art-design/",
+     "data": "/arts/art-design/data.json",
+     "about": "Art fairs, biennials and design weeks around the world.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Art and design weeks",
+     "emoji": "🎨",
+     "color": "#7a5cd6",
+     "schema": "ExhibitionEvent",
+     "year": 2027
+    },
+    {
+     "id": "film",
+     "name": "Film festivals",
+     "kind": "events",
+     "path": "/arts/film/",
+     "data": "/arts/film/data.json",
+     "about": "The film festival circuit, from Sundance to Busan.",
+     "noun": "festival",
+     "plural": "festivals",
+     "title": "Film festivals",
+     "emoji": "🎬",
+     "color": "#c43c3c",
+     "schema": "Festival",
+     "year": 2027
+    },
+    {
+     "id": "fashion",
+     "name": "Fashion weeks",
+     "kind": "events",
+     "path": "/arts/fashion/",
+     "data": "/arts/fashion/data.json",
+     "about": "The fashion calendar city by city and season by season.",
+     "noun": "fashion week",
+     "plural": "fashion weeks",
+     "title": "Fashion weeks",
+     "emoji": "👗",
+     "color": "#c2417a",
+     "schema": "Event",
+     "year": 2027
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "path": "/food/",
+   "about": "Harvests, feasts and the world's great tables.",
+   "subcategories": [
+    {
+     "id": "festivals",
+     "name": "Food and wine festivals",
+     "kind": "events",
+     "path": "/food/festivals/",
+     "data": "/food/festivals/data.json",
+     "about": "Food, wine and beer festivals by season.",
+     "noun": "festival",
+     "plural": "festivals",
+     "title": "Food and wine festivals",
+     "emoji": "🍷",
+     "color": "#8a3a5c",
+     "schema": "FoodEvent",
+     "year": 2027
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "path": "/tech/",
+   "about": "Where technology, games and fandom gather.",
+   "subcategories": [
+    {
+     "id": "conferences",
+     "name": "Conferences",
+     "kind": "events",
+     "path": "/tech/conferences/",
+     "data": "/tech/conferences/data.json",
+     "about": "Technology and startup conferences worth the flight.",
+     "noun": "conference",
+     "plural": "conferences",
+     "title": "Tech and startup conferences",
+     "emoji": "💻",
+     "color": "#2f6fdf",
+     "schema": "BusinessEvent",
+     "year": 2027
+    },
+    {
+     "id": "gaming",
+     "name": "Gaming and pop culture",
+     "kind": "events",
+     "path": "/tech/gaming/",
+     "data": "/tech/gaming/data.json",
+     "about": "Game shows, comic conventions and esports finals.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Gaming and pop culture events",
+     "emoji": "🎮",
+     "color": "#7a5cd6",
+     "schema": "Event",
+     "year": 2027
+    }
+   ]
+  },
+  {
+   "id": "gatherings",
+   "name": "Gatherings",
+   "path": "/gatherings/",
+   "about": "Pilgrimages, retreats and temporary cities.",
+   "subcategories": [
+    {
+     "id": "wellness",
+     "name": "Wellness and spiritual",
+     "kind": "events",
+     "path": "/gatherings/wellness/",
+     "data": "/gatherings/wellness/data.json",
+     "about": "Pilgrimages, yoga festivals and spiritual gatherings with their dates.",
+     "noun": "gathering",
+     "plural": "gatherings",
+     "title": "Wellness and spiritual gatherings",
+     "emoji": "🧘",
+     "color": "#d9a21b",
+     "schema": "Event",
+     "year": 2027
+    },
+    {
+     "id": "alternative",
+     "name": "Alternative",
+     "kind": "events",
+     "path": "/gatherings/alternative/",
+     "data": "/gatherings/alternative/data.json",
+     "about": "Burning Man, the regional burns and transformational festivals.",
+     "noun": "gathering",
+     "plural": "gatherings",
+     "title": "Alternative gatherings",
+     "emoji": "🔥",
+     "color": "#e8590c",
+     "schema": "Event",
+     "year": 2027
+    }
+   ]
+  }
  ]
 }

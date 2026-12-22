@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
  "retrieved": "2026-12-22",
- "scope": "Major music festivals worldwide. Not a complete local events calendar.",
+ "scope": "Major events worldwide by category (see /v1/taxonomy). Not a complete local events calendar.",
  "results": [
   {
    "id": "14b06098-c45a-5d79-89b0-a0c45e0b836b",

@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Automated evidence check for festival dates. For every record in
-festivals/raw_*.json it fetches the cited source page and the official site
+"""Automated evidence check for event dates. For every record in
+<path>/raw_*.json it fetches the cited source page and the official site
 once, and records whether each answered and whether the start date is written
-on the page. Output: festivals/evidence.json.
+on the page. Output: <path>/evidence.json.
 
 This is a machine check, not human review. "date_found: false" means the page
 did not show the date to a plain fetch (many sites render with JavaScript or
 refuse automated clients); it does not mean the date is wrong.
-Usage: python3 festivals/verify.py     (about 2 minutes, no API keys, no cost)
+Usage: python3 verify_events.py music/festivals     (about 2 minutes, no API keys, no cost)
+       python3 verify_events.py --new               every subcategory folder that has no evidence.json yet
 """
-import concurrent.futures as cf, datetime as dt, glob, html, json, os, re, urllib.request
+import concurrent.futures as cf, datetime as dt, glob, html, json, os, re, sys, urllib.request
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-UA = "civfm-verify/1.0 (+https://civ.fm/festivals/)"
+ROOT = os.path.dirname(os.path.abspath(__file__))
+UA = "civfm-verify/1.0 (+https://civ.fm/)"
 MONTHS = [  # en, es, pt, de, fr, nl, it: enough for the current sources
     "january jan enero janeiro januar janvier januari gennaio", "february feb febrero fevereiro februar février februari febbraio",
     "march mar marzo março märz mars maart", "april apr abril avril aprile", "may mayo maio mai mei maggio",
@@ -43,7 +44,7 @@ def check(url, d):
     except Exception as e:
         return {"status": type(e).__name__, "date_found": False}
 
-def main():
+def main(HERE):
     rows = [r for f in sorted(glob.glob(os.path.join(HERE, "raw_*.json"))) for r in json.load(open(f))]
     def one(r):
         d = dt.date.fromisoformat(r["start"])
@@ -54,7 +55,7 @@ def main():
     json.dump(out, open(os.path.join(HERE, "evidence.json"), "w"), indent=1, ensure_ascii=False)
     n = len(records); ok = lambda k: sum(v[k]["status"] == 200 for v in records.values())
     found = sum(v["source"]["date_found"] or v["official"]["date_found"] for v in records.values())
-    print(f"{n} records: source reachable {ok('source')}, official reachable {ok('official')}, start date found on a page {found}")
+    print(f"{os.path.relpath(HERE, ROOT)}: {n} records: source reachable {ok('source')}, official reachable {ok('official')}, start date found on a page {found}")
 
 # self-check of the matcher
 _d = dt.date(2027, 7, 8)
@@ -63,4 +64,10 @@ assert date_on_page("july 8-10, 2027", _d) and date_on_page("8–10 july 2027", 
 assert not date_on_page("july 18, 2027", _d) and not date_on_page("8 july 2026", _d)
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["--new"]:
+        paths = sorted(os.path.dirname(f) for f in glob.glob(os.path.join(ROOT, "*", "*", "raw_*.json")))
+        paths = [p for p in dict.fromkeys(paths) if not os.path.exists(os.path.join(p, "evidence.json"))]
+    else:
+        paths = [os.path.join(ROOT, a.strip("/")) for a in sys.argv[1:]]
+    assert paths and all(glob.glob(os.path.join(p, "raw_*.json")) for p in paths), "usage: verify_events.py <category>/<subcategory> | --new"
+    for p in paths: main(p)
