@@ -1,4 +1,1090 @@
 {
  "schemaVersion": "1.0.0",
- "results": []
+ "results": [
+  {
+   "date": "2026-12-22",
+   "id": "7b2aa2d8-3c5e-570a-8b51-7e054caefae3",
+   "slug": "dubai-marathon",
+   "name": "Dubai Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b7e3ec9e-b7dd-5f83-8f40-4f9cb35bf358",
+   "slug": "mumbai-marathon",
+   "name": "Tata Mumbai Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3a7c4e21-267c-566b-89e9-1a47f4336824",
+   "slug": "sundance-film-festival",
+   "name": "Sundance Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8f73b2a3-a501-5c32-8ef7-6cf20f1111bc",
+   "slug": "iffr-rotterdam",
+   "name": "International Film Festival Rotterdam",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7e697976-5bb0-502d-8a69-814dc5fb62f6",
+   "slug": "clermont-ferrand-short-film-festival",
+   "name": "Clermont-Ferrand International Short Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "eb106e30-ba4a-581e-8435-57d791611e8b",
+   "slug": "goteborg-film-festival",
+   "name": "Göteborg Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "45642459-ce92-5ef3-8408-420464925260",
+   "slug": "marcialonga",
+   "name": "Marcialonga",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1956ffad-3420-5bd7-850d-263f98d6cda5",
+   "slug": "berlinale",
+   "name": "Berlin International Film Festival (Berlinale)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "39da1f53-fbf7-5e07-89b0-c8a21503284a",
+   "slug": "tarawera-ultra-trail",
+   "name": "Tarawera Ultra-Trail by UTMB",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "801430fa-24e9-5f22-8f27-61e3e06363f8",
+   "slug": "american-birkebeiner",
+   "name": "American Birkebeiner",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3a9d4428-3863-5036-8a0f-58efb970d695",
+   "slug": "ironman-new-zealand",
+   "name": "Ironman New Zealand",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f72fdc40-d8a6-5a84-8edb-88e13bc9df49",
+   "slug": "ficg-guadalajara",
+   "name": "Guadalajara International Film Festival (FICG)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5bc24f00-cc1f-5487-8898-2e8036553fa9",
+   "slug": "tokyo-marathon",
+   "name": "Tokyo Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b5806c9c-c6df-5489-8acd-3d2d6c15e212",
+   "slug": "vasaloppet",
+   "name": "Vasaloppet",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "910fdd7f-3515-5d4f-8c2f-2958c30e1fc7",
+   "slug": "cph-dox",
+   "name": "CPH:DOX",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1acbd9b9-f67d-5a86-86b0-7bb11398f125",
+   "slug": "cape-town-cycle-tour",
+   "name": "Cape Town Cycle Tour",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "4a1f2165-6a5f-5e84-870c-361ac7f3aa59",
+   "slug": "rome-marathon",
+   "name": "Run Rome The Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "52ae0520-cc59-5060-84f3-dcd01e0d64d8",
+   "slug": "engadin-skimarathon",
+   "name": "Engadin Skimarathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "42d409bc-3020-5642-890e-a301dd752978",
+   "slug": "sxsw-film-tv-festival",
+   "name": "SXSW Film & TV Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c698ae1f-f3c1-5cb0-8610-5c5d27dfca51",
+   "slug": "birkebeinerrennet",
+   "name": "Birkebeinerrennet",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a17f9e78-fd1e-502b-8561-d20c534fea93",
+   "slug": "cape-epic",
+   "name": "Absa Cape Epic",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e9e42b0c-964c-52b8-8b82-7509faafa58a",
+   "slug": "marathon-des-sables",
+   "name": "Marathon des Sables Legendary",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3de887ad-46f7-5a23-8bd4-34a9273ba4aa",
+   "slug": "two-oceans-marathon",
+   "name": "Two Oceans Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "9c9e892a-8fd5-57b6-88d0-22708e5ef70e",
+   "slug": "paris-marathon",
+   "name": "Paris Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3399694d-5c3d-51ad-8e83-15b2ee566f58",
+   "slug": "boston-marathon",
+   "name": "Boston Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "af484392-fe8b-551e-8a5a-b5d073eb6f1c",
+   "slug": "hot-docs",
+   "name": "Hot Docs Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "85b5b59b-7771-5c6c-887d-cc5f0c8319a1",
+   "slug": "london-marathon",
+   "name": "London Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "30e43364-cc0d-56e2-850e-21ac65c01a55",
+   "slug": "giro-d-italia",
+   "name": "Giro d'Italia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b71946ec-c569-5112-8489-aab554654405",
+   "slug": "cannes-film-festival",
+   "name": "Cannes Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a5f6ab59-1369-56e9-8c58-69c83f45a4a6",
+   "slug": "ironman-lanzarote",
+   "name": "Ironman Lanzarote",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "be811b81-c3dd-569c-841f-f738d9bfd933",
+   "slug": "cape-town-marathon",
+   "name": "Cape Town Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d2095081-4f60-5894-8fff-5f7e722e7890",
+   "slug": "rio-marathon",
+   "name": "Maratona do Rio",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1eae097c-4306-54c7-8551-b986b7e8dc22",
+   "slug": "tribeca-festival",
+   "name": "Tribeca Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5c5d6a85-ae65-5be0-88d9-da8943b15f0e",
+   "slug": "sydney-film-festival",
+   "name": "Sydney Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a709f90b-33eb-5c01-8bd2-683e91baedc0",
+   "slug": "annecy-animation-festival",
+   "name": "Annecy International Animation Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "fabbc52d-350e-5af0-8068-1e62d60e2558",
+   "slug": "comrades-marathon",
+   "name": "Comrades Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "28d6fd37-66c5-5552-83b7-725a12e55560",
+   "slug": "lavaredo-ultra-trail",
+   "name": "Lavaredo Ultra Trail by UTMB",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d919b954-da88-5711-8ff1-1d91d3c489e0",
+   "slug": "western-states-100",
+   "name": "Western States 100-Mile Endurance Run",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cc3fbab9-caa3-586e-874a-068cee4cc871",
+   "slug": "ironman-frankfurt",
+   "name": "Ironman Frankfurt European Championship",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c5c3bb2b-189a-525f-8a9c-5da260b57a88",
+   "slug": "karlovy-vary-film-festival",
+   "name": "Karlovy Vary International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "fd9f637b-0af8-5fe5-899d-ef92e9f33914",
+   "slug": "tour-de-france",
+   "name": "Tour de France",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6afce28b-f60b-52ac-8248-1c738d585b80",
+   "slug": "gold-coast-marathon",
+   "name": "Gold Coast Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "45909046-2b83-5e50-806f-b156076a2540",
+   "slug": "challenge-roth",
+   "name": "Challenge Roth",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3d16817e-555d-51ac-853f-5b748e1ae50b",
+   "slug": "hardrock-100",
+   "name": "Hardrock 100",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2d48c6fb-35a0-59f5-884d-06cbaed9d2c3",
+   "slug": "fantasia-film-festival",
+   "name": "Fantasia International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "93825d7b-4604-59aa-8757-8833d6030939",
+   "slug": "locarno-film-festival",
+   "name": "Locarno Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "34bf16c3-0ec4-5948-8819-3eac04429821",
+   "slug": "melbourne-international-film-festival",
+   "name": "Melbourne International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1b52b668-452d-5f49-84e9-cb55f50e09e2",
+   "slug": "edinburgh-international-film-festival",
+   "name": "Edinburgh International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d7f54286-f9fc-535c-8a0a-816c2f2c90e4",
+   "slug": "utmb-mont-blanc",
+   "name": "UTMB Mont-Blanc",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5e608861-59a0-5ede-807e-2c3d490e73d5",
+   "slug": "ironman-70-3-world-championship",
+   "name": "Ironman 70.3 World Championship",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b015821d-5508-5324-88a6-4d6c4bb015a6",
+   "slug": "sydney-marathon",
+   "name": "Sydney Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5b51331c-d84f-5dc2-8f7b-978cc6ddc223",
+   "slug": "venice-film-festival",
+   "name": "Venice Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2b39c995-9ab6-5a85-876b-21486d57124d",
+   "slug": "telluride-film-festival",
+   "name": "Telluride Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "961eab91-a911-585b-8ecd-97c0f2949970",
+   "slug": "vuelta-a-espana",
+   "name": "Vuelta a España",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "fe8e038e-7039-51cd-8783-ec82920cfb1b",
+   "slug": "toronto-international-film-festival",
+   "name": "Toronto International Film Festival (TIFF)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5ddcc9c9-8a58-5d58-8cd0-e84347ee9b9d",
+   "slug": "ironman-france-nice",
+   "name": "Ironman France Nice",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "95acb21d-09a6-5710-86b4-fc32a8af92bf",
+   "slug": "san-sebastian-film-festival",
+   "name": "San Sebastián International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e3bc0949-700e-5a70-8c88-cd24d347c28d",
+   "slug": "buenos-aires-marathon",
+   "name": "Buenos Aires Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8d4cd667-7824-5b9f-8341-fd1e4db69dbc",
+   "slug": "zurich-film-festival",
+   "name": "Zurich Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b98e319d-fc08-558c-84c6-87c8589ac24e",
+   "slug": "new-york-film-festival",
+   "name": "New York Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "533eba03-dbb5-5389-8cf1-926e797245c4",
+   "slug": "berlin-marathon",
+   "name": "Berlin Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "947d3f2b-a780-5e05-8d10-ff67c13206b9",
+   "slug": "busan-international-film-festival",
+   "name": "Busan International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "82ede22d-5230-5c92-8d7f-1d95075b016b",
+   "slug": "bfi-london-film-festival",
+   "name": "BFI London Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7130d66b-6f37-59d9-8fc3-56d984fcc45b",
+   "slug": "sitges-film-festival",
+   "name": "Sitges Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "610890e7-8c92-501b-8c1d-e3ed6863ee55",
+   "slug": "ironman-world-championship",
+   "name": "Ironman World Championship",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "95417b90-a521-534d-8cf6-c45b97bc3d8b",
+   "slug": "chicago-marathon",
+   "name": "Chicago Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a906d001-2999-570b-8849-154b27bda53a",
+   "slug": "tokyo-international-film-festival",
+   "name": "Tokyo International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b42fb81c-5cac-5dfd-868f-cee012be0bf7",
+   "slug": "amsterdam-marathon",
+   "name": "Amsterdam Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "86ed308b-d186-573f-8d8f-91ed12b50b83",
+   "slug": "mar-del-plata-film-festival",
+   "name": "Mar del Plata International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "32c806cb-fb4d-5941-84e4-6b16fcb3f9aa",
+   "slug": "tallinn-black-nights-film-festival",
+   "name": "Tallinn Black Nights Film Festival (PÖFF)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b99eba66-f37e-5f03-8bbb-3b280ac0b702",
+   "slug": "new-york-city-marathon",
+   "name": "New York City Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0e1a3196-c610-5ec5-8879-ecacbbc1432d",
+   "slug": "cairo-international-film-festival",
+   "name": "Cairo International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2a12b7ba-9579-5c2e-8c83-3b890c6396ff",
+   "slug": "idfa-amsterdam",
+   "name": "IDFA International Documentary Film Festival Amsterdam",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f0ad5d95-d761-5c3a-80b6-a5a1c8275404",
+   "slug": "marrakech-international-film-festival",
+   "name": "Marrakech International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "dfe7d7da-1682-586c-8308-b90af78ad8fa",
+   "slug": "red-sea-international-film-festival",
+   "name": "Red Sea International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "72bc5091-71ac-5acb-8096-85f008ee11d0",
+   "slug": "valencia-marathon",
+   "name": "Valencia Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7ddc7959-78b5-5b3d-8b9a-4934d875ace3",
+   "slug": "honolulu-marathon",
+   "name": "Honolulu Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f6c8ba81-48d7-5de7-872e-820416f5018c",
+   "slug": "pitti-uomo-111",
+   "name": "Pitti Immagine Uomo 111",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a43d0cc6-6b81-5520-8f25-e7895e562edc",
+   "slug": "milan-fashion-week-mens-fw27",
+   "name": "Milan Fashion Week Men's Autumn/Winter 2027-28",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1d086d9f-aba2-56cf-892a-fadfcbd66a4e",
+   "slug": "paris-fashion-week-menswear-fw27",
+   "name": "Paris Fashion Week Menswear Fall/Winter 2027-28",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d441988c-e9eb-54e8-80c2-46040b51bcc0",
+   "slug": "sharjah-biennial",
+   "name": "Sharjah Biennial 17",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7718f640-fa42-592d-80b3-7d436b768e12",
+   "slug": "art-sg",
+   "name": "ART SG",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "8b2cbc1e-d0c5-50c0-8dcf-df9ce05a1e46",
+   "slug": "paris-haute-couture-week-ss27",
+   "name": "Paris Haute Couture Week Spring/Summer 2027",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "545bbc2f-ecd8-5e40-87b2-823e3dceed6a",
+   "slug": "art-basel-qatar",
+   "name": "Art Basel Qatar",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "28621ec1-6d2e-5c1a-88e1-74dd8cff04cc",
+   "slug": "berlin-fashion-week-aw27",
+   "name": "Berlin Fashion Week AW27",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1c8216f0-0ebc-5e5e-851c-8dd31ddd2351",
+   "slug": "copenhagen-fashion-week-aw27",
+   "name": "Copenhagen Fashion Week AW27",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c1de737a-606b-5480-8b69-d4cd6e6dd7fe",
+   "slug": "seoul-fashion-week-fw27",
+   "name": "Seoul Fashion Week 2027 F/W",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0a64fa28-43fe-549c-8e59-ff710c224f4a",
+   "slug": "zonamaco",
+   "name": "ZONAMACO",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5e54b7f7-421c-5e43-81a5-3c8dd16af330",
+   "slug": "india-art-fair",
+   "name": "India Art Fair",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3289a71f-dfbd-5c60-8a5d-6dc38b37e260",
+   "slug": "new-york-fashion-week-fw27",
+   "name": "New York Fashion Week Fall/Winter 2027",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f912c0d7-cd18-578f-86c7-225bee998073",
+   "slug": "stockholm-furniture-fair",
+   "name": "Stockholm Furniture Fair",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a2180462-320c-5730-841a-5f093c58d4ba",
+   "slug": "london-fashion-week-fw27",
+   "name": "London Fashion Week February 2027",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "050e5d6e-fec6-5a9d-850c-31fc6fa71842",
+   "slug": "investec-cape-town-art-fair",
+   "name": "Investec Cape Town Art Fair",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6787e56e-4abd-57e1-82ca-04de250c0547",
+   "slug": "milan-fashion-week-womens-fw27",
+   "name": "Milan Fashion Week Women's Autumn/Winter 2027-28",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b6e212d2-7eb2-5579-8c58-bbaf43ef28b7",
+   "slug": "frieze-los-angeles",
+   "name": "Frieze Los Angeles",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a640bd8c-7cee-5280-8cd7-aff452f4920a",
+   "slug": "paris-fashion-week-womenswear-fw27",
+   "name": "Paris Fashion Week Womenswear Fall/Winter 2027-28",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6fb0065b-4f61-5660-867f-4db9837a5ca8",
+   "slug": "arco-madrid",
+   "name": "ARCOmadrid",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e9831588-c553-5c45-892b-440560154ad6",
+   "slug": "art-fair-tokyo",
+   "name": "Art Fair Tokyo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7fe626f8-279e-5196-8ebf-f4f872da107c",
+   "slug": "tefaf-maastricht",
+   "name": "TEFAF Maastricht",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "21c816a7-57bc-5a90-8a5a-966abf62844c",
+   "slug": "mbfw-madrid-fw27",
+   "name": "Mercedes-Benz Fashion Week Madrid March 2027",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "bc5a3197-5869-5537-880d-5327af899c5e",
+   "slug": "rakuten-fashion-week-tokyo-aw27",
+   "name": "Rakuten Fashion Week Tokyo 2027 A/W",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b01a5a80-717f-5cae-8d16-cf01f12b5eb6",
+   "slug": "shanghai-fashion-week-aw27",
+   "name": "Shanghai Fashion Week Autumn/Winter 2027",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "f5acf21d-111d-5ffb-8276-e0d4c775e265",
+   "slug": "lakme-fashion-week-mumbai",
+   "name": "Lakmé Fashion Week x FDCI",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "85ec470e-a79d-59ea-855f-1b4e699463ab",
+   "slug": "art-basel-hong-kong",
+   "name": "Art Basel Hong Kong",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0d3463dc-4308-5b31-8fc3-d7a821870f13",
+   "slug": "sp-arte",
+   "name": "SP-Arte",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "304ca27b-e226-52e8-8a0b-7d95869b45a2",
+   "slug": "art-dubai",
+   "name": "Art Dubai",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "320fea73-991b-5d37-8828-92c0731d72e0",
+   "slug": "salone-del-mobile-milano",
+   "name": "Salone del Mobile.Milano",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "43973573-5673-5865-8182-6a2ef493fe71",
+   "slug": "rio-fashion-week",
+   "name": "Rio Fashion Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "19c5a47c-dcd0-5dca-8c05-0e66d8e320b4",
+   "slug": "art-brussels",
+   "name": "Art Brussels",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "c0308b98-6a66-5f41-8af7-72bafcaaac33",
+   "slug": "yokohama-triennale",
+   "name": "Yokohama Triennale",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d15c70e8-e54c-503c-8f10-9b15aa34dbc3",
+   "slug": "met-gala",
+   "name": "Met Gala",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "922e8825-7771-51a6-83e9-8fa0d72d2732",
+   "slug": "venice-architecture-biennale",
+   "name": "Venice Architecture Biennale",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ea5787ec-d5d4-542d-8080-2812482adf16",
+   "slug": "australian-fashion-week",
+   "name": "Australian Fashion Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "da257ea8-aac8-5a22-8c89-8cc261fe34a6",
+   "slug": "frieze-new-york",
+   "name": "Frieze New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e6cd2398-6593-53c1-8706-e763161cce68",
+   "slug": "tefaf-new-york",
+   "name": "TEFAF New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2fdedf73-cf0b-52a4-8e31-7c3b831cfaa0",
+   "slug": "melbourne-design-week",
+   "name": "Melbourne Design Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "5140a6cb-242d-5f67-801d-5de19276292d",
+   "slug": "vivid-sydney",
+   "name": "Vivid Sydney",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e117b280-7544-5fb6-8d26-48702975a985",
+   "slug": "liverpool-biennial",
+   "name": "Liverpool Biennial",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e2c77026-db79-51d5-895e-78cf3c706e1a",
+   "slug": "stockholm-fashion-week",
+   "name": "Stockholm Fashion Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1e5430b6-46ec-5928-8197-1d8ff173136e",
+   "slug": "prague-quadrennial",
+   "name": "Prague Quadrennial",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "df39a71a-9b34-58c0-8c26-b287c34655a2",
+   "slug": "3daysofdesign",
+   "name": "3daysofdesign",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "10cc1d18-f3fb-5f29-8986-05b346861eef",
+   "slug": "documenta",
+   "name": "documenta 16",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "99d762ae-1cde-59c7-8f27-ecef6e673482",
+   "slug": "skulptur-projekte-muenster",
+   "name": "Skulptur Projekte Münster",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "808c59d5-b252-53a3-8de4-dfb087b214f3",
+   "slug": "pitti-uomo-112",
+   "name": "Pitti Immagine Uomo 112",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ddf0c163-db67-528b-87e3-54634d53db0b",
+   "slug": "art-basel",
+   "name": "Art Basel",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "e3fdcde2-e9e6-532c-8315-065e9020c280",
+   "slug": "milan-fashion-week-mens-ss28",
+   "name": "Milan Fashion Week Men's Spring/Summer 2028",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "72346735-3350-5deb-8ad5-1e6e2381a216",
+   "slug": "paris-fashion-week-menswear-ss28",
+   "name": "Paris Fashion Week Menswear Spring/Summer 2028",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "612e0635-120c-5bd4-86a5-47262ab6d9dc",
+   "slug": "berlin-fashion-week-ss28",
+   "name": "Berlin Fashion Week SS28",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "120ef9d0-b5c3-5f3c-84fa-c5a286175683",
+   "slug": "rencontres-d-arles",
+   "name": "Les Rencontres d'Arles",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "45b4c081-8a24-5a5e-898d-832960190c3e",
+   "slug": "paris-haute-couture-week-fw27",
+   "name": "Paris Haute Couture Week Fall/Winter 2027-28",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "dbcefc06-2c2b-55c6-8fa9-5dba5555c55a",
+   "slug": "copenhagen-fashion-week-ss28",
+   "name": "Copenhagen Fashion Week SS28",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a857cb0f-dcaa-56e8-8bbb-145715bd50ab",
+   "slug": "seoul-fashion-week-ss28",
+   "name": "Seoul Fashion Week 2028 S/S",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3477b7ee-32ce-5476-8c14-7e53365c0ba5",
+   "slug": "bienal-de-sao-paulo",
+   "name": "Bienal de São Paulo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "0779c19d-e1c1-5769-8f81-a55baccfe7a3",
+   "slug": "frieze-seoul",
+   "name": "Frieze Seoul",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "838717f2-39da-546a-861d-a2b1cd08c47a",
+   "slug": "sydney-contemporary",
+   "name": "Sydney Contemporary",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "97825f73-c6fc-596f-889d-c05c6e8a34a7",
+   "slug": "new-york-fashion-week-ss28",
+   "name": "New York Fashion Week Spring/Summer 2028",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "79003c79-5f7a-548c-8b05-f050586899a1",
+   "slug": "mbfw-madrid-ss28",
+   "name": "Mercedes-Benz Fashion Week Madrid September 2027",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3a9d8070-bed9-503d-8492-d6cf92aba9a7",
+   "slug": "london-fashion-week-ss28",
+   "name": "London Fashion Week September 2027",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7a303138-c3b5-5ad8-8025-a369ca74ca0b",
+   "slug": "london-design-festival",
+   "name": "London Design Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "82925b50-c17a-55a1-8294-535d97f42c76",
+   "slug": "istanbul-biennial",
+   "name": "Istanbul Biennial",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "7bf550e3-fb4a-5af8-842d-a88b3b7714a9",
+   "slug": "milan-fashion-week-womens-ss28",
+   "name": "Milan Fashion Week Women's Spring/Summer 2028",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b2dd590c-c5de-5f3f-80cb-af17f6361b1b",
+   "slug": "artbo",
+   "name": "ARTBO",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2f7df2eb-c116-5da6-8470-747fff36184e",
+   "slug": "paris-fashion-week-womenswear-ss28",
+   "name": "Paris Fashion Week Womenswear Spring/Summer 2028",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "773dcb4f-6b9c-5738-8801-f151e8c3cc12",
+   "slug": "shanghai-fashion-week-ss28",
+   "name": "Shanghai Fashion Week Spring/Summer 2028",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "85b97729-5402-525b-8212-501a2c7296f6",
+   "slug": "sao-paulo-fashion-week",
+   "name": "São Paulo Fashion Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "d6bb07f4-f7ac-5b4d-8c66-5b32571ca9e6",
+   "slug": "frieze-london",
+   "name": "Frieze London and Frieze Masters",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ebe80feb-9b09-50e2-801d-58b12af8945b",
+   "slug": "dubai-fashion-week-ss28",
+   "name": "Dubai Fashion Week Spring/Summer 2028",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "6b6796e6-7472-58ea-85df-0a92d80acaf9",
+   "slug": "art-basel-paris",
+   "name": "Art Basel Paris",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2606fc6e-6fce-57e9-84c9-dc9afacca3bc",
+   "slug": "dutch-design-week",
+   "name": "Dutch Design Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "57028a4f-6204-5fa1-8b47-ecc9cc0b6807",
+   "slug": "lagos-fashion-week",
+   "name": "Lagos Fashion Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "a7071133-1470-553d-8666-90bf4e1a54aa",
+   "slug": "desert-x",
+   "name": "Desert X",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "eb70ebbc-18f3-5b2a-86d5-e5bd0de029e1",
+   "slug": "islamic-arts-biennale",
+   "name": "Islamic Arts Biennale",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "3f676a77-8764-5223-8f78-4a16a4347515",
+   "slug": "art-x-lagos",
+   "name": "ART X Lagos",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "ea8290ab-2ac8-57d3-8fb3-d02f4549f3ef",
+   "slug": "design-miami",
+   "name": "Design Miami",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "b8e7fcb4-d952-5aec-8603-99394421bd91",
+   "slug": "art-basel-miami-beach",
+   "name": "Art Basel Miami Beach",
+   "type": "added"
+  }
+ ]
 }

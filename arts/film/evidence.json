@@ -1,0 +1,356 @@
+{
+ "checked": "2026-12-22",
+ "method": "automated fetch, date string match",
+ "records": {
+  "annecy-animation-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "berlinale": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 404,
+    "date_found": false
+   }
+  },
+  "bfi-london-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 403,
+    "date_found": false
+   }
+  },
+  "busan-international-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "cairo-international-film-festival": {
+   "source": {
+    "status": 403,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "cannes-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 403,
+    "date_found": false
+   }
+  },
+  "clermont-ferrand-short-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "cph-dox": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "edinburgh-international-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "fantasia-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "ficg-guadalajara": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "goteborg-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "hot-docs": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "idfa-amsterdam": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "iffr-rotterdam": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 403,
+    "date_found": false
+   }
+  },
+  "karlovy-vary-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 404,
+    "date_found": false
+   }
+  },
+  "locarno-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 403,
+    "date_found": false
+   }
+  },
+  "mami-mumbai-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "mar-del-plata-film-festival": {
+   "source": {
+    "status": 403,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "marrakech-international-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "melbourne-international-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "new-york-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "red-sea-international-film-festival": {
+   "source": {
+    "status": 403,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "san-sebastian-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "sitges-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "sundance-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "sxsw-film-tv-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "sydney-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "tallinn-black-nights-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "telluride-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "tokyo-international-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "toronto-international-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "tribeca-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "venice-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "zurich-film-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  }
+ }
+}

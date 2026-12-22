@@ -21,7 +21,7 @@ const policy = read("../music/festivals/policy.json"), checks = {checked: "", re
 for (const category of read("v1/taxonomy.json").categories) for (const sub of category.subcategories) {
   const path = category.id + "/" + sub.id, dir = new URL("../" + path + "/", import.meta.url);
   const files = sub.kind === "events" && existsSync(dir) ? readdirSync(dir).filter(f => /^raw_.*\.json$/.test(f)).sort() : [];
-  if (!files.length) continue;
+  if (!files.length || !existsSync(new URL("data.json", dir))) continue;   // researched but not built yet
   const published = new Map(read("../" + path + "/data.json").map(f => [f.slug, f]));
   const evidence = existsSync(new URL("evidence.json", dir)) ? read("../" + path + "/evidence.json") : {checked: null, records: {}};
   if (evidence.checked > checks.checked) checks.checked = evidence.checked;

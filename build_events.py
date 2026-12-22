@@ -213,7 +213,7 @@ def page(r):
 <div class="big" style="margin:18px 0">
   <div class="stat"><b>{span(r)}</b><span>{'confirmed dates' if conf(r) else 'estimated dates'}</span></div>
   <div class="stat"><b>{esc(r['city'])}</b><span>{esc(cname)} {c.get('flag', '')}</span></div>
-  <div class="stat"><b>{f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or '—'}</b><span>{'people a day' if r.get('capacity') else 'first held'}</span></div>
+  <div class="stat"><b>{f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or f"{days(r)} day{'s' if days(r) != 1 else ''}"}</b><span>{'people a day' if r.get('capacity') else 'first held' if r.get('founded') else 'long'}</span></div>
   <div class="stat"><b>{'—' if cancelled else (f'{until} days' if until > 0 else 'on now')}</b><span>{'until it starts' if until > 0 else ''}</span></div>
 </div>
 <p><a class="cta" href="{esc(r.get('website') or '#')}" rel="noopener nofollow">Official site and tickets ↗</a></p>

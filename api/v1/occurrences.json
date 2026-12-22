@@ -90,6 +90,347 @@
    "page": "https://civ.fm/music/festivals/beyond-the-valley/"
   },
   {
+   "id": "f6c8ba81-48d7-5de7-872e-820416f5018c",
+   "eventId": "4fc15baf-e020-5373-883d-95ece762b80c",
+   "slug": "pitti-uomo-111",
+   "name": "Pitti Immagine Uomo 111",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "trade fair",
+    "menswear",
+    "fashion"
+   ],
+   "start": "2027-01-12",
+   "end": "2027-01-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Florence",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 11.249,
+    "latitude": 43.778,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://uomo.pittimmagine.com/",
+   "evidence": [
+    {
+     "url": "https://uomo.pittimmagine.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/pitti-uomo-111/"
+  },
+  {
+   "id": "a43d0cc6-6b81-5520-8f25-e7895e562edc",
+   "eventId": "924fb89c-cf88-50bf-88f4-a0207376d99c",
+   "slug": "milan-fashion-week-mens-fw27",
+   "name": "Milan Fashion Week Men's Autumn/Winter 2027-28",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "menswear",
+    "runway"
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Milan",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 9.19,
+    "latitude": 45.464,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.cameramoda.it/en/",
+   "evidence": [
+    {
+     "url": "https://www.cameramoda.it/en/milano-moda-donna/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/milan-fashion-week-mens-fw27/"
+  },
+  {
+   "id": "7b2aa2d8-3c5e-570a-8b51-7e054caefae3",
+   "eventId": "5d517426-832d-58c1-87f9-577d431c760e",
+   "slug": "dubai-marathon",
+   "name": "Dubai Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running"
+   ],
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Dubai",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "longitude": 55.27,
+    "latitude": 25.2,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.dubaimarathon.org",
+   "evidence": [
+    {
+     "url": "https://runblogrun.com/2026/07/2027-dubai-marathon-date-is-january-17-2027.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/dubai-marathon/"
+  },
+  {
+   "id": "b7e3ec9e-b7dd-5f83-8f40-4f9cb35bf358",
+   "eventId": "7942d7c4-0baa-52a1-8084-276274d9598b",
+   "slug": "mumbai-marathon",
+   "name": "Tata Mumbai Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running"
+   ],
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mumbai",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 72.83,
+    "latitude": 18.94,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://tatamumbaimarathon.procam.in/",
+   "evidence": [
+    {
+     "url": "https://tatamumbaimarathon.procam.in/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/mumbai-marathon/"
+  },
+  {
+   "id": "1d086d9f-aba2-56cf-892a-fadfcbd66a4e",
+   "eventId": "169107d8-add2-5cda-8efe-767763459326",
+   "slug": "paris-fashion-week-menswear-fw27",
+   "name": "Paris Fashion Week Menswear Fall/Winter 2027-28",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "menswear",
+    "runway"
+   ],
+   "start": "2027-01-19",
+   "end": "2027-01-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.352,
+    "latitude": 48.857,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fhcm.paris/en/paris-fashion-week",
+   "evidence": [
+    {
+     "url": "https://www.fhcm.paris/en/next-dates",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/paris-fashion-week-menswear-fw27/"
+  },
+  {
+   "id": "3a7c4e21-267c-566b-89e9-1a47f4336824",
+   "eventId": "216fc333-0e54-541d-8bff-0267e723b406",
+   "slug": "sundance-film-festival",
+   "name": "Sundance Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "independent",
+    "premieres"
+   ],
+   "start": "2027-01-21",
+   "end": "2027-01-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Boulder",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -105.27,
+    "latitude": 40.015,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sundance.org/",
+   "evidence": [
+    {
+     "url": "https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/sundance-film-festival/"
+  },
+  {
+   "id": "d441988c-e9eb-54e8-80c2-46040b51bcc0",
+   "eventId": "553a690d-a403-5329-8364-882e08ce04b4",
+   "slug": "sharjah-biennial",
+   "name": "Sharjah Biennial 17",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "contemporary art",
+    "biennial",
+    "exhibition"
+   ],
+   "start": "2027-01-21",
+   "end": "2027-06-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sharjah",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "longitude": 55.391,
+    "latitude": 25.357,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sharjahart.org/en/sharjah-biennial/",
+   "evidence": [
+    {
+     "url": "https://www.sharjahart.org/en/sharjah-biennial/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/sharjah-biennial/"
+  },
+  {
+   "id": "7718f640-fa42-592d-80b3-7d436b768e12",
+   "eventId": "03f3c9c3-bf4b-5295-8188-f7204a2ee159",
+   "slug": "art-sg",
+   "name": "ART SG",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Singapore",
+    "country": "SG",
+    "countryName": "Singapore",
+    "longitude": 103.859,
+    "latitude": 1.283,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://artsg.com/",
+   "evidence": [
+    {
+     "url": "https://artsg.com/?p=259",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-sg/"
+  },
+  {
    "id": "0684179b-c7f8-54a3-8455-c5b21b960b15",
    "eventId": "79296ebf-d276-5b87-8532-dcc12a8eb69c",
    "slug": "lollapalooza-india",
@@ -131,6 +472,474 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/lollapalooza-india/"
+  },
+  {
+   "id": "8b2cbc1e-d0c5-50c0-8dcf-df9ce05a1e46",
+   "eventId": "d7892ce4-fbb4-5d2d-852b-05e1c6f3270e",
+   "slug": "paris-haute-couture-week-ss27",
+   "name": "Paris Haute Couture Week Spring/Summer 2027",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "haute couture",
+    "runway"
+   ],
+   "start": "2027-01-25",
+   "end": "2027-01-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.352,
+    "latitude": 48.857,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fhcm.paris/en/paris-fashion-week",
+   "evidence": [
+    {
+     "url": "https://www.fhcm.paris/en/next-dates",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/paris-haute-couture-week-ss27/"
+  },
+  {
+   "id": "545bbc2f-ecd8-5e40-87b2-823e3dceed6a",
+   "eventId": "782dfeb4-220d-556a-89d4-a85ec276f184",
+   "slug": "art-basel-qatar",
+   "name": "Art Basel Qatar",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-01-28",
+   "end": "2027-01-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Doha",
+    "country": "QA",
+    "countryName": "Qatar",
+    "longitude": 51.533,
+    "latitude": 25.286,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.artbasel.com/about/application",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-basel-qatar/"
+  },
+  {
+   "id": "8f73b2a3-a501-5c32-8ef7-6cf20f1111bc",
+   "eventId": "5cd3001e-04b2-5354-8533-1af70a082815",
+   "slug": "iffr-rotterdam",
+   "name": "International Film Festival Rotterdam",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "arthouse",
+    "independent"
+   ],
+   "start": "2027-01-28",
+   "end": "2027-02-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rotterdam",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 4.48,
+    "latitude": 51.92,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://iffr.com/en",
+   "evidence": [
+    {
+     "url": "https://asianfilmfestivals.com/2026/05/12/international-film-festival-rotterdam-call-for-entry-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/iffr-rotterdam/"
+  },
+  {
+   "id": "28621ec1-6d2e-5c1a-88e1-74dd8cff04cc",
+   "eventId": "99f1ed55-c5f9-51db-81f2-7294682207c9",
+   "slug": "berlin-fashion-week-aw27",
+   "name": "Berlin Fashion Week AW27",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "emerging designers"
+   ],
+   "start": "2027-01-29",
+   "end": "2027-02-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Berlin",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.405,
+    "latitude": 52.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fashionweek.berlin/en/",
+   "evidence": [
+    {
+     "url": "https://fashionweek.berlin/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/berlin-fashion-week-aw27/"
+  },
+  {
+   "id": "7e697976-5bb0-502d-8a69-814dc5fb62f6",
+   "eventId": "a633ffb9-ef76-53b6-8561-516fb3e635b8",
+   "slug": "clermont-ferrand-short-film-festival",
+   "name": "Clermont-Ferrand International Short Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "short-film",
+    "market"
+   ],
+   "start": "2027-01-29",
+   "end": "2027-02-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Clermont-Ferrand",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 3.08,
+    "latitude": 45.78,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.lecourt-clermont.org/en/",
+   "evidence": [
+    {
+     "url": "https://www.lecourt-clermont.org/en/pros/press/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/clermont-ferrand-short-film-festival/"
+  },
+  {
+   "id": "eb106e30-ba4a-581e-8435-57d791611e8b",
+   "eventId": "1ec69848-ce44-5239-8715-7053992f3bb4",
+   "slug": "goteborg-film-festival",
+   "name": "Göteborg Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "nordic",
+    "premieres"
+   ],
+   "start": "2027-01-29",
+   "end": "2027-02-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Gothenburg",
+    "country": "SE",
+    "countryName": "Sweden",
+    "longitude": 11.97,
+    "latitude": 57.71,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://goteborgfilmfestival.se/en",
+   "evidence": [
+    {
+     "url": "https://goteborgfilmfestival.se/en/save-the-date-for-the-50th-gteborg-film-festival",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/goteborg-film-festival/"
+  },
+  {
+   "id": "45642459-ce92-5ef3-8408-420464925260",
+   "eventId": "53f4b0fb-6418-58ea-8d13-dbd2eccffd4b",
+   "slug": "marcialonga",
+   "name": "Marcialonga",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "cross-country skiing",
+    "ski marathon"
+   ],
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Moena",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 11.66,
+    "latitude": 46.38,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://marcialonga.it/",
+   "evidence": [
+    {
+     "url": "https://marcialonga.it/marcialonga_ski/EN_memo.php",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/marcialonga/"
+  },
+  {
+   "id": "1c8216f0-0ebc-5e5e-851c-8dd31ddd2351",
+   "eventId": "1d490f87-5de6-5e05-8755-e47a69895162",
+   "slug": "copenhagen-fashion-week-aw27",
+   "name": "Copenhagen Fashion Week AW27",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "sustainability",
+    "runway"
+   ],
+   "start": "2027-02-01",
+   "end": "2027-02-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Copenhagen",
+    "country": "DK",
+    "countryName": "Denmark",
+    "longitude": 12.568,
+    "latitude": 55.676,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://copenhagenfashionweek.com/",
+   "evidence": [
+    {
+     "url": "https://copenhagenfashionweek.com/about-us",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/copenhagen-fashion-week-aw27/"
+  },
+  {
+   "id": "c1de737a-606b-5480-8b69-d4cd6e6dd7fe",
+   "eventId": "2ad0ddc2-8c80-5301-8dd8-5f261961c369",
+   "slug": "seoul-fashion-week-fw27",
+   "name": "Seoul Fashion Week 2027 F/W",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "k-fashion"
+   ],
+   "start": "2027-02-02",
+   "end": "2027-02-07",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Seoul",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 127.009,
+    "latitude": 37.567,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://news.seoul.go.kr/economy/archives/570629",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/seoul-fashion-week-fw27/"
+  },
+  {
+   "id": "0a64fa28-43fe-549c-8e59-ff710c224f4a",
+   "eventId": "4146b42e-ab2f-510b-894d-537347b67546",
+   "slug": "zonamaco",
+   "name": "ZONAMACO",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art",
+    "design"
+   ],
+   "start": "2027-02-03",
+   "end": "2027-02-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mexico City",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -99.222,
+    "latitude": 19.44,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://designwanted.com/market-news/zsonamaco-2027-open-applications/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/zonamaco/"
+  },
+  {
+   "id": "5e54b7f7-421c-5e43-81a5-3c8dd16af330",
+   "eventId": "016061c9-99ac-5d3d-8fb5-4aae91e2208a",
+   "slug": "india-art-fair",
+   "name": "India Art Fair",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art",
+    "south asian art"
+   ],
+   "start": "2027-02-04",
+   "end": "2027-02-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "New Delhi",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 77.268,
+    "latitude": 28.551,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://indiaartfair.in/",
+   "evidence": [
+    {
+     "url": "https://indiaartfair.in/visit/faqs",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/india-art-fair/"
   },
   {
    "id": "fa890276-21d4-5671-8751-a6cd9d54920a",
@@ -175,6 +984,134 @@
    "page": "https://civ.fm/music/festivals/cosquin-rock/"
   },
   {
+   "id": "3289a71f-dfbd-5c60-8a5d-6dc38b37e260",
+   "eventId": "ce1d3fee-66a5-55e9-8b27-3b986c5af5b1",
+   "slug": "new-york-fashion-week-fw27",
+   "name": "New York Fashion Week Fall/Winter 2027",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "womenswear",
+    "runway"
+   ],
+   "start": "2027-02-09",
+   "end": "2027-02-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -74.006,
+    "latitude": 40.713,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fashioncalendar.com/",
+   "evidence": [
+    {
+     "url": "https://fashioncalendar.com/important-dates/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/new-york-fashion-week-fw27/"
+  },
+  {
+   "id": "f912c0d7-cd18-578f-86c7-225bee998073",
+   "eventId": "c2597b0f-c45a-5f13-80d6-db552b7c4f97",
+   "slug": "stockholm-furniture-fair",
+   "name": "Stockholm Furniture Fair",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "design",
+    "furniture",
+    "trade fair"
+   ],
+   "start": "2027-02-09",
+   "end": "2027-02-12",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Stockholm",
+    "country": "SE",
+    "countryName": "Sweden",
+    "longitude": 18.014,
+    "latitude": 59.277,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.visitstockholm.com/events/stockholm-furniture-fair-2027/next/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/stockholm-furniture-fair/"
+  },
+  {
+   "id": "1956ffad-3420-5bd7-850d-263f98d6cda5",
+   "eventId": "a4326b68-95a9-51e7-8740-9bb150fe1a69",
+   "slug": "berlinale",
+   "name": "Berlin International Film Festival (Berlinale)",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "competition",
+    "premieres"
+   ],
+   "start": "2027-02-10",
+   "end": "2027-02-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Berlin",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.405,
+    "latitude": 52.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.berlinale.de/en/",
+   "evidence": [
+    {
+     "url": "https://www.berlinale.de/en/2027/news-press-releases/278428.html",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/berlinale/"
+  },
+  {
    "id": "cb53f7c7-d89c-5aeb-8780-b4a49b20c485",
    "eventId": "ab811df3-16ef-511e-8372-7f093f984ced",
    "slug": "laneway-festival",
@@ -216,6 +1153,134 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/laneway-festival/"
+  },
+  {
+   "id": "39da1f53-fbf7-5e07-89b0-c8a21503284a",
+   "eventId": "b3a81249-0358-576d-8395-63deb7ee7772",
+   "slug": "tarawera-ultra-trail",
+   "name": "Tarawera Ultra-Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rotorua",
+    "country": "NZ",
+    "countryName": "New Zealand",
+    "longitude": 176.25,
+    "latitude": -38.14,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://tarawera.utmb.world/",
+   "evidence": [
+    {
+     "url": "https://tarawera.utmb.world/runners/entry-info",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/tarawera-ultra-trail/"
+  },
+  {
+   "id": "a2180462-320c-5730-841a-5f093c58d4ba",
+   "eventId": "3ed9c709-661d-5dce-8717-01efe27ead9a",
+   "slug": "london-fashion-week-fw27",
+   "name": "London Fashion Week February 2027",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "womenswear",
+    "runway"
+   ],
+   "start": "2027-02-18",
+   "end": "2027-02-22",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.128,
+    "latitude": 51.507,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://londonfashionweek.co.uk/",
+   "evidence": [
+    {
+     "url": "https://londonfashionweek.co.uk/about",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/london-fashion-week-fw27/"
+  },
+  {
+   "id": "050e5d6e-fec6-5a9d-850c-31fc6fa71842",
+   "eventId": "a36d7bef-a8b3-5cef-8262-0b4ae6d55909",
+   "slug": "investec-cape-town-art-fair",
+   "name": "Investec Cape Town Art Fair",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art",
+    "african art"
+   ],
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Cape Town",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 18.426,
+    "latitude": -33.915,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.investeccapetownartfair.co.za/",
+   "evidence": [
+    {
+     "url": "https://www.investeccapetownartfair.co.za/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/investec-cape-town-art-fair/"
   },
   {
    "id": "cfc86831-7f77-53da-812f-e598737aabd5",
@@ -301,6 +1366,133 @@
    "page": "https://civ.fm/music/festivals/vina-del-mar-international-song-festival/"
   },
   {
+   "id": "6787e56e-4abd-57e1-82ca-04de250c0547",
+   "eventId": "ee00bd9b-ec18-51f0-893c-24981bc07019",
+   "slug": "milan-fashion-week-womens-fw27",
+   "name": "Milan Fashion Week Women's Autumn/Winter 2027-28",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "womenswear",
+    "runway"
+   ],
+   "start": "2027-02-23",
+   "end": "2027-03-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Milan",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 9.19,
+    "latitude": 45.464,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.cameramoda.it/en/",
+   "evidence": [
+    {
+     "url": "https://www.cameramoda.it/en/milano-moda-donna/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/milan-fashion-week-womens-fw27/"
+  },
+  {
+   "id": "b6e212d2-7eb2-5579-8c58-bbaf43ef28b7",
+   "eventId": "6e44dc53-5ff3-5750-80ea-874a19973afd",
+   "slug": "frieze-los-angeles",
+   "name": "Frieze Los Angeles",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Santa Monica",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -118.451,
+    "latitude": 34.016,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.frieze.com/fairs/frieze-los-angeles",
+   "evidence": [
+    {
+     "url": "https://theartnewspaper.com/2026/11/24/frieze-los-angeles-announces-102-exhibitors-for-2027-edition-amid-challenging-local-art-market",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/frieze-los-angeles/"
+  },
+  {
+   "id": "801430fa-24e9-5f22-8f27-61e3e06363f8",
+   "eventId": "a63029ce-e32d-528b-8025-9be53bfa5c7a",
+   "slug": "american-birkebeiner",
+   "name": "American Birkebeiner",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "cross-country skiing",
+    "ski marathon"
+   ],
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Hayward",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -91.48,
+    "latitude": 46.01,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.birkie.com/",
+   "evidence": [
+    {
+     "url": "https://www.birkie.com/birkieweek/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/american-birkebeiner/"
+  },
+  {
    "id": "3298d839-df20-5d76-8fb4-985835afa78f",
    "eventId": "47e8ce9a-ed2b-5652-8069-ba4ff422ea52",
    "slug": "cape-town-international-jazz-festival",
@@ -344,6 +1536,91 @@
    "page": "https://civ.fm/music/festivals/cape-town-international-jazz-festival/"
   },
   {
+   "id": "a640bd8c-7cee-5280-8cd7-aff452f4920a",
+   "eventId": "774153fa-e334-5e2d-889a-bbd11139416a",
+   "slug": "paris-fashion-week-womenswear-fw27",
+   "name": "Paris Fashion Week Womenswear Fall/Winter 2027-28",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "womenswear",
+    "runway"
+   ],
+   "start": "2027-03-01",
+   "end": "2027-03-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.352,
+    "latitude": 48.857,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fhcm.paris/en/paris-fashion-week",
+   "evidence": [
+    {
+     "url": "https://www.fhcm.paris/en/next-dates",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/paris-fashion-week-womenswear-fw27/"
+  },
+  {
+   "id": "6fb0065b-4f61-5660-867f-4db9837a5ca8",
+   "eventId": "c34fff3b-f26b-592f-8dba-4c1b7c95c456",
+   "slug": "arco-madrid",
+   "name": "ARCOmadrid",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-03-03",
+   "end": "2027-03-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Madrid",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -3.616,
+    "latitude": 40.464,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ifema.es/en/arco/madrid",
+   "evidence": [
+    {
+     "url": "https://www.ifema.es/en/arco/madrid/activities-schedule",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/arco-madrid/"
+  },
+  {
    "id": "1c6ae09e-42d0-5cc6-84dd-0611239ef479",
    "eventId": "385221d3-0211-59e9-8ac0-815048b3bb37",
    "slug": "womadelaide",
@@ -385,6 +1662,217 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/womadelaide/"
+  },
+  {
+   "id": "3a9d4428-3863-5036-8a0f-58efb970d695",
+   "eventId": "765f114e-13e2-5512-8869-0d68e7c2e5e6",
+   "slug": "ironman-new-zealand",
+   "name": "Ironman New Zealand",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "triathlon",
+    "ironman"
+   ],
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Taupō",
+    "country": "NZ",
+    "countryName": "New Zealand",
+    "longitude": 176.07,
+    "latitude": -38.69,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.endurancesportswire.com/new-race-locations-and-returning-favorites-highlight-2027-experience-oman-ironman-pro-series-schedule/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/ironman-new-zealand/"
+  },
+  {
+   "id": "f72fdc40-d8a6-5a84-8edb-88e13bc9df49",
+   "eventId": "919bad40-63f2-5373-8262-68b1384633c4",
+   "slug": "ficg-guadalajara",
+   "name": "Guadalajara International Film Festival (FICG)",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "latin-american",
+    "competition"
+   ],
+   "start": "2027-03-06",
+   "end": "2027-03-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Guadalajara",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -103.35,
+    "latitude": 20.67,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://playersoflife.com/guadalajara/panama-sera-invitado-de-honor-del-ficg-42-llegara-a-guadalajara-en-marzo-de-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/ficg-guadalajara/"
+  },
+  {
+   "id": "5bc24f00-cc1f-5487-8898-2e8036553fa9",
+   "eventId": "63c352d5-d853-5069-8c9d-6e144b51799a",
+   "slug": "tokyo-marathon",
+   "name": "Tokyo Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running",
+    "world marathon major"
+   ],
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.69,
+    "latitude": 35.68,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.marathon.tokyo/en/",
+   "evidence": [
+    {
+     "url": "https://www.marathon.tokyo/en/news/detail/news_20260129203527.html",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/tokyo-marathon/"
+  },
+  {
+   "id": "b5806c9c-c6df-5489-8acd-3d2d6c15e212",
+   "eventId": "d902fc98-2398-5f4e-8fb8-7b4bad155c31",
+   "slug": "vasaloppet",
+   "name": "Vasaloppet",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "cross-country skiing",
+    "ski marathon"
+   ],
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Mora",
+    "country": "SE",
+    "countryName": "Sweden",
+    "longitude": 14.54,
+    "latitude": 61,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://vasaloppet.se/en/",
+   "evidence": [
+    {
+     "url": "https://vasaloppet.se/en/?p=1832",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/vasaloppet/"
+  },
+  {
+   "id": "910fdd7f-3515-5d4f-8c2f-2958c30e1fc7",
+   "eventId": "93b5f339-123c-59fa-8cbf-0b7c7d0f9106",
+   "slug": "cph-dox",
+   "name": "CPH:DOX",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "documentary",
+    "industry"
+   ],
+   "start": "2027-03-10",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Copenhagen",
+    "country": "DK",
+    "countryName": "Denmark",
+    "longitude": 12.568,
+    "latitude": 55.676,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://cphdox.dk/",
+   "evidence": [
+    {
+     "url": "https://cphdox.dk/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/cph-dox/"
   },
   {
    "id": "0845125f-df18-5f1a-8436-bea85db6d66b",
@@ -473,6 +1961,49 @@
    "page": "https://civ.fm/music/festivals/lollapalooza-argentina/"
   },
   {
+   "id": "e9831588-c553-5c45-892b-440560154ad6",
+   "eventId": "32cfe366-6bcc-52a9-8a74-049ed68482e4",
+   "slug": "art-fair-tokyo",
+   "name": "Art Fair Tokyo",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art",
+    "antiques"
+   ],
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.764,
+    "latitude": 35.677,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://artfairtokyo.com/",
+   "evidence": [
+    {
+     "url": "https://artfairtokyo.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-fair-tokyo/"
+  },
+  {
    "id": "05871027-b79f-524e-820d-514ca9c1853c",
    "eventId": "1202fc02-ef70-51a0-8bff-b377677d5f97",
    "slug": "vive-latino",
@@ -516,6 +2047,261 @@
    "page": "https://civ.fm/music/festivals/vive-latino/"
   },
   {
+   "id": "7fe626f8-279e-5196-8ebf-f4f872da107c",
+   "eventId": "3f01aff5-16cb-56dd-8a6b-4b25c77ce0bd",
+   "slug": "tefaf-maastricht",
+   "name": "TEFAF Maastricht",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "antiques",
+    "old masters"
+   ],
+   "start": "2027-03-13",
+   "end": "2027-03-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Maastricht",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 5.713,
+    "latitude": 50.838,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tefaf.com/fairs/tefaf-maastricht",
+   "evidence": [
+    {
+     "url": "https://www.tefaf.com/about/press/tefaf-and-maastricht-extend-partnership",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/tefaf-maastricht/"
+  },
+  {
+   "id": "1acbd9b9-f67d-5a86-86b0-7bb11398f125",
+   "eventId": "fb9e0bd3-7cfe-5e40-8769-d458fe7342c7",
+   "slug": "cape-town-cycle-tour",
+   "name": "Cape Town Cycle Tour",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "cycling",
+    "sportive",
+    "mass participation"
+   ],
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cape Town",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 18.42,
+    "latitude": -33.92,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://capetowncycletour.com/",
+   "evidence": [
+    {
+     "url": "https://capetowncycletour.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/cape-town-cycle-tour/"
+  },
+  {
+   "id": "4a1f2165-6a5f-5e84-870c-361ac7f3aa59",
+   "eventId": "57bc3a24-58c6-513c-84b1-ce25fcde25bf",
+   "slug": "rome-marathon",
+   "name": "Run Rome The Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running"
+   ],
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rome",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 12.5,
+    "latitude": 41.9,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.runromethemarathon.com/en/",
+   "evidence": [
+    {
+     "url": "https://www.runromethemarathon.com/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/rome-marathon/"
+  },
+  {
+   "id": "52ae0520-cc59-5060-84f3-dcd01e0d64d8",
+   "eventId": "628242e8-ded8-52e1-8bb2-cdc571fec176",
+   "slug": "engadin-skimarathon",
+   "name": "Engadin Skimarathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "cross-country skiing",
+    "ski marathon"
+   ],
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Maloja",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 9.7,
+    "latitude": 46.4,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.myswitzerland.com/en/experiences/events/56th-engadin-skimarathon/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/engadin-skimarathon/"
+  },
+  {
+   "id": "21c816a7-57bc-5a90-8a5a-966abf62844c",
+   "eventId": "674b6b1e-7c4a-5a88-8263-97f24ed3c2cc",
+   "slug": "mbfw-madrid-fw27",
+   "name": "Mercedes-Benz Fashion Week Madrid March 2027",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "spanish fashion"
+   ],
+   "start": "2027-03-15",
+   "end": "2027-03-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Madrid",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -3.704,
+    "latitude": 40.417,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ifema.es/en/mbfw-madrid",
+   "evidence": [
+    {
+     "url": "https://www.ifema.es/en/mbfw-madrid/news/candidacies-march-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/mbfw-madrid-fw27/"
+  },
+  {
+   "id": "42d409bc-3020-5642-890e-a301dd752978",
+   "eventId": "b905ce43-628e-5841-8fae-df9f320e67d5",
+   "slug": "sxsw-film-tv-festival",
+   "name": "SXSW Film & TV Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "television",
+    "premieres"
+   ],
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Austin",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -97.743,
+    "latitude": 30.267,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sxsw.com/festivals/film/",
+   "evidence": [
+    {
+     "url": "https://www.sxsw.com/festivals/film/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/sxsw-film-tv-festival/"
+  },
+  {
    "id": "88333187-35ee-5ddd-8a5c-b25b132a4f10",
    "eventId": "3bebb4cd-345b-538d-84d5-ef9e6bf12b0f",
    "slug": "sxsw-music-festival",
@@ -557,6 +2343,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/sxsw-music-festival/"
+  },
+  {
+   "id": "bc5a3197-5869-5537-880d-5327af899c5e",
+   "eventId": "a6aaca5e-3159-563a-8bf6-78c2afe9be82",
+   "slug": "rakuten-fashion-week-tokyo-aw27",
+   "name": "Rakuten Fashion Week Tokyo 2027 A/W",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "japanese fashion"
+   ],
+   "start": "2027-03-15",
+   "end": "2027-03-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.703,
+    "latitude": 35.659,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://rakutenfashionweektokyo.com/en/",
+   "evidence": [
+    {
+     "url": "https://rakutenfashionweektokyo.com/en/topics/information/art_20261113_01/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/rakuten-fashion-week-tokyo-aw27/"
   },
   {
    "id": "684e31c4-56c5-5023-89b0-c2b5aaa0a2b0",
@@ -687,6 +2516,215 @@
    "page": "https://civ.fm/music/festivals/tomorrowland-winter/"
   },
   {
+   "id": "c698ae1f-f3c1-5cb0-8610-5c5d27dfca51",
+   "eventId": "9ba6926d-a062-5425-8bea-01d162d691c5",
+   "slug": "birkebeinerrennet",
+   "name": "Birkebeinerrennet",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "cross-country skiing",
+    "ski marathon"
+   ],
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rena",
+    "country": "NO",
+    "countryName": "Norway",
+    "longitude": 11.37,
+    "latitude": 61.13,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://birkebeiner.no/en/",
+   "evidence": [
+    {
+     "url": "https://www.skiclassics.com/livecenter/birkebeinerrennet/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/birkebeinerrennet/"
+  },
+  {
+   "id": "a17f9e78-fd1e-502b-8561-d20c534fea93",
+   "eventId": "86f38199-3ad2-56a9-8b83-8fa142492953",
+   "slug": "cape-epic",
+   "name": "Absa Cape Epic",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "mountain biking",
+    "stage race"
+   ],
+   "start": "2027-03-21",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cape Town",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 18.42,
+    "latitude": -33.92,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.qhubeka.org/participate/absa-cape-epic-2027-1",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/cape-epic/"
+  },
+  {
+   "id": "b01a5a80-717f-5cae-8d16-cf01f12b5eb6",
+   "eventId": "31599094-49f9-5d75-8798-16a045e9c5d9",
+   "slug": "shanghai-fashion-week-aw27",
+   "name": "Shanghai Fashion Week Autumn/Winter 2027",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "trade show"
+   ],
+   "start": "2027-03-24",
+   "end": "2027-03-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Shanghai",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 121.475,
+    "latitude": 31.222,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260318/5f1115651c354f4dafbf20cd347fc3d7.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/shanghai-fashion-week-aw27/"
+  },
+  {
+   "id": "f5acf21d-111d-5ffb-8276-e0d4c775e265",
+   "eventId": "d9a296ab-c46f-5af3-80e4-d0123f81f632",
+   "slug": "lakme-fashion-week-mumbai",
+   "name": "Lakmé Fashion Week x FDCI",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "indian fashion"
+   ],
+   "start": "2027-03-24",
+   "end": "2027-03-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mumbai",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 72.864,
+    "latitude": 19.065,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://t2online.in/goodlife/fashion-beauty/lakm--fashion-week-x-fdci-unveils-dates-and-venue-for-march-2027-mumbai-showcase/2009873",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/lakme-fashion-week-mumbai/"
+  },
+  {
+   "id": "85ec470e-a79d-59ea-855f-1b4e699463ab",
+   "eventId": "7d95873a-ed1c-50e8-894a-43149434478e",
+   "slug": "art-basel-hong-kong",
+   "name": "Art Basel Hong Kong",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-03-25",
+   "end": "2027-03-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Hong Kong",
+    "country": "HK",
+    "countryName": "Hong Kong",
+    "longitude": 114.173,
+    "latitude": 22.283,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.artbasel.com/hong-kong",
+   "evidence": [
+    {
+     "url": "https://www.artbasel.com/hong-kong/at-the-show",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-basel-hong-kong/"
+  },
+  {
    "id": "bcf68cce-9949-5d51-8aad-cbe500b21dec",
    "eventId": "a2f38f66-f48c-59ce-8e96-84252212477c",
    "slug": "bluesfest-byron-bay",
@@ -814,6 +2852,49 @@
    "page": "https://civ.fm/music/festivals/tecate-pal-norte/"
   },
   {
+   "id": "e9e42b0c-964c-52b8-8b82-7509faafa58a",
+   "eventId": "ca9253fa-89cd-5c1b-87fe-61d838dfa488",
+   "slug": "marathon-des-sables",
+   "name": "Marathon des Sables Legendary",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "ultramarathon",
+    "stage race",
+    "desert"
+   ],
+   "start": "2027-04-02",
+   "end": "2027-04-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Ouarzazate",
+    "country": "MA",
+    "countryName": "Morocco",
+    "longitude": -6.89,
+    "latitude": 30.92,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://marathondessables.com/en/",
+   "evidence": [
+    {
+     "url": "https://marathondessables.com/en/event/mds-legendary-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/marathon-des-sables/"
+  },
+  {
    "id": "325d3df5-1d63-5cd8-8b84-8b8771c5d38c",
    "eventId": "5867b0c7-0568-5d63-8ad3-3af93550ba47",
    "slug": "time-warp",
@@ -854,6 +2935,174 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/time-warp/"
+  },
+  {
+   "id": "3de887ad-46f7-5a23-8bd4-34a9273ba4aa",
+   "eventId": "918123d7-641a-5aba-8c79-3e96a7602324",
+   "slug": "two-oceans-marathon",
+   "name": "Two Oceans Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "ultramarathon",
+    "road running",
+    "half marathon"
+   ],
+   "start": "2027-04-03",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cape Town",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 18.42,
+    "latitude": -33.92,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.twooceansmarathon.org.za/",
+   "evidence": [
+    {
+     "url": "https://www.twooceansmarathon.org.za/?p=9246",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/two-oceans-marathon/"
+  },
+  {
+   "id": "9c9e892a-8fd5-57b6-88d0-22708e5ef70e",
+   "eventId": "dcb6b92c-aaa2-5363-8ea9-3a72d09d181d",
+   "slug": "paris-marathon",
+   "name": "Paris Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running"
+   ],
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.35,
+    "latitude": 48.86,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.asicsmarathondeparis.com",
+   "evidence": [
+    {
+     "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/50290-paris-marathon-2027-the-date-of-the-city-s-biggest-race-and-the-registration-details",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/paris-marathon/"
+  },
+  {
+   "id": "0d3463dc-4308-5b31-8fc3-d7a821870f13",
+   "eventId": "be40a4c7-407b-59c8-8f60-e6f496f882f0",
+   "slug": "sp-arte",
+   "name": "SP-Arte",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art",
+    "design"
+   ],
+   "start": "2027-04-07",
+   "end": "2027-04-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.654,
+    "latitude": -23.588,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://visitesaopaulo.com/evento/sp-arte-2027-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/sp-arte/"
+  },
+  {
+   "id": "304ca27b-e226-52e8-8a0b-7d95869b45a2",
+   "eventId": "52152df7-fbb3-584b-8945-b29625d1e18c",
+   "slug": "art-dubai",
+   "name": "Art Dubai",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Dubai",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "longitude": 55.185,
+    "latitude": 25.133,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://thenationalnews.com/arts-culture/art-design/2026/12/16/art-dubai-reveals-2027-line-up-and-new-gallery-payment-model",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-dubai/"
   },
   {
    "id": "80392f32-fede-54ae-85de-897816ad37b4",
@@ -899,6 +3148,91 @@
    "page": "https://civ.fm/music/festivals/coachella/"
   },
   {
+   "id": "320fea73-991b-5d37-8828-92c0731d72e0",
+   "eventId": "ca632bcc-13be-5696-87ea-88f2913b2744",
+   "slug": "salone-del-mobile-milano",
+   "name": "Salone del Mobile.Milano",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "design",
+    "furniture",
+    "trade fair"
+   ],
+   "start": "2027-04-13",
+   "end": "2027-04-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Milan",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 9.079,
+    "latitude": 45.519,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.salonemilano.it/en",
+   "evidence": [
+    {
+     "url": "https://www.salonemilano.it/en/exhibitions",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/salone-del-mobile-milano/"
+  },
+  {
+   "id": "43973573-5673-5865-8182-6a2ef493fe71",
+   "eventId": "a8766d29-1db1-5dc3-8644-8fd6000be641",
+   "slug": "rio-fashion-week",
+   "name": "Rio Fashion Week",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "brazilian fashion"
+   ],
+   "start": "2027-04-13",
+   "end": "2027-04-17",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Rio de Janeiro",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -43.173,
+    "latitude": -22.907,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://fashionunited.com/news/fashion/rio-de-janeiro-fashion-week-ss27-trends-black-minimalism-to-opulent-maximalism/2026050872031",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/rio-fashion-week/"
+  },
+  {
    "id": "6a6c481f-2a4d-5856-8101-4ae48bf6ac58",
    "eventId": "9d549e8b-edef-5990-8f97-66359d3390bf",
    "slug": "s2o-songkran-music-festival",
@@ -938,6 +3272,91 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/s2o-songkran-music-festival/"
+  },
+  {
+   "id": "19c5a47c-dcd0-5dca-8c05-0e66d8e320b4",
+   "eventId": "e9076fb6-a74c-5371-8457-baf645fd68cb",
+   "slug": "art-brussels",
+   "name": "Art Brussels",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-04-15",
+   "end": "2027-04-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Brussels",
+    "country": "BE",
+    "countryName": "Belgium",
+    "longitude": 4.339,
+    "latitude": 50.899,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://artbrussels.com/",
+   "evidence": [
+    {
+     "url": "https://artbrussels.com/applications/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-brussels/"
+  },
+  {
+   "id": "3399694d-5c3d-51ad-8e83-15b2ee566f58",
+   "eventId": "db24ab76-b133-5a0e-81e3-d927dd8c7556",
+   "slug": "boston-marathon",
+   "name": "Boston Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running",
+    "world marathon major"
+   ],
+   "start": "2027-04-19",
+   "end": "2027-04-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Boston",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -71.06,
+    "latitude": 42.36,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.baa.org/races/boston-marathon",
+   "evidence": [
+    {
+     "url": "https://www.baa.org/races/boston-marathon",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/boston-marathon/"
   },
   {
    "id": "5cad3c04-3dd1-5b1b-817a-6ed12c7426be",
@@ -1022,6 +3441,134 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/stagecoach/"
+  },
+  {
+   "id": "af484392-fe8b-551e-8a5a-b5d073eb6f1c",
+   "eventId": "4b57a095-de92-5cfc-8f32-faeefe46fd22",
+   "slug": "hot-docs",
+   "name": "Hot Docs Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "documentary"
+   ],
+   "start": "2027-04-23",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Toronto",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -79.383,
+    "latitude": 43.653,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://hotdocs.ca/",
+   "evidence": [
+    {
+     "url": "https://hotdocs.ca/festivals/hot-docs-festival",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/hot-docs/"
+  },
+  {
+   "id": "c0308b98-6a66-5f41-8af7-72bafcaaac33",
+   "eventId": "5a4d8a7a-5fb1-51f9-88b6-d4e9cca0a3c8",
+   "slug": "yokohama-triennale",
+   "name": "Yokohama Triennale",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "contemporary art",
+    "triennial",
+    "exhibition"
+   ],
+   "start": "2027-04-23",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Yokohama",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.631,
+    "latitude": 35.457,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.yokohamatriennale.jp/english/",
+   "evidence": [
+    {
+     "url": "https://www.yokohamatriennale.jp/english/news/yt9-0423-0912-2027/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/yokohama-triennale/"
+  },
+  {
+   "id": "85b5b59b-7771-5c6c-887d-cc5f0c8319a1",
+   "eventId": "701fb02f-b7d8-5065-8d14-27dee90ae7f3",
+   "slug": "london-marathon",
+   "name": "London Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running",
+    "world marathon major"
+   ],
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.13,
+    "latitude": 51.51,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.londonmarathonevents.co.uk/london-marathon",
+   "evidence": [
+    {
+     "url": "https://www.londonmarathonevents.co.uk/london-marathon",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/london-marathon/"
   },
   {
    "id": "5cb83bae-7e68-5f7f-8b21-a26b68e339a9",
@@ -1150,6 +3697,48 @@
    "page": "https://civ.fm/music/festivals/strawberry-music-festival/"
   },
   {
+   "id": "d15c70e8-e54c-503c-8f10-9b15aa34dbc3",
+   "eventId": "4a41bfc8-55d5-5f75-826f-7b96d834095a",
+   "slug": "met-gala",
+   "name": "Met Gala",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "gala",
+    "fashion",
+    "museum"
+   ],
+   "start": "2027-05-03",
+   "end": "2027-05-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -73.963,
+    "latitude": 40.779,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.wmagazine.com/fashion/met-gala-2027-extraordinary-theme-date-hosts-dress-code",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/met-gala/"
+  },
+  {
    "id": "df0027fc-72e7-50a7-825d-222395774ac5",
    "eventId": "d3005b51-fe56-524f-876f-914f8da5ffbe",
    "slug": "welcome-to-rockville",
@@ -1233,6 +3822,178 @@
    "page": "https://civ.fm/music/festivals/rolling-loud-florida/"
   },
   {
+   "id": "30e43364-cc0d-56e2-850e-21ac65c01a55",
+   "eventId": "b9888e75-ea84-5c3a-8053-9efc9a79a3ee",
+   "slug": "giro-d-italia",
+   "name": "Giro d'Italia",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "cycling",
+    "stage race",
+    "grand tour"
+   ],
+   "start": "2027-05-08",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Trieste",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 13.78,
+    "latitude": 45.65,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.giroditalia.it/en/",
+   "evidence": [
+    {
+     "url": "https://www.cyclingnews.com/races/giro-d-italia-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/giro-d-italia/"
+  },
+  {
+   "id": "922e8825-7771-51a6-83e9-8fa0d72d2732",
+   "eventId": "14967707-35d1-59cc-85d1-dcd8268feac5",
+   "slug": "venice-architecture-biennale",
+   "name": "Venice Architecture Biennale",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "architecture",
+    "biennial",
+    "exhibition"
+   ],
+   "start": "2027-05-08",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Venice",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 12.358,
+    "latitude": 45.429,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.labiennale.org/en/architecture/2027",
+   "evidence": [
+    {
+     "url": "https://www.labiennale.org/en/architecture/2027/information",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/venice-architecture-biennale/"
+  },
+  {
+   "id": "ea5787ec-d5d4-542d-8080-2812482adf16",
+   "eventId": "a149d7b6-3117-527d-82ec-cb5eabcf2bfe",
+   "slug": "australian-fashion-week",
+   "name": "Australian Fashion Week",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "resort"
+   ],
+   "start": "2027-05-09",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.209,
+    "latitude": -33.86,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://australianfashionweek.org/",
+   "evidence": [
+    {
+     "url": "https://fashionunited.com/news/fashion/australian-fashion-week-expands-for-2027-with-inaugural-industry-conference/2026120776178",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/australian-fashion-week/"
+  },
+  {
+   "id": "b71946ec-c569-5112-8489-aab554654405",
+   "eventId": "42c1c3ed-f5c0-59ab-8c61-47eab7c070ed",
+   "slug": "cannes-film-festival",
+   "name": "Cannes Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "competition",
+    "red-carpet"
+   ],
+   "start": "2027-05-11",
+   "end": "2027-05-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cannes",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 7.017,
+    "latitude": 43.551,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.festival-cannes.com/en/",
+   "evidence": [
+    {
+     "url": "https://en.palaisdesfestivals.com/offers/festival-de-cannes-cannes-en-3657207/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/cannes-film-festival/"
+  },
+  {
    "id": "d6860bb8-4410-55e5-8efd-88bb4b905f8d",
    "eventId": "36536997-e802-5570-82d7-c722bb3c2bac",
    "slug": "eurovision-song-contest-2027",
@@ -1272,6 +4033,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/eurovision-song-contest-2027/"
+  },
+  {
+   "id": "da257ea8-aac8-5a22-8c89-8cc261fe34a6",
+   "eventId": "3fbb46dc-d98c-512b-8ad6-edab42b1432a",
+   "slug": "frieze-new-york",
+   "name": "Frieze New York",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-05-12",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -74.002,
+    "latitude": 40.753,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.frieze.com/fairs/frieze-new-york",
+   "evidence": [
+    {
+     "url": "https://www.frieze.com/fairs/frieze-new-york/program",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/frieze-new-york/"
   },
   {
    "id": "1de5d6fc-5f9c-51e9-8676-a905a36747fb",
@@ -1316,6 +4119,49 @@
    "page": "https://civ.fm/music/festivals/sonic-temple/"
   },
   {
+   "id": "e6cd2398-6593-53c1-8706-e763161cce68",
+   "eventId": "70214fbe-2685-507d-8051-7ab4553987d0",
+   "slug": "tefaf-new-york",
+   "name": "TEFAF New York",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "modern art",
+    "design"
+   ],
+   "start": "2027-05-14",
+   "end": "2027-05-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -73.966,
+    "latitude": 40.767,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tefaf.com/",
+   "evidence": [
+    {
+     "url": "https://www.tefaf.com/about/press/tefaf-and-maastricht-extend-partnership",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/tefaf-new-york/"
+  },
+  {
    "id": "f38b480b-d44a-5fb9-8f9c-4516ac1f7834",
    "eventId": "740dec71-43f7-588f-8706-4cad4743df9b",
    "slug": "edc-las-vegas",
@@ -1355,6 +4201,89 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/edc-las-vegas/"
+  },
+  {
+   "id": "a5f6ab59-1369-56e9-8c58-69c83f45a4a6",
+   "eventId": "1ea5e0fa-b4e3-5a84-8cf2-65e4f861ad31",
+   "slug": "ironman-lanzarote",
+   "name": "Ironman Lanzarote",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "triathlon",
+    "ironman"
+   ],
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Lanzarote",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -13.63,
+    "latitude": 29.03,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.endurancesportswire.com/new-race-locations-and-returning-favorites-highlight-2027-experience-oman-ironman-pro-series-schedule/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/ironman-lanzarote/"
+  },
+  {
+   "id": "2fdedf73-cf0b-52a4-8e31-7c3b831cfaa0",
+   "eventId": "49264cde-a02c-56a4-8a0b-8195a7c3092a",
+   "slug": "melbourne-design-week",
+   "name": "Melbourne Design Week",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "design",
+    "festival"
+   ],
+   "start": "2027-05-20",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Melbourne",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 144.969,
+    "latitude": -37.823,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://designweek.melbourne/",
+   "evidence": [
+    {
+     "url": "https://designweek.melbourne/event-submission/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/melbourne-design-week/"
   },
   {
    "id": "62b07fb6-b94a-507e-8f36-95689059fa1b",
@@ -1399,6 +4328,49 @@
    "page": "https://civ.fm/music/festivals/sand-in-my-boots/"
   },
   {
+   "id": "be811b81-c3dd-569c-841f-f738d9bfd933",
+   "eventId": "e948b3d1-de41-5e56-8c51-0ab3d4e86989",
+   "slug": "cape-town-marathon",
+   "name": "Cape Town Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running",
+    "world marathon major"
+   ],
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cape Town",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 18.42,
+    "latitude": -33.92,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://capetownmarathon.com/",
+   "evidence": [
+    {
+     "url": "https://capetownmarathon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/cape-town-marathon/"
+  },
+  {
    "id": "5ddd5fc2-5bc2-5671-88f7-300acd093467",
    "eventId": "2bf02c19-75e1-5fef-8a7f-f797f910092e",
    "slug": "lightning-in-a-bottle",
@@ -1439,6 +4411,91 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/lightning-in-a-bottle/"
+  },
+  {
+   "id": "d2095081-4f60-5894-8fff-5f7e722e7890",
+   "eventId": "6bc18db3-155c-5f86-88ae-2a9e2083d2bd",
+   "slug": "rio-marathon",
+   "name": "Maratona do Rio",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running",
+    "festival of running"
+   ],
+   "start": "2027-05-27",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Rio de Janeiro",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -43.2,
+    "latitude": -22.91,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://brasilturis.com.br/2026/10/14/maratona-rio-2027-inscricoes-desafio-21k-42k/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/rio-marathon/"
+  },
+  {
+   "id": "5140a6cb-242d-5f67-801d-5de19276292d",
+   "eventId": "e06a4d56-5469-5f48-8b0e-5b884f9b03b1",
+   "slug": "vivid-sydney",
+   "name": "Vivid Sydney",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "light festival",
+    "music",
+    "ideas"
+   ],
+   "start": "2027-05-28",
+   "end": "2027-06-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.211,
+    "latitude": -33.861,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.vividsydney.com/",
+   "evidence": [
+    {
+     "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/vivid-sydney-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/vivid-sydney/"
   },
   {
    "id": "f2c14a40-9f28-5af3-84d6-7b2dd7a50f66",
@@ -1609,6 +4666,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/primavera-sound-barcelona/"
+  },
+  {
+   "id": "1eae097c-4306-54c7-8551-b986b7e8dc22",
+   "eventId": "a53388e1-b3a5-510f-89c4-4870a6a0eb1b",
+   "slug": "tribeca-festival",
+   "name": "Tribeca Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "independent",
+    "games"
+   ],
+   "start": "2027-06-03",
+   "end": "2027-06-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -74.008,
+    "latitude": 40.72,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://tribecafilm.com/festival",
+   "evidence": [
+    {
+     "url": "https://tribecafilm.com/press-center/press-releases/tribeca-festival-announces-2027-dates-and-calls-for-submissions",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/tribeca-festival/"
   },
   {
    "id": "43e503e3-e5a7-57a0-8144-b337e8311cb2",
@@ -1783,6 +4883,177 @@
    "page": "https://civ.fm/music/festivals/rock-im-park/"
   },
   {
+   "id": "e117b280-7544-5fb6-8d26-48702975a985",
+   "eventId": "ac8eb864-dbd8-54c5-842b-8087ff0cdb82",
+   "slug": "liverpool-biennial",
+   "name": "Liverpool Biennial",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "contemporary art",
+    "biennial",
+    "exhibition"
+   ],
+   "start": "2027-06-05",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Liverpool",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -2.991,
+    "latitude": 53.408,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.biennial.com/",
+   "evidence": [
+    {
+     "url": "https://www.e-flux.com/announcements/6787883/the-age-of-magical-thinking",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/liverpool-biennial/"
+  },
+  {
+   "id": "e2c77026-db79-51d5-895e-78cf3c706e1a",
+   "eventId": "ed509296-79fc-5505-8514-e19bd54576eb",
+   "slug": "stockholm-fashion-week",
+   "name": "Stockholm Fashion Week",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "scandinavian fashion"
+   ],
+   "start": "2027-06-07",
+   "end": "2027-06-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Stockholm",
+    "country": "SE",
+    "countryName": "Sweden",
+    "longitude": 18.069,
+    "latitude": 59.329,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.voguescandinavia.com/articles/stockholm-fashion-week-2026",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/stockholm-fashion-week/"
+  },
+  {
+   "id": "1e5430b6-46ec-5928-8197-1d8ff173136e",
+   "eventId": "2a55584a-1c15-5ed8-8848-ab77ef3351f2",
+   "slug": "prague-quadrennial",
+   "name": "Prague Quadrennial",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "performance design",
+    "scenography",
+    "exhibition"
+   ],
+   "start": "2027-06-08",
+   "end": "2027-06-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Prague",
+    "country": "CZ",
+    "countryName": "Czechia",
+    "longitude": 14.431,
+    "latitude": 50.106,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://pq.cz/",
+   "evidence": [
+    {
+     "url": "https://pq.cz/wp-content/uploads/2025/11/PQ-2027_Open-Call_PQ-Studio.pdf",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/prague-quadrennial/"
+  },
+  {
+   "id": "5c5d6a85-ae65-5be0-88d9-da8943b15f0e",
+   "eventId": "1b6d0ce6-cc2d-52ca-8f20-15458c80e26a",
+   "slug": "sydney-film-festival",
+   "name": "Sydney Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "competition",
+    "premieres"
+   ],
+   "start": "2027-06-09",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.21,
+    "latitude": -33.87,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sff.org.au/",
+   "evidence": [
+    {
+     "url": "https://nit.com.au/18-11-2026/27594/sydney-film-festival-opens-submissions-for-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/sydney-film-festival/"
+  },
+  {
    "id": "c8636f11-ef0c-589c-80ef-2a6c0c982815",
    "eventId": "e551dc61-4e5f-56df-870f-b6e8dd7aa1f7",
    "slug": "download-festival",
@@ -1823,6 +5094,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/download-festival/"
+  },
+  {
+   "id": "df39a71a-9b34-58c0-8c26-b287c34655a2",
+   "eventId": "a6dec172-f797-56f6-8145-2b474b358de4",
+   "slug": "3daysofdesign",
+   "name": "3daysofdesign",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "design",
+    "festival",
+    "furniture"
+   ],
+   "start": "2027-06-09",
+   "end": "2027-06-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Copenhagen",
+    "country": "DK",
+    "countryName": "Denmark",
+    "longitude": 12.568,
+    "latitude": 55.676,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.3daysofdesign.dk/",
+   "evidence": [
+    {
+     "url": "https://www.visitdenmark.com/denmark/plan-your-trip/3-days-of-design-gdk1000129",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/3daysofdesign/"
   },
   {
    "id": "5c24ad7c-579f-59b2-87e3-855623bbadca",
@@ -1949,6 +5263,219 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/cma-fest/"
+  },
+  {
+   "id": "10cc1d18-f3fb-5f29-8986-05b346861eef",
+   "eventId": "32caefe7-86f0-510c-8493-c5f2fdb07e31",
+   "slug": "documenta",
+   "name": "documenta 16",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "contemporary art",
+    "exhibition",
+    "quinquennial"
+   ],
+   "start": "2027-06-12",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Kassel",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 9.497,
+    "latitude": 51.313,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://documenta.de/",
+   "evidence": [
+    {
+     "url": "https://documenta.de/en/news/documenta-16-findet-vom-12-juni-bis-zum-19-september-2027-statt",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/documenta/"
+  },
+  {
+   "id": "99d762ae-1cde-59c7-8f27-ecef6e673482",
+   "eventId": "5de2047a-3ea4-50cb-878b-7984dc466114",
+   "slug": "skulptur-projekte-muenster",
+   "name": "Skulptur Projekte Münster",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "sculpture",
+    "public art",
+    "exhibition"
+   ],
+   "start": "2027-06-13",
+   "end": "2027-10-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Münster",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 7.626,
+    "latitude": 51.962,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://skulptur-projekte.de/en/",
+   "evidence": [
+    {
+     "url": "https://skulptur-projekte.de/en/about-us/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/skulptur-projekte-muenster/"
+  },
+  {
+   "id": "a709f90b-33eb-5c01-8bd2-683e91baedc0",
+   "eventId": "df4b3a85-7bda-5ac9-888a-93456bb47056",
+   "slug": "annecy-animation-festival",
+   "name": "Annecy International Animation Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "animation",
+    "market"
+   ],
+   "start": "2027-06-13",
+   "end": "2027-06-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Annecy",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 6.13,
+    "latitude": 45.9,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.annecyfestival.com/en",
+   "evidence": [
+    {
+     "url": "https://www.annecyfestival.com/en",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/annecy-animation-festival/"
+  },
+  {
+   "id": "fabbc52d-350e-5af0-8068-1e62d60e2558",
+   "eventId": "b345e058-f18d-5aa4-8258-7d6191fe3c66",
+   "slug": "comrades-marathon",
+   "name": "Comrades Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "ultramarathon",
+    "road running"
+   ],
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Pietermaritzburg",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 30.38,
+    "latitude": -29.6,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.timeout.com/durban/news/comrades-marathon-2027-gets-a-new-kings-park-finish-and-its-biggest-field-yet-081926",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/comrades-marathon/"
+  },
+  {
+   "id": "808c59d5-b252-53a3-8de4-dfb087b214f3",
+   "eventId": "f96dd76f-3772-5b80-8672-c95c16753393",
+   "slug": "pitti-uomo-112",
+   "name": "Pitti Immagine Uomo 112",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "trade fair",
+    "menswear",
+    "fashion"
+   ],
+   "start": "2027-06-15",
+   "end": "2027-06-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Florence",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 11.249,
+    "latitude": 43.778,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://uomo.pittimmagine.com/",
+   "evidence": [
+    {
+     "url": "https://uomo.pittimmagine.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/pitti-uomo-112/"
   },
   {
    "id": "845113cf-9b5c-5a70-893d-d82f458ad38a",
@@ -2120,6 +5647,49 @@
    "page": "https://civ.fm/music/festivals/graspop-metal-meeting/"
   },
   {
+   "id": "ddf0c163-db67-528b-87e3-54634d53db0b",
+   "eventId": "7c9767d4-7819-518f-8d97-fae30690a5ce",
+   "slug": "art-basel",
+   "name": "Art Basel",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "modern art",
+    "contemporary art"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Basel",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 7.599,
+    "latitude": 47.563,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.artbasel.com/basel",
+   "evidence": [
+    {
+     "url": "https://www.artbasel.com/about/application",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-basel/"
+  },
+  {
    "id": "51037bdc-87ad-55e3-8523-54464aaceaff",
    "eventId": "c53c3ed1-ffcd-5589-8a28-365aeadc5b22",
    "slug": "mawazine",
@@ -2203,6 +5773,135 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/pinkpop/"
+  },
+  {
+   "id": "e3fdcde2-e9e6-532c-8315-065e9020c280",
+   "eventId": "45f2228e-c89f-5cdb-8e62-efbbe888b109",
+   "slug": "milan-fashion-week-mens-ss28",
+   "name": "Milan Fashion Week Men's Spring/Summer 2028",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "menswear",
+    "runway"
+   ],
+   "start": "2027-06-18",
+   "end": "2027-06-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Milan",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 9.19,
+    "latitude": 45.464,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.cameramoda.it/en/",
+   "evidence": [
+    {
+     "url": "https://www.cameramoda.it/en/milano-moda-donna/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/milan-fashion-week-mens-ss28/"
+  },
+  {
+   "id": "72346735-3350-5deb-8ad5-1e6e2381a216",
+   "eventId": "8c440828-d046-5640-8519-06f7e090cbdd",
+   "slug": "paris-fashion-week-menswear-ss28",
+   "name": "Paris Fashion Week Menswear Spring/Summer 2028",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "menswear",
+    "runway"
+   ],
+   "start": "2027-06-22",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.352,
+    "latitude": 48.857,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fhcm.paris/en/paris-fashion-week",
+   "evidence": [
+    {
+     "url": "https://www.fhcm.paris/en/next-dates",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/paris-fashion-week-menswear-ss28/"
+  },
+  {
+   "id": "28d6fd37-66c5-5552-83b7-725a12e55560",
+   "eventId": "3534ab85-115d-5f49-84cd-9dedbe29ff33",
+   "slug": "lavaredo-ultra-trail",
+   "name": "Lavaredo Ultra Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon",
+    "mountain"
+   ],
+   "start": "2027-06-23",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Cortina d'Ampezzo",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 12.14,
+    "latitude": 46.54,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://lavaredo.utmb.world/",
+   "evidence": [
+    {
+     "url": "https://lavaredo.utmb.world/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/lavaredo-ultra-trail/"
   },
   {
    "id": "302b2019-071e-5ae1-8fcd-39492fd422c8",
@@ -2461,6 +6160,90 @@
    "page": "https://civ.fm/music/festivals/roskilde/"
   },
   {
+   "id": "d919b954-da88-5711-8ff1-1d91d3c489e0",
+   "eventId": "158e96e8-fd43-51f4-8f1c-7dd629959d84",
+   "slug": "western-states-100",
+   "name": "Western States 100-Mile Endurance Run",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon",
+    "100 mile"
+   ],
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Olympic Valley",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -120.23,
+    "latitude": 39.2,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.wser.org/",
+   "evidence": [
+    {
+     "url": "https://www.wser.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/western-states-100/"
+  },
+  {
+   "id": "cc3fbab9-caa3-586e-874a-068cee4cc871",
+   "eventId": "19be4685-820d-54e4-863c-2e49616c8181",
+   "slug": "ironman-frankfurt",
+   "name": "Ironman Frankfurt European Championship",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "triathlon",
+    "ironman"
+   ],
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Frankfurt",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 8.68,
+    "latitude": 50.11,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.endurancesportswire.com/new-race-locations-and-returning-favorites-highlight-2027-experience-oman-ironman-pro-series-schedule/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/ironman-frankfurt/"
+  },
+  {
    "id": "4450069e-d76f-5c7f-8999-75ea4ec32ee1",
    "eventId": "2d017739-cfe4-50f3-8f8b-7bdc944b1bd1",
    "slug": "fusion-festival",
@@ -2587,6 +6370,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/exit-festival/"
+  },
+  {
+   "id": "612e0635-120c-5bd4-86a5-47262ab6d9dc",
+   "eventId": "6bbb839c-68c4-5718-80bb-811f23d36c07",
+   "slug": "berlin-fashion-week-ss28",
+   "name": "Berlin Fashion Week SS28",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "emerging designers"
+   ],
+   "start": "2027-07-01",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Berlin",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.405,
+    "latitude": 52.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fashionweek.berlin/en/",
+   "evidence": [
+    {
+     "url": "https://theimpression.com/berlin-fashion-week-reveals-full-ss27-schedule/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/berlin-fashion-week-ss28/"
   },
   {
    "id": "8416648e-4129-558e-882c-1597fca7709e",
@@ -2759,6 +6585,260 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/montreux-jazz-festival/"
+  },
+  {
+   "id": "c5c3bb2b-189a-525f-8a9c-5da260b57a88",
+   "eventId": "dca97703-bc8a-5f87-8524-31058c18fe88",
+   "slug": "karlovy-vary-film-festival",
+   "name": "Karlovy Vary International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "competition",
+    "central-europe"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Karlovy Vary",
+    "country": "CZ",
+    "countryName": "Czechia",
+    "longitude": 12.87,
+    "latitude": 50.23,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.kviff.com/en/",
+   "evidence": [
+    {
+     "url": "https://www.karlovyvary.cz/en/61st-karlovy-vary-international-film-festival",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/karlovy-vary-film-festival/"
+  },
+  {
+   "id": "fd9f637b-0af8-5fe5-899d-ef92e9f33914",
+   "eventId": "a232c56c-1899-512b-8916-bc3dd242d1ef",
+   "slug": "tour-de-france",
+   "name": "Tour de France",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "cycling",
+    "stage race",
+    "grand tour"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Edinburgh",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -3.19,
+    "latitude": 55.95,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.cyclingweekly.com/racing/tour-de-france-2027-route-revealed",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/tour-de-france/"
+  },
+  {
+   "id": "6afce28b-f60b-52ac-8248-1c738d585b80",
+   "eventId": "5fc1e532-3595-5bd7-899a-5a2704bbaecb",
+   "slug": "gold-coast-marathon",
+   "name": "Gold Coast Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running"
+   ],
+   "start": "2027-07-03",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Gold Coast",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 153.43,
+    "latitude": -28,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://goldcoastmarathon.com.au/",
+   "evidence": [
+    {
+     "url": "https://www.timeout.com/australia/news/how-to-enter-the-gold-coast-marathon-112726",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/gold-coast-marathon/"
+  },
+  {
+   "id": "45909046-2b83-5e50-806f-b156076a2540",
+   "eventId": "9a3ceea0-0475-5cf6-869f-11295428f79e",
+   "slug": "challenge-roth",
+   "name": "Challenge Roth",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "triathlon",
+    "long distance"
+   ],
+   "start": "2027-07-04",
+   "end": "2027-07-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Roth",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 11.09,
+    "latitude": 49.25,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.challenge-roth.com/en/",
+   "evidence": [
+    {
+     "url": "https://www.challenge-roth.com/en/news-area/der-termin-fur-den-datev-challenge-roth-2027-steht-fest-kopie.html",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/challenge-roth/"
+  },
+  {
+   "id": "120ef9d0-b5c3-5f3c-84fa-c5a286175683",
+   "eventId": "7716e6b5-0240-5275-8c88-9d7cbe35db99",
+   "slug": "rencontres-d-arles",
+   "name": "Les Rencontres d'Arles",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "photography",
+    "festival",
+    "exhibition"
+   ],
+   "start": "2027-07-05",
+   "end": "2027-10-03",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Arles",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 4.628,
+    "latitude": 43.677,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://openagenda.com/en/bicentenaire-photographie-fr/events/54697511_un-imaginaire-revele",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/rencontres-d-arles/"
+  },
+  {
+   "id": "45b4c081-8a24-5a5e-898d-832960190c3e",
+   "eventId": "9b1e4032-dcee-5965-88c1-815a46de194c",
+   "slug": "paris-haute-couture-week-fw27",
+   "name": "Paris Haute Couture Week Fall/Winter 2027-28",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "haute couture",
+    "runway"
+   ],
+   "start": "2027-07-05",
+   "end": "2027-07-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.352,
+    "latitude": 48.857,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fhcm.paris/en/paris-fashion-week",
+   "evidence": [
+    {
+     "url": "https://www.fhcm.paris/en/next-dates",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/paris-haute-couture-week-fw27/"
   },
   {
    "id": "d83d1490-5eab-5ca6-85e5-27750637035c",
@@ -3016,6 +7096,48 @@
    "page": "https://civ.fm/music/festivals/festival-dete-de-quebec/"
   },
   {
+   "id": "3d16817e-555d-51ac-853f-5b748e1ae50b",
+   "eventId": "dda385bf-5ff0-54f0-86dc-9bb3f4db83f7",
+   "slug": "hardrock-100",
+   "name": "Hardrock 100",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon",
+    "100 mile"
+   ],
+   "start": "2027-07-09",
+   "end": "2027-07-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Silverton",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -107.66,
+    "latitude": 37.81,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://ultrasignup.com/register.aspx?did=142680",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/hardrock-100/"
+  },
+  {
    "id": "5f890ea2-e869-59ef-8bb5-d9e39d6e7ed9",
    "eventId": "cca2dcfb-323e-54ff-8048-f982d2a5b740",
    "slug": "ultra-europe",
@@ -3185,6 +7307,50 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/parklife/"
+  },
+  {
+   "id": "2d48c6fb-35a0-59f5-884d-06cbaed9d2c3",
+   "eventId": "6e5ae1d9-a24e-5518-8526-04f288c6c64b",
+   "slug": "fantasia-film-festival",
+   "name": "Fantasia International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "genre",
+    "horror",
+    "fantasy"
+   ],
+   "start": "2027-07-15",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Montreal",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -73.57,
+    "latitude": 45.5,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fantasiafestival.com/en/",
+   "evidence": [
+    {
+     "url": "https://fantasiafestival.com/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/fantasia-film-festival/"
   },
   {
    "id": "557ff589-13b5-5687-8bd0-c48958b6c54c",
@@ -3954,6 +8120,135 @@
    "page": "https://civ.fm/music/festivals/newport-jazz-festival/"
   },
   {
+   "id": "dbcefc06-2c2b-55c6-8fa9-5dba5555c55a",
+   "eventId": "f0e676cb-1d91-5132-8154-deaf8cb3ed83",
+   "slug": "copenhagen-fashion-week-ss28",
+   "name": "Copenhagen Fashion Week SS28",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "sustainability",
+    "runway"
+   ],
+   "start": "2027-08-02",
+   "end": "2027-08-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Copenhagen",
+    "country": "DK",
+    "countryName": "Denmark",
+    "longitude": 12.568,
+    "latitude": 55.676,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://copenhagenfashionweek.com/",
+   "evidence": [
+    {
+     "url": "https://copenhagenfashionweek.com/about-us",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/copenhagen-fashion-week-ss28/"
+  },
+  {
+   "id": "93825d7b-4604-59aa-8757-8833d6030939",
+   "eventId": "0eab7345-dc1d-5d60-8046-e2792331c895",
+   "slug": "locarno-film-festival",
+   "name": "Locarno Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "arthouse",
+    "open-air"
+   ],
+   "start": "2027-08-04",
+   "end": "2027-08-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Locarno",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 8.8,
+    "latitude": 46.17,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.locarnofestival.ch/",
+   "evidence": [
+    {
+     "url": "https://www.ticino.ch/en/event/locarno-film-festival-2027/d3d57125-ad26-4d12-96d7-5fecf15f0995",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/locarno-film-festival/"
+  },
+  {
+   "id": "34bf16c3-0ec4-5948-8819-3eac04429821",
+   "eventId": "f904300f-3602-5a06-8772-f4f288333cb9",
+   "slug": "melbourne-international-film-festival",
+   "name": "Melbourne International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "premieres",
+    "australian"
+   ],
+   "start": "2027-08-05",
+   "end": "2027-08-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Melbourne",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 144.963,
+    "latitude": -37.814,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://miff.com.au/",
+   "evidence": [
+    {
+     "url": "https://miff.com.au/about/submissions/submission-regulations",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/melbourne-international-film-festival/"
+  },
+  {
    "id": "e497d716-2439-5698-8c3e-5dc5a73465c4",
    "eventId": "b8cf788e-729f-5709-8b5c-6c76fb596a81",
    "slug": "untold",
@@ -4167,6 +8462,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/boomtown/"
+  },
+  {
+   "id": "1b52b668-452d-5f49-84e9-cb55f50e09e2",
+   "eventId": "1c5564b7-a743-504b-8e91-84224ae1381b",
+   "slug": "edinburgh-international-film-festival",
+   "name": "Edinburgh International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "premieres",
+    "british"
+   ],
+   "start": "2027-08-12",
+   "end": "2027-08-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Edinburgh",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -3.189,
+    "latitude": 55.953,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.screen.scot/news/2026/july/edinburgh-international-film-festival-announces-2026-programme",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/edinburgh-international-film-festival/"
   },
   {
    "id": "2a173e9d-e813-54eb-8f43-03f03b1e8f00",
@@ -4469,6 +8806,49 @@
    "page": "https://civ.fm/music/festivals/all-points-east/"
   },
   {
+   "id": "d7f54286-f9fc-535c-8a0a-816c2f2c90e4",
+   "eventId": "371a6e98-9ecd-5af6-8085-7df56fc86493",
+   "slug": "utmb-mont-blanc",
+   "name": "UTMB Mont-Blanc",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon",
+    "mountain"
+   ],
+   "start": "2027-08-22",
+   "end": "2027-08-28",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Chamonix",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 6.87,
+    "latitude": 45.92,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://montblanc.utmb.world/",
+   "evidence": [
+    {
+     "url": "https://utmb.world/news/Schedule-Mont-Blanc",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/utmb-mont-blanc/"
+  },
+  {
    "id": "ed76d9f1-e5d8-5b09-8b5d-4afb03cba8fe",
    "eventId": "f3ff91c2-7f86-5bfc-8797-0549e159b62a",
    "slug": "rock-en-seine",
@@ -4683,6 +9063,48 @@
    "page": "https://civ.fm/music/festivals/mysteryland/"
   },
   {
+   "id": "5e608861-59a0-5ede-807e-2c3d490e73d5",
+   "eventId": "e0126600-d643-5902-8969-2e19fcadbeff",
+   "slug": "ironman-70-3-world-championship",
+   "name": "Ironman 70.3 World Championship",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "triathlon",
+    "half ironman",
+    "world championship"
+   ],
+   "start": "2027-08-28",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Chattanooga",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -85.31,
+    "latitude": 35.05,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.endurancesportswire.com/new-race-locations-and-returning-favorites-highlight-2027-experience-oman-ironman-pro-series-schedule/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/ironman-70-3-world-championship/"
+  },
+  {
    "id": "4aa3aa14-be13-51f9-8382-bbaca4ec2664",
    "eventId": "9365e14f-a33d-5e90-84b5-b1b3e2a2d45b",
    "slug": "burning-man",
@@ -4723,6 +9145,220 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/burning-man/"
+  },
+  {
+   "id": "b015821d-5508-5324-88a6-4d6c4bb015a6",
+   "eventId": "06c75d75-2f4e-57d8-826b-cfca95ba8c9f",
+   "slug": "sydney-marathon",
+   "name": "Sydney Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running",
+    "world marathon major"
+   ],
+   "start": "2027-08-29",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.21,
+    "latitude": -33.87,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tcssydneymarathon.com/",
+   "evidence": [
+    {
+     "url": "https://therunningchannel.com/world-marathon-majors-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/sydney-marathon/"
+  },
+  {
+   "id": "a857cb0f-dcaa-56e8-8bbb-145715bd50ab",
+   "eventId": "7b23722e-201f-570d-800c-ed7348bde853",
+   "slug": "seoul-fashion-week-ss28",
+   "name": "Seoul Fashion Week 2028 S/S",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "k-fashion"
+   ],
+   "start": "2027-08-31",
+   "end": "2027-09-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Seoul",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 127.009,
+    "latitude": 37.567,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://news.seoul.go.kr/economy/archives/574075",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/seoul-fashion-week-ss28/"
+  },
+  {
+   "id": "3477b7ee-32ce-5476-8c14-7e53365c0ba5",
+   "eventId": "45afdb47-9463-5234-8c0b-9cbe99806c47",
+   "slug": "bienal-de-sao-paulo",
+   "name": "Bienal de São Paulo",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "contemporary art",
+    "biennial",
+    "exhibition"
+   ],
+   "start": "2027-09-01",
+   "end": "2028-01-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.654,
+    "latitude": -23.588,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://bienal.org.br/en/",
+   "evidence": [
+    {
+     "url": "https://bienal.org.br/en/exposition/37-bienal-sp-en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/bienal-de-sao-paulo/"
+  },
+  {
+   "id": "5b51331c-d84f-5dc2-8f7b-978cc6ddc223",
+   "eventId": "cd21313f-41b7-54ee-828e-665db4003248",
+   "slug": "venice-film-festival",
+   "name": "Venice Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "competition",
+    "red-carpet"
+   ],
+   "start": "2027-09-01",
+   "end": "2027-09-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Venice",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 12.367,
+    "latitude": 45.406,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.labiennale.org/en/cinema/2027",
+   "evidence": [
+    {
+     "url": "https://www.labiennale.org/en/cinema/2027/regulations",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/venice-film-festival/"
+  },
+  {
+   "id": "2b39c995-9ab6-5a85-876b-21486d57124d",
+   "eventId": "1100f878-ccee-5c6e-822f-854697912e46",
+   "slug": "telluride-film-festival",
+   "name": "Telluride Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "premieres",
+    "independent"
+   ],
+   "start": "2027-09-03",
+   "end": "2027-09-06",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Telluride",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -107.812,
+    "latitude": 37.937,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.telluridefilmfestival.org/",
+   "evidence": [
+    {
+     "url": "https://www.telluride.com/event/telluride-film-festival/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/telluride-film-festival/"
   },
   {
    "id": "6a9a8398-cd9d-5b8d-8b86-6388813b4af5",
@@ -4767,6 +9403,218 @@
    "page": "https://civ.fm/music/festivals/the-town/"
   },
   {
+   "id": "961eab91-a911-585b-8ecd-97c0f2949970",
+   "eventId": "0527144f-1d70-56a0-8159-49b4c9d9b6ad",
+   "slug": "vuelta-a-espana",
+   "name": "Vuelta a España",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "cycling",
+    "stage race",
+    "grand tour"
+   ],
+   "start": "2027-09-04",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Santiago de Compostela",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -8.54,
+    "latitude": 42.88,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/vuelta-a-espana-grand-depart-returns-to-home-soil-with-start-in-galicia-in-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/vuelta-a-espana/"
+  },
+  {
+   "id": "0779c19d-e1c1-5769-8f81-a55baccfe7a3",
+   "eventId": "9d2edbbc-3d60-568e-80eb-4644f7bea96e",
+   "slug": "frieze-seoul",
+   "name": "Frieze Seoul",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-09-08",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Seoul",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 127.009,
+    "latitude": 37.567,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.frieze.com/fairs/frieze-seoul",
+   "evidence": [
+    {
+     "url": "https://news.artnet.com/market/frieze-seoul-move-ddp-2797862",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/frieze-seoul/"
+  },
+  {
+   "id": "838717f2-39da-546a-861d-a2b1cd08c47a",
+   "eventId": "eb5ddf07-6632-5b32-85ec-ab29ff8784e2",
+   "slug": "sydney-contemporary",
+   "name": "Sydney Contemporary",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art"
+   ],
+   "start": "2027-09-09",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.191,
+    "latitude": -33.894,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sydneycontemporary.com.au/",
+   "evidence": [
+    {
+     "url": "https://sydneycontemporary.com.au/visit/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/sydney-contemporary/"
+  },
+  {
+   "id": "97825f73-c6fc-596f-889d-c05c6e8a34a7",
+   "eventId": "690e6efa-874a-5d69-8710-55f925b9207d",
+   "slug": "new-york-fashion-week-ss28",
+   "name": "New York Fashion Week Spring/Summer 2028",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "womenswear",
+    "runway"
+   ],
+   "start": "2027-09-09",
+   "end": "2027-09-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -74.006,
+    "latitude": 40.713,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://fashioncalendar.com/",
+   "evidence": [
+    {
+     "url": "https://fashioncalendar.com/important-dates/2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/new-york-fashion-week-ss28/"
+  },
+  {
+   "id": "fe8e038e-7039-51cd-8783-ec82920cfb1b",
+   "eventId": "e2d9af2f-86b3-563d-8ea8-5b5a50773272",
+   "slug": "toronto-international-film-festival",
+   "name": "Toronto International Film Festival (TIFF)",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "premieres",
+    "red-carpet"
+   ],
+   "start": "2027-09-09",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Toronto",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -79.39,
+    "latitude": 43.647,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://tiff.net/",
+   "evidence": [
+    {
+     "url": "https://nowtoronto.com/event/tiff-2026/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/toronto-international-film-festival/"
+  },
+  {
    "id": "c94788c8-99bb-567b-8264-5cf4b25cc2e9",
    "eventId": "3568bc73-4b3b-52a0-8113-832cb0c1cb96",
    "slug": "rock-in-japan-festival",
@@ -4807,6 +9655,133 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/rock-in-japan-festival/"
+  },
+  {
+   "id": "5ddcc9c9-8a58-5d58-8cd0-e84347ee9b9d",
+   "eventId": "1fe4610b-a137-5013-8c1f-f87b8347e120",
+   "slug": "ironman-france-nice",
+   "name": "Ironman France Nice",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "triathlon",
+    "ironman"
+   ],
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Nice",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 7.27,
+    "latitude": 43.7,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.finishers.com/en/event/ironman-france-nice",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/ironman-france-nice/"
+  },
+  {
+   "id": "79003c79-5f7a-548c-8b05-f050586899a1",
+   "eventId": "c6311021-db45-54a8-82b5-e9560a142127",
+   "slug": "mbfw-madrid-ss28",
+   "name": "Mercedes-Benz Fashion Week Madrid September 2027",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "spanish fashion"
+   ],
+   "start": "2027-09-13",
+   "end": "2027-09-18",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Madrid",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -3.704,
+    "latitude": 40.417,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ifema.es/en/mbfw-madrid",
+   "evidence": [
+    {
+     "url": "https://www.ifema.es/en/mbfw-madrid/news/calendar-september-2026",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/mbfw-madrid-ss28/"
+  },
+  {
+   "id": "3a9d8070-bed9-503d-8492-d6cf92aba9a7",
+   "eventId": "779ad151-5025-5436-8af3-5f3f778224bc",
+   "slug": "london-fashion-week-ss28",
+   "name": "London Fashion Week September 2027",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "womenswear",
+    "runway"
+   ],
+   "start": "2027-09-16",
+   "end": "2027-09-20",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.128,
+    "latitude": 51.507,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://londonfashionweek.co.uk/",
+   "evidence": [
+    {
+     "url": "https://londonfashionweek.co.uk/about",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/london-fashion-week-ss28/"
   },
   {
    "id": "e554fa50-1bd5-59ab-8881-ab2610552fb0",
@@ -4894,6 +9869,49 @@
    "page": "https://civ.fm/music/festivals/riot-fest/"
   },
   {
+   "id": "95acb21d-09a6-5710-86b4-fc32a8af92bf",
+   "eventId": "20f60ba8-0009-5ddd-80b1-c86b56402108",
+   "slug": "san-sebastian-film-festival",
+   "name": "San Sebastián International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "competition",
+    "spanish-language"
+   ],
+   "start": "2027-09-17",
+   "end": "2027-09-25",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "San Sebastián",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -1.985,
+    "latitude": 43.32,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.sansebastianfestival.com/in/",
+   "evidence": [
+    {
+     "url": "https://www.sansebastianfestival.com/in/index.php",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/san-sebastian-film-festival/"
+  },
+  {
    "id": "d576af56-3364-5372-8788-5b806bc89825",
    "eventId": "2edb18b5-5584-5dfb-8ec6-d6b816b42ff7",
    "slug": "shaky-knees",
@@ -4934,6 +9952,91 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/shaky-knees/"
+  },
+  {
+   "id": "7a303138-c3b5-5ad8-8025-a369ca74ca0b",
+   "eventId": "f99261d6-3cbd-58f2-87b5-9666c74950f3",
+   "slug": "london-design-festival",
+   "name": "London Design Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "design",
+    "festival"
+   ],
+   "start": "2027-09-18",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.128,
+    "latitude": 51.507,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://londondesignfestival.com/",
+   "evidence": [
+    {
+     "url": "https://londondesignfestival.com/about",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/london-design-festival/"
+  },
+  {
+   "id": "82925b50-c17a-55a1-8294-535d97f42c76",
+   "eventId": "903b8825-d02f-5fb6-8fe1-7a23c7f4a466",
+   "slug": "istanbul-biennial",
+   "name": "Istanbul Biennial",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "contemporary art",
+    "biennial",
+    "exhibition"
+   ],
+   "start": "2027-09-18",
+   "end": "2027-11-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Istanbul",
+    "country": "TR",
+    "countryName": "Türkiye",
+    "longitude": 28.937,
+    "latitude": 41.045,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://bienal.iksv.org/en",
+   "evidence": [
+    {
+     "url": "https://www.e-flux.com/announcements/6788608/heart-of-the-storm-trembling-of-life-practice-of-freedom",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/istanbul-biennial/"
   },
   {
    "id": "8fde3d4f-13dd-50f8-8577-eea7efa6d0a2",
@@ -5018,6 +10121,218 @@
    "page": "https://civ.fm/music/festivals/ultra-korea/"
   },
   {
+   "id": "e3bc0949-700e-5a70-8c88-cd24d347c28d",
+   "eventId": "bd3aac14-42ae-50fe-8738-132536617c2a",
+   "slug": "buenos-aires-marathon",
+   "name": "Buenos Aires Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running"
+   ],
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Buenos Aires",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -58.38,
+    "latitude": -34.6,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.abcdacomunicacao.com.br/maratona-e-meia-maratona-de-buenos-aires-abrem-inscricoes-para-brasileiros-em-acao-inedita/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/buenos-aires-marathon/"
+  },
+  {
+   "id": "7bf550e3-fb4a-5af8-842d-a88b3b7714a9",
+   "eventId": "66001dae-6a58-5857-857a-4bf6a7057768",
+   "slug": "milan-fashion-week-womens-ss28",
+   "name": "Milan Fashion Week Women's Spring/Summer 2028",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "womenswear",
+    "runway"
+   ],
+   "start": "2027-09-21",
+   "end": "2027-09-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Milan",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 9.19,
+    "latitude": 45.464,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.cameramoda.it/en/",
+   "evidence": [
+    {
+     "url": "https://www.cameramoda.it/en/milano-moda-donna/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/milan-fashion-week-womens-ss28/"
+  },
+  {
+   "id": "8d4cd667-7824-5b9f-8341-fd1e4db69dbc",
+   "eventId": "dafdf16e-680d-506b-8c8e-47120c6d947a",
+   "slug": "zurich-film-festival",
+   "name": "Zurich Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "premieres",
+    "competition"
+   ],
+   "start": "2027-09-23",
+   "end": "2027-10-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Zurich",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 8.546,
+    "latitude": 47.366,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://zff.com/en",
+   "evidence": [
+    {
+     "url": "https://zff.com/en/festival-info",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/zurich-film-festival/"
+  },
+  {
+   "id": "b2dd590c-c5de-5f3f-80cb-af17f6361b1b",
+   "eventId": "a663c2c1-9bb8-5936-83cb-0eb2d9886204",
+   "slug": "artbo",
+   "name": "ARTBO",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art",
+    "latin american art"
+   ],
+   "start": "2027-09-23",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Bogotá",
+    "country": "CO",
+    "countryName": "Colombia",
+    "longitude": -74.072,
+    "latitude": 4.711,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.ccb.org.co/en/of-interest/press-releases/artbo-fair-2026-brings-its-22nd-edition-to-a-close-with-22-000-visitors",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/artbo/"
+  },
+  {
+   "id": "b98e319d-fc08-558c-84c6-87c8589ac24e",
+   "eventId": "5fdeeb57-f7ea-5a72-81c4-01e36b7611b6",
+   "slug": "new-york-film-festival",
+   "name": "New York Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "arthouse",
+    "premieres"
+   ],
+   "start": "2027-09-24",
+   "end": "2027-10-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -73.983,
+    "latitude": 40.773,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.filmlinc.org/",
+   "evidence": [
+    {
+     "url": "https://abc7ny.com/post/film-lincoln-center-announces-64th-nyff-lineup-including-3-world-premieres/19658002/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/new-york-film-festival/"
+  },
+  {
    "id": "57102af9-1bff-54fc-83cd-ec1a7c5d6ee5",
    "eventId": "a490b751-294d-5e19-86aa-1f55008f0b7e",
    "slug": "portola",
@@ -5057,6 +10372,92 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/portola/"
+  },
+  {
+   "id": "533eba03-dbb5-5389-8cf1-926e797245c4",
+   "eventId": "3f86d903-e722-5e21-8f35-82351a46ccf4",
+   "slug": "berlin-marathon",
+   "name": "Berlin Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running",
+    "world marathon major"
+   ],
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Berlin",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.4,
+    "latitude": 52.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.bmw-berlin-marathon.com/en/",
+   "evidence": [
+    {
+     "url": "https://www.bmw-berlin-marathon.com/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/berlin-marathon/"
+  },
+  {
+   "id": "2f7df2eb-c116-5da6-8470-747fff36184e",
+   "eventId": "67ee56d4-4808-5f79-8cab-1cf98277c3c0",
+   "slug": "paris-fashion-week-womenswear-ss28",
+   "name": "Paris Fashion Week Womenswear Spring/Summer 2028",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "womenswear",
+    "runway"
+   ],
+   "start": "2027-09-27",
+   "end": "2027-10-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.352,
+    "latitude": 48.857,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fhcm.paris/en/paris-fashion-week",
+   "evidence": [
+    {
+     "url": "https://www.fhcm.paris/en/next-dates",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/paris-fashion-week-womenswear-ss28/"
   },
   {
    "id": "8538c747-ae85-5c4f-801a-2deec19a5733",
@@ -5143,6 +10544,348 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/austin-city-limits-music-festival/"
+  },
+  {
+   "id": "947d3f2b-a780-5e05-8d10-ff67c13206b9",
+   "eventId": "2bf890bb-9d57-56da-8a1b-d8625301dfa1",
+   "slug": "busan-international-film-festival",
+   "name": "Busan International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "asian-cinema",
+    "competition"
+   ],
+   "start": "2027-10-05",
+   "end": "2027-10-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Busan",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 129.127,
+    "latitude": 35.171,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.biff.kr/",
+   "evidence": [
+    {
+     "url": "https://www.koreatimes.co.kr/entertainment/films/20261006/busan-intl-film-festival-kicks-off-for-star-studded-10-day-run",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/busan-international-film-festival/"
+  },
+  {
+   "id": "82ede22d-5230-5c92-8d7f-1d95075b016b",
+   "eventId": "197c834d-cb93-57cc-8bde-0db1d8ad2919",
+   "slug": "bfi-london-film-festival",
+   "name": "BFI London Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "premieres",
+    "red-carpet"
+   ],
+   "start": "2027-10-06",
+   "end": "2027-10-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.115,
+    "latitude": 51.507,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.bfi.org.uk/london-film-festival",
+   "evidence": [
+    {
+     "url": "https://www.bfi.org.uk/london-film-festival/news/70th-bfi-london-film-festival-announces-lff-audience-award-winners",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/bfi-london-film-festival/"
+  },
+  {
+   "id": "7130d66b-6f37-59d9-8fc3-56d984fcc45b",
+   "eventId": "118d180d-16fb-5da1-8cd2-a37bccea45fb",
+   "slug": "sitges-film-festival",
+   "name": "Sitges Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "fantasy",
+    "horror",
+    "genre"
+   ],
+   "start": "2027-10-07",
+   "end": "2027-10-17",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Sitges",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": 1.806,
+    "latitude": 41.237,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://sitgesfilmfestival.com/en",
+   "evidence": [
+    {
+     "url": "https://sitgesfilmfestival.com/en/latest/news?page=19",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/sitges-film-festival/"
+  },
+  {
+   "id": "773dcb4f-6b9c-5738-8801-f151e8c3cc12",
+   "eventId": "968e3da5-6954-50e5-8559-e4f3981033d0",
+   "slug": "shanghai-fashion-week-ss28",
+   "name": "Shanghai Fashion Week Spring/Summer 2028",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "trade show"
+   ],
+   "start": "2027-10-08",
+   "end": "2027-10-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Shanghai",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 121.475,
+    "latitude": 31.222,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://english.shanghai.gov.cn/en-FlagshipEvents-2026ShanghaiSummer/20260710/341db0d58ca1490a8a7fa13a8573a35d.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/shanghai-fashion-week-ss28/"
+  },
+  {
+   "id": "610890e7-8c92-501b-8c1d-e3ed6863ee55",
+   "eventId": "9d7b6647-c97f-5a86-8783-dbcb6ea31af9",
+   "slug": "ironman-world-championship",
+   "name": "Ironman World Championship",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "triathlon",
+    "ironman",
+    "world championship"
+   ],
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Kailua-Kona",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -155.99,
+    "latitude": 19.64,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.endurancesportswire.com/new-race-locations-and-returning-favorites-highlight-2027-experience-oman-ironman-pro-series-schedule/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/ironman-world-championship/"
+  },
+  {
+   "id": "95417b90-a521-534d-8cf6-c45b97bc3d8b",
+   "eventId": "f706d658-d0d1-56a3-8c6a-e1d618980eda",
+   "slug": "chicago-marathon",
+   "name": "Chicago Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running",
+    "world marathon major"
+   ],
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Chicago",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -87.63,
+    "latitude": 41.88,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.chicagomarathon.com/",
+   "evidence": [
+    {
+     "url": "https://www.chicagomarathon.com/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/chicago-marathon/"
+  },
+  {
+   "id": "85b97729-5402-525b-8212-501a2c7296f6",
+   "eventId": "bf699cfd-1dec-5275-89aa-49c9e93e4644",
+   "slug": "sao-paulo-fashion-week",
+   "name": "São Paulo Fashion Week",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "brazilian fashion"
+   ],
+   "start": "2027-10-12",
+   "end": "2027-10-17",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "São Paulo",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -46.657,
+    "latitude": -23.587,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://elle.com.br/moda/sao-paulo-fashion-week-n61",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/sao-paulo-fashion-week/"
+  },
+  {
+   "id": "d6bb07f4-f7ac-5b4d-8c66-5b32571ca9e6",
+   "eventId": "9742bbc8-83bb-55a3-8786-6b31d93179da",
+   "slug": "frieze-london",
+   "name": "Frieze London and Frieze Masters",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art",
+    "old masters"
+   ],
+   "start": "2027-10-13",
+   "end": "2027-10-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.157,
+    "latitude": 51.531,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.frieze.com/fairs/frieze-london",
+   "evidence": [
+    {
+     "url": "https://www.frieze.com/article/gallery-applications-open-frieze-london-masters-sculpture-no9-cork-street-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/frieze-london/"
   },
   {
    "id": "9875578b-208a-50e5-8b3a-8bcbb834c5f5",
@@ -5274,6 +11017,473 @@
    "page": "https://civ.fm/music/festivals/amsterdam-dance-event/"
   },
   {
+   "id": "ebe80feb-9b09-50e2-801d-58b12af8945b",
+   "eventId": "3417031a-3677-5b60-836e-7d9d45f90337",
+   "slug": "dubai-fashion-week-ss28",
+   "name": "Dubai Fashion Week Spring/Summer 2028",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "middle east"
+   ],
+   "start": "2027-10-21",
+   "end": "2027-10-25",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Dubai",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "longitude": 55.298,
+    "latitude": 25.187,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://dubaifashionweek.org/",
+   "evidence": [
+    {
+     "url": "https://dubaidesigndistrict.com/media/press-releases/dubai-fashion-week-announces-spring-summer-2027-dates",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/dubai-fashion-week-ss28/"
+  },
+  {
+   "id": "6b6796e6-7472-58ea-85df-0a92d80acaf9",
+   "eventId": "2f32fea5-03d3-5062-8130-5c764d7ee764",
+   "slug": "art-basel-paris",
+   "name": "Art Basel Paris",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "modern art",
+    "contemporary art"
+   ],
+   "start": "2027-10-22",
+   "end": "2027-10-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.312,
+    "latitude": 48.866,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.artbasel.com/paris",
+   "evidence": [
+    {
+     "url": "https://www.artbasel.com/paris",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-basel-paris/"
+  },
+  {
+   "id": "2606fc6e-6fce-57e9-84c9-dc9afacca3bc",
+   "eventId": "f6686c31-3d69-5f93-83c9-d2f3e8c687b6",
+   "slug": "dutch-design-week",
+   "name": "Dutch Design Week",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "design",
+    "festival"
+   ],
+   "start": "2027-10-23",
+   "end": "2027-10-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Eindhoven",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 5.478,
+    "latitude": 51.441,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ddw.nl/",
+   "evidence": [
+    {
+     "url": "https://app-api.ddw.nl/en/faq",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/dutch-design-week/"
+  },
+  {
+   "id": "a906d001-2999-570b-8849-154b27bda53a",
+   "eventId": "cdf3ba8f-e79d-5aa4-8367-ccf9bb432b29",
+   "slug": "tokyo-international-film-festival",
+   "name": "Tokyo International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "asian-cinema",
+    "competition"
+   ],
+   "start": "2027-10-25",
+   "end": "2027-11-03",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tokyo",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.76,
+    "latitude": 35.674,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://timeout.com/tokyo/news/the-2026-tokyo-international-film-festival-dates-have-been-announced-031226",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/tokyo-international-film-festival/"
+  },
+  {
+   "id": "57028a4f-6204-5fa1-8b47-ecc9cc0b6807",
+   "eventId": "f3f76b3c-14fc-5281-8397-90798a10d4b2",
+   "slug": "lagos-fashion-week",
+   "name": "Lagos Fashion Week",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "fashion",
+   "format": "fashion week",
+   "genres": [
+    "fashion week",
+    "runway",
+    "african fashion"
+   ],
+   "start": "2027-10-27",
+   "end": "2027-10-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Lagos",
+    "country": "NG",
+    "countryName": "Nigeria",
+    "longitude": 3.412,
+    "latitude": 6.428,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.bellanaija.com/2026/10/lagos-fashion-week-2026-guide/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/fashion/lagos-fashion-week/"
+  },
+  {
+   "id": "a7071133-1470-553d-8666-90bf4e1a54aa",
+   "eventId": "34cf4f6a-3bda-5b7f-8cb0-705b1568e124",
+   "slug": "desert-x",
+   "name": "Desert X",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "public art",
+    "installation",
+    "exhibition"
+   ],
+   "start": "2027-10-30",
+   "end": "2028-05-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Palm Springs",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -116.545,
+    "latitude": 33.83,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://patch.com/california/palmdesert/desertx-slated-return-coachella-valley",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/desert-x/"
+  },
+  {
+   "id": "b42fb81c-5cac-5dfd-868f-cee012be0bf7",
+   "eventId": "8705fd9e-80af-56a4-8745-4fb678305aaa",
+   "slug": "amsterdam-marathon",
+   "name": "Amsterdam Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running"
+   ],
+   "start": "2027-10-30",
+   "end": "2027-10-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Amsterdam",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 4.9,
+    "latitude": 52.37,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tcsamsterdammarathon.nl/en/",
+   "evidence": [
+    {
+     "url": "https://www.tcsamsterdammarathon.nl/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/amsterdam-marathon/"
+  },
+  {
+   "id": "eb70ebbc-18f3-5b2a-86d5-e5bd0de029e1",
+   "eventId": "0ebb5bbc-9d2b-5e8f-839f-123eb7810849",
+   "slug": "islamic-arts-biennale",
+   "name": "Islamic Arts Biennale",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "islamic art",
+    "biennial",
+    "exhibition"
+   ],
+   "start": "2027-11-01",
+   "end": "2028-03-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Jeddah",
+    "country": "SA",
+    "countryName": "Saudi Arabia",
+    "longitude": 39.15,
+    "latitude": 21.69,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://arabnews.com/node/2634227/lifestyle",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/islamic-arts-biennale/"
+  },
+  {
+   "id": "3f676a77-8764-5223-8f78-4a16a4347515",
+   "eventId": "28afd2d9-6a5a-5f5e-8bfc-12c0f493084f",
+   "slug": "art-x-lagos",
+   "name": "ART X Lagos",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "contemporary art",
+    "african art"
+   ],
+   "start": "2027-11-04",
+   "end": "2027-11-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Lagos",
+    "country": "NG",
+    "countryName": "Nigeria",
+    "longitude": 3.42,
+    "latitude": 6.43,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://artxlagos.com/",
+   "evidence": [
+    {
+     "url": "https://artxlagos.com/about",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-x-lagos/"
+  },
+  {
+   "id": "86ed308b-d186-573f-8d8f-91ed12b50b83",
+   "eventId": "2c1ce1e5-80b9-5cde-8e68-1800c9fba9ca",
+   "slug": "mar-del-plata-film-festival",
+   "name": "Mar del Plata International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "latin-american",
+    "competition"
+   ],
+   "start": "2027-11-04",
+   "end": "2027-11-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mar del Plata",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -57.55,
+    "latitude": -38,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mardelplatafilmfest.com/",
+   "evidence": [
+    {
+     "url": "https://www.lacapital.com.ar/zoom/el-41-festival-internacional-cine-mar-del-plata-ya-tiene-fecha-y-lista-homenajeados-n10271057/amp",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/mar-del-plata-film-festival/"
+  },
+  {
+   "id": "32c806cb-fb4d-5941-84e4-6b16fcb3f9aa",
+   "eventId": "e9067b44-79ce-5900-8c13-0e1f13b485e1",
+   "slug": "tallinn-black-nights-film-festival",
+   "name": "Tallinn Black Nights Film Festival (PÖFF)",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "competition",
+    "baltic"
+   ],
+   "start": "2027-11-05",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Tallinn",
+    "country": "EE",
+    "countryName": "Estonia",
+    "longitude": 24.754,
+    "latitude": 59.437,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://poff.ee/en/",
+   "evidence": [
+    {
+     "url": "https://poff.ee/en/about/tallinn-black-nights-film-festival/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/tallinn-black-nights-film-festival/"
+  },
+  {
    "id": "bc3ac308-d33d-5fb7-8551-1d21ad3c68b0",
    "eventId": "afdaa88e-75a6-59e5-84d4-3c7fbed7a8cd",
    "slug": "edc-orlando",
@@ -5313,6 +11523,135 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/edc-orlando/"
+  },
+  {
+   "id": "b99eba66-f37e-5f03-8bbb-3b280ac0b702",
+   "eventId": "810bc36d-11c2-52ea-848a-0bb08cebdbc0",
+   "slug": "new-york-city-marathon",
+   "name": "New York City Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running",
+    "world marathon major"
+   ],
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -74.01,
+    "latitude": 40.71,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.nyrr.org/tcsnycmarathon",
+   "evidence": [
+    {
+     "url": "https://therunningchannel.com/world-marathon-majors-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/new-york-city-marathon/"
+  },
+  {
+   "id": "0e1a3196-c610-5ec5-8879-ecacbbc1432d",
+   "eventId": "b1c018b7-a8f8-5e2a-8280-e434e7c9bc7a",
+   "slug": "cairo-international-film-festival",
+   "name": "Cairo International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "arab-cinema",
+    "competition"
+   ],
+   "start": "2027-11-10",
+   "end": "2027-11-19",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Cairo",
+    "country": "EG",
+    "countryName": "Egypt",
+    "longitude": 31.236,
+    "latitude": 30.044,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ciff.org.eg/en/",
+   "evidence": [
+    {
+     "url": "https://english.ahram.org.eg/News/578807.aspx",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/cairo-international-film-festival/"
+  },
+  {
+   "id": "2a12b7ba-9579-5c2e-8c83-3b890c6396ff",
+   "eventId": "7e9bc6e0-7439-5c74-8cad-005d2f85ca9f",
+   "slug": "idfa-amsterdam",
+   "name": "IDFA International Documentary Film Festival Amsterdam",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "documentary",
+    "industry"
+   ],
+   "start": "2027-11-11",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Amsterdam",
+    "country": "NL",
+    "countryName": "Netherlands",
+    "longitude": 4.9,
+    "latitude": 52.37,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.idfa.nl/en/",
+   "evidence": [
+    {
+     "url": "https://festival.idfa.nl/en/idfa-2026-2/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/arts/film/idfa-amsterdam/"
   },
   {
    "id": "c0950ba2-3672-5a07-8909-8bdbc9333ca5",
@@ -5401,6 +11740,90 @@
    "page": "https://civ.fm/music/festivals/corona-capital/"
   },
   {
+   "id": "f0ad5d95-d761-5c3a-80b6-a5a1c8275404",
+   "eventId": "20289bff-3d08-580f-89b5-23bb41233ed6",
+   "slug": "marrakech-international-film-festival",
+   "name": "Marrakech International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "competition",
+    "arab-cinema"
+   ],
+   "start": "2027-11-19",
+   "end": "2027-11-27",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Marrakech",
+    "country": "MA",
+    "countryName": "Morocco",
+    "longitude": -7.99,
+    "latitude": 31.63,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://fr.apanews.net/society/maroc-76-films-de-39-pays-au-23e-festival-international-du-film-de-marrakech/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/marrakech-international-film-festival/"
+  },
+  {
+   "id": "ea8290ab-2ac8-57d3-8fb3-d02f4549f3ef",
+   "eventId": "a7932a78-6fcd-576e-86fe-c36aee172c8c",
+   "slug": "design-miami",
+   "name": "Design Miami",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "design",
+    "collectible design",
+    "fair"
+   ],
+   "start": "2027-12-01",
+   "end": "2027-12-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Miami Beach",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -80.134,
+    "latitude": 25.795,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.miamibeachconvention.com/events/design-miami-2027",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/design-miami/"
+  },
+  {
    "id": "85d42995-06f7-523e-8187-0aa4f6708ac8",
    "eventId": "93355d75-cdb2-563a-826a-57aeda86b049",
    "slug": "wonderfruit",
@@ -5443,6 +11866,48 @@
    ]
   },
   {
+   "id": "dfe7d7da-1682-586c-8308-b90af78ad8fa",
+   "eventId": "3a5a97c8-a945-5189-86e2-a978db8f910a",
+   "slug": "red-sea-international-film-festival",
+   "name": "Red Sea International Film Festival",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "film",
+   "format": "festival",
+   "genres": [
+    "film",
+    "arab-cinema",
+    "competition"
+   ],
+   "start": "2027-12-02",
+   "end": "2027-12-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Jeddah",
+    "country": "SA",
+    "countryName": "Saudi Arabia",
+    "longitude": 39.19,
+    "latitude": 21.485,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.arabnews.pk/lifestyle/saudi-arabias-red-sea-international-film-festival-postponed-until-2027-3001881",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/film/red-sea-international-film-festival/"
+  },
+  {
    "id": "023dcd2a-1414-5205-84c1-8d310a5bc485",
    "eventId": "8bcb6dfe-9782-5abd-88e3-3de397d8609a",
    "slug": "clockenflap",
@@ -5483,6 +11948,91 @@
      "dateFound": false
     }
    ]
+  },
+  {
+   "id": "b8e7fcb4-d952-5aec-8603-99394421bd91",
+   "eventId": "907946c6-0247-5bee-8953-beb6f6e40b0a",
+   "slug": "art-basel-miami-beach",
+   "name": "Art Basel Miami Beach",
+   "edition": "2027",
+   "category": "arts",
+   "subcategory": "art-design",
+   "format": "event",
+   "genres": [
+    "art fair",
+    "modern art",
+    "contemporary art"
+   ],
+   "start": "2027-12-03",
+   "end": "2027-12-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Miami Beach",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -80.134,
+    "latitude": 25.795,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.artbasel.com/miami-beach",
+   "evidence": [
+    {
+     "url": "https://www.artbasel.com/miami-beach",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": false,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/arts/art-design/art-basel-miami-beach/"
+  },
+  {
+   "id": "72bc5091-71ac-5acb-8096-85f008ee11d0",
+   "eventId": "0e859c5b-9e5a-5f46-8197-f08101cf8d7b",
+   "slug": "valencia-marathon",
+   "name": "Valencia Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running"
+   ],
+   "start": "2027-12-05",
+   "end": "2027-12-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Valencia",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -0.38,
+    "latitude": 39.47,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.valenciaciudaddelrunning.com/en/marathon/marathon/",
+   "evidence": [
+    {
+     "url": "https://www.valenciaciudaddelrunning.com/en/marathon/marathon/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/valencia-marathon/"
   },
   {
    "id": "1240bc0d-3c27-5002-8a07-6ad336de3540",
@@ -5603,6 +12153,48 @@
      "dateFound": true
     }
    ]
+  },
+  {
+   "id": "7ddc7959-78b5-5b3d-8b9a-4934d875ace3",
+   "eventId": "2dd4d52d-557d-5aca-85a9-1f2b396cf9fa",
+   "slug": "honolulu-marathon",
+   "name": "Honolulu Marathon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "endurance",
+   "format": "race",
+   "genres": [
+    "marathon",
+    "road running"
+   ],
+   "start": "2027-12-11",
+   "end": "2027-12-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-22",
+   "place": {
+    "name": "Honolulu",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -157.86,
+    "latitude": 21.31,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.honolulumarathon.org/",
+   "evidence": [
+    {
+     "url": "https://www.honolulumarathon.org/key-information/faqs",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-22",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/endurance/honolulu-marathon/"
   },
   {
    "id": "921004f1-75fc-558b-8f60-34bb59faebeb",

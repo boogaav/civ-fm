@@ -30,11 +30,11 @@ export function project(rows, checks, policy) {
         || typeof name !== "string" || !name.trim() || !validDate(start) || !validDate(end) || end < start
         || !/^[A-Z]{2}$/.test(country) || !Number.isFinite(latitude) || Math.abs(latitude) > 90
         || !Number.isFinite(longitude) || Math.abs(longitude) > 180
-        || !https(row.source) || !https(row.website)) throw new Error("Invalid occurrence: " + slug);
-    const official = !gone.has(host(row.website));
+        || !https(row.source) || (row.website != null && !https(row.website))) throw new Error("Invalid occurrence: " + slug);
+    const official = row.website != null && !gone.has(host(row.website));
     if (gone.has(host(row.source))) continue;
     const check = checks.records[row.key ?? slug] ?? {source: {}, official: {}};
-    const kind = host(row.source) === host(row.website) ? "official"
+    const kind = row.website != null && host(row.source) === host(row.website) ? "official"
       : /(^|\.)wikipedia\.org$/.test(host(row.source)) ? "reference" : "press";
     const seen = check.source.date_found || (official && check.official.date_found);
     ids.add(id);
