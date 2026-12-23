@@ -206,7 +206,7 @@ def page(r):
                        **({"maximumAttendeeCapacity": r["capacity"]} if r.get("capacity") else {})}))
     li = lambda x, extra="": f'<li><a href="{P}/{x["slug"]}/">{esc(x["name"])}</a> · {esc(x["city"])}, {esc(x["country"])} · {span(x)}{extra}</li>'
     tr = lambda k, v: f"<tr><th>{k}</th><td>{v}</td></tr>" if v else ""
-    title = f"{r['name']} {y}: dates, location and travel guide"
+    title = next(t for t in (f"{r['name']} {y}: dates, location and travel guide", f"{r['name']} {y}: dates and location", f"{r['name']} {y}") if len(t) <= 60 or t.endswith(str(y)))
     desc = (answer + f" Map, nearby {NS}, what else is on that weekend, and local emergency numbers.")[:300]
     h = HEAD.format(title=esc(title), desc=esc(desc), url=url, ld="\n".join(lds))
     h += f"""<main>
@@ -273,7 +273,7 @@ cards = "".join(
     for r in live)
 n_conf, countries = sum(conf(r) for r in live), len({r.get("iso3") for r in live})
 first, last = MON[WIN_START.month - 1] + f" {WIN_START.year}", MON[WIN_END.month - 1] + f" {WIN_END.year}"
-title = f"{T} {WIN_END.year}: world map and 12-month calendar"
+title = next(t for t in (f"{T} {WIN_END.year}: world map and 12-month calendar", f"{T} {WIN_END.year}: map and calendar") if len(t) <= 62 or t.endswith("map and calendar"))
 desc = f"{len(live)} major {TL} in {countries} countries from {first} to {last}, on a world map and a month-by-month timeline, with dates, places and which are officially confirmed."
 hub_ld = [ld({"@context": "https://schema.org", "@type": "ItemList", "name": title, "numberOfItems": len(live),
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{r['name']} {r['_s'].year}", "url": f"{SITE}{P}/{r['slug']}/"} for i, r in enumerate(live)]})]
@@ -296,7 +296,7 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 <h2>Every {N}</h2>
 <p class="sub" id="count"></p>
 <div class="cards" id="cards">{cards}</div>
-{('<h2>Not happening this year</h2><ul>' + ''.join(f'<li>{esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain")) + '</ul>') if any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
+{('<h2>Not happening this year</h2><ul>' + ''.join(f'<li>{f"""<a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>""" if x.get("status") == "cancelled" else esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain")) + '</ul>') if any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
 <h2>Questions</h2>
 <div class="faq">
 <h3>What is the biggest {TL1} in this list?</h3><p>{(lambda b: f"By daily capacity, {b['name']} in {b['city']}, {b['country']}, with about {b['capacity']:,} people a day." if b else "Capacity figures are not available.")(max((r for r in live if r.get('capacity')), key=lambda r: r['capacity'], default=None))}</p>
@@ -384,7 +384,7 @@ json.dump([{"category": CAT, "subcategory": SUB, "slug": r["slug"], "name": r["n
             "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     f"  <url><loc>{SITE}{P}/</loc><lastmod>{TODAY}</lastmod></url>\n" +
-    "".join(f"  <url><loc>{SITE}{P}/{r['slug']}/</loc><lastmod>{TODAY}</lastmod></url>\n" for r in live) + "</urlset>\n")
+    "".join(f"  <url><loc>{SITE}{P}/{r['slug']}/</loc><lastmod>{TODAY}</lastmod></url>\n" for r in live + [x for x in off if x.get("status") == "cancelled"]) + "</urlset>\n")
 print(f"{PATH}: {len(live)} live ({n_conf} confirmed), {len(off)} outside the window or off, {countries} countries")
 
 # Old addresses keep working: a page that points browsers and search engines at the new one.
