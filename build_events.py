@@ -9,7 +9,7 @@ Input:  <path>/raw_*.json (see docs/EVENT_RESEARCH.md), api/v1/taxonomy.json
         (wording, colour and window for the subcategory), plan/plan.json, vendor/world-countries.json
 Output: <path>/index.html, <path>/<slug>/index.html, <path>/data.json, <path>/sitemap.xml
 """
-import datetime as dt, glob, html, json, math, os, re, subprocess, sys
+import datetime as dt, glob, html, json, math, os, re, subprocess, sys, urllib.parse
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TAX = json.load(open(os.path.join(ROOT, "api", "v1", "taxonomy.json")))
@@ -150,6 +150,7 @@ table {{ width:100%; border-collapse:collapse; font-size:15px; }} th, td {{ text
 .tl-cur {{ position:absolute; top:14px; bottom:-4px; width:3px; margin-left:-1px; background:var(--ink); border-radius:2px; pointer-events:none; z-index:3; }}
 #tl {{ width:100%; margin:6px 0 0; accent-color:var(--ink); }}
 .filters {{ display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; }} .filters button {{ font:500 13px var(--sans); border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 13px; cursor:pointer; }} .filters button small {{ color:var(--faint); }} .filters button.on small {{ color:#ccc; }} .filters button.on {{ background:var(--ink); color:#fff; border-color:var(--ink); }}
+.cal-box {{ margin:22px 0 10px; }} .cal {{ display:block; width:100%; max-width:520px; font:600 21px var(--sans); color:#fff; background:var(--ink); border:0; border-radius:16px; padding:20px 24px; cursor:pointer; }} .cal:hover {{ opacity:.88; }} .cal:focus-visible {{ outline:3px solid #2f6fdf; outline-offset:3px; }} .cal.ok {{ background:#0e7a55; }} .cal:disabled {{ opacity:.6; }} .cal-slot {{ margin-top:10px; }} .cal-note {{ margin:8px 0 0; font-size:15px; }} .cal-alt {{ margin:6px 0 0; font-size:13px; color:var(--muted); }} .cta.alt {{ background:#fff; color:var(--ink); border:1px solid var(--ink); }}
 .cta {{ display:inline-block; background:var(--ink); color:#fff; border-radius:999px; padding:10px 18px; font-weight:500; font-size:14px; text-decoration:none; }}
 .faq h3 {{ margin-top:18px; }} .faq p {{ margin:4px 0 0; color:var(--body); max-width:760px; }}
 footer {{ max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--rule); line-height:1.6; }}
@@ -157,10 +158,11 @@ footer {{ max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--m
 </style>
 </head>
 <body>
-<header class="bar"><a href="/"><b>CIV FM</b></a><nav>__NAV__<a href="/">Globe</a><a href="/guide/">Guide</a></nav></header>
+<header class="bar"><a href="/"><b>CIV FM</b></a><nav>__NAV__<a href="/calendar/">My calendar</a><a href="/">Globe</a></nav></header>
 """
 FOOT = """<footer>CIV FM is an independent guide and is not affiliated with any event listed. Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked {today}. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="__P__/">All __NS__</a> · <a href="/">CIV FM globe</a></footer>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
+<script src="/account.js" defer></script>
 <script src="/track.js" defer></script>
 </body></html>
 """
@@ -168,6 +170,11 @@ HEAD = HEAD.replace("__NAV__", f'<a href="{CATEGORY["path"]}">{CATEGORY["name"]}
 FOOT = FOOT.replace("__P__", P).replace("__NS__", NS)
 ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>"
 status_pill = lambda r: ('<span class="pill off">cancelled</span>' if r.get("status") == "cancelled" else '<span class="pill ok">dates confirmed</span>' if conf(r) else '<span class="pill est">dates estimated</span>')
+
+def gcal(r):
+    q = {"action": "TEMPLATE", "text": f"{r['name']} {r['_s'].year}", "dates": f"{r['_s']:%Y%m%d}/{r['_e'] + dt.timedelta(days=1):%Y%m%d}",
+         "location": f"{r['city']}, {r['country']}", "details": f"{SITE}{P}/{r['slug']}/"}
+    return "https://calendar.google.com/calendar/render?" + urllib.parse.urlencode(q)
 
 # ---------- one page per {N} ----------
 def page(r):
@@ -220,7 +227,9 @@ def page(r):
   <div class="stat"><b>{f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or f"{days(r)} day{'s' if days(r) != 1 else ''}"}</b><span>{'people a day' if r.get('capacity') else 'first held' if r.get('founded') else 'long'}</span></div>
   <div class="stat"><b>{'—' if cancelled else (f'{until} days' if until > 0 else 'on now')}</b><span>{'until it starts' if until > 0 else ''}</span></div>
 </div>
-<p><a class="cta" href="{esc(r.get('website') or '#')}" rel="noopener nofollow">Official site and tickets ↗</a></p>
+{'' if cancelled else f'''<div class="cal-box"><button class="cal" data-event="{esc(r["slug"])}" data-gcal="{esc(gcal(r))}">＋ Add to my calendar</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p>
+<p class="cal-alt">No account needed: <a href="{esc(gcal(r))}" target="_blank" rel="noopener nofollow">Google Calendar</a></p></div>'''}
+{f'''<p><a class="cta alt" href="{esc(r["website"])}" rel="noopener nofollow">Official site and tickets ↗</a></p>''' if r.get("website") else ""}
 <h2>Where {esc(r['name'])} takes place</h2>
 <p class="sub">{esc(r['city'])}, {esc(cname)}. Other {NS} in this guide are shown as small dots.</p>
 <div id="map"></div>

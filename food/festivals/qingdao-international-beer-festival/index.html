@@ -57,6 +57,7 @@ table { width:100%; border-collapse:collapse; font-size:15px; } th, td { text-al
 .tl-cur { position:absolute; top:14px; bottom:-4px; width:3px; margin-left:-1px; background:var(--ink); border-radius:2px; pointer-events:none; z-index:3; }
 #tl { width:100%; margin:6px 0 0; accent-color:var(--ink); }
 .filters { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; } .filters button { font:500 13px var(--sans); border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 13px; cursor:pointer; } .filters button small { color:var(--faint); } .filters button.on small { color:#ccc; } .filters button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+.cal-box { margin:22px 0 10px; } .cal { display:block; width:100%; max-width:520px; font:600 21px var(--sans); color:#fff; background:var(--ink); border:0; border-radius:16px; padding:20px 24px; cursor:pointer; } .cal:hover { opacity:.88; } .cal:focus-visible { outline:3px solid #2f6fdf; outline-offset:3px; } .cal.ok { background:#0e7a55; } .cal:disabled { opacity:.6; } .cal-slot { margin-top:10px; } .cal-note { margin:8px 0 0; font-size:15px; } .cal-alt { margin:6px 0 0; font-size:13px; color:var(--muted); } .cta.alt { background:#fff; color:var(--ink); border:1px solid var(--ink); }
 .cta { display:inline-block; background:var(--ink); color:#fff; border-radius:999px; padding:10px 18px; font-weight:500; font-size:14px; text-decoration:none; }
 .faq h3 { margin-top:18px; } .faq p { margin:4px 0 0; color:var(--body); max-width:760px; }
 footer { max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--rule); line-height:1.6; }
@@ -64,7 +65,7 @@ footer { max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--mu
 </style>
 </head>
 <body>
-<header class="bar"><a href="/"><b>CIV FM</b></a><nav><a href="/food/">Food</a><a href="/food/festivals/">Food and wine festivals</a><a href="/">Globe</a><a href="/guide/">Guide</a></nav></header>
+<header class="bar"><a href="/"><b>CIV FM</b></a><nav><a href="/food/">Food</a><a href="/food/festivals/">Food and wine festivals</a><a href="/calendar/">My calendar</a><a href="/">Globe</a></nav></header>
 <main>
 <p class="crumb"><a href="/food/festivals/">Food and wine festivals</a> › China</p>
 <h1>Qingdao International Beer Festival 2027</h1>
@@ -76,7 +77,9 @@ footer { max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--mu
   <div class="stat"><b>30 days</b><span>long</span></div>
   <div class="stat"><b>205 days</b><span>until it starts</span></div>
 </div>
-<p><a class="cta" href="#" rel="noopener nofollow">Official site and tickets ↗</a></p>
+<div class="cal-box"><button class="cal" data-event="qingdao-international-beer-festival" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Qingdao+International+Beer+Festival+2027&amp;dates=20270716%2F20270815&amp;location=Qingdao%2C+China&amp;details=https%3A%2F%2Fciv.fm%2Ffood%2Ffestivals%2Fqingdao-international-beer-festival%2F">＋ Add to my calendar</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p>
+<p class="cal-alt">No account needed: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Qingdao+International+Beer+Festival+2027&amp;dates=20270716%2F20270815&amp;location=Qingdao%2C+China&amp;details=https%3A%2F%2Fciv.fm%2Ffood%2Ffestivals%2Fqingdao-international-beer-festival%2F" target="_blank" rel="noopener nofollow">Google Calendar</a></p></div>
+
 <h2>Where Qingdao International Beer Festival takes place</h2>
 <p class="sub">Qingdao, China. Other festivals in this guide are shown as small dots.</p>
 <div id="map"></div>
@@ -110,5 +113,6 @@ m.on("load", async () => {
 </script>
 <footer>CIV FM is an independent guide and is not affiliated with any event listed. Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-23. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/food/festivals/">All festivals</a> · <a href="/">CIV FM globe</a></footer>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
+<script src="/account.js" defer></script>
 <script src="/track.js" defer></script>
 </body></html>

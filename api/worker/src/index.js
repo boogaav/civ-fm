@@ -2,6 +2,7 @@ import { discoveryContract } from "./discovery-contract.js";
 import { searchCatalog } from "./catalog.js";
 import { searchSpots } from "./spots.js";
 import { searchLocalities } from "./localities.js";
+import { account, feed } from "./account.js";
 import { getCoverage, getOccurrence, searchChanges, searchOccurrences } from "./occurrences.js";
 
 // civfm-api — CIV FM's data as a public JSON API and an MCP server, so people
@@ -393,7 +394,7 @@ async function rpc(m, env) {
 
 /* ---------------- HTTP ---------------- */
 
-const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type, Accept, Mcp-Session-Id, Mcp-Protocol-Version" };
+const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS", "Access-Control-Allow-Headers": "Content-Type, Accept, Authorization, Mcp-Session-Id, Mcp-Protocol-Version" };
 const json = (data, status = 200, maxAge = 0) => new Response(JSON.stringify(data, null, 1), { status, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8", "Cache-Control": maxAge ? `public, max-age=${maxAge}` : "no-store" } });
 
 const INDEX = {
@@ -412,6 +413,7 @@ const INDEX = {
     "GET /v1/links/{country}?type=trade|migration": "strongest partners",
     "GET /v1/constitution/{country}?q=freedom of speech": "search the constitution's text",
     "GET /v1/topic?q=right to health": "which constitutions cover a topic",
+    "POST /v1/auth/google, GET /v1/me, PUT|DELETE /v1/me/events/{id or slug}": "personal calendar for signed-in people (used by civ.fm/calendar/)",
     "GET /v1/taxonomy": "categories and subcategories, with the page and data address of each",
     "GET /v1/occurrences?country=ES&from=2027-06-01&to=2027-07-01": "dated events with stable ids, certainty, evidence and coverage; also near=lat,lng, radius_km, category, subcategory, genre, certainty, q, limit, cursor",
     "GET /v1/occurrences/{id or slug}": "one event edition",
@@ -431,7 +433,10 @@ export default {
     const url = new URL(req.url), p = decodeURIComponent(url.pathname).replace(/\/+$/, "") || "/", q = url.searchParams;
     try {
       if (p === "/mcp") return req.method === "POST" ? mcp(req, env) : json({ error: "MCP endpoint: POST JSON-RPC here." }, 405);
+      if (p.startsWith("/v1/auth/") || p === "/v1/me" || p.startsWith("/v1/me/")) return json(await account(req, env, p, occurrenceData));
       if (req.method !== "GET") return json({ error: "GET only" }, 405);
+      let c;
+      if ((c = p.match(/^\/v1\/calendar\/([^/]+)\.ics$/))) return new Response(await feed(env, c[1], occurrenceData), { headers: { ...CORS, "Content-Type": "text/calendar; charset=utf-8", "Cache-Control": "no-store" } });
       if (p === "/") return json(INDEX, 200, 3600);
       if (p === "/v1/openapi.json") return json(discoveryContract, 200, 3600);
       if (p === "/v1/schools" || p === "/v1/experiences") return json(searchCatalog(p.slice(4), q));
