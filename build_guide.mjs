@@ -154,6 +154,12 @@ ${LIVE.flatMap((c) => c.subcategories.map((x) => "- [" + c.name + " › " + x.na
 ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- [${label}](${SITE}/${href}): ${d}`).join("\n")}
 - [About](${SITE}/about/): who builds CIV FM
 
+## Calendars
+
+- [Events by month](${SITE}/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at ${SITE}/events/2027/{month}/
+- [Events by country](${SITE}/events/in/japan/): every listed event in a country, at ${SITE}/events/in/{country}/
+- [All categories](${SITE}/events/): the index of every category, month and country page
+
 ## API and MCP
 
 Free, no key. Every answer names its sources and links back to the globe.
@@ -212,6 +218,8 @@ fs.writeFileSync("events/index.html", [
   "</head>", "<body>", '<nav><a href="/"><b>CIV FM</b></a></nav>',
   "<h1>What is happening on Earth</h1>", '<p class="lead">Pick a kind of event. Each opens on a globe with a timeline, and every date links to its source.</p>',
   ...LIVE.map((c) => '<h2><a href="' + c.path + '">' + c.name + '</a></h2><div class="cards">' + c.subcategories.map((x) => '<a class="card" href="' + x.path + '"><b>' + (x.emoji ? x.emoji + " " : "") + x.name + "</b><span>" + x.about + "</span></a>").join("") + "</div>"),
+  ...(fs.existsSync("events/calendars.json") ? ((k) => ['<h2>By month</h2><p>' + k.months.map((p) => '<a href="' + p + '">' + p.split("/")[3][0].toUpperCase() + p.split("/")[3].slice(1) + " 2027</a>").join(" · ") + "</p>",
+    '<h2>By country</h2><p>' + k.countries.map(([n, p]) => '<a href="' + p + '">' + n + "</a>").join(" · ") + "</p>"])(JSON.parse(fs.readFileSync("events/calendars.json", "utf8"))) : []),
   '<footer>The same list as data: <a href="/api/v1/taxonomy.json">taxonomy.json</a> · <a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a> · <a href="/embed/">Embed a calendar</a> · <a href="/">CIV FM globe</a></footer>',
   '<script src="/track.js" defer></script>', "</body>", "</html>", ""].join("\n"));
 
@@ -229,5 +237,6 @@ Disallow: /projects/
 
 Sitemap: ${SITE}/sitemap.xml
 ${LIVE.flatMap((c) => c.subcategories.filter((x) => x.kind === "events").map((x) => "Sitemap: " + SITE + x.path + "sitemap.xml")).join("\n")}
+Sitemap: ${SITE}/events/sitemap.xml
 `);
 console.log("guide/index.html, llms.txt, sitemap.xml, robots.txt");

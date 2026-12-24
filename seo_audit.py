@@ -23,7 +23,7 @@ for f in glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True):
         "links": {re.sub(r"[?#].*", "", urllib.parse.urljoin(path, h)) for h in re.findall(r'href="([^"]*)"', s)
                   if not re.match(r"[a-z]+:|//|#|data:", h) and "${" not in h and "{" not in h and not re.search(r"\.(css|js|json|xml|txt|svg|png|ico)$", h)} - {""}}
 sitemap = set()
-for f in [os.path.join(ROOT, "sitemap.xml")] + glob.glob(os.path.join(ROOT, "*", "*", "sitemap.xml")):
+for f in [os.path.join(ROOT, "sitemap.xml")] + glob.glob(os.path.join(ROOT, "*", "sitemap.xml")) + glob.glob(os.path.join(ROOT, "*", "*", "sitemap.xml")):
     sitemap |= {u.replace(SITE, "") for u in re.findall(r"<loc>(.*?)</loc>", open(f).read())}
 live = {p: d for p, d in pages.items() if not d["moved"]}
 inbound = collections.Counter(l for d in live.values() for l in d["links"])
@@ -52,6 +52,18 @@ for key, name in (("title", "duplicate title"), ("desc", "duplicate description"
         if len(v) > 1: P[name].append(" = ".join(sorted(v)[:3]) + (" ..." if len(v) > 3 else ""))
 for u in sitemap:
     if u not in live: P["BLOCK sitemap URL has no page" if u not in pages else "BLOCK sitemap lists a redirect page"].append(u)
+# ---- AI-answer readiness (AEO): can an assistant find, read and quote us? ----
+robots = open(os.path.join(ROOT, "robots.txt")).read(); llms = open(os.path.join(ROOT, "llms.txt")).read()
+if re.search(r"User-agent:\s*(GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Claude-SearchBot|PerplexityBot|Google-Extended)[\s\S]{0,80}Disallow:\s*/\s", robots, re.I): P["BLOCK robots.txt shuts out an AI crawler"].append("/robots.txt")
+for f in glob.glob(os.path.join(ROOT, "*", "*", "*", "index.html")) + glob.glob(os.path.join(ROOT, "events", "*", "*", "index.html")):
+    rel = "/" + os.path.relpath(os.path.dirname(f), ROOT) + "/"
+    if rel not in live or live[rel]["noindex"] or not os.path.exists(os.path.join(ROOT, rel.strip("/").split("/")[0], rel.strip("/").split("/")[1], "sitemap.xml")) and not rel.startswith("/events/"): continue
+    t = open(f, encoding="utf-8").read()
+    if "FAQPage" not in t: P["AEO event or calendar page without FAQ markup"].append(rel)
+    if not re.search(r'<p class="(lede|lead)">[^<]{60,}', t): P["AEO no direct answer paragraph at the top"].append(rel)
+    if not re.search(r"20\d\d-\d\d-\d\d", t): P["AEO no visible check date"].append(rel)
+for c in ["/events/", "/music/festivals/", "/sport/motorsport/", "/tech/conferences/", "/events/2027/", "/events/in/"]:
+    if c not in llms: P["AEO llms.txt does not mention"].append(c)
 summary = {"pages": len(live), "indexable": sum(not d["noindex"] for d in live.values()), "redirect_pages": len(pages) - len(live),
            "in_sitemaps": len(sitemap), "problems": {k: len(v) for k, v in sorted(P.items())}}
 if "--json" in sys.argv: print(json.dumps({"summary": summary, "problems": P}, indent=1, ensure_ascii=False))

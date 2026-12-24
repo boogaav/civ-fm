@@ -47,3 +47,15 @@ linked or listed; 161 titles ran past 65 characters; category hubs were
 thin. After the fixes only seven map-first pages remain under 150 words.
 Search performance itself needs Google Search Console and Bing Webmaster
 Tools, which are the owner's accounts.
+
+## Calendars and AI-answer checks · 2026-12-24
+python3 build_calendars.py writes one page per month of 2027 and one per
+country with eight or more events (33 pages), each with a direct answer, a
+table grouped by section, four questions and ItemList and FAQ markup. They
+are linked from /events/ and listed in events/sitemap.xml and llms.txt.
+
+seo_audit.py now also checks what an AI assistant needs: no AI crawler shut
+out in robots.txt, llms.txt naming the event sections and calendars, and on
+every event and calendar page a direct answer paragraph, FAQ markup and a
+visible check date. All pass. Not checked: whether assistants actually cite
+the site, which needs real queries run against them.

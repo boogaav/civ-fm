@@ -112,6 +112,12 @@ All of it is moving. The last layer asks where a place is heading this century. 
 - [Government and budget](https://civ.fm/gov/): For every country: today's leaders and cabinet, how the state is built, where its money comes from and goes. Ukraine in full depth: each ministry's budget and programmes, city and regional budgets.
 - [About](https://civ.fm/about/): who builds CIV FM
 
+## Calendars
+
+- [Events by month](https://civ.fm/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at https://civ.fm/events/2027/{month}/
+- [Events by country](https://civ.fm/events/in/japan/): every listed event in a country, at https://civ.fm/events/in/{country}/
+- [All categories](https://civ.fm/events/): the index of every category, month and country page
+
 ## API and MCP
 
 Free, no key. Every answer names its sources and links back to the globe.
