@@ -154,6 +154,12 @@ ${LIVE.flatMap((c) => c.subcategories.map((x) => "- [" + c.name + " › " + x.na
 ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- [${label}](${SITE}/${href}): ${d}`).join("\n")}
 - [About](${SITE}/about/): who builds CIV FM
 
+## Calendars
+
+- [Events by month](${SITE}/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at ${SITE}/events/2027/{month}/
+- [Events by country](${SITE}/events/in/japan/): every listed event in a country, at ${SITE}/events/in/{country}/
+- [All categories](${SITE}/events/): the index of every category, month and country page
+
 ## API and MCP
 
 Free, no key. Every answer names its sources and links back to the globe.
@@ -173,20 +179,29 @@ Free, no key. Every answer names its sources and links back to the globe.
 `);
 
 /* ---------- category hubs: /music/, /sport/ ---------- */
+// the data date, not the clock, so a rebuild without new data changes nothing
+const TODAY = JSON.parse(fs.readFileSync("api/v1/occurrences.json", "utf8")).retrieved;
+const upcoming = (x) => {
+  if (x.kind !== "events") return "";
+  const rows = JSON.parse(fs.readFileSync(x.data.slice(1), "utf8")).filter((e) => e.end >= TODAY);
+  return "<h2><a href=\"" + x.path + "\">" + x.title + "</a></h2><p>" + rows.length + " " + x.plural + " listed, " + rows.filter((e) => e.confirmed).length + " with confirmed dates. Next up:</p><ul>"
+    + rows.slice(0, 6).map((e) => "<li><a href=\"" + x.path + e.slug + "/\">" + e.name + "</a> · " + e.when + " · " + e.city + ", " + e.country + "</li>").join("") + "</ul>";
+};
 for (const c of LIVE) {
   const url = SITE + c.path;
   const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: c.name + " on CIV FM", url, hasPart: c.subcategories.map((s) => ({ "@type": "WebPage", name: s.name, url: SITE + s.path })) };
   fs.writeFileSync(c.path.slice(1) + "index.html", [
     '<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">',
-    "<title>" + c.name + ": " + c.subcategories.map((s) => s.name.toLowerCase()).join(", ") + " around the world · CIV FM</title>",
-    '<meta name="description" content="' + c.about + " " + c.subcategories.map((s) => s.about).join(" ") + '">',
+    "<title>" + c.name + " events around the world in 2027 · CIV FM</title>",
+    '<meta name="description" content="' + (c.about + " " + c.subcategories.map((s) => s.name).join(", ") + " around the world in 2027, each on a globe and a timeline with sourced dates.").slice(0, 290) + '">',
     '<link rel="canonical" href="' + url + '">', '<meta property="og:title" content="' + c.name + ' · CIV FM">', '<meta property="og:url" content="' + url + '">',
     '<script type="application/ld+json">' + JSON.stringify(ld) + "</script>",
-    "<style>body{margin:0 auto;max-width:820px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}nav a{margin-right:14px}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 4px}.lead{color:#556;margin:0 0 24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.card{display:block;border:1px solid #e6e6ea;border-radius:10px;padding:16px 18px;text-decoration:none;color:#111}.card:hover,.card:focus-visible{border-color:#111}.card b{font-size:20px}.card span{display:block;color:#556;font-size:15px;margin-top:4px}footer{margin-top:34px;color:#556;font-size:14px}</style>",
+    "<style>body{margin:0 auto;max-width:820px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}nav a{margin-right:14px}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 4px}.lead{color:#556;margin:0 0 24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.card{display:block;border:1px solid #e6e6ea;border-radius:10px;padding:16px 18px;text-decoration:none;color:#111}.card:hover,.card:focus-visible{border-color:#111}h2{font-size:20px;margin:30px 0 4px}h2 a{color:#111}ul{padding-left:20px}li{margin:3px 0}.card b{font-size:20px}.card span{display:block;color:#556;font-size:15px;margin-top:4px}footer{margin-top:34px;color:#556;font-size:14px}</style>",
     "</head>", "<body>",
     '<nav><a href="/"><b>CIV FM</b></a>' + LIVE.map((x) => '<a href="' + x.path + '">' + x.name + "</a>").join("") + "</nav>",
     "<h1>" + c.name + "</h1>", '<p class="lead">' + c.about + "</p>",
     '<div class="cards">' + c.subcategories.map((s) => '<a class="card" href="' + s.path + '"><b>' + s.name + "</b><span>" + s.about + "</span></a>").join("") + "</div>",
+    ...c.subcategories.map(upcoming),
     '<footer>More sections are on the way. The same list as data: <a href="/api/v1/taxonomy.json">taxonomy.json</a> · <a href="/">CIV FM globe</a></footer>',
     '<script src="/track.js" defer></script>', "</body>", "</html>", ""].join("\n"));
 }
@@ -196,12 +211,15 @@ fs.mkdirSync("events", { recursive: true });
 fs.writeFileSync("events/index.html", [
   '<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">',
   "<title>World events calendar by category · CIV FM</title>",
-  '<meta name="description" content="What is happening on Earth, by category: ' + LIVE.flatMap((c) => c.subcategories.map((x) => x.name.toLowerCase())).join(", ") + '. Each on a globe and a timeline, with sourced dates.">',
+  '<meta name="description" content="A world events calendar for 2027: music festivals, motorsport, marathons, carnivals, film and fashion weeks, tech conferences and more. Each on a globe and a timeline, with sourced dates.">',
+  '<script type="application/ld+json">' + JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "World events calendar", url: SITE + "/events/", hasPart: LIVE.flatMap((c) => c.subcategories.map((x) => ({ "@type": "WebPage", name: x.title || x.name, url: SITE + x.path }))) }) + "</script>",
   '<link rel="canonical" href="' + SITE + '/events/">',
   "<style>body{margin:0 auto;max-width:980px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 4px}h2{font-size:20px;margin:28px 0 10px}h2 a{color:#111;text-decoration:none}.lead{color:#556;margin:0 0 8px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{display:block;border:1px solid #e6e6ea;border-radius:10px;padding:14px 16px;text-decoration:none;color:#111}.card:hover,.card:focus-visible{border-color:#111}.card b{font-size:18px}.card span{display:block;color:#556;font-size:14px;margin-top:4px}footer{margin-top:34px;color:#556;font-size:14px}</style>",
   "</head>", "<body>", '<nav><a href="/"><b>CIV FM</b></a></nav>',
   "<h1>What is happening on Earth</h1>", '<p class="lead">Pick a kind of event. Each opens on a globe with a timeline, and every date links to its source.</p>',
   ...LIVE.map((c) => '<h2><a href="' + c.path + '">' + c.name + '</a></h2><div class="cards">' + c.subcategories.map((x) => '<a class="card" href="' + x.path + '"><b>' + (x.emoji ? x.emoji + " " : "") + x.name + "</b><span>" + x.about + "</span></a>").join("") + "</div>"),
+  ...(fs.existsSync("events/calendars.json") ? ((k) => ['<h2>By month</h2><p>' + k.months.map((p) => '<a href="' + p + '">' + p.split("/")[3][0].toUpperCase() + p.split("/")[3].slice(1) + " 2027</a>").join(" · ") + "</p>",
+    '<h2>By country</h2><p>' + k.countries.map(([n, p]) => '<a href="' + p + '">' + n + "</a>").join(" · ") + "</p>"])(JSON.parse(fs.readFileSync("events/calendars.json", "utf8"))) : []),
   '<footer>The same list as data: <a href="/api/v1/taxonomy.json">taxonomy.json</a> · <a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a> · <a href="/embed/">Embed a calendar</a> · <a href="/">CIV FM globe</a></footer>',
   '<script src="/track.js" defer></script>', "</body>", "</html>", ""].join("\n"));
 
@@ -219,5 +237,6 @@ Disallow: /projects/
 
 Sitemap: ${SITE}/sitemap.xml
 ${LIVE.flatMap((c) => c.subcategories.filter((x) => x.kind === "events").map((x) => "Sitemap: " + SITE + x.path + "sitemap.xml")).join("\n")}
+Sitemap: ${SITE}/events/sitemap.xml
 `);
 console.log("guide/index.html, llms.txt, sitemap.xml, robots.txt");

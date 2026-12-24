@@ -33,4 +33,5 @@ jobs:
           git diff --exit-code
           test -z "$(git ls-files --others --exclude-standard -- discover api/v1 embed)"
           node --test
+          python3 seo_audit.py
       - run: bash tests/schema.sh
