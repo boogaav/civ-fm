@@ -170,3 +170,8 @@ main.doc{max-width:1280px;margin:0 auto}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 @media (max-width:720px){.tl-in{width:400%}.map.wide{height:540px}.kv th{width:120px}#tlOpen{width:44px;padding:0;font-size:0;flex:none}#tlOpen::after{content:"→";font-size:16px}#tlWhen{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip.on b{color:var(--bg);opacity:.7}
+/* feedback form */
+.fb{display:grid;gap:10px}.fb fieldset{border:0;padding:0;margin:0 0 10px}.fb legend,.fb label:not(.chip){font-weight:600;padding:0;margin-bottom:2px}.fb legend{margin-bottom:10px}.fb label .muted{font-weight:400}
+.fb textarea,.fb input[type=email]{width:100%;font:inherit;color:inherit;padding:12px 16px;border:1px solid var(--rule);border-radius:var(--r);background:var(--bg);margin-bottom:10px}
+.fb .chip{cursor:pointer;position:relative}.fb .chip input{position:absolute;opacity:0}.fb .chip:has(:checked){background:var(--ink);border-color:var(--ink);color:#fff}.fb .chip:has(:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.fb .acts{display:flex;align-items:center;gap:16px}.fb-hp{position:absolute;left:-9999px}

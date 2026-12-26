@@ -3,6 +3,7 @@ import { searchCatalog } from "./catalog.js";
 import { searchSpots } from "./spots.js";
 import { searchLocalities } from "./localities.js";
 import { account, feed } from "./account.js";
+import { feedback } from "./feedback.js";
 import { getCoverage, getOccurrence, searchChanges, searchOccurrences } from "./occurrences.js";
 
 // civfm-api — CIV FM's data as a public JSON API and an MCP server, so people
@@ -414,6 +415,7 @@ const INDEX = {
     "GET /v1/constitution/{country}?q=freedom of speech": "search the constitution's text",
     "GET /v1/topic?q=right to health": "which constitutions cover a topic",
     "POST /v1/auth/google, GET /v1/me, PUT|DELETE /v1/me/events/{id or slug}": "personal calendar for signed-in people (used by civ.fm/calendar/)",
+    "POST /v1/feedback": "report missing data, a mistake or an idea: {kind: missing|wrong|idea, message, page?, email?}",
     "GET /v1/taxonomy": "categories and subcategories, with the page and data address of each",
     "GET /v1/occurrences?country=ES&from=2027-06-01&to=2027-07-01": "dated events with stable ids, certainty, evidence and coverage; also near=lat,lng, radius_km, category, subcategory, genre, certainty, q, limit, cursor",
     "GET /v1/occurrences/{id or slug}": "one event edition",
@@ -428,12 +430,13 @@ const INDEX = {
 };
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
     const url = new URL(req.url), p = decodeURIComponent(url.pathname).replace(/\/+$/, "") || "/", q = url.searchParams;
     try {
       if (p === "/mcp") return req.method === "POST" ? mcp(req, env) : json({ error: "MCP endpoint: POST JSON-RPC here." }, 405);
       if (p.startsWith("/v1/auth/") || p === "/v1/me" || p.startsWith("/v1/me/")) return json(await account(req, env, p, occurrenceData));
+      if (p === "/v1/feedback" || p.startsWith("/v1/feedback/")) return json(await feedback(req, env, p, ctx));
       if (req.method !== "GET") return json({ error: "GET only" }, 405);
       let c;
       if ((c = p.match(/^\/v1\/calendar\/([^/]+)\.ics$/))) return new Response(await feed(env, c[1], occurrenceData), { headers: { ...CORS, "Content-Type": "text/calendar; charset=utf-8", "Cache-Control": "no-store" } });
