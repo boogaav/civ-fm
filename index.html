@@ -1,124 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>try { if (localStorage.getItem("civfm-theme") === "day") document.documentElement.dataset.theme = "day"; } catch (e) {}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CIV FM: the living globe of how the human world works</title>
-<meta name="description" content="Explore the Earth live: air, water and risk, health, money, governments and constitutions for every country, plus a world calendar of festivals, sport, carnivals and conferences.">
+<title>Events around the world this week: map and calendar · CIV FM</title>
+<meta name="description" content="What is happening in the world this week: festivals, sport, carnivals and conferences on a globe and day by day, with sourced dates.">
 <link rel="canonical" href="https://civ.fm/">
-<meta property="og:title" content="CIV FM: the living globe of how the human world works">
-<meta property="og:description" content="Explore the Earth live: air, water and risk, health, money, governments and constitutions for every country, plus a world calendar of festivals, sport, carnivals and conferences.">
+<meta property="og:title" content="Events around the world this week: map and calendar · CIV FM">
+<meta property="og:description" content="What is happening in the world this week: festivals, sport, carnivals and conferences on a globe and day by day, with sourced dates.">
 <meta property="og:url" content="https://civ.fm/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "CIV FM", "url": "https://civ.fm/", "description": "Explore the Earth live: air, water and risk, health, money, governments and constitutions for every country, plus a world calendar of festivals, sport, carnivals and conferences."}</script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"CIV FM","url":"https://civ.fm/","description":"What is happening on Earth this week, and how the human world works, country by country.","potentialAction":{"@type":"SearchAction","target":"https://civ.fm/events/?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","name":"CIV FM","url":"https://civ.fm/","logo":"https://civ.fm/favicon.svg"},{"@type":"ItemList","name":"Next events around the world","itemListElement":[{"@type":"ListItem","position":1,"name":"Rhythm and Vines","url":"https://civ.fm/music/festivals/rhythm-and-vines/"},{"@type":"ListItem","position":2,"name":"Beyond The Valley","url":"https://civ.fm/music/festivals/beyond-the-valley/"},{"@type":"ListItem","position":3,"name":"Cape Town Minstrel Carnival (Tweede Nuwe Jaar)","url":"https://civ.fm/celebrations/carnivals/cape-town-minstrel-carnival/"},{"@type":"ListItem","position":4,"name":"Vodun Days","url":"https://civ.fm/celebrations/carnivals/vodun-days/"},{"@type":"ListItem","position":5,"name":"Harbin International Ice and Snow Festival","url":"https://civ.fm/celebrations/carnivals/harbin-ice-and-snow-festival/"},{"@type":"ListItem","position":6,"name":"CES","url":"https://civ.fm/tech/conferences/ces/"},{"@type":"ListItem","position":7,"name":"Genna in Lalibela","url":"https://civ.fm/gatherings/wellness/genna-lalibela/"},{"@type":"ListItem","position":8,"name":"The Ocean Race 2027: Alicante Grand Start","url":"https://civ.fm/sport/sailing/ocean-race-alicante/"},{"@type":"ListItem","position":9,"name":"1 Billion Followers Summit","url":"https://civ.fm/tech/conferences/1-billion-followers-summit/"},{"@type":"ListItem","position":10,"name":"Dakar Rally","url":"https://civ.fm/sport/motorsport/dakar-rally/"}]}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ds.css">
+<script>if (/[?&](ch|sub|c|locality)=/.test(location.search)) location.replace("/globe/" + location.search + location.hash);</script>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"><h1>CIV FM, a live globe of how the human world works</h1><p>A live globe with seven channels (Earth, Body, Home, Money, State, Mind, Future) for every country, and a world events calendar. <a href="/events/">World events calendar</a> · <a href="/guide/">Field guide</a> · <a href="/civic/">Constitutions</a> · <a href="/gov/">Governments and budgets</a> · <a href="/passport/">Passport</a> · <a href="/plan/">Survival plan</a></p></div>
-
-<div id="map"></div>
-
-<!-- brand + active frequency -->
-<header id="brand">
-  <div class="logo">CIV FM</div>
-  <div class="freq-readout">
-    <span id="freq-name">Air</span>
-    <span id="freq-num">88.0</span>
-  </div>
-  <div id="freq-question" class="freq-question"></div>
-  <div id="subdial" class="hidden"></div>
-</header>
-
-<!-- HERE panel -->
-<aside id="here-panel">
-  <div class="here-head">
-    <span class="here-label">Here</span>
-    <span id="here-place" class="here-place">No location</span>
-    <button id="btn-locate" title="Use my location">Locate</button>
-  </div>
-  <div id="here-hint" class="here-hint">Click anywhere on the globe to set your point on Earth, or use Locate.</div>
-  <div id="here-body" class="here-body hidden"></div>
-</aside>
-
-<!-- legend -->
-<div id="legend"></div>
-
-<!-- status line -->
-<div id="statusline">
-  <button id="btn-spin" aria-pressed="true">Spin</button>
-  <button id="btn-borders" aria-pressed="false">Borders</button>
-  <button id="btn-links" aria-pressed="false" title="Click a country to see its strongest links: trade on Money, migration on Home">Links</button>
-  <button id="btn-theme" aria-pressed="false" aria-label="Day mode">Day</button>
-  <span id="status-text">Starting…</span>
+<header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="/">CIV FM</a><nav class="links" aria-label="Main"><a href="/">This week</a><a href="/events/">Events</a><a href="/world/">World data</a><a href="/tools/">Tools</a></nav></div><div class="rowx"><form action="/events/" role="search"><input class="search" type="search" name="q" placeholder="Search events, cities, countries" aria-label="Search events"></form><a class="btn alt" href="/calendar/">My calendar</a></div></header>
+<main>
+<section class="sec split"><div class="stack" id="w-hero" style="--g:28px"><div class="eyebrow"><i class="dot" style="--c:var(--live)"></i>Week 52 · 21–27 Dec 2026</div>
+<div class="stack" style="--g:16px"><h1 class="display">This week<br>on Earth</h1><p class="lead">Nothing is listed for this week yet. The next events are below.</p></div>
+<div class="wrap"><button class="pill" data-off="-1">‹ 14–20 Dec</button><button class="pill on" data-off="0">This week</button><button class="pill" data-off="1">28 Dec – 3 Jan ›</button></div>
+<div class="days" role="group" aria-label="Day"><button class="day" data-day="2026-12-21" aria-pressed="false"><span class="w">Mon</span><span class="d">21</span><span class="c">0 on</span></button><button class="day" data-day="2026-12-22" aria-pressed="false"><span class="w">Tue</span><span class="d">22</span><span class="c">0 on</span></button><button class="day" data-day="2026-12-23" aria-pressed="false"><span class="w">Wed</span><span class="d">23</span><span class="c">0 on</span></button><button class="day" data-day="2026-12-24" aria-pressed="false"><span class="w">Thu</span><span class="d">24</span><span class="c">0 on</span></button><button class="day" data-day="2026-12-25" aria-pressed="false"><span class="w">Fri</span><span class="d">25</span><span class="c">0 on</span></button><button class="day" data-day="2026-12-26" aria-pressed="true"><span class="w">Today</span><span class="d">26</span><span class="c">0 on</span></button><button class="day" data-day="2026-12-27" aria-pressed="false"><span class="w">Sun</span><span class="d">27</span><span class="c">0 on</span></button></div>
 </div>
-
-<!-- global disaster alerts (GDACS) -->
-<button id="alerts" class="hidden"></button>
-
-<!-- People › Ballot: next-election countdown -->
-<button id="ballot" class="hidden"></button>
-
-<!-- Signal: live Wikipedia edit ticker -->
-<div id="ticker" class="hidden">
-  <button id="btn-sound" title="Listen — a note per edit">🔈</button>
-  <div id="ticker-lines"></div>
+<div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p></div></section>
+<div id="w-rest"><section class="sec soft stack"><div class="between"><h2>Next up</h2></div>
+<div class="grid"><article class="card"><div class="top"><span class="eyebrow"><i class="dot" style="--c:var(--music)"></i>Music · Festivals</span></div>
+<h3><a href="/music/festivals/rhythm-and-vines/">Rhythm and Vines</a></h3><div class="small muted">Gisborne, New Zealand</div><div class="small" style="font-weight:500;margin-top:4px">28–31 Dec 2026</div>
+<div class="acts cal-box"><button class="btn" data-event="rhythm-and-vines" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Rhythm+and+Vines&amp;dates=20261228%2F20270101&amp;location=Gisborne%2C+New+Zealand&amp;details=https%3A%2F%2Fciv.fm%2Fmusic%2Ffestivals%2Frhythm-and-vines%2F">Add to calendar</button><a class="small" style="font-weight:500" href="/music/festivals/rhythm-and-vines/">Open guide →</a><div class="cal-slot"></div><p class="cal-note" role="status"></p></div></article><article class="card"><div class="top"><span class="eyebrow"><i class="dot" style="--c:var(--music)"></i>Music · Festivals</span></div>
+<h3><a href="/music/festivals/beyond-the-valley/">Beyond The Valley</a></h3><div class="small muted">Hesse, Victoria, Australia</div><div class="small" style="font-weight:500;margin-top:4px">28 Dec – 1 Jan 2027</div>
+<div class="acts cal-box"><button class="btn" data-event="beyond-the-valley" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Beyond+The+Valley&amp;dates=20261228%2F20270102&amp;location=Hesse%2C+Victoria%2C+Australia&amp;details=https%3A%2F%2Fciv.fm%2Fmusic%2Ffestivals%2Fbeyond-the-valley%2F">Add to calendar</button><a class="small" style="font-weight:500" href="/music/festivals/beyond-the-valley/">Open guide →</a><div class="cal-slot"></div><p class="cal-note" role="status"></p></div></article><article class="card"><div class="top"><span class="eyebrow"><i class="dot" style="--c:var(--celebrations)"></i>Celebrations · Carnivals</span></div>
+<h3><a href="/celebrations/carnivals/cape-town-minstrel-carnival/">Cape Town Minstrel Carnival (Tweede Nuwe Jaar)</a></h3><div class="small muted">Cape Town, South Africa</div><div class="small" style="font-weight:500;margin-top:4px">2 Jan 2027</div>
+<div class="acts cal-box"><button class="btn" data-event="cape-town-minstrel-carnival" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Cape+Town+Minstrel+Carnival+%28Tweede+Nuwe+Jaar%29&amp;dates=20270102%2F20270103&amp;location=Cape+Town%2C+South+Africa&amp;details=https%3A%2F%2Fciv.fm%2Fcelebrations%2Fcarnivals%2Fcape-town-minstrel-carnival%2F">Add to calendar</button><a class="small" style="font-weight:500" href="/celebrations/carnivals/cape-town-minstrel-carnival/">Open guide →</a><div class="cal-slot"></div><p class="cal-note" role="status"></p></div></article><article class="card"><div class="top"><span class="eyebrow"><i class="dot" style="--c:var(--celebrations)"></i>Celebrations · Carnivals</span><span class="tag est">Date estimated</span></div>
+<h3><a href="/celebrations/carnivals/vodun-days/">Vodun Days</a></h3><div class="small muted">Ouidah, Benin</div><div class="small" style="font-weight:500;margin-top:4px">2–9 Jan 2027</div>
+<div class="acts cal-box"><button class="btn" data-event="vodun-days" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Vodun+Days&amp;dates=20270102%2F20270110&amp;location=Ouidah%2C+Benin&amp;details=https%3A%2F%2Fciv.fm%2Fcelebrations%2Fcarnivals%2Fvodun-days%2F">Add to calendar</button><a class="small" style="font-weight:500" href="/celebrations/carnivals/vodun-days/">Open guide →</a><div class="cal-slot"></div><p class="cal-note" role="status"></p></div></article></div></section>
 </div>
-
-<!-- Future: year + sensitivity -->
-<div id="future-bar" class="hidden">
-  <button id="fut-play" aria-label="Play years"></button>
-  <div class="fut-yearbox"><b id="fut-year">2100</b><span id="fut-global"></span></div>
-  <input type="range" id="fut-slider" min="2026" max="2125" step="1" value="2100" aria-label="Projection year">
-  <div class="fut-mode" role="group" aria-label="Climate sensitivity">
-    <button data-mode="central">Central</button>
-    <button data-mode="high">High-end</button>
-  </div>
-</div>
-<!-- dial -->
-<nav id="dial">
-  <div class="dial-track">
-    <button class="chan" data-ch="earth"><span class="n">Earth</span><span class="f">88.0</span></button>
-    <button class="chan" data-ch="body"><span class="n">Body</span><span class="f">91.0</span></button>
-    <button class="chan" data-ch="home"><span class="n">Home</span><span class="f">93.0</span></button>
-    <button class="chan" data-ch="money"><span class="n">Money</span><span class="f">98.0</span></button>
-    <button class="chan" data-ch="state"><span class="n">State</span><span class="f">100.5</span></button>
-    <button class="chan" data-ch="mind"><span class="n">Mind</span><span class="f">103.0</span></button>
-    <button class="chan" data-ch="future"><span class="n">Future</span><span class="f">106.5</span></button>
-  </div>
-  <!-- tuning knob: scroll or drag it to move along the dial -->
-  <div id="knob" role="slider" tabindex="0" aria-label="Tuning knob" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" title="Scroll or drag to tune">
-    <div class="knob-ring"></div>
-    <div class="knob-cap"><i class="knob-mark"></i></div>
-  </div>
-</nav>
-
-<footer class="pages">
-  <a href="discover/" title="Explore kitesurfing in Vietnam">Discover</a>
-  <a href="guide/">Guide</a>
-  <a href="civic/">Civic</a>
-  <a href="passport/" title="Where your passport, and your partner's, can take you without a visa">Passport</a>
-  <a href="events/" title="Festivals, sport, carnivals and more on a globe and a calendar">Events</a>
-  <a href="about/">About</a>
-  <a href="https://civfm-api.boogaav.workers.dev/" title="Free JSON API and MCP server for AI assistants">API</a>
-</footer>
-
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="cities.js"></script>
-<script src="substances.js"></script>
-<script src="taxes.js"></script>
-<script src="passport-data.js"></script>
-<script src="sun.js"></script>
-<script src="app.js"></script>
-<script src="https://unpkg.com/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-<script src="future/model.js"></script>
-<script src="future/future.js"></script>
-<script src="radio.js"></script>
-<script src="links.js"></script>
-<script src="place/place.js"></script>
-<script src="explain.js"></script>
+<section class="sec line stack"><div class="between"><h2>Plan ahead</h2><a class="small" style="font-weight:500" href="/events/">All events →</a></div><div class="wrap"><a class="pill" href="/events/2027/january/">January 2027</a><a class="pill" href="/events/2027/february/">February 2027</a><a class="pill" href="/events/2027/march/">March 2027</a><a class="pill" href="/events/2027/april/">April 2027</a><a class="pill" href="/events/2027/may/">May 2027</a><a class="pill" href="/events/2027/june/">June 2027</a><a class="pill" href="/events/2027/july/">July 2027</a><a class="pill" href="/events/2027/august/">August 2027</a><a class="pill" href="/events/2027/september/">September 2027</a><a class="pill" href="/events/2027/october/">October 2027</a><a class="pill" href="/events/2027/november/">November 2027</a><a class="pill" href="/events/2027/december/">December 2027</a></div></section>
+<section class="sec soft stack"><div class="between"><h2>Explore by what you love</h2></div><div class="grid" style="--n:7;--g:12px"><a class="tile" href="/music/"><i class="dot" style="--c:var(--music);width:12px;height:12px"></i><h3>Music</h3><span class="cap muted">Festivals</span><span class="go">Open →</span></a><a class="tile" href="/sport/"><i class="dot" style="--c:var(--sport);width:12px;height:12px"></i><h3>Sport</h3><span class="cap muted">Kitesurfing · Motorsport · Marathons and endurance · Sailing · Traditional and unusual</span><span class="go">Open →</span></a><a class="tile" href="/celebrations/"><i class="dot" style="--c:var(--celebrations);width:12px;height:12px"></i><h3>Celebrations</h3><span class="cap muted">Carnivals · Pride</span><span class="go">Open →</span></a><a class="tile" href="/arts/"><i class="dot" style="--c:var(--arts);width:12px;height:12px"></i><h3>Arts</h3><span class="cap muted">Art and design · Film festivals · Fashion weeks</span><span class="go">Open →</span></a><a class="tile" href="/food/"><i class="dot" style="--c:var(--food);width:12px;height:12px"></i><h3>Food</h3><span class="cap muted">Food and wine festivals</span><span class="go">Open →</span></a><a class="tile" href="/tech/"><i class="dot" style="--c:var(--tech);width:12px;height:12px"></i><h3>Tech</h3><span class="cap muted">Conferences · Gaming and pop culture</span><span class="go">Open →</span></a><a class="tile" href="/gatherings/"><i class="dot" style="--c:var(--gatherings);width:12px;height:12px"></i><h3>Gatherings</h3><span class="cap muted">Wellness and spiritual · Alternative</span><span class="go">Open →</span></a></div></section>
+<section class="sec stack"><div class="between"><h2>How the human world works</h2><a class="small" style="font-weight:500" href="/world/">World data →</a></div>
+<p class="lead">Beyond the calendar, CIV FM explains every country in seven layers, each with its sources: Earth (the planet), Body (the species), Home (the settlement), Money (the exchange), State (the rules), Mind (the meaning), Future (the trajectory).</p>
+<div class="wrap"><a class="pill" href="/world/">World data →</a><a class="pill" href="/globe/">Live globe →</a><a class="pill" href="/relief/">Relief →</a><a class="pill" href="/plan/">Survival plan →</a><a class="pill" href="/civic/">Civic →</a><a class="pill" href="/civic/atlas/">Constitution Atlas →</a><a class="pill" href="/card/">Country card →</a><a class="pill" href="/passport/">Two passports →</a><a class="pill" href="/gov/">Government and budget →</a></div></section>
+</main>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
-<script src="track.js" defer></script>
+<script src="/track.js" defer></script>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script><script src="/week.js"></script><script src="/map.js"></script><script src="/account.js"></script>
+<script>{ const TAX = [{"id":"music","name":"Music","subcategories":[{"id":"festivals","name":"Festivals"}]},{"id":"sport","name":"Sport","subcategories":[{"id":"kitesurfing","name":"Kitesurfing"},{"id":"motorsport","name":"Motorsport"},{"id":"endurance","name":"Marathons and endurance"},{"id":"sailing","name":"Sailing"},{"id":"traditional","name":"Traditional and unusual"}]},{"id":"celebrations","name":"Celebrations","subcategories":[{"id":"carnivals","name":"Carnivals"},{"id":"pride","name":"Pride"}]},{"id":"arts","name":"Arts","subcategories":[{"id":"art-design","name":"Art and design"},{"id":"film","name":"Film festivals"},{"id":"fashion","name":"Fashion weeks"}]},{"id":"food","name":"Food","subcategories":[{"id":"festivals","name":"Food and wine festivals"}]},{"id":"tech","name":"Tech","subcategories":[{"id":"conferences","name":"Conferences"},{"id":"gaming","name":"Gaming and pop culture"}]},{"id":"gatherings","name":"Gatherings","subcategories":[{"id":"wellness","name":"Wellness and spiritual"},{"id":"alternative","name":"Alternative"}]}], CAL = {"months":["/events/2027/january/","/events/2027/february/","/events/2027/march/","/events/2027/april/","/events/2027/may/","/events/2027/june/","/events/2027/july/","/events/2027/august/","/events/2027/september/","/events/2027/october/","/events/2027/november/","/events/2027/december/"],"countries":[["Argentina","/events/in/argentina/"],["Australia","/events/in/australia/"],["Belgium","/events/in/belgium/"],["Brazil","/events/in/brazil/"],["Canada","/events/in/canada/"],["China","/events/in/china/"],["Denmark","/events/in/denmark/"],["France","/events/in/france/"],["Germany","/events/in/germany/"],["Hong Kong","/events/in/hong-kong/"],["India","/events/in/india/"],["Italy","/events/in/italy/"],["Japan","/events/in/japan/"],["Mexico","/events/in/mexico/"],["Netherlands","/events/in/netherlands/"],["Portugal","/events/in/portugal/"],["Saudi Arabia","/events/in/saudi-arabia/"],["Singapore","/events/in/singapore/"],["South Africa","/events/in/south-africa/"],["South Korea","/events/in/south-korea/"],["Spain","/events/in/spain/"],["Sweden","/events/in/sweden/"],["Switzerland","/events/in/switzerland/"],["Thailand","/events/in/thailand/"],["United Arab Emirates","/events/in/united-arab-emirates/"],["United Kingdom","/events/in/united-kingdom/"],["United States","/events/in/united-states/"]]}, today = new Date().toLocaleDateString("en-CA"), S = { off: 0, day: today, cat: "" }, m = civMap("map"); let ev = [];
+const draw = () => { const w = civWeek.render(ev, TAX, CAL, S, today); document.getElementById("w-hero").innerHTML = w.hero; document.getElementById("w-rest").innerHTML = w.rest; m.set(w.shown); window.civBind && civBind(document.getElementById("w-rest")); };
+document.addEventListener("click", e => { const t = e.target.closest("[data-day],[data-cat],[data-off]"); if (!t) return; const d = t.dataset;
+  if ("day" in d) S.day = S.day === d.day ? "" : d.day; if ("cat" in d) S.cat = d.cat; if ("off" in d) { S.off = +d.off ? S.off + +d.off : 0; S.day = S.off ? "" : today; } draw(); });
+fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => { ev = o.results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start)); draw(); }); }</script>
 </body>
 </html>

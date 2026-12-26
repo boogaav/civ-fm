@@ -228,14 +228,82 @@
      "kind": "events",
      "path": "/tech/conferences/",
      "data": "/tech/conferences/data.json",
-     "about": "Technology and startup conferences worth the flight.",
+     "about": "Conferences worth the flight, by topic: AI, crypto, startups, developers, security, marketing, media, design, fintech, health, climate and hardware.",
      "noun": "conference",
      "plural": "conferences",
-     "title": "Tech and startup conferences",
+     "title": "Conferences",
      "emoji": "💻",
      "color": "#2f6fdf",
      "schema": "BusinessEvent",
-     "year": 2027
+     "year": 2027,
+     "tagsLabel": "Topic and type",
+     "topics": [
+      {
+       "id": "ai",
+       "name": "AI",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "crypto",
+       "name": "Crypto",
+       "color": "#f7931a"
+      },
+      {
+       "id": "startups",
+       "name": "Startups and tech",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "developer",
+       "name": "Developers and cloud",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "security",
+       "name": "Security",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "marketing",
+       "name": "Marketing and creators",
+       "color": "#e0457b"
+      },
+      {
+       "id": "commerce",
+       "name": "Commerce",
+       "color": "#b8860b"
+      },
+      {
+       "id": "media",
+       "name": "Film and media",
+       "color": "#8e44ad"
+      },
+      {
+       "id": "design",
+       "name": "Design and product",
+       "color": "#ff6b4a"
+      },
+      {
+       "id": "fintech",
+       "name": "Fintech",
+       "color": "#1f8f4e"
+      },
+      {
+       "id": "health",
+       "name": "Health and biotech",
+       "color": "#00a3c4"
+      },
+      {
+       "id": "climate",
+       "name": "Climate and energy",
+       "color": "#5aa02c"
+      },
+      {
+       "id": "hardware",
+       "name": "Hardware, robotics and space",
+       "color": "#6e6e80"
+      }
+     ]
     },
     {
      "id": "gaming",

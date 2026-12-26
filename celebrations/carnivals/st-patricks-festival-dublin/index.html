@@ -10,97 +10,56 @@
 <meta property="og:description" content="St. Patrick&#x27;s Festival 2027 takes place on 13–17 March 2027 in Dublin, Ireland. It runs for 5 days. Map, nearby celebrations, what else is on that weekend, and local emergency numbers.">
 <meta property="og:url" content="https://civ.fm/celebrations/carnivals/st-patricks-festival-dublin/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎭</text></svg>">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ds.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CIV FM", "item": "https://civ.fm/"}, {"@type": "ListItem", "position": 2, "name": "Carnivals and cultural celebrations", "item": "https://civ.fm/celebrations/carnivals/"}, {"@type": "ListItem", "position": 3, "name": "St. Patrick's Festival", "item": "https://civ.fm/celebrations/carnivals/st-patricks-festival-dublin/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When is St. Patrick's Festival 2027?", "acceptedAnswer": {"@type": "Answer", "text": "St. Patrick's Festival 2027 is on 13–17 March 2027."}}, {"@type": "Question", "name": "Where is St. Patrick's Festival held?", "acceptedAnswer": {"@type": "Answer", "text": "St. Patrick's Festival is held in Dublin, Ireland, at latitude 53.350, longitude -6.260."}}, {"@type": "Question", "name": "Are the St. Patrick's Festival 2027 dates confirmed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the organiser has announced them."}}, {"@type": "Question", "name": "Which celebrations are on at the same time as St. Patrick's Festival?", "acceptedAnswer": {"@type": "Answer", "text": "Las Fallas (Valencia, 15–19 Mar 2027), Holi (Braj Rangotsav) (Mathura, 16–30 Mar 2027)."}}, {"@type": "Question", "name": "What is the emergency number in Ireland?", "acceptedAnswer": {"@type": "Answer", "text": "In Ireland call 112. 112 also works from most mobile phones."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "St. Patrick's Festival 2027", "startDate": "2027-03-13", "endDate": "2027-03-17", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "url": "https://civ.fm/celebrations/carnivals/st-patricks-festival-dublin/", "sameAs": "https://stpatricksfestival.ie/", "location": {"@type": "Place", "name": "Dublin", "address": {"@type": "PostalAddress", "addressLocality": "Dublin", "addressCountry": "IE"}, "geo": {"@type": "GeoCoordinates", "latitude": 53.35, "longitude": -6.26}}}</script>
-<style>
-:root { --bg:#fff; --surface:#f7f7f8; --ink:#0d0d0d; --body:#353740; --muted:#6e6e80; --faint:#acacbe; --rule:#ececf1; --sans:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",sans-serif; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased; }
-a { color:inherit; }
-.bar { display:flex; justify-content:space-between; align-items:center; max-width:1100px; margin:0 auto; padding:20px 16px; }
-.bar a { text-decoration:none; } .bar b { font-weight:600; } .bar nav { display:flex; gap:22px; font-size:14px; color:var(--muted); }
-main { max-width:1100px; margin:0 auto; padding:8px 16px 80px; }
-h1 { font-size:clamp(30px,5.4vw,48px); line-height:1.08; letter-spacing:-.03em; font-weight:600; margin:14px 0 10px; }
-h2 { font-size:25px; letter-spacing:-.02em; font-weight:600; margin:44px 0 6px; }
-h3 { font-size:17px; margin:22px 0 4px; }
-.lede { font-size:18px; color:var(--body); max-width:760px; margin:0 0 20px; }
-.sub { color:var(--muted); margin:0 0 14px; max-width:760px; }
-.crumb { font-size:13px; color:var(--muted); } .crumb a { color:var(--muted); }
-.pill { display:inline-block; font-size:12px; font-weight:600; border-radius:999px; padding:2px 10px; background:var(--surface); color:var(--muted); }
-.pill.ok { background:#e6f6ef; color:#0e7a55; } .pill.est { background:#fdf6e3; color:#8a6a00; } .pill.off { background:#fdecea; color:#c43c3c; }
-#map { height:640px; background:#e9ecef; border-radius:14px; overflow:hidden; border:1px solid var(--rule); }
-.big { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
-.stat { background:var(--surface); border-radius:14px; padding:14px 16px; } .stat b { display:block; font-size:22px; letter-spacing:-.02em; } .stat span { font-size:13px; color:var(--muted); }
-table { width:100%; border-collapse:collapse; font-size:15px; } th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--rule); vertical-align:top; } th { width:190px; color:var(--muted); font-weight:500; }
-.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; }
-.card { border:1px solid var(--rule); border-radius:14px; padding:14px 16px; background:#fff; cursor:pointer; scroll-margin-top:80px; border-left:4px solid var(--c,#2aa5b8); }
-.card:hover, .card.on { border-color:var(--ink); border-left-color:var(--c); box-shadow:0 2px 14px rgba(0,0,0,.06); }
-.card h3 { margin:0 0 2px; font-size:17px; } .card h3 a { text-decoration:none; } .card h3 a:hover { text-decoration:underline; }
-.card .d { font-weight:600; font-size:14px; } .card .w { color:var(--muted); font-size:14px; } .card .g { color:var(--faint); font-size:12.5px; margin-top:4px; }
-.stage { position:relative; }
-.tl { position:absolute; left:12px; right:12px; bottom:12px; background:rgba(255,255,255,.92); backdrop-filter:blur(12px); border:1px solid var(--rule); border-radius:14px; padding:10px 12px 6px; box-shadow:0 6px 24px rgba(0,0,0,.08); }
-.tl-top { display:flex; align-items:center; gap:10px; }
-.tl-top button { flex:none; width:36px; height:36px; border-radius:50%; border:1px solid var(--rule); background:#fff; font-size:20px; line-height:1; cursor:pointer; } .tl-top button:hover { background:var(--surface); }
-.tl-now { flex:1; min-width:0; font-size:15px; line-height:1.25; } .tl-now b { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .tl-now span { color:var(--muted); font-size:13px; }
-.tl-open { flex:none; font-size:13px; font-weight:600; background:var(--ink); color:#fff; border-radius:999px; padding:7px 13px; text-decoration:none; }
-.tl-scroll { overflow-x:auto; margin-top:4px; scrollbar-width:thin; } .tl-in { width:200%; }
-.tl-track { position:relative; height:54px; margin-top:6px; background:repeating-linear-gradient(to right, transparent 0, transparent calc(100%/12 - 1px), var(--rule) calc(100%/12 - 1px), var(--rule) calc(100%/12)); }
-.tl-months { display:grid; grid-template-columns:repeat(12,1fr); font-size:11px; color:var(--muted); font-weight:600; } .tl-months span { padding-left:4px; }
-.gb[hidden], .card[hidden] { display:none; }
-.gb { position:absolute; top:24px; height:20px; min-width:4px; border-radius:4px; opacity:.55; cursor:pointer; } .gb.est { opacity:.25; } .gb.on { opacity:1; outline:2px solid var(--ink); outline-offset:1px; z-index:2; }
-.now { position:absolute; top:18px; bottom:0; width:2px; background:#c43c3c; pointer-events:none; }
-.tl-cur { position:absolute; top:14px; bottom:-4px; width:3px; margin-left:-1px; background:var(--ink); border-radius:2px; pointer-events:none; z-index:3; }
-#tl { width:100%; margin:6px 0 0; accent-color:var(--ink); }
-.filters { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; } .filters button { font:500 13px var(--sans); border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 13px; cursor:pointer; } .filters button small { color:var(--faint); } .filters button.on small { color:#ccc; } .filters button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
-.cal-box { margin:22px 0 10px; } .cal { display:block; width:100%; max-width:520px; font:600 21px var(--sans); color:#fff; background:var(--ink); border:0; border-radius:16px; padding:20px 24px; cursor:pointer; } .cal:hover { opacity:.88; } .cal:focus-visible { outline:3px solid #2f6fdf; outline-offset:3px; } .cal.ok { background:#0e7a55; } .cal:disabled { opacity:.6; } .cal-slot { margin-top:10px; } .cal-note { margin:8px 0 0; font-size:15px; } .cal-alt { margin:6px 0 0; font-size:13px; color:var(--muted); } .cta.alt { background:#fff; color:var(--ink); border:1px solid var(--ink); }
-.cta { display:inline-block; background:var(--ink); color:#fff; border-radius:999px; padding:10px 18px; font-weight:500; font-size:14px; text-decoration:none; }
-.faq h3 { margin-top:18px; } .faq p { margin:4px 0 0; color:var(--body); max-width:760px; }
-footer { max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--rule); line-height:1.6; }
-@media (max-width:720px) { .tl-in { width:400%; } .tl-open { display:none; } .big { grid-template-columns:1fr 1fr; } th { width:120px; } #map { height:340px; } }
-</style>
 </head>
 <body>
-<header class="bar"><a href="/"><b>CIV FM</b></a><nav><a href="/celebrations/">Celebrations</a><a href="/celebrations/carnivals/">Carnivals</a><a href="/calendar/">My calendar</a><a href="/">Globe</a></nav></header>
+<header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="/">CIV FM</a><nav class="links" aria-label="Main"><a href="/">This week</a><a href="/events/" aria-current="page">Events</a><a href="/world/">World data</a><a href="/tools/">Tools</a></nav></div><div class="rowx"><form action="/events/" role="search"><input class="search" type="search" name="q" placeholder="Search events, cities, countries" aria-label="Search events"></form><a class="btn alt" href="/calendar/">My calendar</a></div></header>
 <main>
-<p class="crumb"><a href="/celebrations/carnivals/">Carnivals and cultural celebrations</a> › Ireland</p>
+<section class="sec side"><div class="stack">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/events/">Events</a><span>/</span><a href="/celebrations/">Celebrations</a><span>/</span><a href="/celebrations/carnivals/">Carnivals</a><span>/</span><span aria-current="page">St. Patrick&#x27;s Festival</span></nav>
+<div class="eyebrow"><i class="dot" style="--c:#e8590c"></i>Celebrations · Carnivals · Ireland</div>
 <h1>St. Patrick&#x27;s Festival 2027</h1>
-<p class="lede">St. Patrick&#x27;s Festival 2027 takes place on 13–17 March 2027 in Dublin, Ireland. It runs for 5 days.</p>
-<p><span class="pill ok">dates confirmed</span> <span class="pill">national day</span> <span class="pill">parade</span> <span class="pill">culture</span></p>
-<div class="big" style="margin:18px 0">
-  <div class="stat"><b>13–17 Mar 2027</b><span>confirmed dates</span></div>
-  <div class="stat"><b>Dublin</b><span>Ireland 🇮🇪</span></div>
-  <div class="stat"><b>5 days</b><span>long</span></div>
-  <div class="stat"><b>80 days</b><span>until it starts</span></div>
+<p class="lead">St. Patrick&#x27;s Festival 2027 takes place on 13–17 March 2027 in Dublin, Ireland. It runs for 5 days.</p>
+<div class="wrap"><span class="tag">Dates confirmed</span> <span class="tag new">national day</span> <span class="tag new">parade</span> <span class="tag new">culture</span></div>
+<div class="grid" style="--n:4;--g:24px">
+<div class="fact"><span class="small muted">When</span><span class="num">13–17 Mar 2027</span><span class="small muted">confirmed dates</span></div>
+<div class="fact"><span class="small muted">Where</span><span class="num">Dublin</span><span class="small muted">Ireland 🇮🇪</span></div>
+<div class="fact"><span class="small muted">Length</span><span class="num">5 days</span><span class="small muted"></span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num">77 days</span><span class="small muted">as of 2026-12-26</span></div>
 </div>
-<div class="cal-box"><button class="cal" data-event="st-patricks-festival-dublin" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=St.+Patrick%27s+Festival+2027&amp;dates=20270313%2F20270318&amp;location=Dublin%2C+Ireland&amp;details=https%3A%2F%2Fciv.fm%2Fcelebrations%2Fcarnivals%2Fst-patricks-festival-dublin%2F">＋ Add to my calendar</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p>
-<p class="cal-alt">No account needed: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=St.+Patrick%27s+Festival+2027&amp;dates=20270313%2F20270318&amp;location=Dublin%2C+Ireland&amp;details=https%3A%2F%2Fciv.fm%2Fcelebrations%2Fcarnivals%2Fst-patricks-festival-dublin%2F" target="_blank" rel="noopener nofollow">Google Calendar</a></p></div>
-<p><a class="cta alt" href="https://stpatricksfestival.ie/" rel="noopener nofollow">Official site and tickets ↗</a></p>
-<h2>Where St. Patrick&#x27;s Festival takes place</h2>
-<p class="sub">Dublin, Ireland. Other celebrations in this guide are shown as small dots.</p>
-<div id="map"></div>
+<div class="cal-box"><button class="btn big" data-event="st-patricks-festival-dublin" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=St.+Patrick%27s+Festival+2027&amp;dates=20270313%2F20270318&amp;location=Dublin%2C+Ireland&amp;details=https%3A%2F%2Fciv.fm%2Fcelebrations%2Fcarnivals%2Fst-patricks-festival-dublin%2F">Add to calendar</button><a class="btn alt big" href="https://stpatricksfestival.ie/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
+<p class="cap muted">No account needed: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=St.+Patrick%27s+Festival+2027&amp;dates=20270313%2F20270318&amp;location=Dublin%2C+Ireland&amp;details=https%3A%2F%2Fciv.fm%2Fcelebrations%2Fcarnivals%2Fst-patricks-festival-dublin%2F" target="_blank" rel="noopener nofollow" style="text-decoration:underline">add it straight to Google Calendar</a></p>
+
 <h2>Key facts</h2>
-<table>
+<table class="kv">
 <tr><th>Dates</th><td>13–17 March 2027</td></tr><tr><th>Length</th><td>5 days</td></tr><tr><th>Location</th><td>Dublin, Ireland</td></tr>
 <tr><th>Type</th><td>national day, parade, culture</td></tr>
 <tr><th>Good to know</th><td>Programme runs Saturday 13 to Wednesday 17 March; the full schedule is due in January 2027.</td></tr><tr><th>Local currency</th><td>Euro (EUR)</td></tr><tr><th>Emergency numbers</th><td>112</td></tr>
 <tr><th>Official site</th><td><a href="https://stpatricksfestival.ie/" rel="noopener nofollow">stpatricksfestival.ie</a></td></tr>
-<tr><th>Dates source</th><td><a href="https://stpatricksfestival.ie/" rel="noopener nofollow">where we checked</a>, 2026-12-23</td></tr>
+<tr><th>Dates source</th><td><a href="https://stpatricksfestival.ie/" rel="noopener nofollow">where we checked</a>, 2026-12-26</td></tr>
 </table>
-<h2>Before you travel to Ireland</h2>
-<p class="sub">From the rest of CIV FM, for Ireland:</p>
-<p><a href="/passport/#IRL">Do you need a visa?</a> · <a href="/plan/#IRL">Safety and what to do in an emergency</a> · <a href="/gov/#IRL">Who governs Ireland</a> · <a href="/?ch=earth&c=IRL">Weather and air right now</a></p>
-<h2>On the same dates</h2><p class="sub">Celebrations that overlap with St. Patrick&#x27;s Festival.</p><ul><li><a href="/celebrations/carnivals/las-fallas/">Las Fallas</a> · Valencia, Spain · 15–19 Mar 2027</li><li><a href="/celebrations/carnivals/holi-mathura-vrindavan/">Holi (Braj Rangotsav)</a> · Mathura, India · 16–30 Mar 2027</li></ul>
-<h2>Nearest celebrations</h2><ul><li><a href="/celebrations/carnivals/notting-hill-carnival/">Notting Hill Carnival</a> · London, United Kingdom · 29–30 Aug 2027 · 458 km away</li><li><a href="/celebrations/carnivals/binche-carnival/">Carnival of Binche</a> · Binche, Belgium · 7–9 Feb 2027 · 786 km away</li><li><a href="/celebrations/carnivals/up-helly-aa/">Up Helly Aa</a> · Lerwick, United Kingdom · 26 Jan 2027 · 817 km away</li><li><a href="/celebrations/carnivals/cologne-carnival/">Cologne Carnival</a> · Cologne, Germany · 4–9 Feb 2027 · 939 km away</li><li><a href="/celebrations/carnivals/basel-fasnacht/">Basel Fasnacht</a> · Basel, Switzerland · 15–17 Feb 2027 · 1,170 km away</li></ul>
+</div>
+<aside class="stack" style="--g:16px">
+<div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Dublin, Ireland</h3><div id="map" class="map small"></div><p class="cap muted">Other celebrations in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/celebrations/carnivals/las-fallas/"><i class="dot" style="--c:#e8590c"></i><div>Las Fallas<span>15–19 Mar 2027 · Valencia</span></div></a><a class="erow" href="/celebrations/carnivals/holi-mathura-vrindavan/"><i class="dot" style="--c:#e8590c"></i><div>Holi (Braj Rangotsav)<span>16–30 Mar 2027 · Mathura</span></div></a></div>
+<div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to Ireland</div><div class="plain prose small"><a href="/passport/#IRL">Do you need a visa?</a><br><a href="/plan/#IRL">Safety and what to do in an emergency</a><br><a href="/gov/#IRL">Who governs Ireland</a><br><a href="/globe/?ch=earth&c=IRL">Weather and air right now</a></div></div>
+</aside></section>
+<section class="sec soft stack"><h2>Nearest celebrations</h2><div class="list"><div class="li"><time datetime="2027-08-29">29–30 Aug 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/celebrations/carnivals/notting-hill-carnival/">Notting Hill Carnival</a></div><div class="p">London, United Kingdom · 458 km away</div></div><a class="btn alt" href="/celebrations/carnivals/notting-hill-carnival/">Open</a></div><div class="li"><time datetime="2027-02-07">7–9 Feb 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/celebrations/carnivals/binche-carnival/">Carnival of Binche</a><span class='tag est'>Date estimated</span></div><div class="p">Binche, Belgium · 786 km away</div></div><a class="btn alt" href="/celebrations/carnivals/binche-carnival/">Open</a></div><div class="li"><time datetime="2027-01-26">26 Jan 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/celebrations/carnivals/up-helly-aa/">Up Helly Aa</a></div><div class="p">Lerwick, United Kingdom · 817 km away</div></div><a class="btn alt" href="/celebrations/carnivals/up-helly-aa/">Open</a></div><div class="li"><time datetime="2027-02-04">4–9 Feb 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/celebrations/carnivals/cologne-carnival/">Cologne Carnival</a></div><div class="p">Cologne, Germany · 939 km away</div></div><a class="btn alt" href="/celebrations/carnivals/cologne-carnival/">Open</a></div><div class="li"><time datetime="2027-02-15">15–17 Feb 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/celebrations/carnivals/basel-fasnacht/">Basel Fasnacht</a></div><div class="p">Basel, Switzerland · 1,170 km away</div></div><a class="btn alt" href="/celebrations/carnivals/basel-fasnacht/">Open</a></div></div></section>
 
-<h2>Questions</h2>
-<div class="faq"><h3>When is St. Patrick&#x27;s Festival 2027?</h3><p>St. Patrick&#x27;s Festival 2027 is on 13–17 March 2027.</p><h3>Where is St. Patrick&#x27;s Festival held?</h3><p>St. Patrick&#x27;s Festival is held in Dublin, Ireland, at latitude 53.350, longitude -6.260.</p><h3>Are the St. Patrick&#x27;s Festival 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p><h3>Which celebrations are on at the same time as St. Patrick&#x27;s Festival?</h3><p>Las Fallas (Valencia, 15–19 Mar 2027), Holi (Braj Rangotsav) (Mathura, 16–30 Mar 2027).</p><h3>What is the emergency number in Ireland?</h3><p>In Ireland call 112. 112 also works from most mobile phones.</p></div>
+<section class="sec line stack"><h2>Questions</h2>
+<div class="faq"><div><h3>When is St. Patrick&#x27;s Festival 2027?</h3><p>St. Patrick&#x27;s Festival 2027 is on 13–17 March 2027.</p></div><div><h3>Where is St. Patrick&#x27;s Festival held?</h3><p>St. Patrick&#x27;s Festival is held in Dublin, Ireland, at latitude 53.350, longitude -6.260.</p></div><div><h3>Are the St. Patrick&#x27;s Festival 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which celebrations are on at the same time as St. Patrick&#x27;s Festival?</h3><p>Las Fallas (Valencia, 15–19 Mar 2027), Holi (Braj Rangotsav) (Mathura, 16–30 Mar 2027).</p></div><div><h3>What is the emergency number in Ireland?</h3><p>In Ireland call 112. 112 also works from most mobile phones.</p></div></div></section>
 </main>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="/sun.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-6.26, 53.35], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -112,7 +71,9 @@ m.on("load", async () => {
   m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
 });
 </script>
-<footer>CIV FM is an independent guide and is not affiliated with any event listed. Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-23. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/celebrations/carnivals/">All celebrations</a> · <a href="/">CIV FM globe</a></footer>
+<section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/celebrations/carnivals/">All celebrations</a></p></section>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/account.js" defer></script>
 <script src="/track.js" defer></script>

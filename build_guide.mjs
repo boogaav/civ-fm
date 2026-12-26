@@ -1,4 +1,4 @@
-// Builds the plain-HTML field guide (guide/index.html), llms.txt, sitemap.xml
+// Builds the home page, /world/ (the field guide), /tools/, /events/, the category hubs, /calendar/, llms.txt, sitemap.xml
 // and robots.txt from explain.js, so the map readers and AI crawlers see always
 // matches the dial. Run after changing channels or explanations:
 //   node build_guide.mjs
@@ -47,97 +47,91 @@ for (const [ch, , , , , , subs] of LAYERS)
   for (const k of [ch, ...Object.keys(subs).map((s) => `${ch}/${s}`)])
     if (!EXPLAIN[k]) throw new Error(`explain.js has no entry for ${k}`); // keep the guide in step with the dial
 
-/* ---------- guide/index.html ---------- */
-const layerHtml = LAYERS.map(([ch, name, num, kind, why, q, subs, rooms], i) => `
-<section id="${ch}">
-  <p class="kicker">Layer ${i + 1} · ${num} FM · ${kind}</p>
-  <h2>${name}</h2>
-  <p class="why">${esc(why)}</p>
-  <p class="q">“${esc(q)}”</p>
-  <dl>${Object.entries(subs).map(([id, label]) => `
-    <dt><a href="../?ch=${ch}&amp;sub=${id}">${label}</a></dt>
-    <dd>${esc(EXPLAIN[`${ch}/${id}`].what)}<span class="src">Source: ${esc(EXPLAIN[`${ch}/${id}`].src)}</span></dd>`).join("")}
-  </dl>${rooms.length ? `
-  <p class="rooms">${rooms.map(([href, label, d]) => `<a href="../${href}"><b>${label} ↗</b> ${esc(d)}</a>`).join("")}</p>` : ""}
-</section>`).join("");
-
-const title = "How the human world works — CIV FM field guide";
-const desc = "A field guide to the human world in seven layers: the planet, the species, the settlement, the exchange, the rules, the meaning and the trajectory. Every number on CIV FM is sourced.";
-const ld = {
-  "@context": "https://schema.org", "@type": "WebPage", name: title, description: desc, url: `${SITE}/guide/`,
-  isPartOf: { "@type": "WebSite", name: "CIV FM", url: SITE },
-  hasPart: LAYERS.map(([ch, name, , kind, why]) => ({ "@type": "WebPageElement", name: `${name}: ${kind}`, description: why, url: `${SITE}/guide/#${ch}` })),
+/* ---------- shared page frame ---------- */
+const CHROME = JSON.parse(fs.readFileSync("chrome.json", "utf8"));
+const OCC = JSON.parse(fs.readFileSync("api/v1/occurrences.json", "utf8"));
+const TODAY = OCC.retrieved; // the data date, not the clock, so a rebuild without new data changes nothing
+const EV = OCC.results.filter((o) => o.status === "scheduled" && o.page && o.end >= TODAY).sort((a, b) => a.start.localeCompare(b.start));
+const CAL = fs.existsSync("events/calendars.json") ? JSON.parse(fs.readFileSync("events/calendars.json", "utf8")) : { months: [], countries: [] };
+const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const MAPLIBRE = '<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">', MAPLIBRE_JS = '<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>'; // script goes at the end of the page so it does not hold up the first paint
+const crumbs = (...a) => `<nav class="crumbs" aria-label="Breadcrumb">${a.map(([t, h]) => h ? `<a href="${h}">${esc(t)}</a><span>/</span>` : `<span aria-current="page">${esc(t)}</span>`).join("")}</nav>`;
+const cv = (c) => `style="--c:var(--${c})"`;
+// the visible breadcrumb of a page, as structured data
+const trail = (url, body) => {
+  const m = body.match(/<nav class="crumbs"[^>]*>(.*?)<\/nav>/);
+  return m && { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [...m[1].matchAll(/<(?:a href="([^"]+)"|span aria-current="page")>(.*?)<\/(?:a|span)>/g)]
+    .map(([, h, t], i) => ({ "@type": "ListItem", position: i + 1, name: t.replaceAll("&amp;", "&"), item: h ? SITE + h : url })) };
 };
-
-fs.mkdirSync("guide", { recursive: true });
-fs.writeFileSync("guide/index.html", `<!doctype html>
+function doc(path, { title, desc, ld, body, on = "", head = "", tail = "", noindex = false }) {
+  const url = SITE + path, mark = (s) => on ? s.replaceAll(`href="${on}">`, `href="${on}" aria-current="page">`) : s;
+  fs.mkdirSync("." + path, { recursive: true });
+  fs.writeFileSync("." + path + "index.html", `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)}</title>
-<meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${SITE}/guide/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+${noindex ? '<meta name="robots" content="noindex,follow">\n' : ""}<title>${esc(title)}</title>
+${desc ? `<meta name="description" content="${esc(desc)}">\n` : ""}<link rel="canonical" href="${url}">
 <meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${SITE}/guide/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%230d0d0d' stroke-width='8'/><circle cx='50' cy='50' r='8' fill='%230d0d0d'/></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">${JSON.stringify(ld)}</script>
-<style>
-:root { --bg:#fff; --surface:#f7f7f8; --ink:#0d0d0d; --body:#353740; --muted:#6e6e80; --rule:#ececf1;
-  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",sans-serif; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased; }
-a { color:inherit; text-decoration:none; }
-.bar { display:flex; justify-content:space-between; align-items:center; max-width:880px; margin:0 auto; padding:20px 16px; }
-.bar b { font-weight:600; } .bar nav { display:flex; gap:22px; font-size:14px; color:var(--muted); } .bar nav a:hover { color:var(--ink); }
-main { max-width:880px; margin:0 auto; padding:24px 16px 80px; }
-h1 { font-size:clamp(34px,6vw,52px); line-height:1.08; letter-spacing:-.03em; font-weight:600; margin:24px 0 16px; }
-.lede { font-size:19px; color:var(--body); max-width:640px; margin:0 0 28px; }
-ol.stack { list-style:none; padding:0; margin:0 0 56px; border-top:1px solid var(--rule); }
-ol.stack li { border-bottom:1px solid var(--rule); } ol.stack a { display:grid; grid-template-columns:36px 110px 1fr; gap:12px; padding:12px 0; color:var(--body); }
-ol.stack a:hover { background:var(--surface); } ol.stack span { color:var(--muted); } ol.stack b { color:var(--ink); font-weight:600; }
-section { padding:40px 0; border-top:1px solid var(--rule); }
-.kicker { font-size:13px; color:var(--muted); margin:0; letter-spacing:.02em; }
-h2 { font-size:30px; letter-spacing:-.02em; font-weight:600; margin:4px 0 8px; }
-.why { font-size:18px; color:var(--body); margin:0 0 6px; max-width:680px; } .q { color:var(--muted); font-style:italic; margin:0 0 20px; }
-dl { margin:0; display:grid; grid-template-columns:150px 1fr; gap:14px 20px; }
-dt a { font-weight:600; border-bottom:1px solid var(--rule); } dt a:hover { border-color:var(--ink); }
-dd { margin:0; color:var(--body); } .src { display:block; font-size:13px; color:var(--muted); margin-top:2px; }
-.rooms { display:grid; gap:8px; margin:22px 0 0; } .rooms a { display:block; padding:12px 14px; background:var(--surface); border-radius:10px; color:var(--body); }
-.rooms a:hover { background:var(--rule); } .rooms b { color:var(--ink); font-weight:600; margin-right:6px; }
-footer { max-width:880px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:14px; border-top:1px solid var(--rule); }
-@media (max-width:600px) { dl { grid-template-columns:1fr; gap:2px; } dd { margin-bottom:12px; } ol.stack a { grid-template-columns:28px 80px 1fr; } }
-</style>
-</head>
+${desc ? `<meta property="og:description" content="${esc(desc)}">\n` : ""}<meta property="og:url" content="${url}">
+${[ld, trail(url, body)].filter(Boolean).map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>\n`).join("")}${CHROME.head}
+${head}</head>
 <body>
-<header class="bar"><a href="../"><b>CIV FM</b></a><nav><a href="../">Globe</a><a href="../civic/">Civic</a><a href="../about/">About</a></nav></header>
+${mark(CHROME.nav)}
 <main>
-<h1>How the human world works.</h1>
-<p class="lede">If you arrived from outside, an alien or a new mind, this is the order to learn us in. Seven layers, each resting on the one below. Every layer is a station on the CIV FM dial, and every number has a source.</p>
-<ol class="stack">${LAYERS.map(([ch, name, , kind, , q], i) => `
-  <li><a href="#${ch}"><span>${i + 1}</span><b>${name}</b>${kind}. ${esc(q)}</a></li>`).join("")}
-</ol>
-${layerHtml}
+${body}
 </main>
-<footer>Built from the same explanations the globe shows on hover. Open data, sources named at every line. <a href="../llms.txt">llms.txt</a> · <a href="https://civfm-api.boogaav.workers.dev/">Free JSON API</a> · MCP server for AI assistants: <code>https://civfm-api.boogaav.workers.dev/mcp</code></footer>
+${mark(CHROME.foot)}
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
-<script src="../track.js" defer></script>
-</body>
+<script src="/track.js" defer></script>
+${tail}</body>
 </html>
 `);
+}
+
+/* ---------- /world/: the seven layers as a readable page (was /guide/) ---------- */
+const title = "World data: how the human world works · CIV FM";
+const desc = "World data in seven layers: the planet, the species, the settlement, the exchange, the rules, the meaning and the trajectory. What each number measures and where it comes from.";
+doc("/world/", { title, desc, on: "/world/",
+  ld: { "@context": "https://schema.org", "@type": "WebPage", name: title, description: desc, url: `${SITE}/world/`, isPartOf: { "@type": "WebSite", name: "CIV FM", url: SITE },
+    hasPart: LAYERS.map(([ch, name, , kind, why]) => ({ "@type": "WebPageElement", name: `${name}: ${kind}`, description: why, url: `${SITE}/world/#${ch}` })) },
+  body: `<section class="sec stack">${crumbs(["CIV FM", "/"], ["World data"])}
+<div class="eyebrow">Seven layers · every country</div><h1>How the human world works</h1>
+<p class="lead">If you arrived from outside, an alien or a new mind, this is the order to learn us in. Seven layers, each resting on the one below. Every number has a source, and every measure opens on the live globe for any country.</p>
+<div class="wrap"><a class="btn" href="/globe/">Open the live globe</a><a class="btn alt" href="/tools/">Tools</a></div>
+<div class="list" style="max-width:860px">${LAYERS.map(([ch, name, , kind, , q], i) => `<a class="li" style="grid-template-columns:32px 120px 1fr" href="#${ch}"><span class="muted">${i + 1}</span><b>${name}</b><span class="muted">${kind}. ${esc(q)}</span></a>`).join("")}</div></section>
+${LAYERS.map(([ch, name, num, kind, why, q, subs, rooms], i) => `<section class="sec ${i % 2 ? "" : "soft "}stack" id="${ch}">
+<div class="stack" style="--g:8px"><div class="eyebrow">Layer ${i + 1} · ${num} FM · ${kind}</div><h2>${name}</h2><p class="lead">${esc(why)}</p><p style="font-weight:500">“${esc(q)}”</p></div>
+<div class="list">${Object.entries(subs).map(([id, label]) => `<div class="li" style="grid-template-columns:160px minmax(0,1fr) auto;align-items:start"><b>${label}</b><div>${esc(EXPLAIN[`${ch}/${id}`].what)}<div class="p">Source: ${esc(EXPLAIN[`${ch}/${id}`].src)}</div></div><a class="btn alt" href="/globe/?ch=${ch}&amp;sub=${id}" aria-label="${label} on the globe">On the globe</a></div>`).join("")}</div>
+${rooms.length ? `<div class="grid" style="--n:${Math.min(rooms.length, 3)}">${rooms.map(([href, label, d]) => `<a class="tile" href="/${href}"><h3>${label}</h3><p class="small muted">${esc(d)}</p><span class="go">Open →</span></a>`).join("")}</div>` : ""}</section>`).join("\n")}` });
+// the old address keeps working
+fs.writeFileSync("guide/index.html", `<!doctype html><html lang="en"><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="${SITE}/world/"><meta http-equiv="refresh" content="0;url=${SITE}/world/"><p><a href="${SITE}/world/">This page moved to ${SITE}/world/</a></p></html>\n`);
+
+/* ---------- /tools/ ---------- */
+const ROOMS = LAYERS.flatMap(([, name, , , , , , rooms]) => rooms.map((r) => [...r, name]));
+doc("/tools/", { title: "Tools for understanding a country · CIV FM", on: "/tools/",
+  desc: "Free tools for understanding a country: every constitution, who governs and where the money goes, passport power, a survival plan, a relief map and the live globe.",
+  ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "CIV FM tools", url: SITE + "/tools/", hasPart: ROOMS.map(([href, label]) => ({ "@type": "WebPage", name: label, url: `${SITE}/${href}` })) },
+  body: `<section class="sec stack">${crumbs(["CIV FM", "/"], ["Tools"])}<h1>Tools for understanding a place</h1>
+<p class="lead">Each one answers a single question about a country, with its sources. They are free, need no account, and open on any country in the world.</p></section>
+<section class="sec soft stack"><div class="grid" style="--n:3">${ROOMS.map(([href, label, d, layer]) => `<a class="tile" style="min-height:200px;padding:24px" href="/${href}"><span class="eyebrow">${layer}</span><h2>${label}</h2><p class="small muted">${esc(d)}</p><span class="go">Open →</span></a>`).join("")}
+<a class="tile" style="min-height:200px;padding:24px" href="/globe/"><span class="eyebrow">All seven layers</span><h2>Live globe</h2><p class="small muted">Air, water, health, money, governments and beliefs for every country, on one interactive globe.</p><span class="go">Open →</span></a></div></section>
+<section class="sec stack"><div class="between"><h2>For builders</h2></div><div class="grid" style="--n:3">
+<a class="tile" href="https://civfm-api.boogaav.workers.dev/"><h3>API</h3><p class="small muted">Events, countries and sources as JSON. Free, no key.</p><span class="go">Read the docs →</span></a>
+<a class="tile" href="https://civfm-api.boogaav.workers.dev/"><h3>MCP server</h3><p class="small muted">The same data as tools for AI assistants.</p><span class="go">Read the docs →</span></a>
+<a class="tile" href="/embed/"><h3>Embed</h3><p class="small muted">A live events calendar for your own site.</p><span class="go">Get the code →</span></a></div></section>` });
 
 /* ---------- llms.txt ---------- */
 fs.writeFileSync("llms.txt", `# CIV FM
 
 > CIV FM (civ.fm) is a free, open-data globe that explains how the human world works, country by country, in seven layers: Earth (the planet), Body (the species), Home (the settlement), Money (the exchange), State (the rules), Mind (the meaning) and Future (the trajectory). Every figure names its source: World Bank, WHO, Open-Meteo, USGS, NASA, Global Data Lab, Constitute Project, Wikidata, CIA World Factbook and others.
 
-Deep links open any layer for any country: ${SITE}/?ch=<layer>&sub=<section>&c=<ISO3>, for example ${SITE}/?ch=state&sub=tax&c=DEU.
+Deep links open any layer for any country: ${SITE}/globe/?ch=<layer>&sub=<section>&c=<ISO3>, for example ${SITE}/globe/?ch=state&sub=tax&c=DEU.
 
 ## Guide
 
-- [How the human world works](${SITE}/guide/): the seven layers, every section, what it measures and where the data comes from
+- [How the human world works](${SITE}/world/): the seven layers, every section, what it measures and where the data comes from
 
 ## Layers
 ${LAYERS.map(([ch, name, , kind, why, q, subs]) => `
@@ -145,7 +139,7 @@ ${LAYERS.map(([ch, name, , kind, why, q, subs]) => `
 
 ${why} Question it answers: "${q}"
 
-${Object.entries(subs).map(([id, label]) => `- [${label}](${SITE}/?ch=${ch}&sub=${id}): ${EXPLAIN[`${ch}/${id}`].what} Source: ${EXPLAIN[`${ch}/${id}`].src}`).join("\n")}`).join("\n")}
+${Object.entries(subs).map(([id, label]) => `- [${label}](${SITE}/globe/?ch=${ch}&sub=${id}): ${EXPLAIN[`${ch}/${id}`].what} Source: ${EXPLAIN[`${ch}/${id}`].src}`).join("\n")}`).join("\n")}
 
 ## Tools
 
@@ -179,55 +173,90 @@ Free, no key. Every answer names its sources and links back to the globe.
 `);
 
 /* ---------- category hubs: /music/, /sport/ ---------- */
-// the data date, not the clock, so a rebuild without new data changes nothing
-const TODAY = JSON.parse(fs.readFileSync("api/v1/occurrences.json", "utf8")).retrieved;
-const upcoming = (x) => {
-  if (x.kind !== "events") return "";
-  const rows = JSON.parse(fs.readFileSync(x.data.slice(1), "utf8")).filter((e) => e.end >= TODAY);
-  return "<h2><a href=\"" + x.path + "\">" + x.title + "</a></h2><p>" + rows.length + " " + x.plural + " listed, " + rows.filter((e) => e.confirmed).length + " with confirmed dates. Next up:</p><ul>"
-    + rows.slice(0, 6).map((e) => "<li><a href=\"" + x.path + e.slug + "/\">" + e.name + "</a> · " + e.when + " · " + e.city + ", " + e.country + "</li>").join("") + "</ul>";
-};
+await import("./week.js"); // defines civWeek, the renderer the home page also runs in the browser
+const { fmt } = globalThis.civWeek;
+const rowsOf = (x) => x.kind === "events" ? JSON.parse(fs.readFileSync(x.data.slice(1), "utf8")).filter((e) => e.end >= TODAY).map((e) => ({ ...e, path: x.path, sub: x.name })) : [];
+const li = (e, cat) => `<div class="li"><time datetime="${e.start}">${esc(e.when)}</time><div><div class="t"><i class="dot" ${cv(cat)}></i><a href="${e.path}${e.slug}/">${esc(e.name)}</a>${e.confirmed ? "" : '<span class="tag est">Date estimated</span>'}</div><div class="p">${esc(e.city)}, ${esc(e.country)} · ${esc(e.sub)}</div></div><a class="btn alt" href="${e.path}${e.slug}/">Open</a></div>`;
+const erow = (e, cat) => `<a class="erow" href="${e.path}${e.slug}/"><i class="dot" ${cv(cat)}></i><div>${esc(e.name)}<span>${esc(e.when)} · ${esc(e.city)}</span></div></a>`;
 for (const c of LIVE) {
-  const url = SITE + c.path;
-  const ld = { "@context": "https://schema.org", "@type": "CollectionPage", name: c.name + " on CIV FM", url, hasPart: c.subcategories.map((s) => ({ "@type": "WebPage", name: s.name, url: SITE + s.path })) };
-  fs.writeFileSync(c.path.slice(1) + "index.html", [
-    '<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">',
-    "<title>" + c.name + " events around the world in 2027 · CIV FM</title>",
-    '<meta name="description" content="' + (c.about + " " + c.subcategories.map((s) => s.name).join(", ") + " around the world in 2027, each on a globe and a timeline with sourced dates.").slice(0, 290) + '">',
-    '<link rel="canonical" href="' + url + '">', '<meta property="og:title" content="' + c.name + ' · CIV FM">', '<meta property="og:url" content="' + url + '">',
-    '<script type="application/ld+json">' + JSON.stringify(ld) + "</script>",
-    "<style>body{margin:0 auto;max-width:820px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}nav a{margin-right:14px}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 4px}.lead{color:#556;margin:0 0 24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.card{display:block;border:1px solid #e6e6ea;border-radius:10px;padding:16px 18px;text-decoration:none;color:#111}.card:hover,.card:focus-visible{border-color:#111}h2{font-size:20px;margin:30px 0 4px}h2 a{color:#111}ul{padding-left:20px}li{margin:3px 0}.card b{font-size:20px}.card span{display:block;color:#556;font-size:15px;margin-top:4px}footer{margin-top:34px;color:#556;font-size:14px}</style>",
-    "</head>", "<body>",
-    '<nav><a href="/"><b>CIV FM</b></a>' + LIVE.map((x) => '<a href="' + x.path + '">' + x.name + "</a>").join("") + "</nav>",
-    "<h1>" + c.name + "</h1>", '<p class="lead">' + c.about + "</p>",
-    '<div class="cards">' + c.subcategories.map((s) => '<a class="card" href="' + s.path + '"><b>' + s.name + "</b><span>" + s.about + "</span></a>").join("") + "</div>",
-    ...c.subcategories.map(upcoming),
-    '<footer>More sections are on the way. The same list as data: <a href="/api/v1/taxonomy.json">taxonomy.json</a> · <a href="/">CIV FM globe</a></footer>',
-    '<script src="/track.js" defer></script>', "</body>", "</html>", ""].join("\n"));
+  const url = SITE + c.path, all = c.subcategories.flatMap(rowsOf).sort((a, b) => a.start.localeCompare(b.start));
+  doc(c.path, { title: c.name + " events around the world in 2027 · CIV FM", on: "/events/", head: MAPLIBRE + "\n",
+    desc: (c.about + " " + c.subcategories.map((s) => s.name).join(", ") + " around the world in 2027, each on a globe and a timeline with sourced dates.").slice(0, 290),
+    ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: c.name + " on CIV FM", url, hasPart: c.subcategories.map((s) => ({ "@type": "WebPage", name: s.name, url: SITE + s.path })) },
+    body: `<section class="sec split"><div class="stack">${crumbs(["CIV FM", "/"], ["Events", "/events/"], [c.name])}
+<div class="eyebrow"><i class="dot" ${cv(c.id)}></i>${all.length} events listed</div><h1>${c.name} events around the world</h1><p class="lead">${esc(c.about)}</p>
+<div class="wrap scroll">${LIVE.map((x) => `<a class="pill${x.id === c.id ? " on" : ""}" href="${x.path}">${x.name}</a>`).join("")}</div></div>
+<div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p></div></section>
+<section class="sec soft stack"><div class="between"><h2>Sections</h2></div><div class="grid" style="--n:${Math.min(c.subcategories.length, 3)}">${c.subcategories.map((s) => { const r = rowsOf(s);
+  return `<div class="card" style="padding:24px;gap:12px"><h3><a href="${s.path}">${esc(s.title || s.name)}</a></h3><p class="small muted">${esc(s.about)}</p>${s.kind === "events" ? `<div class="cap muted">${r.length} ${s.plural} listed, ${r.filter((e) => e.confirmed).length} with confirmed dates</div><div class="stack" style="--g:8px">${r.slice(0, 3).map((e) => erow(e, c.id)).join("")}</div>` : ""}<a class="small" style="font-weight:500;margin-top:auto" href="${s.path}">Open the globe and timeline →</a></div>`; }).join("")}</div></section>
+${all.length ? `<section class="sec stack"><div class="between"><h2>Next up</h2></div><div class="list">${all.slice(0, 12).map((e) => li(e, c.id)).join("")}</div></section>` : ""}`,
+    tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script>
+<script>{ const m = civMap("map"), today = new Date().toLocaleDateString("en-CA"); fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => m.set(o.results.filter(e => e.category === ${JSON.stringify(c.id)} && e.status === "scheduled" && e.page && e.end >= today))); }</script>\n` });
 }
 
-/* ---------- /events/: every category and subcategory on one page ---------- */
-fs.mkdirSync("events", { recursive: true });
-fs.writeFileSync("events/index.html", [
-  '<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">',
-  "<title>World events calendar by category · CIV FM</title>",
-  '<meta name="description" content="A world events calendar for 2027: music festivals, motorsport, marathons, carnivals, film and fashion weeks, tech conferences and more. Each on a globe and a timeline, with sourced dates.">',
-  '<script type="application/ld+json">' + JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "World events calendar", url: SITE + "/events/", hasPart: LIVE.flatMap((c) => c.subcategories.map((x) => ({ "@type": "WebPage", name: x.title || x.name, url: SITE + x.path }))) }) + "</script>",
-  '<link rel="canonical" href="' + SITE + '/events/">',
-  "<style>body{margin:0 auto;max-width:980px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 4px}h2{font-size:20px;margin:28px 0 10px}h2 a{color:#111;text-decoration:none}.lead{color:#556;margin:0 0 8px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{display:block;border:1px solid #e6e6ea;border-radius:10px;padding:14px 16px;text-decoration:none;color:#111}.card:hover,.card:focus-visible{border-color:#111}.card b{font-size:18px}.card span{display:block;color:#556;font-size:14px;margin-top:4px}footer{margin-top:34px;color:#556;font-size:14px}</style>",
-  "</head>", "<body>", '<nav><a href="/"><b>CIV FM</b></a> · <a href="/calendar/">My calendar</a></nav>',
-  "<h1>What is happening on Earth</h1>", '<p class="lead">Pick a kind of event. Each opens on a globe with a timeline, and every date links to its source.</p>',
-  ...LIVE.map((c) => '<h2><a href="' + c.path + '">' + c.name + '</a></h2><div class="cards">' + c.subcategories.map((x) => '<a class="card" href="' + x.path + '"><b>' + (x.emoji ? x.emoji + " " : "") + x.name + "</b><span>" + x.about + "</span></a>").join("") + "</div>"),
-  ...(fs.existsSync("events/calendars.json") ? ((k) => ['<h2>By month</h2><p>' + k.months.map((p) => '<a href="' + p + '">' + p.split("/")[3][0].toUpperCase() + p.split("/")[3].slice(1) + " 2027</a>").join(" · ") + "</p>",
-    '<h2>By country</h2><p>' + k.countries.map(([n, p]) => '<a href="' + p + '">' + n + "</a>").join(" · ") + "</p>"])(JSON.parse(fs.readFileSync("events/calendars.json", "utf8"))) : []),
-  '<footer>The same list as data: <a href="/api/v1/taxonomy.json">taxonomy.json</a> · <a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a> · <a href="/embed/">Embed a calendar</a> · <a href="/">CIV FM globe</a></footer>',
-  '<script src="/track.js" defer></script>', "</body>", "</html>", ""].join("\n"));
+/* ---------- /events/: search, every kind, months and countries ---------- */
+const byMonth = {}, byCountry = {};
+for (const e of EV) { byMonth[e.start.slice(0, 7)] = (byMonth[e.start.slice(0, 7)] || 0) + 1; byCountry[e.place.countryName] = (byCountry[e.place.countryName] || 0) + 1; }
+const maxMonth = Math.max(1, ...CAL.months.map((p, i) => byMonth["2027-" + String(i + 1).padStart(2, "0")] || 0));
+doc("/events/", { title: "World events calendar by category · CIV FM", on: "/events/",
+  desc: "A world events calendar for 2027: music festivals, motorsport, marathons, carnivals, film and fashion weeks, tech conferences and more. Each on a globe and a timeline, with sourced dates.",
+  ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "World events calendar", url: SITE + "/events/", hasPart: LIVE.flatMap((c) => c.subcategories.map((x) => ({ "@type": "WebPage", name: x.title || x.name, url: SITE + x.path }))) },
+  body: `<section class="sec stack">${crumbs(["CIV FM", "/"], ["Events"])}<h1>What is happening on Earth</h1>
+<p class="lead">${EV.length} events in ${Object.keys(byCountry).length} countries. Pick a kind of event, a month or a country. Each opens on a globe with a timeline, and every date links to its source.</p>
+<input class="search" style="width:100%;max-width:560px;height:56px;border-radius:28px;font-size:16px;padding:0 24px" type="search" id="q" placeholder="Find an event, a city or a country" aria-label="Find an event" aria-controls="hits">
+<div class="list" id="hits" style="max-width:860px" aria-live="polite" hidden></div></section>
+<section class="sec soft stack"><div class="between"><h2>By kind</h2></div><div class="grid" style="--n:3">${LIVE.map((c) => `<div class="card" style="gap:12px;padding:24px"><div class="rowx"><i class="dot" style="--c:var(--${c.id});width:12px;height:12px"></i><h3><a href="${c.path}">${c.name}</a></h3></div><p class="small muted">${esc(c.about)}</p>
+<div class="list">${c.subcategories.map((x) => `<a class="li" style="grid-template-columns:1fr auto;min-height:48px;padding:10px 0" href="${x.path}"><span style="font-weight:500">${esc(x.name)}</span><span class="small muted">${x.kind === "events" ? rowsOf(x).length + " " + x.plural : "by season"} ›</span></a>`).join("")}</div></div>`).join("")}</div></section>
+${CAL.months.length ? `<section class="sec stack"><div class="between"><h2>By month</h2></div><div class="bars">${CAL.months.map((p) => { const i = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"].indexOf(p.split("/")[3]), n = byMonth["2027-" + String(i + 1).padStart(2, "0")] || 0;
+  return `<a href="${p}" title="${n} events start in ${MON[i]} 2027"><span>${n}</span><i style="height:${Math.round(n / maxMonth * 80)}%"></i>${MON[i]}</a>`; }).join("")}</div><p class="cap muted">Events starting each month of 2027. Each month has its own page.</p></section>
+<section class="sec line stack" id="countries"><div class="between"><h2>By country</h2></div><div class="wrap">${CAL.countries.map(([n, p]) => `<a class="pill" href="${p}">${esc(n)} <b>${byCountry[n] || ""}</b></a>`).join("")}</div></section>` : ""}`,
+  tail: `<script src="/week.js"></script>
+<script>{ const q = document.getElementById("q"), hits = document.getElementById("hits"), esc = s => String(s).replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";"); let all;
+const show = async () => { const v = q.value.trim().toLowerCase(); hits.hidden = !v; if (!v) return;
+  all ??= (await fetch("/api/v1/occurrences.json").then(r => r.json())).results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start));
+  const r = all.filter(e => (e.name + " " + e.place.name + " " + e.place.countryName).toLowerCase().includes(v)).slice(0, 12);
+  hits.innerHTML = r.map(e => \`<div class="li"><time>\${civWeek.fmt(e.start, e.end)} \${e.end.slice(0, 4)}</time><div><div class="t"><i class="dot" style="--c:var(--\${e.category})"></i><a href="\${e.page.replace("https://civ.fm", "")}">\${esc(e.name)}</a></div><div class="p">\${esc(e.place.name)}, \${esc(e.place.countryName)}</div></div><a class="btn alt" href="\${e.page.replace("https://civ.fm", "")}">Open</a></div>\`).join("") || '<p class="muted" style="padding:16px 0">No events match. Try a city or a country.</p>'; };
+q.value = new URLSearchParams(location.search).get("q") || ""; q.addEventListener("input", show); show(); }</script>\n` });
+
+/* ---------- /calendar/: the visitor's saved events and account (drawn by account.js) ---------- */
+doc("/calendar/", { title: "My calendar · CIV FM", noindex: true, on: "/calendar/",
+  body: `<section class="sec stack" style="max-width:920px;margin:0 auto"><h1>My calendar</h1>
+<div id="mycal" class="stack" aria-live="polite"><noscript>This page needs JavaScript to show your saved events.</noscript></div>
+<p class="small muted">Signing in stores your Google name and email address with the events you save, so we can show your calendar and email you invitations. Nothing else is read from your Google account. You can delete it all here at any time.</p></section>`,
+  tail: '<script src="/account.js"></script>\n' });
+
+/* ---------- /: this week on Earth ---------- */
+const TAXMIN = LIVE.map((c) => ({ id: c.id, name: c.name, subcategories: c.subcategories.map((s) => ({ id: s.id, name: s.name })) }));
+const wk = globalThis.civWeek.render(EV, TAXMIN, CAL, { off: 0, day: TODAY, cat: "" }, TODAY);
+doc("/", { title: "Events around the world this week: map and calendar · CIV FM",
+  desc: "What is happening in the world this week: festivals, sport, carnivals and conferences on a globe and day by day, with sourced dates.",
+  ld: { "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", name: "CIV FM", url: SITE + "/", description: "What is happening on Earth this week, and how the human world works, country by country.",
+    potentialAction: { "@type": "SearchAction", target: SITE + "/events/?q={search_term_string}", "query-input": "required name=search_term_string" } },
+    { "@type": "Organization", name: "CIV FM", url: SITE + "/", logo: SITE + "/favicon.svg" },
+    { "@type": "ItemList", name: "Next events around the world", itemListElement: EV.filter((e) => e.end >= TODAY).slice(0, 10).map((e, i) => ({ "@type": "ListItem", position: i + 1, name: e.name, url: e.page })) }] },
+  // links made for the globe before it moved (?ch=state&c=UKR) still open it
+  head: `<script>if (/[?&](ch|sub|c|locality)=/.test(location.search)) location.replace("/globe/" + location.search + location.hash);</script>\n${MAPLIBRE}\n`,
+  body: `<section class="sec split"><div class="stack" id="w-hero" style="--g:28px">${wk.hero}</div>
+<div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p></div></section>
+<div id="w-rest">${wk.rest}</div>
+${CAL.months.length ? `<section class="sec line stack"><div class="between"><h2>Plan ahead</h2><a class="small" style="font-weight:500" href="/events/">All events →</a></div><div class="wrap">${CAL.months.map((p) => `<a class="pill" href="${p}">${p.split("/")[3][0].toUpperCase() + p.split("/")[3].slice(1)} 2027</a>`).join("")}</div></section>` : ""}
+<section class="sec soft stack"><div class="between"><h2>Explore by what you love</h2></div><div class="grid" style="--n:${LIVE.length};--g:12px">${LIVE.map((c) => `<a class="tile" href="${c.path}"><i class="dot" style="--c:var(--${c.id});width:12px;height:12px"></i><h3>${c.name}</h3><span class="cap muted">${c.subcategories.map((s) => esc(s.name)).join(" · ")}</span><span class="go">Open →</span></a>`).join("")}</div></section>
+<section class="sec stack"><div class="between"><h2>How the human world works</h2><a class="small" style="font-weight:500" href="/world/">World data →</a></div>
+<p class="lead">Beyond the calendar, CIV FM explains every country in seven layers, each with its sources: ${LAYERS.map(([, name, , kind]) => `${name} (${kind.toLowerCase()})`).join(", ")}.</p>
+<div class="wrap"><a class="pill" href="/world/">World data →</a><a class="pill" href="/globe/">Live globe →</a>${ROOMS.map(([href, label]) => `<a class="pill" href="/${href}">${label} →</a>`).join("")}</div></section>`,
+  tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script><script src="/account.js"></script>
+<script>{ const TAX = ${JSON.stringify(TAXMIN)}, CAL = ${JSON.stringify(CAL)}, today = new Date().toLocaleDateString("en-CA"), S = { off: 0, day: today, cat: "" }, m = civMap("map"); let ev = [];
+const draw = () => { const w = civWeek.render(ev, TAX, CAL, S, today); document.getElementById("w-hero").innerHTML = w.hero; document.getElementById("w-rest").innerHTML = w.rest; m.set(w.shown); window.civBind && civBind(document.getElementById("w-rest")); };
+document.addEventListener("click", e => { const t = e.target.closest("[data-day],[data-cat],[data-off]"); if (!t) return; const d = t.dataset;
+  if ("day" in d) S.day = S.day === d.day ? "" : d.day; if ("cat" in d) S.cat = d.cat; if ("off" in d) { S.off = +d.off ? S.off + +d.off : 0; S.day = S.off ? "" : today; } draw(); });
+fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => { ev = o.results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start)); draw(); }); }</script>\n` });
 
 /* ---------- sitemap.xml + robots.txt ---------- */
-const pages = ["", "guide/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/"];
+const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/"];
+const dated = new Set(["", "events/", ...LIVE.map((c) => c.path.slice(1))]); // pages rebuilt from the event data
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${policy.sitemap(pages).map((p) => `  <url><loc>${SITE}/${p}</loc></url>`).join("\n")}
+${policy.sitemap(pages).map((p) => `  <url><loc>${SITE}/${p}</loc>${dated.has(p) ? `<lastmod>${TODAY}</lastmod>` : ""}</url>`).join("\n")}
 </urlset>
 `);
 // shortcut: blanket allow, AI crawlers included on purpose (we want to be cited); /projects/ stays out
@@ -239,4 +268,4 @@ Sitemap: ${SITE}/sitemap.xml
 ${LIVE.flatMap((c) => c.subcategories.filter((x) => x.kind === "events").map((x) => "Sitemap: " + SITE + x.path + "sitemap.xml")).join("\n")}
 Sitemap: ${SITE}/events/sitemap.xml
 `);
-console.log("guide/index.html, llms.txt, sitemap.xml, robots.txt");
+console.log("home, world, tools, events, category hubs, calendar, llms.txt, sitemap.xml, robots.txt");

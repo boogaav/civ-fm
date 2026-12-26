@@ -29,7 +29,9 @@
   }
 
   // ---- event pages ----
-  for (const btn of document.querySelectorAll("button[data-event]")) {
+  let mine;   // one /v1/me lookup shared by every button on the page
+  const bind = btn => {
+    if (btn.dataset.bound) return; btn.dataset.bound = "1";
     const note = btn.parentElement.querySelector(".cal-note"), slot = btn.parentElement.querySelector(".cal-slot");
     const say = html => { note.innerHTML = html; };
     const done = r => {
@@ -37,7 +39,7 @@
       say((r.first ? "Your CIV FM calendar is ready. " : "") + (r.emailed ? "We emailed the invitation to " + esc(r.email) + ". " : "") + '<a href="/calendar/">Open my calendar →</a>');
     };
     const save = async () => done(await call("/v1/me/events/" + btn.dataset.event, "PUT"));
-    if (session()) call("/v1/me").then(me => me.events.some(o => o.slug === btn.dataset.event) && done({})).catch(() => {});
+    if (session()) (mine ??= call("/v1/me")).then(me => me.events.some(o => o.slug === btn.dataset.event) && done({})).catch(() => {});
     btn.onclick = async () => {
       if (btn.dataset.saved) return void (location.href = "/calendar/");
       btn.disabled = true;
@@ -51,7 +53,9 @@
       }
       btn.disabled = false;
     };
-  }
+  };
+  // pages that draw event cards after load (the home page) call this on the new markup
+  (window.civBind = root => root.querySelectorAll("button[data-event]").forEach(bind))(document);
 
   // ---- /calendar/ ----
   const box = document.getElementById("mycal");
@@ -59,13 +63,14 @@
   const fmt = new Intl.DateTimeFormat("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"});
   function show(me) {
     const feed = API + me.feed;
-    box.innerHTML = `<p class="who">${esc(me.name || me.email)} · ${esc(me.email)} · <button id="out" class="link">Sign out</button></p>` +
-      (me.events.length ? "<ol>" + me.events.map(o => `<li><time>${esc(fmt.formatRange(new Date(o.start), new Date(o.end)))}</time><div><a href="${esc(o.page || o.officialUrl || "#")}"><b>${esc(o.name)}</b></a>${o.status === "cancelled" ? ' <b class="tag bad">Cancelled</b>' : o.certainty === "confirmed" ? "" : ' <b class="tag">Dates not confirmed</b>'}<span>${esc(o.place.name)}, ${esc(o.place.countryName)}</span></div><button class="link" data-rm="${esc(o.id)}" aria-label="Remove ${esc(o.name)}">Remove</button></li>`).join("") + "</ol>"
-        : '<p>Nothing saved yet. <a href="/events/">Browse events</a> and press “Add to my calendar”.</p>') +
-      `<h2>See it in your own calendar app</h2><p>Subscribe once and saved events appear in Google Calendar, Apple Calendar or Outlook, and stay up to date.</p>
-<p><a class="cta" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent(feed.replace("https:", "webcal:"))}" target="_blank" rel="noopener">Add to Google Calendar</a> <a class="cta alt" href="${esc(feed.replace("https:", "webcal:"))}">Apple or Outlook</a></p>
-<p class="small">Private link, anyone who has it can see your saved events: <code>${esc(feed)}</code></p>
-<p class="small"><button id="forget" class="link">Delete my calendar and account</button></p>`;
+    const row = (t, d, ctl) => `<div class="li" style="grid-template-columns:1fr auto"><div><div class="t">${t}</div><div class="p">${d}</div></div>${ctl}</div>`;
+    box.innerHTML = `<p class="lead">${esc(me.name || me.email)} · ${me.events.length} event${me.events.length === 1 ? "" : "s"} saved</p>` +
+      (me.events.length ? '<div class="list">' + me.events.map(o => `<div class="li"><time>${esc(fmt.formatRange(new Date(o.start), new Date(o.end)))}</time><div><div class="t"><a href="${esc(o.page || o.officialUrl || "#")}">${esc(o.name)}</a>${o.status === "cancelled" ? '<span class="tag bad">Cancelled</span>' : o.certainty === "confirmed" ? "" : '<span class="tag est">Dates not confirmed</span>'}</div><div class="p">${esc(o.place.name)}, ${esc(o.place.countryName)}</div></div><button class="btn alt" data-rm="${esc(o.id)}" aria-label="Remove ${esc(o.name)}">Remove</button></div>`).join("") + "</div>"
+        : '<div class="card" style="padding:24px;background:var(--soft);border:0"><h3>Nothing saved yet.</h3><p class="small muted">Press “Add to calendar” on any event and it lands here.</p><div class="acts"><a class="btn" href="/">See this week</a><a class="btn alt" href="/events/">Browse events</a></div></div>') +
+      `<div class="card" style="padding:24px;gap:12px"><h2>See it in your own calendar app</h2><p class="muted">Subscribe once and saved events appear in Google Calendar, Apple Calendar or Outlook, and stay up to date.</p>
+<div class="acts"><a class="btn" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent(feed.replace("https:", "webcal:"))}" target="_blank" rel="noopener">Add to Google Calendar</a><a class="btn alt" href="${esc(feed.replace("https:", "webcal:"))}">Apple or Outlook</a></div>
+<p class="cap muted">Private link, anyone who has it can see your saved events: <code style="word-break:break-all">${esc(feed)}</code></p></div>
+<div class="stack" style="--g:8px"><h2>Account</h2><div class="list">${row(esc(me.name || "Signed in"), esc(me.email) + " · signed in with Google", '<button id="out" class="btn alt">Sign out</button>')}${row("Delete my calendar and account", "Removes your name, email address and every saved event. This cannot be undone.", '<button id="forget" class="btn danger">Delete</button>')}</div></div>`;
     box.querySelectorAll("[data-rm]").forEach(b => b.onclick = async () => show(await call("/v1/me/events/" + b.dataset.rm, "DELETE")));
     document.getElementById("out").onclick = async () => { await call("/v1/auth/session", "DELETE").catch(() => {}); localStorage.removeItem(KEY); start(); };
     document.getElementById("forget").onclick = async () => { if (confirm("Delete your saved events and account? This cannot be undone.")) { await call("/v1/me", "DELETE"); localStorage.removeItem(KEY); start(); } };
@@ -74,7 +79,7 @@
     try {
       if (session()) return show(await call("/v1/me"));
     } catch (e) { if (e.status !== 401) return void (box.textContent = e.message); }
-    box.innerHTML = '<p>Sign in to see the events you saved.</p><div id="gsi"></div><p class="small" id="msg"></p>';
+    box.innerHTML = '<div class="card" style="padding:24px;gap:12px;background:var(--soft);border:0"><h3>Sign in to see the events you saved.</h3><div id="gsi"></div><p class="small muted" id="msg"></p></div>';
     signIn(document.getElementById("gsi")).then(show, e => { document.getElementById("msg").textContent = e.status === 503 ? "Accounts are coming soon." : e.message; });
   }
   start();

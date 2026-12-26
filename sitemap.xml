@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://civ.fm/</loc></url>
-  <url><loc>https://civ.fm/guide/</loc></url>
+  <url><loc>https://civ.fm/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://civ.fm/world/</loc></url>
+  <url><loc>https://civ.fm/globe/</loc></url>
+  <url><loc>https://civ.fm/tools/</loc></url>
   <url><loc>https://civ.fm/civic/</loc></url>
   <url><loc>https://civ.fm/civic/atlas/</loc></url>
   <url><loc>https://civ.fm/civic/compare/</loc></url>
@@ -11,14 +13,14 @@
   <url><loc>https://civ.fm/relief/</loc></url>
   <url><loc>https://civ.fm/plan/</loc></url>
   <url><loc>https://civ.fm/gov/</loc></url>
-  <url><loc>https://civ.fm/events/</loc></url>
-  <url><loc>https://civ.fm/music/</loc></url>
-  <url><loc>https://civ.fm/sport/</loc></url>
+  <url><loc>https://civ.fm/events/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://civ.fm/music/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://civ.fm/sport/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://civ.fm/sport/kitesurfing/</loc></url>
-  <url><loc>https://civ.fm/celebrations/</loc></url>
-  <url><loc>https://civ.fm/arts/</loc></url>
-  <url><loc>https://civ.fm/food/</loc></url>
-  <url><loc>https://civ.fm/tech/</loc></url>
-  <url><loc>https://civ.fm/gatherings/</loc></url>
+  <url><loc>https://civ.fm/celebrations/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://civ.fm/arts/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://civ.fm/food/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://civ.fm/tech/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://civ.fm/gatherings/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://civ.fm/about/</loc></url>
 </urlset>

@@ -21,16 +21,16 @@ test('sitemap routes resolve to distinct local pages allowed by current crawl ru
       assert.ok(!url.pathname.startsWith(prefix), loc);
     return url.pathname;
   });
-  assert.ok(paths.includes('/') && paths.includes('/guide/'));
+  assert.ok(paths.includes('/') && paths.includes('/world/'));
   assert.equal(new Set(paths).size, paths.length);
 });
 
-test('guide has a matching canonical and machine-readable WebPage', () => {
-  const guide = read('guide/index.html');
-  assert.ok(guide.includes('rel="canonical" href="https://civ.fm/guide/"'));
+test('world data page has a matching canonical and machine-readable WebPage', () => {
+  const guide = read('world/index.html');
+  assert.ok(guide.includes('rel="canonical" href="https://civ.fm/world/"'));
   const data = JSON.parse(guide.match(/application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   assert.equal(data['@type'], 'WebPage');
-  assert.equal(data.url, 'https://civ.fm/guide/');
+  assert.equal(data.url, 'https://civ.fm/world/');
 });
 
 test('REST index and indicator catalogue work offline', async () => {
