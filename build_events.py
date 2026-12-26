@@ -199,12 +199,12 @@ def page(r):
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>{esc(r['city'])}, {esc(cname)}</h3><div id="map" class="map small"></div><p class="cap muted">Other {NS} in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page={P}/{r['slug']}/" rel="nofollow">Tell us</a></div>
 {f'<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div>' + ''.join(erow(x) for x in clash[:5]) + '</div>' if clash else ''}
-<div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small"><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><br><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><br><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><br><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small"><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><br><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><br><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><br><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest {NS}</h2><div class="list">{''.join(li(x, f" · {km(r, x):,.0f} km away") for x in near)}</div></section>
 {f'<section class="sec stack"><h2>More {NS} in {esc(cname)}</h2><div class="list">' + ''.join(li(x) for x in same_country) + '</div></section>' if same_country else ''}
 <section class="sec line stack"><h2>Questions</h2>
-<div class="faq">{''.join(f'<div><h3>{esc(q)}</h3><p>{esc(a)}</p></div>' for q, a in faq)}</div></section>
+<div class="faq">{''.join(f'<details name="faq"><summary><h3>{esc(q)}</h3></summary><p>{esc(a)}</p></details>' for q, a in faq)}</div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
@@ -274,9 +274,9 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 </section>
 <section class="sec stack"><h2>Questions</h2>
 <div class="faq">
-<div><h3>What is the biggest {TL1} in this list?</h3><p>{(lambda b: f"By daily capacity, {b['name']} in {b['city']}, {b['country']}, with about {b['capacity']:,} people a day." if b else "Capacity figures are not available.")(max((r for r in live if r.get('capacity')), key=lambda r: r['capacity'], default=None))}</p></div>
-<div><h3>Which month has the most {NS}?</h3><p>{(lambda m: f"{dt.date(2000, m[0], 1).strftime('%B')}, with {m[1]} of the {len(live)} {NS} starting that month.")(max(((mm, sum(r['_s'].month == mm for r in live)) for mm in range(1, 13)), key=lambda x: x[1]))}</p></div>
-<div><h3>How reliable are the dates?</h3><p>Dates marked confirmed were announced by the organiser and checked on {TODAY.isoformat()}. Estimated dates follow each {N}'s usual weekend and change once the organiser announces them. Each {N} page links to its source.</p></div>
+<details name="faq"><summary><h3>What is the biggest {TL1} in this list?</h3></summary><p>{(lambda b: f"By daily capacity, {b['name']} in {b['city']}, {b['country']}, with about {b['capacity']:,} people a day." if b else "Capacity figures are not available.")(max((r for r in live if r.get('capacity')), key=lambda r: r['capacity'], default=None))}</p></details>
+<details name="faq"><summary><h3>Which month has the most {NS}?</h3></summary><p>{(lambda m: f"{dt.date(2000, m[0], 1).strftime('%B')}, with {m[1]} of the {len(live)} {NS} starting that month.")(max(((mm, sum(r['_s'].month == mm for r in live)) for mm in range(1, 13)), key=lambda x: x[1]))}</p></details>
+<details name="faq"><summary><h3>How reliable are the dates?</h3></summary><p>Dates marked confirmed were announced by the organiser and checked on {TODAY.isoformat()}. Estimated dates follow each {N}'s usual weekend and change once the organiser announces them. Each {N} page links to its source.</p></details>
 </div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>

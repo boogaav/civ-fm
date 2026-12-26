@@ -55,7 +55,7 @@ def page(path, title, h1, answer, rows, faq, more, crumb):
 <p class="cap muted">Dates checked {data["retrieved"]}. Each event page links to the source of its dates. Dates marked "not confirmed" are projected from past editions.</p></section>
 <section class="sec line stack" style="--g:40px">{body}</section>
 <section class="sec soft stack"><h2>Questions</h2>
-<div class="faq">{"".join(f"<div><h3>{esc(q)}</h3><p>{esc(a)}</p></div>" for q, a in faq)}</div></section>
+<div class="faq">{"".join(f"<details name='faq'><summary><h3>{esc(q)}</h3></summary><p>{esc(a)}</p></details>" for q, a in faq)}</div></section>
 <section class="sec stack"><h2>More calendars</h2>
 <div class="wrap">{more}</div>
 <p class="small muted prose">The same list as data: <a href="https://civfm-api.boogaav.workers.dev/v1/occurrences">API</a> · <a href="/events/">All categories</a></p></section>

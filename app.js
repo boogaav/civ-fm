@@ -21,9 +21,15 @@ const state = {
 
 /* ---------------- map ---------------- */
 
+const BASEMAP = {
+  night: "https://basemaps.cartocdn.com/gl/dark-matter-nolabels-gl-style/style.json",
+  day: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json",
+};
+const isDay = () => document.documentElement.dataset.theme === "day";
+const startMode = isDay() ? "day" : "night";
 const map = new maplibregl.Map({
   container: "map",
-  style: "https://basemaps.cartocdn.com/gl/dark-matter-nolabels-gl-style/style.json",
+  style: BASEMAP[startMode],
   center: [10, 20],
   zoom: 1.6,
   attributionControl: { compact: true },
@@ -125,12 +131,7 @@ $("#btn-borders").addEventListener("click", () => {
 // Day repaints the dark basemap with Carto Positron's colours: both styles
 // share the same layer ids, so only paint changes and every data layer stays.
 
-const BASEMAP = {
-  night: "https://basemaps.cartocdn.com/gl/dark-matter-nolabels-gl-style/style.json",
-  day: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json",
-};
 const basemapPaint = {};
-const isDay = () => document.documentElement.dataset.theme === "day";
 
 // Data palettes use near-black greys for "no data" and neutral values; by day
 // those read as holes, so every colour headed for the map passes through here.
@@ -154,9 +155,11 @@ async function applyTheme() {
   const day = isDay(), btn = $("#btn-theme");
   btn.classList.toggle("on", day);
   btn.setAttribute("aria-pressed", String(day));
-  // the page loads Night's basemap, so a Night visitor needs no repaint
-  if (!day && !basemapPaint.day) return;
+  // a light planet needs a lighter night side
+  if (map.getLayer("terminator-fill")) map.setPaintProperty("terminator-fill", "fill-opacity", day ? 0.16 : 0.4);
   const mode = day ? "day" : "night";
+  // the page loads with this mode's basemap, so nothing to repaint until the first switch
+  if (mode === startMode && !Object.keys(basemapPaint).length) return;
   try {
     basemapPaint[mode] ||= (await (await fetch(BASEMAP[mode])).json()).layers;
   } catch (e) { return; } // basemap stays as is; the panels have already switched
@@ -1618,8 +1621,8 @@ async function hereParties(el) {
   }).join("");
   el.innerHTML =
     `<div class="readouts">` +
-    `<div class="ro wide"><span class="k">${rEsc(rec.house)} · ${rec.total} seats${rec.date ? ` · elected ${rEsc(rec.date)}` : ""}</span>` +
-    (lead ? `<span class="val" style="font-size:15px">${rEsc(lead.name)} leads the government with ${lead.pct}% of seats</span>` : `<span class="sub">Seats by party, largest first</span>`) +
+    `<div class="ro wide"><span class="k">${rEsc(rec.house)} · ${rec.ok ? `${rec.total} seats` : "party list incomplete or covering two houses"}${rec.date ? ` · elected ${rEsc(rec.date)}` : ""}</span>` +
+    (lead && rec.ok ? `<span class="val" style="font-size:15px">${rEsc(lead.name)} leads the government with ${lead.pct}% of seats</span>` : `<span class="sub">Seats by party, largest first</span>`) +
     `<ul class="parties">${rows}</ul>` +
     `<div class="psrc">${rec.src === "factbook" ? "CIA World Factbook, public domain" : "English Wikipedia infobox, CC BY-SA"} · logos and colours: Wikidata and Wikimedia Commons · share of the lower or single house, not of cabinet posts</div>` +
     `</div>`;
@@ -2223,7 +2226,7 @@ const CHANNELS = {
            p?.risk != null ? (p.risk < 3.5 ? "good" : p.risk < 5 ? "warn" : "bad") : "", p?.cls ? `${p.cls} · rank ${p.rank} of 191` : "not scored") +
         ro("Emergency", p?.n?.length ? p.n.slice(0, 3).join(" · ") : "112", "", "phone numbers") +
         top.map(([k, s]) => ro(NAMES[k], `${s.toFixed(1)}<small>/10</small>`, s < 3.5 ? "good" : s < 6.5 ? "warn" : "bad", "hazard score")).join("") +
-        `</div><a class="here-link" href="plan/#${c.cca3}">Survival plan for ${c.name.common} ↗</a>`;
+        `</div><a class="here-link" href="plan/#${c.cca3}">Stay safe in ${c.name.common} ↗</a>`;
     },
   },
 
@@ -2272,7 +2275,7 @@ const CHANNELS = {
 
   earth: {
     num: "88.0", name: "Earth",
-    rooms: [{ href: "plan/", label: "Survival plan" }],
+    rooms: [{ href: "plan/", label: "Stay safe" }],
     q: "Can I breathe, is the ground safe, can I drink?",
     subs: [
       { id: "air", label: "Air" },
@@ -2499,7 +2502,7 @@ const CHANNELS = {
 
   state: {
     num: "100.5", name: "State",
-    rooms: [{ href: "civic/", label: "Civic" }, { href: "passport/", label: "Two passports" }],
+    rooms: [{ href: "country/", label: "Countries" }, { href: "civic/", label: "Constitutions" }, { href: "passport/", label: "Two passports" }],
     q: "Who governs here, by what rules, and when do people vote?",
     subs: [
       { id: "system", label: "System" },
