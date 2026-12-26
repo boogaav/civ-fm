@@ -1,64 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What unites constitutions — CIV FM</title>
+<title>What the world's constitutions share · CIV FM</title>
+<meta name="description" content="186 constitutions in force, 387 topics: what nearly every constitution guarantees, what is rare, and which constitutions resemble each other.">
 <link rel="canonical" href="https://civ.fm/civic/compare/">
-<meta property="og:title" content="What unites constitutions — CIV FM">
+<meta property="og:title" content="What the world's constitutions share · CIV FM">
 <meta property="og:description" content="186 constitutions in force, 387 topics: what nearly every constitution guarantees, what is rare, and which constitutions resemble each other.">
 <meta property="og:url" content="https://civ.fm/civic/compare/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "What unites constitutions — CIV FM", "url": "https://civ.fm/civic/compare/", "description": "186 constitutions in force, 387 topics: what nearly every constitution guarantees, what is rare, and which constitutions resemble each other."}</script>
-<meta name="description" content="186 constitutions in force, 387 topics: what nearly every constitution guarantees, what is rare, and which constitutions resemble each other.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "What the world's constitutions share · CIV FM", "url": "https://civ.fm/civic/compare/", "description": "186 constitutions in force, 387 topics: what nearly every constitution guarantees, what is rare, and which constitutions resemble each other."}</script>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+<!--head--><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ds.css"><!--/head-->
 <style>
-:root {
-  --space:#ffffff; --glass:rgba(255,255,255,.88); --glass-2:#f7f7f8; --hairline:#ececf1;
-  --ink:#0d0d0d; --muted:#6e6e80; --faint:#acacbe; --accent:#0d0d0d; --ok:#10a37f; --warn:#c2410c; --bad:#d70015;
-  --font:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue","Segoe UI",sans-serif;
-}
-* { box-sizing:border-box; }
-body { margin:0; background:var(--space); color:var(--ink); font-family:var(--font); font-size:14px; line-height:1.5; -webkit-font-smoothing:antialiased; }
-header { position:sticky; top:0; z-index:10; display:flex; align-items:center; gap:14px; padding:12px 24px; background:var(--glass); border-bottom:1px solid var(--hairline); backdrop-filter:blur(24px) saturate(1.4); -webkit-backdrop-filter:blur(24px) saturate(1.4); }
-.brand { font-size:17px; font-weight:700; letter-spacing:-.02em; color:var(--ink); text-decoration:none; }
-header a.lnk { font-size:12.5px; font-weight:500; color:var(--accent); text-decoration:none; }
-.spacer { flex:1; }
-main { max-width:1180px; margin:0 auto; padding:28px 24px 80px; }
-h1 { font-size:28px; letter-spacing:-.02em; line-height:1.15; margin:0 0 8px; }
-.lead { color:var(--muted); font-size:14.5px; max-width:70ch; margin:0 0 10px; }
+.pill{min-height:0;box-shadow:none}
 .stats { display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 28px; }
-.stat { background:var(--glass-2); border:1px solid var(--hairline); border-radius:12px; padding:10px 14px; min-width:150px; }
+.stat { background:var(--glass-2); border:0; box-shadow:var(--lift); border-radius:12px; padding:10px 14px; min-width:150px; }
 .stat b { display:block; font-size:22px; font-weight:600; letter-spacing:-.01em; }
 .stat span { font-size:11.5px; color:var(--muted); }
-h2 { font-size:18px; letter-spacing:-.01em; margin:34px 0 4px; }
 .sub { color:var(--muted); font-size:13px; margin:0 0 14px; max-width:70ch; }
 .grid2 { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:24px; align-items:start; }
 @media (max-width:860px){ .grid2 { grid-template-columns:1fr; } }
-.panel { background:var(--glass-2); border:1px solid var(--hairline); border-radius:14px; padding:14px 16px; }
+.panel { background:var(--glass-2); border:0; box-shadow:var(--lift); border-radius:14px; padding:14px 16px; }
 .chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
 .chips button, .seg button { appearance:none; font-family:var(--font); font-size:12px; font-weight:600; color:var(--muted); background:var(--glass-2); border:1px solid var(--hairline); border-radius:999px; padding:4px 10px; cursor:pointer; }
-.chips button.on, .seg button.on { background:rgba(10,132,255,.18); color:var(--ink); border-color:rgba(10,132,255,.4); }
-input[type=search] { appearance:none; width:100%; font-family:var(--font); font-size:13px; color:var(--ink); background:var(--glass-2); border:1px solid var(--hairline); border-radius:9px; padding:7px 10px; margin-bottom:10px; }
-.bars { list-style:none; margin:0; padding:0; max-height:560px; overflow-y:auto; }
-.bars li { display:grid; grid-template-columns:minmax(0,1fr) 150px 44px; gap:10px; align-items:center; padding:5px 6px; border-radius:8px; cursor:pointer; font-size:13px; }
-.bars li:hover { background:var(--glass-2); }
-.bars li.on { background:rgba(10,132,255,.14); }
-.bars .l { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-.bars .l small { color:var(--faint); margin-left:6px; }
-.bars .b { height:7px; background:rgba(0,0,0,.04); border-radius:4px; overflow:hidden; }
-.bars .b i { display:block; height:100%; border-radius:4px; background:var(--accent); }
-.bars .b.u i { background:var(--ok); }
-.bars .p { text-align:right; font-variant-numeric:tabular-nums; color:var(--muted); }
+.chips button.on, .seg button.on { background:rgba(13,13,13,0.08); color:var(--ink); border-color:rgba(13,13,13,0.18); }
+.panel input[type=search]{width:100%;margin-bottom:12px}
+.tbars { list-style:none; margin:0; padding:0; max-height:560px; overflow-y:auto; }
+.tbars li { display:grid; grid-template-columns:minmax(0,1fr) 150px 44px; gap:10px; align-items:center; padding:5px 6px; border-radius:8px; cursor:pointer; font-size:13px; }
+.tbars li:hover { background:var(--glass-2); }
+.tbars li.on { background:rgba(13,13,13,0.06); }
+.tbars .l { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.tbars .l small { color:var(--faint); margin-left:6px; }
+.tbars .b { height:7px; background:rgba(0,0,0,.04); border-radius:4px; overflow:hidden; }
+.tbars .b i { display:block; height:100%; border-radius:4px; background:var(--accent); }
+.tbars .b.u i { background:var(--ok); }
+.tbars .p { text-align:right; font-variant-numeric:tabular-nums; color:var(--muted); }
 .detail h3 { font-size:16px; margin:0 0 4px; }
 .detail .desc { color:var(--muted); font-size:13px; margin:0 0 12px; }
-.tiles { display:grid; grid-template-columns:repeat(auto-fill, minmax(26px, 1fr)); gap:3px; margin:8px 0 12px; }
-.tile { aspect-ratio:1; border-radius:4px; background:rgba(0,0,0,.04); display:grid; place-items:center; font-size:9px; color:var(--faint); cursor:pointer; }
-.tile.in { background:rgba(10,132,255,.55); color:var(--ink); }
-.tile.sel { outline:2px solid var(--warn); }
+.cells { display:grid; grid-template-columns:repeat(auto-fill, minmax(26px, 1fr)); gap:3px; margin:8px 0 12px; }
+.cell { aspect-ratio:1; border-radius:4px; background:rgba(0,0,0,.04); display:grid; place-items:center; font-size:9px; color:var(--faint); cursor:pointer; }
+.cell.in { background:rgba(13,13,13,0.25); color:var(--ink); }
+.cell.sel { outline:2px solid var(--warn); }
 .quotes { display:flex; flex-direction:column; gap:8px; }
-.quote { background:var(--glass-2); border:1px solid var(--hairline); border-radius:10px; padding:9px 11px; font-size:12.5px; }
+.quote { background:var(--glass-2); border:0; box-shadow:var(--lift); border-radius:10px; padding:9px 11px; font-size:12.5px; }
 .quote b { display:block; font-size:11px; color:var(--accent); margin-bottom:3px; font-weight:600; }
 .quote a { color:var(--faint); font-size:11px; text-decoration:none; margin-left:6px; }
 .quote p { margin:0; color:var(--ink); line-height:1.45; }
@@ -69,7 +59,7 @@ input[type=search] { appearance:none; width:100%; font-family:var(--font); font-
 .sib .y { color:var(--ok); } .sib .n { color:var(--faint); }
 .k { font-size:10.5px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--faint); margin:12px 0 4px; }
 .k:first-child { margin-top:0; }
-#map { width:100%; aspect-ratio:1.25; background:var(--glass-2); border:1px solid var(--hairline); border-radius:14px; display:block; }
+#map { width:100%; aspect-ratio:1.25; background:var(--glass-2); border:0; box-shadow:var(--lift); border-radius:14px; display:block; }
 #map circle { cursor:pointer; transition:r .12s ease; }
 #map circle:hover { stroke:#0d0d0d; stroke-width:1.5; }
 #map circle.sel { stroke:var(--warn); stroke-width:2.5; }
@@ -84,52 +74,29 @@ input[type=search] { appearance:none; width:100%; font-family:var(--font); font-
 .pills { display:flex; flex-wrap:wrap; gap:5px; margin-top:6px; }
 .pill { font-size:11.5px; background:var(--glass-2); border:1px solid var(--hairline); border-radius:999px; padding:2px 9px; cursor:pointer; color:var(--ink); }
 .pill.miss { color:var(--warn); border-color:rgba(255,159,10,.35); }
-select { appearance:none; font-family:var(--font); font-size:13px; font-weight:600; color:var(--ink); background:var(--glass-2); border:1px solid var(--hairline); border-radius:9px; padding:7px 28px 7px 10px; max-width:100%; }
-footer { max-width:1180px; margin:0 auto; padding:0 24px 40px; font-size:12px; color:var(--faint); line-height:1.6; }
-footer a { color:var(--muted); }
 .status { color:var(--muted); font-size:12.5px; }
 mark { background:rgba(255,214,10,.3); color:inherit; border-radius:3px; }
-</style>
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<style>
-#globe { width:100%; height:clamp(320px, 52vw, 600px); border:1px solid var(--hairline); border-radius:14px; overflow:hidden; background:#eef0f3; }
-#globe .maplibregl-popup-content { background:var(--glass) !important; color:var(--ink) !important; border:1px solid var(--hairline); border-radius:10px; font-family:var(--font); font-size:12px; padding:7px 10px !important; }
+#globe { width:100%; height:clamp(320px, 52vw, 600px); border:0; box-shadow:var(--lift); border-radius:14px; overflow:hidden; background:#eef0f3; }
+#globe .maplibregl-popup-content { background:var(--glass) !important; color:var(--ink) !important; border:0; box-shadow:var(--lift); border-radius:10px; font-family:var(--font); font-size:12px; padding:7px 10px !important; }
 #globe .maplibregl-popup-tip { border-top-color:var(--hairline) !important; }
 .gl-legend { display:flex; align-items:center; gap:10px; margin-top:8px; font-size:11.5px; color:var(--muted); }
 .gl-legend .bar { flex:1; max-width:220px; height:6px; border-radius:3px; background:linear-gradient(90deg,#dcdce0,#9ecfff,#0a84ff,#00408c); }
 .gl-legend i { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px; vertical-align:middle; }
-.atlas-cta { display:flex; align-items:center; gap:14px; margin:4px 0 6px; padding:14px 16px; border-radius:14px; text-decoration:none; color:var(--ink); background:linear-gradient(90deg, rgba(10,132,255,.18), rgba(10,132,255,.05)); border:1px solid rgba(10,132,255,.4); }
-.atlas-cta:hover { background:linear-gradient(90deg, rgba(10,132,255,.26), rgba(10,132,255,.08)); }
-.atlas-cta > span:first-child { font-size:28px; }
-.atlas-cta b { display:block; font-size:16px; }
-.atlas-cta small { display:block; font-size:12.5px; color:var(--muted); }
-.atlas-cta em { margin-left:auto; font-style:normal; font-size:13px; font-weight:600; color:var(--accent); white-space:nowrap; }
-@media (max-width:640px) { .atlas-cta em { display:none; } }
 </style>
 </head>
 <body>
-<header>
-  <a class="brand" href="../../">CIV FM</a>
-  <a class="lnk" href="../">Civic</a>
-  <a class="lnk" href="../constitution/">Read a constitution</a>
-  <a class="lnk" href="../atlas/">Constitution Atlas</a>
-  <span class="spacer"></span>
-  <a class="lnk" href="https://www.constituteproject.org/" target="_blank" rel="noopener">Constitute ↗</a>
-</header>
-
-<main>
-  <h1>What unites the world's constitutions</h1>
-  <p class="lead">Every constitution in force, read through one set of 387 topics. The topics almost all of them share, the ones few do, and which constitutions resemble each other most.</p>
-  <a class="atlas-cta" href="../atlas/"><span>🗺️</span><span><b>Go deeper in the Constitution Atlas</b><small>Families of related constitutions, similarity by wording and structure, and passages copied word for word between countries.</small></span><em>civ.fm/civic/atlas →</em></a>
-  <div class="stats" id="stats"></div>
+<!--nav--><header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="/">CIV FM</a><nav class="links" aria-label="Main"><a href="/">This week</a><a href="/events/">Events</a><a href="/world/">World data</a><a href="/tools/" aria-current="page">Tools</a></nav></div><div class="rowx"><form action="/events/" role="search"><input class="search" type="search" name="q" placeholder="Search events, cities, countries" aria-label="Search events"></form><a class="btn alt" href="/calendar/">My calendar</a></div></header><!--/nav-->
+<main class="tool">
+  <div class="stack" style="margin-bottom:24px"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">CIV FM</a><span>/</span><a href="/tools/">Tools</a><span>/</span><a href="/civic/">Constitutions</a><span>/</span><span aria-current="page">What they share</span></nav><h1>What nearly all of them share</h1><p class="lead">Every constitution in force, read through one set of 387 topics. Pick a topic to see who includes it, and read the clause.</p></div>
+    <div class="stats" id="stats"></div>
 
   <h2>Shared ground</h2>
-  <p class="sub">Each bar is the share of constitutions that contain the topic. Click a topic to see who has it, read the clause in several countries, and compare it with its neighbours in meaning.</p>
+  <p class="sub">Each bar is the share of constitutions that contain the topic. Click a topic to see who has it, read the clause in several countries, and compare it with its neighbours in meaning. The tags miss some passages, so an empty square does not prove the topic is absent.</p>
   <div class="grid2">
     <div class="panel">
       <input id="q" type="search" placeholder="Find a topic: religion, privacy, army, language…" aria-label="Find a topic">
       <div class="chips" id="groups"></div>
-      <ul class="bars" id="bars"></ul>
+      <ul class="tbars" id="bars"></ul>
     </div>
     <div class="panel detail" id="detail"><p class="status">Pick a topic on the left.</p></div>
   </div>
@@ -150,7 +117,10 @@ mark { background:rgba(255,214,10,.3); color:inherit; border-radius:3px; }
   </div>
 </main>
 
-<footer>Topic tags and texts: <a href="https://www.constituteproject.org/" target="_blank" rel="noopener">Constitute Project</a>, Comparative Constitutions Project, CC BY-NC 3.0. The topic ontology is theirs; the overlap measures, the map and the wording here are CIV FM's. A constitution that lacks a topic may still cover the idea in ordinary law.</footer>
+<div class="tool-src">Topic tags and texts: <a href="https://www.constituteproject.org/" target="_blank" rel="noopener">Constitute Project</a>, Comparative Constitutions Project, CC BY-NC 3.0. The topic ontology is theirs; the overlap measures, the map and the wording here are CIV FM's. A constitution that lacks a topic may still cover the idea in ordinary law.</div>
+<!--foot--><footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/feedback/">Contact</a></nav></footer>
+<nav class="tabs" aria-label="Sections"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>This week</a><a href="/events/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Events</a><a href="/world/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>World data</a><a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg>Tools</a><a href="/calendar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 20c1-4 4-6 8-6s7 2 8 6"/></svg>Me</a></nav>
+<script src="/contact.js" defer></script><!--/foot-->
 
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="../../sun.js"></script>
@@ -173,7 +143,7 @@ mark { background:rgba(255,214,10,.3); color:inherit; border-radius:3px; }
   const n90 = T.filter((t) => t.share >= 0.9).length, n75 = T.filter((t) => t.share >= 0.75).length, n50 = T.filter((t) => t.share >= 0.5).length;
   $("#stats").innerHTML =
     `<div class="stat"><b>${N}</b><span>constitutions in force</span></div>` +
-    `<div class="stat"><b>${T.length}</b><span>topics in the ontology</span></div>` +
+    `<div class="stat"><b>${T.length}</b><span>topics tracked</span></div>` +
     `<div class="stat"><b>${n90}</b><span>topics in 9 of 10 constitutions</span></div>` +
     `<div class="stat"><b>${n75}</b><span>in 3 of 4</span></div>` +
     `<div class="stat"><b>${n50}</b><span>in at least half</span></div>`;
@@ -222,7 +192,7 @@ mark { background:rgba(255,214,10,.3); color:inherit; border-radius:3px; }
     const have = C.filter((c) => c.set.has(tIndex[k]));
     const haveSet = new Set(have.map((c) => c.iso));
     const sibs = T.filter((x) => x.group === t.group && x.k !== k).slice(0, 14);
-    const tiles = [...C].sort((a, b) => a.name.localeCompare(b.name)).map((c) => `<span class="tile ${haveSet.has(c.iso) ? "in" : ""} ${sel && sel.iso === c.iso ? "sel" : ""}" data-iso="${c.iso}" title="${esc(c.name)}${haveSet.has(c.iso) ? "" : " · not covered"}">${esc(c.iso.slice(0, 3))}</span>`).join("");
+    const tiles = [...C].sort((a, b) => a.name.localeCompare(b.name)).map((c) => `<span class="cell ${haveSet.has(c.iso) ? "in" : ""} ${sel && sel.iso === c.iso ? "sel" : ""}" data-iso="${c.iso}" title="${esc(c.name)}${haveSet.has(c.iso) ? "" : " · not covered"}">${esc(c.iso.slice(0, 3))}</span>`).join("");
     const pickFor = [];
     if (sel && haveSet.has(sel.iso)) pickFor.push(sel.iso);
     for (const iso of ["USA", "DEU", "IND", "JPN", "BRA", "ZAF", "FRA", "UKR", "KOR", "NGA", "MEX", "IDN"]) if (haveSet.has(iso) && !pickFor.includes(iso) && pickFor.length < 5) pickFor.push(iso);
@@ -231,7 +201,7 @@ mark { background:rgba(255,214,10,.3); color:inherit; border-radius:3px; }
       `<h3>${esc(t.label)} <span class="status">· ${esc(groupLabel[t.group] || t.group)}</span></h3>` +
       `<p class="desc">${esc(t.desc || "")}</p>` +
       `<div class="k">${have.length} of ${N} constitutions · ${Math.round(t.share * 100)}%${sel ? ` · ${haveSet.has(sel.iso) ? "in" : "not in"} ${esc(sel.name)}` : ""}</div>` +
-      `<div class="tiles">${tiles}</div>` +
+      `<div class="cells">${tiles}</div>` +
       `<div class="k">The clause, in a few countries</div><div class="quotes" id="quotes"><span class="status">Loading…</span></div>` +
       `<div class="k">Close in meaning: other topics in ${esc(groupLabel[t.group] || t.group)}</div>` +
       `<ul class="sib">${sibs.map((x) => `<li data-k="${x.k}"><span>${esc(x.label)}</span><span class="b"><i style="width:${Math.round(x.share * 100)}%"></i></span><span class="p status">${Math.round(x.share * 100)}%</span><span class="${sel ? (sel.set.has(tIndex[x.k]) ? "y" : "n") : ""}">${sel ? (sel.set.has(tIndex[x.k]) ? "✓" : "–") : ""}</span></li>`).join("")}</ul>`;
@@ -304,7 +274,7 @@ mark { background:rgba(255,214,10,.3); color:inherit; border-radius:3px; }
         note = c.iso === sel.iso ? "the one you chose" : `${Math.round(sim * 100)}% of topics in common with ${sel.name}`;
       } else if (c && t != null) {
         const has = c.set.has(t);
-        color = has ? "#0a84ff" : "#dcdce0";
+        color = has ? "#0d0d0d" : "#c9ced6";
         note = `${has ? "has" : "does not have"}: ${T[t].label}`;
       } else if (c) { color = "#c7c7cc"; note = `${c.n} topics`; }
       return { type: "Feature", geometry: f.geometry, properties: { iso: f.id, name: f.properties.name, color, note, sel: !!(sel && c && c.iso === sel.iso) } };
@@ -358,6 +328,5 @@ mark { background:rgba(255,214,10,.3); color:inherit; border-radius:3px; }
 </script>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="../../track.js" defer></script>
-<script src="/contact.js" defer></script>
 </body>
 </html>

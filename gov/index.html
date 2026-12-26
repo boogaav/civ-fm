@@ -2,39 +2,32 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Who governs, and where the money goes — CIV FM</title>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Who governs, and where the money goes — CIV FM", "url": "https://civ.fm/gov/", "description": "Ukraine's government, minister by minister, with each ministry's budget and its biggest programmes; where the state's money comes from and where it goes; and the budgets of Kyiv, every regional capital and every region. Official Open Budget data."}</script>
-<meta name="description" content="Ukraine's government, minister by minister, with each ministry's budget and its biggest programmes; where the state's money comes from and where it goes; and the budgets of Kyiv, every regional capital and every region. Official Open Budget data.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who governs each country, and where the money goes · CIV FM</title>
+<meta name="description" content="Leaders, cabinet, parliament and public money for every country, with sources. Ukraine in full depth: every ministry, region and community budget.">
 <link rel="canonical" href="https://civ.fm/gov/">
-<meta name="robots" content="index,follow">
-<meta property="og:title" content="Ukraine: who governs and where the money goes">
-<meta property="og:description" content="Every minister, every hryvnia: the state budget, ministries and city budgets from official Open Budget data.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+<meta property="og:title" content="Who governs each country, and where the money goes · CIV FM">
+<meta property="og:description" content="Leaders, cabinet, parliament and public money for every country, with sources. Ukraine in full depth: every ministry, region and community budget.">
+<meta property="og:url" content="https://civ.fm/gov/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Who governs each country, and where the money goes · CIV FM", "url": "https://civ.fm/gov/", "description": "Leaders, cabinet, parliament and public money for every country, with sources. Ukraine in full depth: every ministry, region and community budget."}</script>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--head--><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ds.css"><!--/head-->
 <style>
-:root { --bg:#fff; --surface:#f7f7f8; --ink:#0d0d0d; --body:#353740; --muted:#6e6e80; --faint:#acacbe; --rule:#ececf1;
-  --blue:#2f6fdf; --gold:#d9a21b; --red:#c43c3c; --green:#1a9e77;
-  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",sans-serif; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:15.5px; line-height:1.55; -webkit-font-smoothing:antialiased; }
-a { color:inherit; }
-.bar { display:flex; justify-content:space-between; align-items:center; max-width:1040px; margin:0 auto; padding:20px 16px; }
-.bar a { text-decoration:none; } .bar b { font-weight:600; } .bar nav { display:flex; gap:22px; font-size:14px; color:var(--muted); }
-main { max-width:1040px; margin:0 auto; padding:8px 16px 80px; }
+.tool .go-box .btn{display:inline-flex}.tool{--blue:#2f6fdf;--gold:#d9a21b;--red:#c43c3c;--green:#1a9e77}#wparl h2,.card>h2{margin:0}#world .big{display:grid;grid-template-columns:1fr 1fr;gap:16px}#world .stat{padding:0;background:none}
+#uaBody input[type=search]{min-width:min(420px,100%)}.pill{min-height:0;box-shadow:none}
 .kicker { font-size:13px; color:var(--muted); letter-spacing:.04em; text-transform:uppercase; margin:16px 0 0; }
-h1 { font-size:clamp(30px,5.4vw,48px); line-height:1.08; letter-spacing:-.03em; font-weight:600; margin:8px 0 10px; }
-.lede { font-size:18px; color:var(--body); max-width:720px; margin:0 0 26px; }
-h2 { font-size:26px; letter-spacing:-.02em; font-weight:600; margin:52px 0 4px; }
 .sub { color:var(--muted); margin:0 0 18px; max-width:760px; }
-.big { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+div.big { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
 .stat { background:var(--surface); border-radius:14px; padding:16px 18px; }
 .stat b { display:block; font-size:28px; letter-spacing:-.02em; font-weight:700; }
 .stat span { font-size:13px; color:var(--muted); }
-.stack { display:flex; height:16px; border-radius:8px; overflow:hidden; margin:6px 0 14px; background:var(--rule); }
-.stack i { display:block; height:100%; }
+.mixbar { display:flex; height:16px; border-radius:8px; overflow:hidden; margin:6px 0 14px; background:var(--rule); }
+.mixbar i { display:block; height:100%; }
 .rows { display:grid; gap:2px; }
 .row { display:grid; grid-template-columns:minmax(150px,1.3fr) 2fr 92px; gap:12px; align-items:center; padding:7px 0; border-bottom:1px solid var(--rule); font-size:14.5px; }
 .row .bar2 { height:10px; background:var(--rule); border-radius:5px; overflow:hidden; } .row .bar2 i { display:block; height:100%; border-radius:5px; }
@@ -42,7 +35,7 @@ h2 { font-size:26px; letter-spacing:-.02em; font-weight:600; margin:52px 0 4px; 
 .row small { display:block; color:var(--muted); font-size:12px; font-weight:400; }
 .two { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
 .cab { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:12px; }
-.card { border:1px solid var(--rule); border-radius:14px; padding:16px 18px; background:#fff; display:flex; flex-direction:column; gap:6px; }
+.card { border:0; box-shadow:var(--lift); border-radius:14px; padding:16px 18px; background:#fff; display:flex; flex-direction:column; gap:6px; }
 .card .office { font-size:12.5px; color:var(--muted); letter-spacing:.02em; }
 .card .who { font-size:18px; font-weight:600; letter-spacing:-.01em; } .card .who a { text-decoration:none; } .card .who a:hover { text-decoration:underline; }
 .card .meta { font-size:12.5px; color:var(--muted); }
@@ -59,9 +52,6 @@ th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--rule); 
 th { font-size:12px; color:var(--muted); font-weight:600; letter-spacing:.03em; text-transform:uppercase; }
 td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .pick { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:16px; }
-select { appearance:none; font:600 15px var(--sans); color:var(--ink); background:var(--surface) url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><path d='M0 0l5 6 5-6z' fill='%236e6e80'/></svg>") no-repeat right 14px center; border:1px solid var(--rule); border-radius:10px; padding:10px 38px 10px 14px; }
-.btn { font:500 14px var(--sans); border:1px solid var(--rule); background:#fff; border-radius:999px; padding:8px 14px; cursor:pointer; }
-.btn:hover { background:var(--surface); }
 .note { font-size:12.5px; color:var(--muted); margin-top:10px; }
 .viz { width:100%; overflow-x:auto; margin:6px 0 4px; }
 .viz svg { display:block; min-width:640px; width:100%; height:auto; font-family:var(--sans); }
@@ -77,23 +67,23 @@ details.list { margin-top:8px; } details.list > summary { cursor:pointer; color:
 #tree div { position:absolute; box-sizing:border-box; border:2px solid #fff; border-radius:10px; padding:8px 10px; color:#fff; overflow:hidden; cursor:pointer; font-size:12.5px; line-height:1.3; }
 #tree div b { display:block; font-size:14px; } #tree div:hover { filter:brightness(1.1); }
 #cabDetail .card { max-width:520px; margin-top:12px; }
-#uamap { height:520px; border-radius:14px; overflow:hidden; border:1px solid var(--rule); }
+#uamap { height:520px; border-radius:14px; overflow:hidden; border:0; box-shadow:var(--lift); }
 .seg { display:inline-flex; border:1px solid var(--rule); border-radius:999px; overflow:hidden; } .seg button { font:500 13px var(--sans); border:0; background:#fff; padding:7px 14px; cursor:pointer; } .seg button.on { background:var(--ink); color:#fff; }
 .legend { display:flex; gap:6px; align-items:center; font-size:12px; color:var(--muted); margin-top:8px; flex-wrap:wrap; } .legend i { width:26px; height:10px; border-radius:3px; display:inline-block; }
 body.ua-on main { max-width:1320px; display:grid; grid-template-columns:250px minmax(0,1fr); gap:32px; align-items:start; }
 body.ua-on main > :not(#ua) { grid-column:2; }
 body.ua-on #ua { display:contents; }
-#tnav { grid-column:1; grid-row:1 / span 20; position:sticky; top:12px; max-height:calc(100vh - 24px); overflow:auto; font-size:13.5px; border-right:1px solid var(--rule); padding:4px 12px 20px 0; }
+#tnav { grid-column:1; grid-row:1 / span 20; position:sticky; top:92px; max-height:calc(100vh - 112px); overflow:auto; font-size:13.5px; border-right:1px solid var(--rule); padding:4px 12px 20px 0; }
 #tnav a { display:block; padding:4px 8px; border-radius:7px; text-decoration:none; color:var(--body); line-height:1.3; }
 #tnav a:hover { background:var(--surface); } #tnav a.on { background:var(--ink); color:#fff; font-weight:600; }
 #tnav .lv { font-size:10.5px; letter-spacing:.05em; text-transform:uppercase; color:var(--faint); margin:10px 8px 2px; }
 #tnav .kid { padding-left:18px; color:var(--muted); } #tnav .anc { font-weight:500; }
 #tnav small { color:var(--faint); margin-left:4px; }
 #uaBody { grid-column:2; min-width:0; }
-#placeMap { height:380px; border-radius:14px; overflow:hidden; border:1px solid var(--rule); }
+#placeMap { height:380px; border-radius:14px; overflow:hidden; border:0; box-shadow:var(--lift); }
 .crumb { font-size:13px; color:var(--muted); } .crumb a { color:var(--muted); text-decoration:none; } .crumb a:hover { color:var(--ink); text-decoration:underline; }
 .kids { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:8px; }
-.kids a { display:block; border:1px solid var(--rule); border-radius:10px; padding:9px 12px; text-decoration:none; font-size:14px; }
+.kids a { display:block; border:0; box-shadow:var(--lift); border-radius:10px; padding:9px 12px; text-decoration:none; font-size:14px; }
 .kids a:hover { border-color:var(--ink); } .kids a small { display:block; color:var(--muted); font-size:12px; }
 .pill { display:inline-block; font-size:12px; font-weight:600; border-radius:999px; padding:2px 10px; background:var(--surface); color:var(--muted); }
 @media (max-width:900px) {
@@ -101,21 +91,19 @@ body.ua-on #ua { display:contents; }
   #tnav { position:static; max-height:none; border-right:0; border-bottom:1px solid var(--rule); padding:0 0 10px; margin:12px 0 4px; display:flex; flex-wrap:wrap; gap:2px; }
   #tnav .lv, #tnav .kid { display:none; } #tnav a { padding:3px 8px; } #tnav a.anc::after, #tnav a.root::after { content:" ›"; color:var(--faint); }
 }
-footer { max-width:1040px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--rule); line-height:1.6; }
-@media (max-width:760px) { .big { grid-template-columns:1fr 1fr; } .two { grid-template-columns:1fr; } .row { grid-template-columns:1fr 80px; } .row .bar2 { display:none; } .hide-m { display:none; } }
+@media (max-width:760px) { div.big { grid-template-columns:1fr 1fr; } .two { grid-template-columns:1fr; } .row { grid-template-columns:1fr 80px; } .row .bar2 { display:none; } .hide-m { display:none; } }
 </style>
 </head>
 <body>
-<header class="bar"><a href="../"><b>CIV FM</b></a><nav><a id="toGlobe" href="../?ch=state">Globe</a><a id="toCivic" href="../civic/">Constitution</a><a href="/world/">Guide</a></nav></header>
-<main>
-<div class="pick" style="margin:8px 0 0"><select id="country" aria-label="Country"></select></div>
-<p class="kicker" id="kicker"></p>
-<h1 id="h1"></h1>
-<p class="lede" id="lede"></p>
+<!--nav--><header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="/">CIV FM</a><nav class="links" aria-label="Main"><a href="/">This week</a><a href="/events/">Events</a><a href="/world/">World data</a><a href="/tools/" aria-current="page">Tools</a></nav></div><div class="rowx"><form action="/events/" role="search"><input class="search" type="search" name="q" placeholder="Search events, cities, countries" aria-label="Search events"></form><a class="btn alt" href="/calendar/">My calendar</a></div></header><!--/nav-->
+<main class="tool">
+<div class="stack" style="margin-bottom:28px"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">CIV FM</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span aria-current="page">Who governs</span></nav><h1 id="h1">Who governs, and where the money goes</h1><p class="lead" id="lede">Leaders, parliament, cabinet and public money for every country.</p>
+<div class="go-box"><label class="pick-in"><span class="cap muted">Country</span><select id="country"></select></label><a class="btn alt big" id="toBrief" href="/country/">Travel brief</a><a class="btn alt big" id="toCivic" href="/civic/">Constitution</a></div></div>
 
 <div id="world" hidden>
-<div class="big" id="wbig"></div>
-<h2>Who governs</h2>
+<div class="grid" style="--n:3" id="wfacts"></div>
+<div class="grid" style="--n:2;margin-top:28px;align-items:start"><div class="card" style="padding:24px" id="wparl"></div><div class="card" style="padding:24px"><h2>Public money</h2><div class="big" id="wbig"></div></div></div>
+<h2>The cabinet</h2>
 <p class="sub" id="wsys"></p>
 <div class="cab" id="wcab"></div>
 <p class="note" id="wcabNote"></p>
@@ -133,7 +121,7 @@ footer { max-width:1040px; margin:0 auto; padding:24px 16px 48px; color:var(--mu
 <div id="uaBody">
 <h2 style="margin-top:8px">Find your community</h2>
 <p class="sub">Any of Ukraine's 31,428 regions, districts, communities and villages: where it sits, how many people live there, and what it contains.</p>
-<div class="pick"><input id="placeQ" type="search" placeholder="Village, town or community: Бровари, Lviv, Ірпінь…" aria-label="Find a place" style="font:500 15px var(--sans);padding:10px 14px;border:1px solid var(--rule);border-radius:10px;min-width:min(420px,100%);background:var(--surface)"></div>
+<div class="pick"><input id="placeQ" type="search" placeholder="Village, town or community: Бровари, Lviv, Ірпінь…" aria-label="Find a place"></div>
 <div id="placeHits" class="rows"></div>
 <div id="placeView" hidden>
   <p class="crumb" id="pCrumb"></p>
@@ -164,8 +152,8 @@ footer { max-width:1040px; margin:0 auto; padding:24px 16px 48px; color:var(--mu
 <h2>How the money flows</h2>
 <p class="sub" id="revSub"></p>
 <div class="viz" id="flow"></div>
-<details class="list"><summary>Show as a list</summary>
-<h3 style="font-size:15px;margin:14px 0 4px">Comes from</h3><div class="stack" id="revStack"></div><div class="rows" id="rev"></div>
+<details class="dlist"><summary>Show as a list</summary>
+<h3 style="font-size:15px;margin:14px 0 4px">Comes from</h3><div class="mixbar" id="revStack"></div><div class="rows" id="rev"></div>
 <h3 style="font-size:15px;margin:18px 0 4px">Goes to</h3><div class="rows" id="fn"></div>
 </details>
 
@@ -174,12 +162,12 @@ footer { max-width:1040px; margin:0 auto; padding:24px 16px 48px; color:var(--mu
 <div id="tree"></div>
 <div class="legend"><span>2026 money used:</span><i style="background:#9db8ea"></i>under 50% <i style="background:#5b8ae0"></i>50–70% <i style="background:#2f6fdf"></i>70–85% <i style="background:#1d4fa8"></i>over 85%</div>
 <div id="cabDetail"></div>
-<details class="list"><summary>All cabinet members as cards</summary><div class="cab" id="cab" style="margin-top:10px"></div></details>
+<details class="dlist"><summary>All cabinet members as cards</summary><div class="cab" id="cab" style="margin-top:10px"></div></details>
 
 <h2>Every spending body</h2>
 <p class="sub">All 97 bodies funded by the state budget in 2025: ministries, agencies, courts, the security services. Names are official, in Ukrainian.</p>
 <table><thead><tr><th>Body</th><th class="n">Spent 2025</th><th class="n hide-m">Plan</th><th class="n hide-m">Done</th></tr></thead><tbody id="units"></tbody></table>
-<button class="btn" id="more" style="margin-top:12px">Show all 97</button>
+<button class="btn alt" id="more" style="margin-top:12px">Show all 97</button>
 
 <h2 id="map">Budgets on the map</h2>
 <p class="sub">What every region's councils and communities spend, 2026 so far, and the budgets of Kyiv and the regional capitals in 2025 (circles). Tap a region or a city.</p>
@@ -195,16 +183,17 @@ footer { max-width:1040px; margin:0 auto; padding:24px 16px 48px; color:var(--mu
 <h3 style="margin:24px 0 6px;font-size:16px">Biggest programmes</h3>
 <div class="rows" id="lprog"></div>
 
-<details class="list"><summary>All local budgets by region, as a table</summary>
+<details class="dlist"><summary>All local budgets by region, as a table</summary>
 <table><thead><tr><th>Region</th><th class="n">Revenue</th><th class="n">Spending</th></tr></thead><tbody id="regions"></tbody></table></details>
 </div>
 </div>
 </div>
 </main>
-<footer>
-<span id="srcWorld">Leaders and cabinets: CIA <a href="https://www.cia.gov/resources/world-leaders/">World Leaders</a> directory (public domain), dated per country. Government system and parliament: CIA World Factbook (public domain, frozen February 2026). Money: World Bank Open Data (CC BY 4.0), central government only, each figure from the latest year the country reported. </span>
-<span id="srcUA">Money: <a href="https://openbudget.gov.ua">Open Budget</a>, Ministry of Finance of Ukraine (Treasury execution reports, state budget 2025 full year and 2026 to 30 September; local budgets 2025). Cabinet: Wikipedia, <a href="https://en.wikipedia.org/wiki/Koretskyi_Government">Koretskyi Government</a> (CC BY-SA). Ministry descriptions are CIV FM summaries. ₴ = Ukrainian hryvnia. <span id="upd"></span></span>
-</footer>
+<div class="tool-src"><span id="srcWorld">Leaders and cabinets: CIA <a href="https://www.cia.gov/resources/world-leaders/">World Leaders</a> directory (public domain), dated per country. Government system and parliament: CIA World Factbook (public domain, frozen February 2026). Money: World Bank Open Data (CC BY 4.0), central government only, each figure from the latest year the country reported. </span>
+<span id="srcUA">Money: <a href="https://openbudget.gov.ua">Open Budget</a>, Ministry of Finance of Ukraine (Treasury execution reports, state budget 2025 full year and 2026 to 30 September; local budgets 2025). Cabinet: Wikipedia, <a href="https://en.wikipedia.org/wiki/Koretskyi_Government">Koretskyi Government</a> (CC BY-SA). Ministry descriptions are CIV FM summaries. ₴ = Ukrainian hryvnia. <span id="upd"></span></span></div>
+<!--foot--><footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/feedback/">Contact</a></nav></footer>
+<nav class="tabs" aria-label="Sections"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>This week</a><a href="/events/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Events</a><a href="/world/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>World data</a><a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg>Tools</a><a href="/calendar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 20c1-4 4-6 8-6s7 2 8 6"/></svg>Me</a></nav>
+<script src="/contact.js" defer></script><!--/foot-->
 <script>
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 // billions of hryvnias → ₴5.47T / ₴548bn / ₴13.8bn / ₴420M
@@ -232,10 +221,14 @@ const show = (id, on) => { document.getElementById(id).hidden = !on; };
 
 async function renderWorld(iso, C, L, civic) {
   const name = C.name.common, v = civic.c[iso] || {}, lead = L[iso];
-  document.getElementById("kicker").textContent = `${C.flag || ""} ${name} · government and public money`;
-  document.getElementById("h1").textContent = `Who governs ${name}, and where the money goes.`;
-  document.getElementById("lede").textContent = `The people who run ${name}'s state today, how its government is built, and the shape of its public money: where it comes from and what it pays for.`;
+  document.getElementById("h1").textContent = `${C.flag || ""} Who governs ${name}`;
+  document.getElementById("lede").textContent = v.gov ? `${v.gov[0].toUpperCase()}${v.gov.slice(1)}.` : "The people who run the state, how it is built, and the shape of its public money.";
   document.getElementById("wsys").textContent = [v.gov && `${v.gov[0].toUpperCase()}${v.gov.slice(1)}.`, v.legis?.name && `Parliament: ${v.legis.name}${v.legis.seats ? `, ${v.legis.seats}` : ""}.`, v.suffrage && `Voting: ${v.suffrage}.`].filter(Boolean).join(" ");
+  const title = (s) => titleCase(String(s || "")), who = (s) => title(s).split(" (")[0], when = (s) => (String(s || "").match(/\(([^)]*)\)/) || [])[1] || "";
+  const fact = (k, a, b) => `<div class="fact"><span class="small muted">${k}</span><span class="num">${esc(a) || "—"}</span><span class="cap muted">${esc(b)}</span></div>`;
+  const asOf = v.leadersUpdated ? `listed ${v.leadersUpdated}` : "";
+  document.getElementById("wfacts").innerHTML = fact("Head of state", who(v.chief), when(v.chief) || asOf) + fact("Head of government", who(v.head), when(v.head) || asOf) + fact("Who votes", (v.suffrage || "").split(";")[0], (v.suffrage || "").split(";").slice(1).join(";").trim());
+  document.getElementById("wparl").innerHTML = parliament(parties.c[iso], v);
   const people = lead ? lead.people : [];
   document.getElementById("wcab").innerHTML = people.length
     ? people.map((x) => `<div class="card" style="padding:12px 14px;gap:2px"><div class="office">${esc(x.title)}</div><div class="who" style="font-size:16px">${esc(titleCase(x.name))}</div></div>`).join("")
@@ -269,21 +262,30 @@ async function renderWorld(iso, C, L, civic) {
   document.getElementById("wfnSub").textContent = E ? `Spending of ${usd(E)} a year. Health and education include all levels of government, so they can exceed central spending in federal countries.` : "Spending by purpose, where reported.";
   bars(document.getElementById("wfn"), fn.sort((a, b) => b.value - a.value), E || named, "var(--blue)", usd);
 }
+// one dot per seat, up to 260, in rows of a half circle; the biggest party starts on the left
+function parliament(P, v) {
+  if (!P?.ok || !P.parties?.length) return `<h2>Parliament</h2><p>${esc([v.legis?.name, v.legis?.structure].filter(Boolean).join(", ") || "Unknown")}${P?.seats ? `, ${P.seats.toLocaleString("en")} seats in the lower or single house` : ""}.</p><p class="muted small">No seat chart: we do not have a party list that adds up to the size of the house.</p>`;
+  const color = (x, k) => x.color ? "#" + x.color : COLORS[k % COLORS.length], pts = [], rows = 7, tot = Math.min(P.total, 260);
+  let w = 0; for (let r = 0; r < rows; r++) w += 90 + r * 18;
+  for (let r = 0; r < rows; r++) { const R = 90 + r * 18, k = Math.max(2, Math.round(tot * R / w)); for (let j = 0; j < k; j++) { const a = Math.PI - Math.PI * j / (k - 1); pts.push([210 + R * Math.cos(a), 205 - R * Math.sin(a), a]); } }
+  pts.sort((a, b) => b[2] - a[2]);
+  let c = 0; const cum = P.parties.map((x) => (c += x.seats));
+  return `<h2>Parliament</h2><span class="small muted">${esc(P.house)} · ${P.total} seats</span><svg viewBox="0 0 420 215" class="seats" role="img" aria-label="Seats by party">${pts.map((q, n) => { const k = cum.findIndex((x) => n / pts.length * P.total < x); return `<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="6" fill="${k < 0 ? "var(--rule)" : color(P.parties[k], k)}"/>`; }).join("")}</svg><div class="wrap" style="gap:8px 18px">${P.parties.slice(0, 8).map((x, k) => `<span class="small rowx" style="--g:8px"><i class="dot" style="--c:${color(x, k)}"></i>${esc(x.name)} <span class="muted">${x.seats}</span></span>`).join("")}</div>`;
+}
 const stat = (v, l) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`;
 
-let uaDone = false;
+let uaDone = false, parties = { c: {} };
 async function route(iso, C, L, civic) {
   document.getElementById("country").value = iso;
   if (!location.hash.toUpperCase().startsWith("#" + iso)) history.replaceState(null, "", "#" + iso);
-  document.title = `${C.name.common}: who governs and where the money goes — CIV FM`;
+  document.title = `Who governs ${C.name.common}, and where the money goes · CIV FM`;
   document.body.classList.toggle("ua-on", iso === "UKR");
-  document.getElementById("toGlobe").href = `../?ch=state&c=${iso}`;
+  document.getElementById("toBrief").href = `/country/${C.name.common.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}/`;
   document.getElementById("toCivic").href = `../civic/#${iso}`;
   const ua = iso === "UKR";
   show("ua", ua); show("world", !ua); show("srcUA", ua); show("srcWorld", !ua);
   if (!ua) return renderWorld(iso, C, L, civic);
-  document.getElementById("kicker").textContent = "🇺🇦 Ukraine · government and public money";
-  document.getElementById("h1").textContent = "Who governs Ukraine, and where every hryvnia goes.";
+    document.getElementById("h1").textContent = "🇺🇦 Who governs Ukraine, and where every hryvnia goes";
   document.getElementById("lede").textContent = "The Cabinet minister by minister, with the money each one controls and what it buys; where the state's money comes from and where it goes; and the budgets of Kyiv, every regional capital and every region. All figures are actual spending reported to the Treasury, not promises.";
   if (!uaDone) { uaDone = true; await renderUA(); }
   openFromHash();
@@ -296,11 +298,12 @@ function openFromHash() {
 addEventListener("hashchange", () => { if (location.hash.toUpperCase().startsWith("#UKR")) openFromHash(); });
 
 (async () => {
-  const [W, L, civic] = await Promise.all([fetch("../vendor/world-countries.json").then((r) => r.json()), fetch("leaders.json").then((r) => r.json()), fetch("../civic/civic.json").then((r) => r.json()).catch(() => ({ c: {} }))]);
+  const [W, L, civic, seats] = await Promise.all([fetch("../vendor/world-countries.json").then((r) => r.json()), fetch("leaders.json").then((r) => r.json()), fetch("../civic/civic.json").then((r) => r.json()).catch(() => ({ c: {} })), fetch("../civic/parties.json").then((r) => r.json()).catch(() => ({ c: {} }))]);
+  parties = seats;
   const by3 = Object.fromEntries(W.map((c) => [c.cca3, c]));
   const list = W.filter((c) => L[c.cca3] || civic.c[c.cca3]).sort((a, b) => a.name.common.localeCompare(b.name.common));
   const sel = document.getElementById("country");
-  sel.innerHTML = list.map((c) => `<option value="${c.cca3}">${esc(c.name.common)}${c.cca3 === "UKR" ? " — full budget" : ""}</option>`).join("");
+  sel.innerHTML = list.map((c) => `<option value="${c.cca3}">${c.flag || ""} ${esc(c.name.common)}${c.cca3 === "UKR" ? ", full budget" : ""}</option>`).join("");
   sel.onchange = () => route(sel.value, by3[sel.value], L, civic);
   let iso = location.hash.slice(1).split("/")[0].toUpperCase();
   if (!by3[iso]) {
@@ -329,7 +332,7 @@ let REGIONS, MAPGEO, UAD, placeMap;
 const fmtN = (n) => (n == null ? "—" : n.toLocaleString("en"));
 const ZOOM = { region: 6.4, district: 8, hromada: 9.4, settlement: 11.5, city_district: 12 };
 
-const headline = (on) => ["kicker", "h1", "lede"].forEach((id) => (document.getElementById(id).hidden = !on));
+const headline = (on) => ["h1", "lede"].forEach((id) => (document.getElementById(id).hidden = !on));
 function showNation() {
   headline(true);
   document.getElementById("placeView").hidden = true; document.getElementById("uaNation").hidden = false;
@@ -661,6 +664,5 @@ async function renderUA() {
 </script>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="../track.js" defer></script>
-<script src="/contact.js" defer></script>
 </body>
 </html>

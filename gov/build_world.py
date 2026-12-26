@@ -6,7 +6,7 @@ Governments" (US government work, public domain), one page per country,
 updated by the CIA as governments change. Read through the site's own Gatsby
 page-data JSON.
 
-Usage: python3 build_world.py
+Usage: python3 build_world.py, then refresh_heads.py
 Output: gov/leaders.json {ISO3: {name, updated, people: [{name, title}]}}
 """
 import json, os, re, time, unicodedata, urllib.request
@@ -84,3 +84,4 @@ for n in names:
 assert "UKR" in out and any("Prime Minister" in x["title"] for x in out["UKR"]["people"]), "sanity"
 json.dump(out, open(os.path.join(HERE, "leaders.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 print(f"gov/leaders.json: {len(out)} countries; not matched: {missing}")
+print("now run: python3 gov/refresh_heads.py")
