@@ -36,7 +36,7 @@
     const say = html => { note.innerHTML = html; };
     const done = r => {
       btn.textContent = "✓ In your calendar"; btn.classList.add("ok"); btn.dataset.saved = "1";
-      say((r.first ? "Your CIV FM calendar is ready. " : "") + (r.emailed ? "We emailed the invitation to " + esc(r.email) + ". " : "") + '<a href="/calendar/">Open my calendar →</a>');
+      say((r.first ? "Your CIV FM calendar is ready. " : "") + (r.emailed ? "We emailed you the invitation. " : "") + '<a href="/calendar/">Open my calendar →</a>');
     };
     const save = async () => done(await call("/v1/me/events/" + btn.dataset.event, "PUT"));
     if (session()) (mine ??= call("/v1/me")).then(me => me.events.some(o => o.slug === btn.dataset.event) && done({})).catch(() => {});

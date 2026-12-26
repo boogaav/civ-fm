@@ -5,6 +5,9 @@
   // World Bank tables come from civfm-proxy's 12-hour cache
   "services": [{ "binding": "PROXY", "service": "civfm-proxy" }],
   // visitor feedback (docs/FEEDBACK.md); the namespace is created on the first deploy
-  "kv_namespaces": [{ "binding": "FEEDBACK" }],
+  // CALENDAR holds accounts and saved events (src/account.js)
+  "kv_namespaces": [{ "binding": "FEEDBACK" }, { "binding": "CALENDAR" }],
+  // public id of the "CIV FM" Google sign-in client; it has no secret here
+  "vars": { "GOOGLE_CLIENT_ID": "636699255913-nt52oquj0q8m9ri0b1idg3fj61our32f.apps.googleusercontent.com" },
   "ratelimits": [{ "name": "FEEDBACK_LIMIT", "namespace_id": "4101", "simple": { "limit": 5, "period": 60 } }]
 }

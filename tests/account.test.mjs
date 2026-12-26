@@ -93,4 +93,5 @@ test("without the account store or a client id the API says so, and no page offe
   assert.match(page, /<button class="btn big" data-event="[a-z0-9-]+">Add to calendar/);
   for (const text of [page, readFileSync("index.html", "utf8"), readFileSync("week.js", "utf8"), readFileSync("account.js", "utf8")]) assert.ok(!/calendar\/render|No account needed/.test(text));
   assert.ok(page.includes('src="/account.js"') && readFileSync("calendar/index.html", "utf8").includes('content="noindex,follow"'));
+  assert.ok(!/track\.js|booga-sdk/.test(readFileSync("calendar/index.html", "utf8")), "the calendar page shows personal details, so it loads no analytics");
 });
