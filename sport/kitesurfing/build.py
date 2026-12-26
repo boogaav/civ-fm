@@ -317,6 +317,7 @@ document.querySelectorAll(".card").forEach((c) => (c.onclick = (e) => {{ if (e.t
 </script>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/track.js" defer></script>
+<script src="/contact.js" defer></script>
 </body></html>
 """
 open(os.path.join(HERE, "index.html"), "w").write(page)
