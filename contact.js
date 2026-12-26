@@ -2,7 +2,8 @@
 // The form at /feedback/ reads the page the visitor came from out of the referrer.
 if (location.pathname !== "/feedback/" && window === top) {
   document.head.insertAdjacentHTML("beforeend", `<style>
-.civ-contact{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:30;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;background:#0d0d0d;color:#fff;border:1px solid rgba(255,255,255,.35);box-shadow:0 6px 20px rgba(0,0,0,.22);font:600 15px/1 Inter,system-ui,sans-serif;text-decoration:none}
+.civ-contact{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:30;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:17px;background:#0d0d0d;color:#fff;border:1px solid rgba(255,255,255,.3);box-shadow:0 6px 20px rgba(0,0,0,.22);transition:scale .16s cubic-bezier(.23,1,.32,1);font:600 15px/1 Inter,system-ui,sans-serif;text-decoration:none}
+.civ-contact:active{scale:.97}
 .civ-contact:hover{background:#2d2d2d;color:#fff}
 .civ-contact:focus-visible{outline:3px solid #4c8dff;outline-offset:2px}
 @media (min-width:721px){body>#map .maplibregl-ctrl-bottom-right,.pm-map .maplibregl-ctrl-bottom-right{right:130px}}

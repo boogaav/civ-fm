@@ -42,7 +42,7 @@
     if (session()) (mine ??= call("/v1/me")).then(me => me.events.some(o => o.slug === btn.dataset.event) && done({})).catch(() => {});
     btn.onclick = async () => {
       if (btn.dataset.saved) return void (location.href = "/calendar/");
-      btn.disabled = true;
+      btn.disabled = true; if (session()) btn.setAttribute("aria-busy", "true");
       try {
         if (!session()) { say("Sign in to save this event to your calendar:"); await signIn(slot); }
         await save();
@@ -51,7 +51,7 @@
         else if (e.status === 503) say("Saving events needs an account, and sign-in is not open yet. Please try again soon.");
         else say(esc(e.message));
       }
-      btn.disabled = false;
+      btn.disabled = false; btn.removeAttribute("aria-busy");
     };
   };
   // pages that draw event cards after load (the home page) call this on the new markup
@@ -66,7 +66,7 @@
     const row = (t, d, ctl) => `<div class="li" style="grid-template-columns:1fr auto"><div><div class="t">${t}</div><div class="p">${d}</div></div>${ctl}</div>`;
     box.innerHTML = `<p class="lead">${esc(me.name || me.email)} · ${me.events.length} event${me.events.length === 1 ? "" : "s"} saved</p>` +
       (me.events.length ? '<div class="list">' + me.events.map(o => `<div class="li"><time>${esc(fmt.formatRange(new Date(o.start), new Date(o.end)))}</time><div><div class="t"><a href="${esc(o.page || o.officialUrl || "#")}">${esc(o.name)}</a>${o.status === "cancelled" ? '<span class="tag bad">Cancelled</span>' : o.certainty === "confirmed" ? "" : '<span class="tag est">Dates not confirmed</span>'}</div><div class="p">${esc(o.place.name)}, ${esc(o.place.countryName)}</div></div><button class="btn alt" data-rm="${esc(o.id)}" aria-label="Remove ${esc(o.name)}">Remove</button></div>`).join("") + "</div>"
-        : '<div class="card" style="padding:24px;background:var(--soft);border:0"><h3>Nothing saved yet.</h3><p class="small muted">Press “Add to calendar” on any event and it lands here.</p><div class="acts"><a class="btn" href="/">See this week</a><a class="btn alt" href="/events/">Browse events</a></div></div>') +
+        : '<div class="card" style="padding:24px"><h3>Nothing saved yet.</h3><p class="small muted">Press “Add to calendar” on any event and it lands here.</p><div class="acts"><a class="btn" href="/">See this week</a><a class="btn alt" href="/events/">Browse events</a></div></div>') +
       `<div class="card" style="padding:24px;gap:12px"><h2>See it in your own calendar app</h2><p class="muted">Subscribe once and saved events appear in Google Calendar, Apple Calendar or Outlook, and stay up to date.</p>
 <div class="acts"><a class="btn" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent(feed.replace("https:", "webcal:"))}" target="_blank" rel="noopener">Add to Google Calendar</a><a class="btn alt" href="${esc(feed.replace("https:", "webcal:"))}">Apple or Outlook</a></div>
 <p class="cap muted">Private link, anyone who has it can see your saved events: <code style="word-break:break-all">${esc(feed)}</code></p></div>
@@ -79,7 +79,7 @@
     try {
       if (session()) return show(await call("/v1/me"));
     } catch (e) { if (e.status !== 401) return void (box.textContent = e.message); }
-    box.innerHTML = '<div class="card" style="padding:24px;gap:12px;background:var(--soft);border:0"><h3>Sign in to see the events you saved.</h3><div id="gsi"></div><p class="small muted" id="msg"></p></div>';
+    box.innerHTML = '<div class="card" style="padding:24px;gap:12px"><h3>Sign in to see the events you saved.</h3><div id="gsi"></div><p class="small muted" id="msg"></p></div>';
     signIn(document.getElementById("gsi")).then(show, e => { document.getElementById("msg").textContent = e.status === 503 ? "Sign-in is not open yet. Please try again soon." : e.message; });
   }
   start();
