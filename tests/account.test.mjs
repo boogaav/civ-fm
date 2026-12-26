@@ -82,7 +82,7 @@ test("calendar feed is valid all-day ICS behind an unguessable link, and deletin
   assert.equal((await call(me.feed))[0], 404);
 });
 
-test("without the account store or a client id the API says so and event pages still offer a calendar link", async t => {
+test("without the account store or a client id the API says so, and no page offers a way to save events without signing in", async t => {
   const {call, env} = setup(t);
   delete env.GOOGLE_CLIENT_ID;
   assert.deepEqual((await call("/v1/auth/config"))[1], {googleClientId: null});
@@ -90,6 +90,7 @@ test("without the account store or a client id the API says so and event pages s
   delete env.CALENDAR;
   assert.equal((await call("/v1/me"))[0], 503);
   const page = readFileSync("music/festivals/" + (first.subcategory === "festivals" ? first.slug : "glastonbury") + "/index.html", "utf8");
-  assert.match(page, /<button class="btn big" data-event="[a-z0-9-]+" data-gcal="https:\/\/calendar\.google\.com\/calendar\/render\?action=TEMPLATE/);
+  assert.match(page, /<button class="btn big" data-event="[a-z0-9-]+">Add to calendar/);
+  for (const text of [page, readFileSync("index.html", "utf8"), readFileSync("week.js", "utf8"), readFileSync("account.js", "utf8")]) assert.ok(!/calendar\/render|No account needed/.test(text));
   assert.ok(page.includes('src="/account.js"') && readFileSync("calendar/index.html", "utf8").includes('content="noindex,follow"'));
 });
