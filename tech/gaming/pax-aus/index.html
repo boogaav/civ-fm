@@ -59,7 +59,7 @@
 <div class="faq"><div><h3>When is PAX Aus 2027?</h3><p>PAX Aus 2027 is on 8–10 October 2027.</p></div><div><h3>Where is PAX Aus held?</h3><p>PAX Aus is held in Melbourne, Australia, at latitude -37.826, longitude 144.954.</p></div><div><h3>Are the PAX Aus 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which events are on at the same time as PAX Aus?</h3><p>New York Comic Con (New York, 7–10 Oct 2027), Brasil Game Show (São Paulo, 8–11 Oct 2027), TwitchCon San Diego (San Diego, 8–10 Oct 2027).</p></div><div><h3>What is the emergency number in Australia?</h3><p>In Australia call 000. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [144.954, -37.826], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,8 +67,7 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "pax-aus"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "pax-aus"], paint: { "circle-radius": 11, "circle-color": "#7a5cd6", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/tech/gaming/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/tech/gaming", "Gaming and pop culture"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/tech/gaming/">All events</a></p></section>

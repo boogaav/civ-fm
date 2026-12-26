@@ -59,7 +59,7 @@
 <div class="faq"><div><h3>When is Money20/20 Middle East 2027?</h3><p>Money20/20 Middle East 2027 is on 14–16 September 2027.</p></div><div><h3>Where is Money20/20 Middle East held?</h3><p>Money20/20 Middle East is held in Riyadh, Saudi Arabia, at latitude 24.710, longitude 46.680.</p></div><div><h3>Are the Money20/20 Middle East 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which conferences are on at the same time as Money20/20 Middle East?</h3><p>DjangoCon US (Riverside, 13–17 Sep 2027), FinovateFall (New York, 13–15 Sep 2027), MIP Africa (Cape Town, 14–16 Sep 2027), Tech in Asia Conference (Singapore, 14–15 Sep 2027), Cypher (Bengaluru, 15–17 Sep 2027).</p></div><div><h3>What is the emergency number in Saudi Arabia?</h3><p>In Saudi Arabia call 112 or 911 or 999. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [46.68, 24.71], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,8 +67,7 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "money2020-middle-east"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "money2020-middle-east"], paint: { "circle-radius": 11, "circle-color": "#1f8f4e", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/tech/conferences/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/tech/conferences", "Conferences"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/tech/conferences/">All conferences</a></p></section>

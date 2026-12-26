@@ -59,7 +59,7 @@
 <div class="faq"><div><h3>When is St. Maarten Heineken Regatta 2027?</h3><p>St. Maarten Heineken Regatta 2027 is on 4–7 March 2027.</p></div><div><h3>Where is St. Maarten Heineken Regatta held?</h3><p>St. Maarten Heineken Regatta is held in Simpson Bay, Sint Maarten, at latitude 18.030, longitude -63.090.</p></div><div><h3>Are the St. Maarten Heineken Regatta 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which events are on at the same time as St. Maarten Heineken Regatta?</h3><p>The Ocean Race 2027: Auckland stopover (Auckland, 20 Feb – 14 Mar 2027).</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-63.09, 18.03], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,8 +67,7 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "st-maarten-heineken-regatta"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "st-maarten-heineken-regatta"], paint: { "circle-radius": 11, "circle-color": "#2aa5b8", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/sport/sailing/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/sport/sailing", "Sailing"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/sport/sailing/">All events</a></p></section>

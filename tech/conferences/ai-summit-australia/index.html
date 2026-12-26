@@ -59,7 +59,7 @@
 <div class="faq"><div><h3>When is The AI Summit Australia 2027?</h3><p>The AI Summit Australia 2027 is on 23–25 August 2027.</p></div><div><h3>Where is The AI Summit Australia held?</h3><p>The AI Summit Australia is held in Melbourne, Australia, at latitude -37.825, longitude 144.953.</p></div><div><h3>Are the The AI Summit Australia 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which conferences are on at the same time as The AI Summit Australia?</h3><p>Hot Chips (Palo Alto, 22–24 Aug 2027), ETHGlobal Tokyo (Tokyo, 23–25 Aug 2027), MAD STARS (Busan, 25–27 Aug 2027), Stablecoin Conference LatAm (Mexico City, 25–26 Aug 2027), Techsauce Global Summit (Bangkok, 25–27 Aug 2027).</p></div><div><h3>What is the emergency number in Australia?</h3><p>In Australia call 000. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [144.953, -37.825], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,8 +67,7 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "ai-summit-australia"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "ai-summit-australia"], paint: { "circle-radius": 11, "circle-color": "#7a5cd6", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/tech/conferences/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/tech/conferences", "Conferences"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/tech/conferences/">All conferences</a></p></section>
