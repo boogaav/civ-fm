@@ -214,7 +214,7 @@ ${CAL.months.length ? `<section class="sec stack"><div class="between"><h2>By mo
 const show = async () => { const v = q.value.trim().toLowerCase(); hits.hidden = !v; if (!v) return;
   all ??= (await fetch("/api/v1/occurrences.json").then(r => r.json())).results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start));
   const r = all.filter(e => (e.name + " " + e.place.name + " " + e.place.countryName).toLowerCase().includes(v)).slice(0, 12);
-  hits.innerHTML = r.map(e => \`<div class="li"><time>\${civWeek.fmt(e.start, e.end)} \${e.end.slice(0, 4)}</time><div><div class="t"><i class="dot" style="--c:var(--\${e.category})"></i><a href="\${e.page.replace("https://civ.fm", "")}">\${esc(e.name)}</a></div><div class="p">\${esc(e.place.name)}, \${esc(e.place.countryName)}</div></div><a class="btn alt" href="\${e.page.replace("https://civ.fm", "")}">Open</a></div>\`).join("") || '<p class="muted" style="padding:16px 0">No events match. Try a city or a country.</p>'; };
+  hits.innerHTML = r.map(e => \`<div class="li"><time>\${civWeek.fmt(e.start, e.end)} \${e.end.slice(0, 4)}</time><div><div class="t"><i class="dot" style="--c:var(--\${e.category})"></i><a href="\${e.page.replace("https://civ.fm", "")}">\${esc(e.name)}</a></div><div class="p">\${esc(e.place.name)}, \${esc(e.place.countryName)}</div></div><a class="btn alt" href="\${e.page.replace("https://civ.fm", "")}">Open</a></div>\`).join("") || '<p class="muted" style="padding:16px 0">No events match. Try a city or a country, or <a href="/feedback/?kind=missing" style="text-decoration:underline">tell us what is missing</a>.</p>'; };
 q.value = new URLSearchParams(location.search).get("q") || ""; q.addEventListener("input", show); show(); }</script>\n` });
 
 /* ---------- /calendar/: the visitor's saved events and account (drawn by account.js) ---------- */
@@ -223,6 +223,27 @@ doc("/calendar/", { title: "My calendar · CIV FM", noindex: true, on: "/calenda
 <div id="mycal" class="stack" aria-live="polite"><noscript>This page needs JavaScript to show your saved events.</noscript></div>
 <p class="small muted">Signing in stores your Google name and email address with the events you save, so we can show your calendar and email you invitations. Nothing else is read from your Google account. You can delete it all here at any time.</p></section>`,
   tail: '<script src="/account.js"></script>\n' });
+
+/* ---------- /feedback/: missing data, mistakes and ideas (docs/FEEDBACK.md) ---------- */
+doc("/feedback/", { title: "Suggest a fix or an idea · CIV FM", desc: "Tell CIV FM about a missing event, a wrong date or a feature you would like.",
+  body: `<section class="sec stack" style="max-width:800px;margin:0 auto"><h1>Help us get it right</h1>
+<p class="lead">Is an event missing, a date wrong, or do you want something new? Tell us. A person reads every message.</p>
+<form id="fb" class="fb">
+<fieldset class="wrap"><legend>What is it about?</legend>${[["missing", "Missing data"], ["wrong", "Something is wrong"], ["idea", "An idea"]].map(([v, l], i) => `<label class="chip"><input type="radio" name="kind" value="${v}"${i ? "" : " checked"}>${l}</label>`).join("")}</fieldset>
+<label for="fb-m">Your message</label><textarea id="fb-m" name="message" rows="6" required minlength="10" maxlength="3000" placeholder="For example: the Songkran festival in Chiang Mai is missing. Dates and a link help us most."></textarea>
+<label for="fb-e">Your email <span class="muted">(optional, only to reply to you)</span></label><input id="fb-e" name="email" type="email" maxlength="200" autocomplete="email">
+<input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="small muted" id="fb-p" hidden></p>
+<div class="acts"><button class="btn">Send</button><span class="small" id="fb-s" role="status"></span></div>
+<p class="cap muted">We store your message, the page you came from and your email if you give it. Ask us here to delete them.</p></form></section>`,
+  tail: `<script>{ const f = document.getElementById("fb"), s = document.getElementById("fb-s"), q = new URLSearchParams(location.search);
+let page = q.get("page") || ""; try { const r = new URL(document.referrer); if (!page && r.origin === location.origin) page = r.pathname; } catch {}
+if (page && page !== "/feedback/") { const p = document.getElementById("fb-p"); p.textContent = "About the page: " + page; p.hidden = false; } else page = "";
+const k = [...f.kind].find(i => i.value === q.get("kind")); if (k) k.checked = true;
+f.onsubmit = async e => { e.preventDefault(); const b = f.querySelector("button"); b.disabled = true; s.textContent = "Sending…";
+  try { const r = await fetch("https://civfm-api.boogaav.workers.dev/v1/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...Object.fromEntries(new FormData(f)), page }) });
+    const j = await r.json(); if (!r.ok) throw new Error(j.error); f.innerHTML = '<div class="card" style="padding:24px;background:var(--soft);border:0" role="status" tabindex="-1"><h3>Thank you, we got it.</h3><p class="muted">We check every suggestion against a source before changing the site.</p><div class="acts"><a class="btn" href="/">See this week</a></div></div>'; f.firstChild.focus(); }
+  catch (x) { s.textContent = x instanceof TypeError ? "Could not send. Check your connection and try again; your text is still here." : x.message; b.disabled = false; } }; }</script>\n` });
 
 /* ---------- /: this week on Earth ---------- */
 const TAXMIN = LIVE.map((c) => ({ id: c.id, name: c.name, subcategories: c.subcategories.map((s) => ({ id: s.id, name: s.name })) }));

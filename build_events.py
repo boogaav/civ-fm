@@ -9,7 +9,7 @@ Input:  <path>/raw_*.json (see docs/EVENT_RESEARCH.md), api/v1/taxonomy.json
         (wording, colour and window for the subcategory), plan/plan.json, vendor/world-countries.json
 Output: <path>/index.html, <path>/<slug>/index.html, <path>/data.json, <path>/sitemap.xml
 """
-import datetime as dt, glob, html, json, math, os, re, subprocess, sys, urllib.parse
+import datetime as dt, glob, html, json, math, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TAX = json.load(open(os.path.join(ROOT, "api", "v1", "taxonomy.json")))
@@ -129,11 +129,6 @@ crumbs = lambda *a: '<nav class="crumbs" aria-label="Breadcrumb">' + "".join(f'<
 ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>"
 status_pill = lambda r: ('<span class="tag bad">Cancelled</span>' if r.get("status") == "cancelled" else '<span class="tag">Dates confirmed</span>' if conf(r) else '<span class="tag est">Dates estimated</span>')
 
-def gcal(r):
-    q = {"action": "TEMPLATE", "text": f"{r['name']} {r['_s'].year}", "dates": f"{r['_s']:%Y%m%d}/{r['_e'] + dt.timedelta(days=1):%Y%m%d}",
-         "location": f"{r['city']}, {r['country']}", "details": f"{SITE}{P}/{r['slug']}/"}
-    return "https://calendar.google.com/calendar/render?" + urllib.parse.urlencode(q)
-
 # ---------- one page per {N} ----------
 def page(r):
     y, c = r["_s"].year, W.get(r.get("iso3"), {})
@@ -189,8 +184,7 @@ def page(r):
 {fact('People a day' if r.get('capacity') else 'First held' if r.get('founded') else 'Length', f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or f"{days(r)} day{'s' if days(r) != 1 else ''}")}
 {fact('Starts in', '—' if cancelled else (f'{until} days' if until > 0 else 'On now'), f'as of {TODAY.isoformat()}')}
 </div>
-{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}" data-gcal="{esc(gcal(r))}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">Official site and tickets ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
-<p class="cap muted">No account needed: <a href="{esc(gcal(r))}" target="_blank" rel="noopener nofollow" style="text-decoration:underline">add it straight to Google Calendar</a></p>'''}
+{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">Official site and tickets ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
 {'' if conf(r) or cancelled else '<div class="note">The organiser has not announced these dates. They are our estimate from past editions. If you add this event, your calendar updates when the date is confirmed.</div>'}
 <h2>Key facts</h2>
 <table class="kv">
@@ -203,6 +197,7 @@ def page(r):
 </div>
 <aside class="stack" style="--g:16px">
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>{esc(r['city'])}, {esc(cname)}</h3><div id="map" class="map small"></div><p class="cap muted">Other {NS} in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page={P}/{r['slug']}/" rel="nofollow">Tell us</a></div>
 {f'<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div>' + ''.join(erow(x) for x in clash[:5]) + '</div>' if clash else ''}
 <div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small"><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><br><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><br><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><br><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
 </aside></section>
@@ -212,7 +207,7 @@ def page(r):
 <div class="faq">{''.join(f'<div><h3>{esc(q)}</h3><p>{esc(a)}</p></div>' for q, a in faq)}</div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [{r['lng']}, {r['lat']}], zoom: 8, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
 m.on("load", async () => {{
@@ -220,8 +215,7 @@ m.on("load", async () => {{
   m.addSource("f", {{ type: "geojson", data: {{ type: "FeatureCollection", features: all.map((f) => ({{ type: "Feature", geometry: {{ type: "Point", coordinates: [f.lng, f.lat] }}, properties: f }})) }} }});
   m.addLayer({{ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], {json.dumps(r['slug'])}], paint: {{ "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 }} }});
   m.addLayer({{ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], {json.dumps(r['slug'])}], paint: {{ "circle-radius": 11, "circle-color": {json.dumps(colour(r))}, "circle-stroke-color": "#fff", "circle-stroke-width": 3 }} }});
-  m.on("click", "o", (e) => (location.href = "{P}/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "{P}", {json.dumps(CFG["name"])}));
 }});
 </script>
 """ + FOOT.format(today=TODAY.isoformat())
@@ -286,10 +280,10 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 </div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const map = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.5, attributionControl: false, cooperativeGestures: true }});
-let pick = () => {{}}, ALL = [];
+let pick = () => {{}}, closeCard = () => {{}}, ALL = [];
 map.on("style.load", () => map.setProjection({{ type: "globe" }}));
 map.addControl(new maplibregl.AttributionControl({{ compact: true }}), "top-right");
 map.on("load", async () => {{
@@ -297,13 +291,11 @@ map.on("load", async () => {{
   addSunShade(map, 0.16);
   map.addSource("f", {{ type: "geojson", data: {{ type: "FeatureCollection", features: all.map((f) => ({{ type: "Feature", geometry: {{ type: "Point", coordinates: [f.lng, f.lat] }}, properties: f }})) }} }});
   map.addLayer({{ id: "f", type: "circle", source: "f", paint: {{ "circle-radius": ["case", ["==", ["get", "slug"], ""], 12, 6], "circle-color": ["get", "color"], "circle-opacity": .85, "circle-stroke-color": "#fff", "circle-stroke-width": 1.5 }} }});
-  const pop = new maplibregl.Popup({{ closeButton: false, offset: 10 }});
-  const show = (f) => pop.setLngLat([f.lng, f.lat]).setHTML(`<b>${{f.name}}</b><br>${{f.when}}<br>${{f.city}}, ${{f.country}}<br><a href="{P}/${{f.slug}}/">Open guide →</a>`).addTo(map);
-  map.on("mouseenter", "f", () => (map.getCanvas().style.cursor = "pointer")); map.on("mouseleave", "f", () => (map.getCanvas().style.cursor = ""));
-  map.on("click", "f", (e) => select(e.features[0].properties.slug, "map"));
+  closeCard = civCard(map, "f", (slug) => civItem(all.find((f) => f.slug === slug), "{P}", {json.dumps(CFG["name"])}), (slug) => select(slug, "map")).close;
   pick = (slug, from) => {{
     const f = all.find((x) => x.slug === slug); if (!f) return;
     map.setPaintProperty("f", "circle-radius", ["case", ["==", ["get", "slug"], slug], 12, 6]);
+    if (from !== "map") closeCard();
     if (from !== "map") map.easeTo({{ center: [f.lng, f.lat], zoom: Math.max(map.getZoom(), 2.6), duration: 700, padding: {{ bottom: 170 }} }});
   }};
 }});
@@ -345,6 +337,7 @@ const ok = (f) => (!F.r || f.region === F.r) && (F.m === "0" || String(f.month) 
 function applyFilters() {{
   const vis = ALL.filter(ok), set = new Set(vis.map((f) => f.slug));
   document.querySelectorAll(".gb, .card").forEach((e) => (e.hidden = !set.has(e.dataset.s)));
+  closeCard();
   if (map.getLayer("f")) map.setFilter("f", ["in", ["get", "slug"], ["literal", [...set]]]);
   document.getElementById("count").textContent = `${{vis.length}} {N}${{vis.length === 1 ? "" : "s"}} shown`;
   if (vis.length && map.getLayer("f")) {{

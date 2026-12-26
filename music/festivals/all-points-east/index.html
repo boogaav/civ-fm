@@ -35,8 +35,7 @@
 <div class="fact"><span class="small muted">People a day</span><span class="num">40,000</span><span class="small muted"></span></div>
 <div class="fact"><span class="small muted">Starts in</span><span class="num">237 days</span><span class="small muted">as of 2026-12-26</span></div>
 </div>
-<div class="cal-box"><button class="btn big" data-event="all-points-east" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=All+Points+East+2027&amp;dates=20270820%2F20270828&amp;location=London%2C+United+Kingdom&amp;details=https%3A%2F%2Fciv.fm%2Fmusic%2Ffestivals%2Fall-points-east%2F">Add to calendar</button><a class="btn alt big" href="https://www.allpointseastfestival.com" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
-<p class="cap muted">No account needed: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=All+Points+East+2027&amp;dates=20270820%2F20270828&amp;location=London%2C+United+Kingdom&amp;details=https%3A%2F%2Fciv.fm%2Fmusic%2Ffestivals%2Fall-points-east%2F" target="_blank" rel="noopener nofollow" style="text-decoration:underline">add it straight to Google Calendar</a></p>
+<div class="cal-box"><button class="btn big" data-event="all-points-east">Add to calendar</button><a class="btn alt big" href="https://www.allpointseastfestival.com" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 <div class="note">The organiser has not announced these dates. They are our estimate from past editions. If you add this event, your calendar updates when the date is confirmed.</div>
 <h2>Key facts</h2>
 <table class="kv">
@@ -49,6 +48,7 @@
 </div>
 <aside class="stack" style="--g:16px">
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>London, United Kingdom</h3><div id="map" class="map small"></div><p class="cap muted">Other festivals in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/music/festivals/all-points-east/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/music/festivals/frequency-festival/"><i class="dot" style="--c:#7a5cd6"></i><div>FM4 Frequency Festival<span>19–21 Aug 2027 · St. Pölten</span></div></a><a class="erow" href="/music/festivals/pukkelpop/"><i class="dot" style="--c:#7a5cd6"></i><div>Pukkelpop<span>19–22 Aug 2027 · Hasselt</span></div></a><a class="erow" href="/music/festivals/lowlands/"><i class="dot" style="--c:#7a5cd6"></i><div>Lowlands<span>20–22 Aug 2027 · Biddinghuizen</span></div></a><a class="erow" href="/music/festivals/creamfields/"><i class="dot" style="--c:#7a5cd6"></i><div>Creamfields<span>26–29 Aug 2027 · Daresbury, Cheshire</span></div></a><a class="erow" href="/music/festivals/leeds-festival/"><i class="dot" style="--c:#e8590c"></i><div>Leeds Festival<span>26–29 Aug 2027 · Leeds</span></div></a></div>
 <div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to United Kingdom</div><div class="plain prose small"><a href="/passport/#GBR">Do you need a visa?</a><br><a href="/plan/#GBR">Safety and what to do in an emergency</a><br><a href="/gov/#GBR">Who governs United Kingdom</a><br><a href="/globe/?ch=earth&c=GBR">Weather and air right now</a></div></div>
 </aside></section>
@@ -58,7 +58,7 @@
 <div class="faq"><div><h3>When is All Points East 2027?</h3><p>All Points East 2027 is on 20–27 August 2027 (estimated, not yet officially announced). The organiser has not announced the dates yet; this estimate follows the festival&#x27;s usual calendar slot.</p></div><div><h3>Where is All Points East held?</h3><p>All Points East is held in London, United Kingdom, at latitude 51.536, longitude -0.039.</p></div><div><h3>Are the All Points East 2027 dates confirmed?</h3><p>Not yet. They are estimated from previous editions and will be updated when the organiser announces them.</p></div><div><h3>How big is All Points East?</h3><p>About 40,000 people a day, which makes it number 42 of the 50 festivals in this guide with a known capacity.</p></div><div><h3>Which festivals are on at the same time as All Points East?</h3><p>FM4 Frequency Festival (St. Pölten, 19–21 Aug 2027), Pukkelpop (Hasselt, 19–22 Aug 2027), Lowlands (Biddinghuizen, 20–22 Aug 2027), Creamfields (Daresbury, Cheshire, 26–29 Aug 2027), Leeds Festival (Leeds, 26–29 Aug 2027).</p></div><div><h3>What is the emergency number in United Kingdom?</h3><p>In United Kingdom call 112 or 999. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-0.039, 51.5363], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -66,12 +66,11 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "all-points-east"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "all-points-east"], paint: { "circle-radius": 11, "circle-color": "#7a5cd6", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/music/festivals/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/music/festivals", "Festivals"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/music/festivals/">All festivals</a></p></section>
-<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav><a class="btn alt" href="/feedback/">Suggest a fix or an idea</a></footer>
 <nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/account.js" defer></script>

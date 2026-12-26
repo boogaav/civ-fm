@@ -35,8 +35,7 @@
 <div class="fact"><span class="small muted">First held</span><span class="num">1995</span><span class="small muted"></span></div>
 <div class="fact"><span class="small muted">Starts in</span><span class="num">201 days</span><span class="small muted">as of 2026-12-26</span></div>
 </div>
-<div class="cal-box"><button class="btn big" data-event="fib-benicassim" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FIB+Benic%C3%A0ssim+2027&amp;dates=20270715%2F20270718&amp;location=Benic%C3%A0ssim%2C+Spain&amp;details=https%3A%2F%2Fciv.fm%2Fmusic%2Ffestivals%2Ffib-benicassim%2F">Add to calendar</button><a class="btn alt big" href="https://fiberfib.com" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
-<p class="cap muted">No account needed: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FIB+Benic%C3%A0ssim+2027&amp;dates=20270715%2F20270718&amp;location=Benic%C3%A0ssim%2C+Spain&amp;details=https%3A%2F%2Fciv.fm%2Fmusic%2Ffestivals%2Ffib-benicassim%2F" target="_blank" rel="noopener nofollow" style="text-decoration:underline">add it straight to Google Calendar</a></p>
+<div class="cal-box"><button class="btn big" data-event="fib-benicassim">Add to calendar</button><a class="btn alt big" href="https://fiberfib.com" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 <div class="note">The organiser has not announced these dates. They are our estimate from past editions. If you add this event, your calendar updates when the date is confirmed.</div>
 <h2>Key facts</h2>
 <table class="kv">
@@ -49,6 +48,7 @@
 </div>
 <aside class="stack" style="--g:16px">
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Benicàssim, Spain</h3><div id="map" class="map small"></div><p class="cap muted">Other festivals in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/music/festivals/fib-benicassim/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/music/festivals/montreux-jazz-festival/"><i class="dot" style="--c:#e8590c"></i><div>Montreux Jazz Festival<span>2–17 Jul 2027 · Montreux</span></div></a><a class="erow" href="/music/festivals/festival-dete-de-quebec/"><i class="dot" style="--c:#e8590c"></i><div>Festival d&#x27;été de Québec<span>8–18 Jul 2027 · Quebec City, Quebec</span></div></a><a class="erow" href="/music/festivals/electric-castle/"><i class="dot" style="--c:#7a5cd6"></i><div>Electric Castle<span>15–18 Jul 2027 · Bonțida</span></div></a><a class="erow" href="/music/festivals/vieilles-charrues/"><i class="dot" style="--c:#e8590c"></i><div>Les Vieilles Charrues<span>15–18 Jul 2027 · Carhaix-Plouguer</span></div></a><a class="erow" href="/music/festivals/parookaville/"><i class="dot" style="--c:#7a5cd6"></i><div>Parookaville<span>16–18 Jul 2027 · Weeze</span></div></a></div>
 <div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to Spain</div><div class="plain prose small"><a href="/passport/#ESP">Do you need a visa?</a><br><a href="/plan/#ESP">Safety and what to do in an emergency</a><br><a href="/gov/#ESP">Who governs Spain</a><br><a href="/globe/?ch=earth&c=ESP">Weather and air right now</a></div></div>
 </aside></section>
@@ -58,7 +58,7 @@
 <div class="faq"><div><h3>When is FIB Benicàssim 2027?</h3><p>FIB Benicàssim 2027 is on 15–17 July 2027 (estimated, not yet officially announced). The organiser has not announced the dates yet; this estimate follows the festival&#x27;s usual calendar slot.</p></div><div><h3>Where is FIB Benicàssim held?</h3><p>FIB Benicàssim is held in Benicàssim, Spain, at latitude 40.046, longitude 0.045.</p></div><div><h3>Are the FIB Benicàssim 2027 dates confirmed?</h3><p>Not yet. They are estimated from previous editions and will be updated when the organiser announces them.</p></div><div><h3>Which festivals are on at the same time as FIB Benicàssim?</h3><p>Montreux Jazz Festival (Montreux, 2–17 Jul 2027), Festival d&#x27;été de Québec (Quebec City, Quebec, 8–18 Jul 2027), Electric Castle (Bonțida, 15–18 Jul 2027), Les Vieilles Charrues (Carhaix-Plouguer, 15–18 Jul 2027), Parookaville (Weeze, 16–18 Jul 2027).</p></div><div><h3>What is the emergency number in Spain?</h3><p>In Spain call 061 or 091 or 112. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [0.045, 40.046], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -66,12 +66,11 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "fib-benicassim"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "fib-benicassim"], paint: { "circle-radius": 11, "circle-color": "#7a5cd6", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/music/festivals/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/music/festivals", "Festivals"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/music/festivals/">All festivals</a></p></section>
-<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav><a class="btn alt" href="/feedback/">Suggest a fix or an idea</a></footer>
 <nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/account.js" defer></script>

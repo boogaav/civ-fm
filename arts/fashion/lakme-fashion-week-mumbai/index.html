@@ -36,8 +36,7 @@
 <div class="fact"><span class="small muted">Length</span><span class="num">5 days</span><span class="small muted"></span></div>
 <div class="fact"><span class="small muted">Starts in</span><span class="num">88 days</span><span class="small muted">as of 2026-12-26</span></div>
 </div>
-<div class="cal-box"><button class="btn big" data-event="lakme-fashion-week-mumbai" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Lakm%C3%A9+Fashion+Week+x+FDCI+2027&amp;dates=20270324%2F20270329&amp;location=Mumbai%2C+India&amp;details=https%3A%2F%2Fciv.fm%2Farts%2Ffashion%2Flakme-fashion-week-mumbai%2F">Add to calendar</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
-<p class="cap muted">No account needed: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Lakm%C3%A9+Fashion+Week+x+FDCI+2027&amp;dates=20270324%2F20270329&amp;location=Mumbai%2C+India&amp;details=https%3A%2F%2Fciv.fm%2Farts%2Ffashion%2Flakme-fashion-week-mumbai%2F" target="_blank" rel="noopener nofollow" style="text-decoration:underline">add it straight to Google Calendar</a></p>
+<div class="cal-box"><button class="btn big" data-event="lakme-fashion-week-mumbai">Add to calendar</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
 <h2>Key facts</h2>
 <table class="kv">
@@ -50,6 +49,7 @@
 </div>
 <aside class="stack" style="--g:16px">
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Mumbai, India</h3><div id="map" class="map small"></div><p class="cap muted">Other fashion weeks in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/arts/fashion/lakme-fashion-week-mumbai/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/arts/fashion/shanghai-fashion-week-aw27/"><i class="dot" style="--c:#c2417a"></i><div>Shanghai Fashion Week Autumn/Winter 2027<span>24–31 Mar 2027 · Shanghai</span></div></a></div>
 <div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to India</div><div class="plain prose small"><a href="/passport/#IND">Do you need a visa?</a><br><a href="/plan/#IND">Safety and what to do in an emergency</a><br><a href="/gov/#IND">Who governs India</a><br><a href="/globe/?ch=earth&c=IND">Weather and air right now</a></div></div>
 </aside></section>
@@ -59,7 +59,7 @@
 <div class="faq"><div><h3>When is Lakmé Fashion Week x FDCI 2027?</h3><p>Lakmé Fashion Week x FDCI 2027 is on 24–28 March 2027.</p></div><div><h3>Where is Lakmé Fashion Week x FDCI held?</h3><p>Lakmé Fashion Week x FDCI is held in Mumbai, India, at latitude 19.065, longitude 72.864.</p></div><div><h3>Are the Lakmé Fashion Week x FDCI 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which fashion weeks are on at the same time as Lakmé Fashion Week x FDCI?</h3><p>Shanghai Fashion Week Autumn/Winter 2027 (Shanghai, 24–31 Mar 2027).</p></div><div><h3>What is the emergency number in India?</h3><p>In India call 100 or 101 or 102. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [72.864, 19.065], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,12 +67,11 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "lakme-fashion-week-mumbai"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "lakme-fashion-week-mumbai"], paint: { "circle-radius": 11, "circle-color": "#c2417a", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/arts/fashion/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/arts/fashion", "Fashion weeks"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/arts/fashion/">All fashion weeks</a></p></section>
-<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav><a class="btn alt" href="/feedback/">Suggest a fix or an idea</a></footer>
 <nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/account.js" defer></script>

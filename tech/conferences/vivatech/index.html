@@ -35,8 +35,7 @@
 <div class="fact"><span class="small muted">First held</span><span class="num">2016</span><span class="small muted"></span></div>
 <div class="fact"><span class="small muted">Starts in</span><span class="num">172 days</span><span class="small muted">as of 2026-12-26</span></div>
 </div>
-<div class="cal-box"><button class="btn big" data-event="vivatech" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=VivaTech+2027&amp;dates=20270616%2F20270620&amp;location=Paris%2C+France&amp;details=https%3A%2F%2Fciv.fm%2Ftech%2Fconferences%2Fvivatech%2F">Add to calendar</button><a class="btn alt big" href="https://vivatechnology.com/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
-<p class="cap muted">No account needed: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=VivaTech+2027&amp;dates=20270616%2F20270620&amp;location=Paris%2C+France&amp;details=https%3A%2F%2Fciv.fm%2Ftech%2Fconferences%2Fvivatech%2F" target="_blank" rel="noopener nofollow" style="text-decoration:underline">add it straight to Google Calendar</a></p>
+<div class="cal-box"><button class="btn big" data-event="vivatech">Add to calendar</button><a class="btn alt big" href="https://vivatechnology.com/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 <div class="note">The organiser has not announced these dates. They are our estimate from past editions. If you add this event, your calendar updates when the date is confirmed.</div>
 <h2>Key facts</h2>
 <table class="kv">
@@ -49,6 +48,7 @@
 </div>
 <aside class="stack" style="--g:16px">
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Paris, France</h3><div id="map" class="map small"></div><p class="cap muted">Other conferences in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/tech/conferences/vivatech/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/tech/conferences/infocomm/"><i class="dot" style="--c:#8e44ad"></i><div>InfoComm<span>12–18 Jun 2027 · Orlando</span></div></a><a class="erow" href="/tech/conferences/first-conference/"><i class="dot" style="--c:#c43c3c"></i><div>FIRST Conference<span>13–18 Jun 2027 · Bangkok</span></div></a><a class="erow" href="/tech/conferences/ethglobal-new-york/"><i class="dot" style="--c:#f7931a"></i><div>ETHGlobal New York<span>14–16 Jun 2027 · New York</span></div></a><a class="erow" href="/tech/conferences/ijcnn/"><i class="dot" style="--c:#7a5cd6"></i><div>IJCNN<span>14–18 Jun 2027 · Cape Town</span></div></a><a class="erow" href="/tech/conferences/paris-air-show/"><i class="dot" style="--c:#6e6e80"></i><div>Paris Air Show<span>14–20 Jun 2027 · Le Bourget</span></div></a></div>
 <div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to France</div><div class="plain prose small"><a href="/passport/#FRA">Do you need a visa?</a><br><a href="/plan/#FRA">Safety and what to do in an emergency</a><br><a href="/gov/#FRA">Who governs France</a><br><a href="/globe/?ch=earth&c=FRA">Weather and air right now</a></div></div>
 </aside></section>
@@ -58,7 +58,7 @@
 <div class="faq"><div><h3>When is VivaTech 2027?</h3><p>VivaTech 2027 is on 16–19 June 2027 (estimated, not yet officially announced). The organiser has not announced the dates yet; this estimate follows the conference&#x27;s usual calendar slot.</p></div><div><h3>Where is VivaTech held?</h3><p>VivaTech is held in Paris, France, at latitude 48.830, longitude 2.290.</p></div><div><h3>Are the VivaTech 2027 dates confirmed?</h3><p>Not yet. They are estimated from previous editions and will be updated when the organiser announces them.</p></div><div><h3>Which conferences are on at the same time as VivaTech?</h3><p>InfoComm (Orlando, 12–18 Jun 2027), FIRST Conference (Bangkok, 13–18 Jun 2027), ETHGlobal New York (New York, 14–16 Jun 2027), IJCNN (Cape Town, 14–18 Jun 2027), Paris Air Show (Le Bourget, 14–20 Jun 2027).</p></div><div><h3>What is the emergency number in France?</h3><p>In France call 15 or 17 or 18. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [2.29, 48.83], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -66,12 +66,11 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "vivatech"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "vivatech"], paint: { "circle-radius": 11, "circle-color": "#2f6fdf", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/tech/conferences/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/tech/conferences", "Conferences"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/tech/conferences/">All conferences</a></p></section>
-<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav><a class="btn alt" href="/feedback/">Suggest a fix or an idea</a></footer>
 <nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/account.js" defer></script>
