@@ -10,10 +10,11 @@
 <meta property="og:description" content="ICCV 2027 takes place on 3–7 October 2027 in Hong Kong, China. It runs for 5 days. Map, nearby conferences, what else is on that weekend, and local emergency numbers.">
 <meta property="og:url" content="https://civ.fm/tech/conferences/iccv/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ds.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CIV FM", "item": "https://civ.fm/"}, {"@type": "ListItem", "position": 2, "name": "Conferences", "item": "https://civ.fm/tech/conferences/"}, {"@type": "ListItem", "position": 3, "name": "ICCV", "item": "https://civ.fm/tech/conferences/iccv/"}]}</script>
@@ -57,6 +58,8 @@
 <section class="sec line stack"><h2>Questions</h2>
 <div class="faq"><div><h3>When is ICCV 2027?</h3><p>ICCV 2027 is on 3–7 October 2027.</p></div><div><h3>Where is ICCV held?</h3><p>ICCV is held in Hong Kong, China, at latitude 22.283, longitude 114.173.</p></div><div><h3>Are the ICCV 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which conferences are on at the same time as ICCV?</h3><p>Loeries Creative Week (Cape Town, 3–8 Oct 2027), Adobe MAX (Los Angeles, 4–6 Oct 2027), Devoxx Belgium (Antwerp, 4–8 Oct 2027), How to Web (Bucharest, 5–7 Oct 2027), Shoptalk Fall (Nashville, 5–7 Oct 2027).</p></div><div><h3>What is the emergency number in China?</h3><p>In China call 999. 112 also works from most mobile phones.</p></div></div></section>
 </main>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="/sun.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [114.173, 22.283], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {

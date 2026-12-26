@@ -9,12 +9,15 @@
 <meta property="og:title" content="Tech events around the world in 2027 · CIV FM">
 <meta property="og:description" content="Where technology, games and fandom gather. Conferences, Gaming and pop culture around the world in 2027, each on a globe and a timeline with sourced dates.">
 <meta property="og:url" content="https://civ.fm/tech/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%230d0d0d' stroke-width='8'/><circle cx='50' cy='50' r='8' fill='%230d0d0d'/></svg>">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Tech on CIV FM","url":"https://civ.fm/tech/","hasPart":[{"@type":"WebPage","name":"Conferences","url":"https://civ.fm/tech/conferences/"},{"@type":"WebPage","name":"Gaming and pop culture","url":"https://civ.fm/tech/gaming/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CIV FM","item":"https://civ.fm/"},{"@type":"ListItem","position":2,"name":"Events","item":"https://civ.fm/events/"},{"@type":"ListItem","position":3,"name":"Tech","item":"https://civ.fm/tech/"}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ds.css">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 </head>
 <body>
 <header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="/">CIV FM</a><nav class="links" aria-label="Main"><a href="/">This week</a><a href="/events/" aria-current="page">Events</a><a href="/world/">World data</a><a href="/tools/">Tools</a></nav></div><div class="rowx"><form action="/events/" role="search"><input class="search" type="search" name="q" placeholder="Search events, cities, countries" aria-label="Search events"></form><a class="btn alt" href="/calendar/">My calendar</a></div></header>
@@ -30,7 +33,7 @@
 <nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/track.js" defer></script>
-<script src="/week.js"></script><script src="/map.js"></script>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script><script src="/week.js"></script><script src="/map.js"></script>
 <script>{ const m = civMap("map"), today = new Date().toLocaleDateString("en-CA"); fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => m.set(o.results.filter(e => e.category === "tech" && e.status === "scheduled" && e.page && e.end >= today))); }</script>
 </body>
 </html>

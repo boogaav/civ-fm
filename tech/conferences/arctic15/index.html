@@ -10,10 +10,11 @@
 <meta property="og:description" content="Arctic15 2027 takes place on 16–17 June 2027 in Helsinki, Finland. It runs for 2 days. Map, nearby conferences, what else is on that weekend, and local emergency numbers.">
 <meta property="og:url" content="https://civ.fm/tech/conferences/arctic15/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ds.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CIV FM", "item": "https://civ.fm/"}, {"@type": "ListItem", "position": 2, "name": "Conferences", "item": "https://civ.fm/tech/conferences/"}, {"@type": "ListItem", "position": 3, "name": "Arctic15", "item": "https://civ.fm/tech/conferences/arctic15/"}]}</script>
@@ -57,6 +58,8 @@
 <section class="sec line stack"><h2>Questions</h2>
 <div class="faq"><div><h3>When is Arctic15 2027?</h3><p>Arctic15 2027 is on 16–17 June 2027.</p></div><div><h3>Where is Arctic15 held?</h3><p>Arctic15 is held in Helsinki, Finland, at latitude 60.170, longitude 24.940.</p></div><div><h3>Are the Arctic15 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which conferences are on at the same time as Arctic15?</h3><p>InfoComm (Orlando, 12–18 Jun 2027), FIRST Conference (Bangkok, 13–18 Jun 2027), ETHGlobal New York (New York, 14–16 Jun 2027), IJCNN (Cape Town, 14–18 Jun 2027), Paris Air Show (Le Bourget, 14–20 Jun 2027).</p></div><div><h3>What is the emergency number in Finland?</h3><p>In Finland call 112. 112 also works from most mobile phones.</p></div></div></section>
 </main>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="/sun.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [24.94, 60.17], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {

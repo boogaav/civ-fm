@@ -10,10 +10,11 @@
 <meta property="og:description" content="Burning Man 2027 takes place on 29 August – 6 September 2027 in Black Rock City, Nevada, United States. It runs for 9 days and holds about 80,000 people a day. Map, nearby festivals, what else is on that weekend, and local emergency numbers.">
 <meta property="og:url" content="https://civ.fm/music/festivals/burning-man/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ds.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CIV FM", "item": "https://civ.fm/"}, {"@type": "ListItem", "position": 2, "name": "Music festivals", "item": "https://civ.fm/music/festivals/"}, {"@type": "ListItem", "position": 3, "name": "Burning Man", "item": "https://civ.fm/music/festivals/burning-man/"}]}</script>
@@ -57,6 +58,8 @@
 <section class="sec line stack"><h2>Questions</h2>
 <div class="faq"><div><h3>When is Burning Man 2027?</h3><p>Burning Man 2027 is on 29 August – 6 September 2027.</p></div><div><h3>Where is Burning Man held?</h3><p>Burning Man is held in Black Rock City, Nevada, United States, at latitude 40.786, longitude -119.207.</p></div><div><h3>Are the Burning Man 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>How big is Burning Man?</h3><p>About 80,000 people a day, which makes it number 15 of the 50 festivals in this guide with a known capacity.</p></div><div><h3>Which festivals are on at the same time as Burning Man?</h3><p>Creamfields (Daresbury, Cheshire, 26–29 Aug 2027), Leeds Festival (Leeds, 26–29 Aug 2027), Reading Festival (Reading, 26–29 Aug 2027), Mysteryland (Haarlemmermeer, 27–29 Aug 2027), The Town (São Paulo, 4–12 Sep 2027).</p></div><div><h3>What is the emergency number in United States?</h3><p>In United States call 911. 112 also works from most mobile phones.</p></div></div></section>
 </main>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="/sun.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-119.2065, 40.7864], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {

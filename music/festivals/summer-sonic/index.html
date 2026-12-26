@@ -10,10 +10,11 @@
 <meta property="og:description" content="Summer Sonic 2027 takes place on 13–15 August 2027 (estimated, not yet officially announced) in Chiba (Tokyo) and Osaka, Japan. It runs for 3 days. Map, nearby festivals, what else is on that weekend, and local emergency numbers.">
 <meta property="og:url" content="https://civ.fm/music/festivals/summer-sonic/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ds.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CIV FM", "item": "https://civ.fm/"}, {"@type": "ListItem", "position": 2, "name": "Music festivals", "item": "https://civ.fm/music/festivals/"}, {"@type": "ListItem", "position": 3, "name": "Summer Sonic", "item": "https://civ.fm/music/festivals/summer-sonic/"}]}</script>
@@ -56,6 +57,8 @@
 <section class="sec line stack"><h2>Questions</h2>
 <div class="faq"><div><h3>When is Summer Sonic 2027?</h3><p>Summer Sonic 2027 is on 13–15 August 2027 (estimated, not yet officially announced). The organiser has not announced the dates yet; this estimate follows the festival&#x27;s usual calendar slot.</p></div><div><h3>Where is Summer Sonic held?</h3><p>Summer Sonic is held in Chiba (Tokyo) and Osaka, Japan, at latitude 35.645, longitude 140.031.</p></div><div><h3>Are the Summer Sonic 2027 dates confirmed?</h3><p>Not yet. They are estimated from previous editions and will be updated when the organiser announces them.</p></div><div><h3>Which festivals are on at the same time as Summer Sonic?</h3><p>Sziget Festival (Budapest, 10–14 Aug 2027), Boomtown (Winchester, 11–15 Aug 2027), Øyafestivalen (Oslo, 11–14 Aug 2027), Way Out West (Gothenburg, 12–14 Aug 2027), Flow Festival (Helsinki, 13–15 Aug 2027).</p></div><div><h3>What is the emergency number in Japan?</h3><p>In Japan call 110 or 118 or 119. 112 also works from most mobile phones.</p></div></div></section>
 </main>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="/sun.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [140.031, 35.6453], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {

@@ -10,10 +10,11 @@
 <meta property="og:description" content="BEYOND Expo 2027 takes place on 26–29 May 2027 in Macao, Macao. It runs for 4 days. Map, nearby conferences, what else is on that weekend, and local emergency numbers.">
 <meta property="og:url" content="https://civ.fm/tech/conferences/beyond-expo/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ds.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CIV FM", "item": "https://civ.fm/"}, {"@type": "ListItem", "position": 2, "name": "Conferences", "item": "https://civ.fm/tech/conferences/"}, {"@type": "ListItem", "position": 3, "name": "BEYOND Expo", "item": "https://civ.fm/tech/conferences/beyond-expo/"}]}</script>
@@ -57,6 +58,8 @@
 <section class="sec line stack"><h2>Questions</h2>
 <div class="faq"><div><h3>When is BEYOND Expo 2027?</h3><p>BEYOND Expo 2027 is on 26–29 May 2027.</p></div><div><h3>Where is BEYOND Expo held?</h3><p>BEYOND Expo is held in Macao, Macao, at latitude 22.150, longitude 113.560.</p></div><div><h3>Are the BEYOND Expo 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which conferences are on at the same time as BEYOND Expo?</h3><p>ICRA (Seoul, 24–28 May 2027), SXSW London (London, 24–29 May 2027), Figma Config (San Francisco, 25–27 May 2027), Seamless Digital Commerce ME (Dubai, 25–26 May 2027), Web Summit Vancouver (Vancouver, 25–28 May 2027).</p></div><div><h3>What is the emergency number in Macao?</h3><p>In Macao call 999. 112 also works from most mobile phones.</p></div></div></section>
 </main>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="/sun.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [113.56, 22.15], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {

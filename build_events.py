@@ -108,10 +108,7 @@ HEAD = """<!doctype html>
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>__EMOJI__</text></svg>">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
 __HEAD__
 {ld}
 </head>
@@ -126,7 +123,7 @@ __FOOT__
 </body></html>
 """
 on = lambda h: h.replace('href="/events/">', 'href="/events/" aria-current="page">')
-HEAD = HEAD.replace("__HEAD__", CHROME["head"]).replace("__NAV__", on(CHROME["nav"])).replace("__EMOJI__", CFG.get("emoji", "📍"))
+HEAD = HEAD.replace("__HEAD__", CHROME["head"]).replace("__NAV__", on(CHROME["nav"]))
 FOOT = FOOT.replace("__FOOT__", on(CHROME["foot"])).replace("__P__", P).replace("__NS__", NS)
 crumbs = lambda *a: '<nav class="crumbs" aria-label="Breadcrumb">' + "".join(f'<a href="{h}">{esc(t)}</a><span>/</span>' if h else f'<span aria-current="page">{esc(t)}</span>' for t, h in a) + "</nav>"
 ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>"
@@ -214,6 +211,8 @@ def page(r):
 <section class="sec line stack"><h2>Questions</h2>
 <div class="faq">{''.join(f'<div><h3>{esc(q)}</h3><p>{esc(a)}</p></div>' for q, a in faq)}</div></section>
 </main>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="/sun.js"></script>
 <script>
 const m = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [{r['lng']}, {r['lat']}], zoom: 8, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
 m.on("load", async () => {{
@@ -249,7 +248,9 @@ n_conf, countries = sum(conf(r) for r in live), len({r.get("iso3") for r in live
 first, last = MON[WIN_START.month - 1] + f" {WIN_START.year}", MON[WIN_END.month - 1] + f" {WIN_END.year}"
 title = next(t for t in (f"{T} {WIN_END.year}: world map and 12-month calendar", f"{T} {WIN_END.year}: map and calendar") if len(t) <= 62 or t.endswith("map and calendar"))
 desc = f"{len(live)} major {TL} in {countries} countries from {first} to {last}, on a world map and a month-by-month timeline, with dates, places and which are officially confirmed."
-hub_ld = [ld({"@context": "https://schema.org", "@type": "ItemList", "name": title, "numberOfItems": len(live),
+hub_ld = [ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t, "item": SITE + h}
+    for i, (t, h) in enumerate([("CIV FM", "/"), ("Events", "/events/"), (CATEGORY["name"], CATEGORY["path"]), (CFG["name"], P + "/")])]}),
+  ld({"@context": "https://schema.org", "@type": "ItemList", "name": title, "numberOfItems": len(live),
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{r['name']} {r['_s'].year}", "url": f"{SITE}{P}/{r['slug']}/"} for i, r in enumerate(live)]})]
 hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".join(hub_ld)) + f"""<main>
 <section class="sec stack">
@@ -284,6 +285,8 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 <div><h3>How reliable are the dates?</h3><p>Dates marked confirmed were announced by the organiser and checked on {TODAY.isoformat()}. Estimated dates follow each {N}'s usual weekend and change once the organiser announces them. Each {N} page links to its source.</p></div>
 </div></section>
 </main>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="/sun.js"></script>
 <script>
 const map = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.5, attributionControl: false, cooperativeGestures: true }});
 let pick = () => {{}}, ALL = [];

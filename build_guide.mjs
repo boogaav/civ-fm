@@ -54,10 +54,15 @@ const TODAY = OCC.retrieved; // the data date, not the clock, so a rebuild witho
 const EV = OCC.results.filter((o) => o.status === "scheduled" && o.page && o.end >= TODAY).sort((a, b) => a.start.localeCompare(b.start));
 const CAL = fs.existsSync("events/calendars.json") ? JSON.parse(fs.readFileSync("events/calendars.json", "utf8")) : { months: [], countries: [] };
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const ICON = `<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%230d0d0d' stroke-width='8'/><circle cx='50' cy='50' r='8' fill='%230d0d0d'/></svg>">`;
-const MAPLIBRE = '<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">\n<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>';
+const MAPLIBRE = '<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">', MAPLIBRE_JS = '<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>'; // script goes at the end of the page so it does not hold up the first paint
 const crumbs = (...a) => `<nav class="crumbs" aria-label="Breadcrumb">${a.map(([t, h]) => h ? `<a href="${h}">${esc(t)}</a><span>/</span>` : `<span aria-current="page">${esc(t)}</span>`).join("")}</nav>`;
 const cv = (c) => `style="--c:var(--${c})"`;
+// the visible breadcrumb of a page, as structured data
+const trail = (url, body) => {
+  const m = body.match(/<nav class="crumbs"[^>]*>(.*?)<\/nav>/);
+  return m && { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [...m[1].matchAll(/<(?:a href="([^"]+)"|span aria-current="page")>(.*?)<\/(?:a|span)>/g)]
+    .map(([, h, t], i) => ({ "@type": "ListItem", position: i + 1, name: t.replaceAll("&amp;", "&"), item: h ? SITE + h : url })) };
+};
 function doc(path, { title, desc, ld, body, on = "", head = "", tail = "", noindex = false }) {
   const url = SITE + path, mark = (s) => on ? s.replaceAll(`href="${on}">`, `href="${on}" aria-current="page">`) : s;
   fs.mkdirSync("." + path, { recursive: true });
@@ -70,8 +75,7 @@ ${noindex ? '<meta name="robots" content="noindex,follow">\n' : ""}<title>${esc(
 ${desc ? `<meta name="description" content="${esc(desc)}">\n` : ""}<link rel="canonical" href="${url}">
 <meta property="og:title" content="${esc(title)}">
 ${desc ? `<meta property="og:description" content="${esc(desc)}">\n` : ""}<meta property="og:url" content="${url}">
-${ICON}
-${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` : ""}${CHROME.head}
+${[ld, trail(url, body)].filter(Boolean).map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>\n`).join("")}${CHROME.head}
 ${head}</head>
 <body>
 ${mark(CHROME.nav)}
@@ -186,7 +190,7 @@ for (const c of LIVE) {
 <section class="sec soft stack"><div class="between"><h2>Sections</h2></div><div class="grid" style="--n:${Math.min(c.subcategories.length, 3)}">${c.subcategories.map((s) => { const r = rowsOf(s);
   return `<div class="card" style="padding:24px;gap:12px"><h3><a href="${s.path}">${esc(s.title || s.name)}</a></h3><p class="small muted">${esc(s.about)}</p>${s.kind === "events" ? `<div class="cap muted">${r.length} ${s.plural} listed, ${r.filter((e) => e.confirmed).length} with confirmed dates</div><div class="stack" style="--g:8px">${r.slice(0, 3).map((e) => erow(e, c.id)).join("")}</div>` : ""}<a class="small" style="font-weight:500;margin-top:auto" href="${s.path}">Open the globe and timeline →</a></div>`; }).join("")}</div></section>
 ${all.length ? `<section class="sec stack"><div class="between"><h2>Next up</h2></div><div class="list">${all.slice(0, 12).map((e) => li(e, c.id)).join("")}</div></section>` : ""}`,
-    tail: `<script src="/week.js"></script><script src="/map.js"></script>
+    tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script>
 <script>{ const m = civMap("map"), today = new Date().toLocaleDateString("en-CA"); fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => m.set(o.results.filter(e => e.category === ${JSON.stringify(c.id)} && e.status === "scheduled" && e.page && e.end >= today))); }</script>\n` });
 }
 
@@ -224,10 +228,12 @@ doc("/calendar/", { title: "My calendar · CIV FM", noindex: true, on: "/calenda
 /* ---------- /: this week on Earth ---------- */
 const TAXMIN = LIVE.map((c) => ({ id: c.id, name: c.name, subcategories: c.subcategories.map((s) => ({ id: s.id, name: s.name })) }));
 const wk = globalThis.civWeek.render(EV, TAXMIN, CAL, { off: 0, day: TODAY, cat: "" }, TODAY);
-doc("/", { title: "CIV FM: what is happening on Earth this week",
-  desc: "This week's festivals, sport, carnivals, film and fashion weeks and conferences around the world, on a globe and day by day, with sourced dates. Plus world data for every country.",
-  ld: { "@context": "https://schema.org", "@type": "WebSite", name: "CIV FM", url: SITE + "/", description: "What is happening on Earth this week, and how the human world works, country by country.",
+doc("/", { title: "Events around the world this week: map and calendar · CIV FM",
+  desc: "What is happening in the world this week: festivals, sport, carnivals and conferences on a globe and day by day, with sourced dates.",
+  ld: { "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", name: "CIV FM", url: SITE + "/", description: "What is happening on Earth this week, and how the human world works, country by country.",
     potentialAction: { "@type": "SearchAction", target: SITE + "/events/?q={search_term_string}", "query-input": "required name=search_term_string" } },
+    { "@type": "Organization", name: "CIV FM", url: SITE + "/", logo: SITE + "/favicon.svg" },
+    { "@type": "ItemList", name: "Next events around the world", itemListElement: EV.filter((e) => e.end >= TODAY).slice(0, 10).map((e, i) => ({ "@type": "ListItem", position: i + 1, name: e.name, url: e.page })) }] },
   // links made for the globe before it moved (?ch=state&c=UKR) still open it
   head: `<script>if (/[?&](ch|sub|c|locality)=/.test(location.search)) location.replace("/globe/" + location.search + location.hash);</script>\n${MAPLIBRE}\n`,
   body: `<section class="sec split"><div class="stack" id="w-hero" style="--g:28px">${wk.hero}</div>
@@ -238,7 +244,7 @@ ${CAL.months.length ? `<section class="sec line stack"><div class="between"><h2>
 <section class="sec stack"><div class="between"><h2>How the human world works</h2><a class="small" style="font-weight:500" href="/world/">World data →</a></div>
 <p class="lead">Beyond the calendar, CIV FM explains every country in seven layers, each with its sources: ${LAYERS.map(([, name, , kind]) => `${name} (${kind.toLowerCase()})`).join(", ")}.</p>
 <div class="wrap"><a class="pill" href="/world/">World data →</a><a class="pill" href="/globe/">Live globe →</a>${ROOMS.map(([href, label]) => `<a class="pill" href="/${href}">${label} →</a>`).join("")}</div></section>`,
-  tail: `<script src="/week.js"></script><script src="/map.js"></script><script src="/account.js"></script>
+  tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script><script src="/account.js"></script>
 <script>{ const TAX = ${JSON.stringify(TAXMIN)}, CAL = ${JSON.stringify(CAL)}, today = new Date().toLocaleDateString("en-CA"), S = { off: 0, day: today, cat: "" }, m = civMap("map"); let ev = [];
 const draw = () => { const w = civWeek.render(ev, TAX, CAL, S, today); document.getElementById("w-hero").innerHTML = w.hero; document.getElementById("w-rest").innerHTML = w.rest; m.set(w.shown); window.civBind && civBind(document.getElementById("w-rest")); };
 document.addEventListener("click", e => { const t = e.target.closest("[data-day],[data-cat],[data-off]"); if (!t) return; const d = t.dataset;
@@ -247,9 +253,10 @@ fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => { ev = o.results
 
 /* ---------- sitemap.xml + robots.txt ---------- */
 const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/"];
+const dated = new Set(["", "events/", ...LIVE.map((c) => c.path.slice(1))]); // pages rebuilt from the event data
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${policy.sitemap(pages).map((p) => `  <url><loc>${SITE}/${p}</loc></url>`).join("\n")}
+${policy.sitemap(pages).map((p) => `  <url><loc>${SITE}/${p}</loc>${dated.has(p) ? `<lastmod>${TODAY}</lastmod>` : ""}</url>`).join("\n")}
 </urlset>
 `);
 // shortcut: blanket allow, AI crawlers included on purpose (we want to be cited); /projects/ stays out
