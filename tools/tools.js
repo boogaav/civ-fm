@@ -1,4 +1,4 @@
-// The browser half of the traveller tools: /tools/, /country/, /passport/, /plan/. The pages come from build_tools.mjs.
+// The browser half of the traveller tools: /tools/, /country/, /immigration/, /passport/, /plan/. The pages come from build_tools.mjs.
 (() => {
   const $ = (id) => document.getElementById(id), esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const PROXY = "https://civfm-proxy.boogaav.workers.dev";
@@ -6,6 +6,27 @@
   const save = (iso) => { try { localStorage.setItem("civfm-passport", iso); } catch (e) {} };
   const json = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`${r.status} ${u}`); return r.json(); });
   const from = $("from"), to = $("to");
+
+  /* ---------- /immigration/: filter by reason; the choice travels in the address, so a link opens filtered ---------- */
+  if ($("ways")) {
+    const routes = document.querySelectorAll(".route"), rows = document.querySelectorAll("#movers .erow"), chips = [...$("ways").children];
+    const pick = (way) => {
+      if (!chips.some((b) => b.dataset.way === way)) way = "";
+      chips.forEach((b) => b.setAttribute("aria-pressed", b.dataset.way === way));
+      routes.forEach((r) => { r.hidden = !!way && r.dataset.way !== way; });
+      let n = 0;
+      rows.forEach((r) => {
+        const all = JSON.parse(r.dataset.routes), mine = way ? all[way] || [] : Object.values(all).flat();
+        r.hidden = !mine.length; n += !r.hidden;
+        r.lastElementChild.lastElementChild.textContent = way ? mine.join(", ") : `${mine.length} ways`;
+        r.href = r.href.split("#")[0] + (way && "#" + way);
+      });
+      if (rows.length) $("wayLine").textContent = `${n} countries`;
+    };
+    $("ways").onclick = (e) => { const b = e.target.closest("[data-way]"); if (b) { history.replaceState(null, "", b.dataset.way ? "#" + b.dataset.way : location.pathname); pick(b.dataset.way); } };
+    addEventListener("hashchange", () => pick(location.hash.slice(1)));
+    pick(location.hash.slice(1));
+  }
   const has = (sel, v) => !!v && [...sel.options].some((o) => o.value === v);
   const name = (sel) => sel.selectedOptions[0].textContent.replace(/^\S+\s/, "");
   const failed = (el) => { el.innerHTML = `<p class="muted">The data did not load. Check your connection and reload the page.</p>`; };

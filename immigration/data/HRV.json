@@ -1,0 +1,149 @@
+{
+  "iso": "HRV",
+  "authority": {
+    "name": "Ministry of the Interior (MUP)",
+    "url": "https://mup.gov.hr/aliens-281621/281621"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Stay and work of EEA nationals and their family members",
+      "who": "EEA and Swiss nationals and their family members",
+      "needs": [
+        "EEA or Swiss citizenship, or family tie",
+        "No work permit needed"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/stay-and-work-of-eea-nationals-and-their-family-members-281689/281689",
+      "proof": "EEA nationals and their family members may work",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Stay and work permit",
+      "who": "Third-country nationals with a job in Croatia",
+      "needs": [
+        "A job with an employer in Croatia",
+        "Stay and work permit for that job and employer"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/work-of-third-country-nationals/281663",
+      "proof": "A stay and work permit is a single permit",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "EU Blue Card (stay and work permit for highly qualified)",
+      "who": "Highly qualified third-country nationals",
+      "needs": [
+        "Employment contract of at least one year",
+        "Proof of conditions for any regulated profession"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/stay-and-work-of-highly-qualified-third-country-nationals/281692",
+      "proof": "a stay and work permit (EU Blue Card)",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Temporary stay of digital nomads",
+      "who": "Non-EU remote workers whose company is not registered in Croatia",
+      "needs": [
+        "Work through communication technology for a foreign company",
+        "No services to Croatian employers"
+      ],
+      "stay": "Up to 18 months",
+      "leads": null,
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
+      "proof": "A DIGITAL NOMAD IS a third-country national",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Temporary stay for the purpose of studying",
+      "who": "Third-country nationals studying at a university in Croatia",
+      "needs": [
+        "Proof of purpose of stay",
+        "Funds to support yourself and health insurance"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mvep.gov.hr/consular-information-130483/temporary-stay-of-foreigners/264503",
+      "proof": "arriving for the purpose of studying at a university",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Temporary stay for the purpose of family reunification",
+      "who": "Close family members of Croatian citizens and of eligible foreign residents",
+      "needs": [
+        "General conditions for temporary stay",
+        "Proof of family relationship"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-for-the-purpose-of-family-reunification/281662",
+      "proof": "Temporary stay for the purpose of family reunification",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection",
+      "who": "People seeking asylum in Croatia",
+      "needs": [
+        "State your intention at the border or to police",
+        "Lodge the application at the Reception Centre"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mup.gov.hr/aliens-281621/international-protection/applicants-for-international-protection/281625",
+      "proof": "applicant for international protection",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Long-term residence",
+      "who": "Third-country nationals with five years of uninterrupted legal stay",
+      "needs": [
+        "5 years of uninterrupted legal stay",
+        "Absences no more than 10 months in total, 6 at once",
+        "University study years count half"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/long-term-residence-and-permanent-stay/281682",
+      "proof": "Long-term residence may be granted to third-country nationals",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Citizenship for Croatian emigrants and their descendants (Art. 11)",
+      "who": "Emigrants from Croatian territory and their descendants",
+      "needs": [
+        "Proof of the ancestor's emigration",
+        "Proof of family relationship"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mup.gov.hr/aliens-281621/citizenship/281629",
+      "proof": "Descendants of emigrants should also prove",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Acquiring Croatian citizenship by naturalisation",
+      "who": "Foreigners who meet the requirements of the Croatian Citizenship Act",
+      "needs": [
+        "Apply in person at a police station or consulate"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mup.gov.hr/aliens-281621/citizenship/281629",
+      "proof": "submit an application for Croatian citizenship and acquire it",
+      "status": "open"
+    }
+  ]
+}

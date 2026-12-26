@@ -1,0 +1,182 @@
+{
+  "iso": "CZE",
+  "authority": {
+    "name": "Ministry of the Interior of the Czech Republic",
+    "url": "https://www.mvcr.cz/mvcren/"
+  },
+  "hosts": {
+    "mvcr.cz": "Ministry of the Interior of the Czech Republic, linked as such from the Foreign Ministry's site"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Registering entry and residence (EU citizens)",
+      "who": "EU citizens and their family members",
+      "needs": [
+        "Register with the Alien Police if staying over 30 days",
+        "Register within 30 days of arrival"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/registering_entry_and_residence/index.html",
+      "proof": "EU citizens and their family members register their place of stay",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Employee Card",
+      "who": "Third-country nationals employed in the Czech Republic for over three months",
+      "needs": [
+        "A listed vacancy with its reference number",
+        "At least minimum wage and 15 hours a week",
+        "Professional competence for the job"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/employment_card.html",
+      "proof": "Employee Card is required for citizens",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Blue Card",
+      "who": "Third-country nationals in highly qualified jobs for over three months",
+      "needs": [
+        "Contract of at least one year",
+        "Salary at least 1.5 times the average gross yearly salary",
+        "Degree or higher professional education"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/blue_card_green_card.html",
+      "proof": "Blue Card is required for citizens",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Key and Research Staff Programme",
+      "who": "Managers and specialists hired by investors, research bodies, tech firms and start-ups",
+      "needs": [
+        "Eligible employer admitted to the Programme",
+        "Job in CZ-ISCO main classes 1 to 3"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mpo.gov.cz/en/foreign-trade/economic-migration/programs-and-projects/key-and-research-staff-programme--248597/",
+      "proof": "Key and Research Staff Programme",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Long-term residence permit for the purpose of scientific research",
+      "who": "Third-country scientists, academics and visiting professors",
+      "needs": [
+        "Scientific work at a research organisation"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/research_long_term.html",
+      "proof": "for the purpose of scientific research",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Digital Nomad Program",
+      "who": "Highly qualified IT and marketing people from 13 listed countries, e.g. US, UK, Japan",
+      "needs": [
+        "Citizenship of a listed country",
+        "Remote work for a foreign employer, or a Czech trade licence",
+        "IT or marketing work"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mpo.gov.cz/en/foreign-trade/economic-migration/programs-and-projects/digital-nomad-program--275799/",
+      "proof": "a group of highly qualified and top IT and marketing professionals",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Long-term residence permit for the purpose of study",
+      "who": "Third-country students, usually studying for more than a year",
+      "needs": [
+        "Study programme that meets the legal definition",
+        "Application in person at a consulate"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/study_long_term.html",
+      "proof": "Long-term residence permits for the purpose of study",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Working Holiday (programy pracovní dovolené)",
+      "who": "Young people from partner countries such as Australia, Canada, Chile, Israel and Japan",
+      "needs": [
+        "Citizenship of a partner country",
+        "Age within the country’s limit",
+        "A place within the yearly quota"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mzv.gov.cz/jnp/cz/informace_pro_cizince/pobytova_opravneni_k_pobytu_nad_90_dnu/working_holiday/index.html",
+      "proof": "Česká republika realizuje programy pracovní dovolené",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Long-term visa (entrepreneurship)",
+      "who": "Third-country nationals staying over three months to do business",
+      "needs": [
+        "Proof of the purpose of stay",
+        "Application in person at a consulate"
+      ],
+      "stay": "Up to 1 year",
+      "leads": null,
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/long_stay_visa.html",
+      "proof": "Long-term visas are issued for a maximum of one year",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Long-term residence permit for family unification",
+      "who": "Third-country family members joining someone in the Czech Republic",
+      "needs": [
+        "Proof of the family relationship"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/long_stay_visa.html",
+      "proof": "family unification, intra-company transfer, investment",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Long-term residence permit for investment",
+      "who": "Third-country nationals staying for investment",
+      "needs": [
+        "Third-country nationality",
+        "Stay longer than three months"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/long_stay_visa.html",
+      "proof": "long-term residence permits for the purposes of employment",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Acquisition of Czech Citizenship by Declaration",
+      "who": "Former Czech or Czechoslovak citizens, their children and grandchildren",
+      "needs": [
+        "Former citizenship in your own or your family line",
+        "A declaration under Article 31 of the Citizenship Act"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://mzv.gov.cz/washington/cz/konzularni_informace/obcanstvi/nabyvani_obcanstvi_prohlasenim.html",
+      "proof": "Former Czechoslovak/Czech citizens, their children and grandchildren may be able",
+      "status": "open"
+    }
+  ]
+}

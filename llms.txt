@@ -107,6 +107,7 @@ All of it is moving. The last layer asks where a place is heading this century. 
 - [Stay safe](https://civ.fm/plan/): Emergency numbers, a country's threats, ranked, and what to do before, during and after each.
 - [Constitutions](https://civ.fm/civic/): Every national constitution: read, compare, find a country's constitutional brother.
 - [Constitution Atlas](https://civ.fm/civic/atlas/): What the world's constitutions agree on and where they split.
+- [Moving abroad](https://civ.fm/immigration/): The legal ways to live in each country, linked to the government pages.
 - [Two passports](https://civ.fm/passport/): Pick yours and your partner's: where you can both travel without a visa.
 - [Who governs](https://civ.fm/gov/): For every country: today's leaders and cabinet, how the state is built, where its money comes from and goes. Ukraine in full depth: each ministry's budget and programmes, city and regional budgets.
 - [About](https://civ.fm/about/): who builds CIV FM

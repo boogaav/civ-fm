@@ -1,0 +1,202 @@
+{
+  "iso": "AUS",
+  "authority": {
+    "name": "Department of Home Affairs (Immigration and citizenship)",
+    "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Skills in Demand visa (subclass 482)",
+      "who": "Workers nominated by an Australian employer for temporary skilled work",
+      "needs": [
+        "Nomination for a job on the Core Skills Occupation List",
+        "Market pay, above the Core Skills income threshold",
+        "At least 1 year of relevant work experience",
+        "Minimum English, unless exempt"
+      ],
+      "stay": "Up to 4 years (5 for Hong Kong passport holders)",
+      "leads": "yes",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream",
+      "proof": "Skills in Demand Visa (subclass 482)",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "permanent",
+      "name": "Employer Nomination Scheme (subclass 186) visa",
+      "who": "Skilled workers nominated by an Australian employer for permanent residence",
+      "needs": [
+        "Nomination by an Australian employer",
+        "The skills for the job, on the skilled list for Direct Entry",
+        "Competent English for Direct Entry",
+        "Health and character checks"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186",
+      "proof": "Employer Nomination Scheme (subclass 186)",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "talent",
+      "name": "Skilled Independent visa (subclass 189)",
+      "who": "Invited skilled workers who need no sponsor or nominator",
+      "needs": [
+        "An invitation to apply",
+        "An occupation on the skilled list",
+        "A suitable skills assessment",
+        "A pass in the points test (a new test starts 1 July 2027)"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+      "proof": "Skilled Independent visa (subclass 189)",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "talent",
+      "name": "Skilled Nominated visa (subclass 190)",
+      "who": "Skilled workers nominated by an Australian state or territory",
+      "needs": [
+        "Nomination and an invitation to apply",
+        "An occupation on the skilled list",
+        "A suitable skills assessment",
+        "A pass in the points test (a new test starts 1 July 2027)"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190",
+      "proof": "Skilled Nominated visa",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "talent",
+      "name": "National Innovation visa (subclass 858)",
+      "who": "People with an internationally recognised record of exceptional achievement",
+      "needs": [
+        "Exceptional achievement in a profession, sport, the arts or research",
+        "A nominator with a national reputation in your field",
+        "An invitation; apply within 60 days of it"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858",
+      "proof": "National Innovation visa",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "study",
+      "name": "Student visa (subclass 500)",
+      "who": "People enrolled in a course of study in Australia",
+      "needs": [
+        "A valid Confirmation of Enrolment",
+        "Overseas Student Health Cover, unless exempt",
+        "Apply from outside Australia, unless exempt"
+      ],
+      "stay": "Up to 6 years",
+      "leads": null,
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "proof": "Subclass 500 Student visa",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Temporary Graduate visa (subclass 485)",
+      "who": "Recent students who want to live and work in Australia after study",
+      "needs": [
+        "Age 35 or under when you apply, with exceptions",
+        "A Student visa held in the last 6 months",
+        "A recent qualification from a registered course"
+      ],
+      "stay": "Up to 18 months in the vocational stream; others differ",
+      "leads": null,
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485",
+      "proof": "Temporary Graduate visa",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "youth",
+      "name": "Working Holiday visa (subclass 417)",
+      "who": "Young people with an eligible passport, aged 18 to 30 (35 for some passports)",
+      "needs": [
+        "An eligible passport",
+        "Age 18 to 30, or 35 for some passports",
+        "No dependent children with you"
+      ],
+      "stay": "12 months; a second visa is possible",
+      "leads": null,
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+      "proof": "Working Holiday visa (subclass 417)",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "family",
+      "name": "Partner visa (subclass 820 and 801)",
+      "who": "Spouses and de facto partners of Australian citizens, permanent residents or eligible NZ citizens",
+      "needs": [
+        "Married or de facto partner of an eligible person",
+        "Apply in Australia: temporary 820 first, then 801"
+      ],
+      "stay": "Temporary, until the permanent visa is decided",
+      "leads": "yes",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore",
+      "proof": "Partner visa (apply in Australia)",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "protection",
+      "name": "Protection visa (subclass 866)",
+      "who": "People who arrived in Australia on a valid visa and want to seek asylum",
+      "needs": [
+        "Arrived legally in Australia on a valid visa",
+        "Australia owes you protection",
+        "Health, character and security checks"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/protection-866",
+      "proof": "Subclass 866 Protection visa",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "citizenship",
+      "name": "Australian citizenship by conferral",
+      "who": "Permanent residents and eligible New Zealanders who meet the residence rule",
+      "needs": [
+        "Be a permanent resident, or a New Zealander on a Special Category visa",
+        "Be in Australia when the decision is made",
+        "In most cases, plan to live in Australia"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident",
+      "proof": "Become an Australian citizen (by conferral)",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "invest",
+      "name": "Business Innovation and Investment visa (subclass 188)",
+      "who": "Business owners and investors; closed to new applications since 31 July 2024",
+      "needs": [
+        "No new applications are accepted"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/biip-closure-and-refunds",
+      "proof": "Business Innovation and Investment",
+      "status": "closed",
+      "seen": "2026-12-27"
+    }
+  ]
+}

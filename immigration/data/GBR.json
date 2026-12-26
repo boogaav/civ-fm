@@ -1,0 +1,187 @@
+{
+  "iso": "GBR",
+  "authority": {
+    "name": "UK Visas and Immigration (Home Office)",
+    "url": "https://www.gov.uk/government/organisations/uk-visas-and-immigration"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Skilled Worker visa",
+      "who": "People with a job offer for an eligible job from a Home Office approved UK employer",
+      "needs": [
+        "Certificate of sponsorship from an approved employer",
+        "A job on the list of eligible occupations",
+        "The minimum salary for your work",
+        "English language ability"
+      ],
+      "stay": "Up to 5 years, extendable",
+      "leads": "yes",
+      "url": "https://www.gov.uk/skilled-worker-visa",
+      "proof": "to do an eligible job with an approved employer",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Global Talent visa",
+      "who": "Leaders or potential leaders in research, arts and culture, or digital technology",
+      "needs": [
+        "Age 18 or over",
+        "An eligible prestigious prize, or an endorsement"
+      ],
+      "stay": "Up to 5 years at a time",
+      "leads": "yes",
+      "url": "https://www.gov.uk/global-talent",
+      "proof": "leader or potential leader in one of the following fields",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "High Potential Individual (HPI) visa",
+      "who": "People with a qualification from an eligible university awarded in the last 5 years",
+      "needs": [
+        "A qualification from an eligible university",
+        "A place within the yearly application limit"
+      ],
+      "stay": "2 years, or 3 years with a doctorate",
+      "leads": "no",
+      "url": "https://www.gov.uk/high-potential-individual-visa",
+      "proof": "High Potential Individual",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Youth Mobility Scheme visa",
+      "who": "People aged 18 to 30 or 35 from listed countries or with certain British nationality",
+      "needs": [
+        "An eligible nationality",
+        "Age 18 to 30, or 35 for some nationalities",
+        "£2,530 in savings (2026)"
+      ],
+      "stay": "Up to 24 months",
+      "leads": null,
+      "url": "https://www.gov.uk/youth-mobility",
+      "proof": "Youth Mobility Scheme visa",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student visa",
+      "who": "People aged 16 or over offered a course by a licensed student sponsor",
+      "needs": [
+        "A course place from a licensed sponsor",
+        "Enough money for fees and living costs",
+        "English language ability"
+      ],
+      "stay": "Depends on the course; usually up to 5 years at degree level",
+      "leads": null,
+      "url": "https://www.gov.uk/student-visa",
+      "proof": "offered a place on a course by a licensed student sponsor",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Graduate visa",
+      "who": "People in the UK on a Student visa who completed an eligible UK course",
+      "needs": [
+        "Be in the UK with a Student visa",
+        "A completed eligible course confirmed by your provider"
+      ],
+      "stay": "2 years if applied by 31 December 2026, then 18 months; 3 with a doctorate",
+      "leads": null,
+      "url": "https://www.gov.uk/graduate-visa",
+      "proof": "A Graduate visa gives you permission to stay in the UK",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Innovator Founder visa",
+      "who": "People setting up an innovative business endorsed by an approved body",
+      "needs": [
+        "A new, innovative, viable and scalable business idea",
+        "Endorsement from an endorsing body",
+        "English language ability"
+      ],
+      "stay": "3 years",
+      "leads": "yes",
+      "url": "https://www.gov.uk/innovator-founder-visa",
+      "proof": "set up and run an innovative business in the UK",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family visa as a partner or spouse",
+      "who": "Partners of a British or Irish citizen or of someone settled or with protection in the UK",
+      "needs": [
+        "Both partners 18 or over",
+        "Marriage, civil partnership, 2 years together, or engagement",
+        "Intention to live together permanently in the UK"
+      ],
+      "stay": "Up to 2 years and 9 months (6 months for fiancés)",
+      "leads": "yes",
+      "url": "https://www.gov.uk/uk-family-visa/partner-spouse",
+      "proof": "To apply as a partner, you and your partner both need",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "UK Ancestry visa",
+      "who": "Commonwealth and some other British nationals with a UK-born grandparent",
+      "needs": [
+        "Commonwealth, certain British, or Zimbabwean nationality",
+        "A grandparent born in the UK, Channel Islands or Isle of Man"
+      ],
+      "stay": "5 years",
+      "leads": "yes",
+      "url": "https://www.gov.uk/ancestry-visa",
+      "proof": "one of your grandparents was born in the UK",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Claim asylum in the UK",
+      "who": "People who cannot return to their country because they fear persecution",
+      "needs": [
+        "Have left your country",
+        "Fear persecution if you go back",
+        "Apply on arrival or as soon as it becomes unsafe to return"
+      ],
+      "stay": "At least 30 months for claims made from 2 March 2026",
+      "leads": null,
+      "url": "https://www.gov.uk/claim-asylum",
+      "proof": "You must apply for asylum if you want to stay",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Indefinite leave to remain",
+      "who": "People settling in the UK after time on a work, family or other eligible visa",
+      "needs": [
+        "Usually 5 years lived and worked here on a work visa",
+        "Some visas allow 2 or 3 years",
+        "Salary or financial requirements for some visas"
+      ],
+      "stay": "No time limit",
+      "leads": "yes",
+      "url": "https://www.gov.uk/indefinite-leave-to-remain",
+      "proof": "Indefinite leave to remain is how you settle",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "British citizenship with indefinite leave to remain or settled status",
+      "who": "Adults who have lived in the UK for 5 years and hold settlement",
+      "needs": [
+        "5 years in the UK",
+        "Settlement for 12 months, unless married to a British citizen",
+        "English, Welsh or Scottish Gaelic and the Life in the UK test",
+        "Good character"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+      "proof": "Apply for citizenship if you have indefinite leave to remain",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "iso": "CAN",
+  "authority": {
+    "name": "Immigration, Refugees and Citizenship Canada",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+  },
+  "routes": [
+    {
+      "type": "talent",
+      "name": "Express Entry",
+      "who": "Skilled workers applying through the Experience, Federal Skilled Worker or Skilled Trades programs",
+      "needs": [
+        "Skilled work experience of at least 1 year (2 for trades)",
+        "English or French test results",
+        "An invitation from a points-ranked round"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply.html",
+      "proof": "Express Entry is an online system",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Provincial Nominee Program (PNP)",
+      "who": "People with skills a province or territory needs who want to live there (not Quebec or Nunavut)",
+      "needs": [
+        "Meet a province or territory stream's requirements",
+        "A nomination from that province or territory"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html",
+      "proof": "Immigrate as a provincial nominee",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Work permit (employer-specific or open)",
+      "who": "People coming to work temporarily in Canada",
+      "needs": [
+        "A job offer for an employer-specific permit",
+        "Your employer may need a labour market impact assessment",
+        "Open permits only in certain situations"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/need-permit.html",
+      "proof": "Find out what type of work permit you need",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "International Experience Canada (IEC)",
+      "who": "People aged 18 to 35 (30 in some countries) from countries with a youth mobility agreement",
+      "needs": [
+        "Citizenship of a country with an agreement",
+        "Age 18 to 35, or 18 to 30 in some countries",
+        "An invitation from an IEC pool"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html",
+      "proof": "International Experience Canada",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Study permit",
+      "who": "Foreign nationals enrolled at a designated learning institution",
+      "needs": [
+        "Enrolment at a designated learning institution",
+        "Money for tuition, living costs and return travel",
+        "No criminal record and good health",
+        "Show you will leave when the permit expires"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/eligibility.html",
+      "proof": "are enrolled at a DLI",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Post-graduation work permit (PGWP)",
+      "who": "Graduates of eligible programs at designated learning institutions in Canada",
+      "needs": [
+        "An eligible program at least 8 months long",
+        "Full-time student status during your studies",
+        "Apply within 180 days of completing the program",
+        "Language test results for most applicants"
+      ],
+      "stay": "Up to 3 years, depending on your program",
+      "leads": null,
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html",
+      "proof": "About the post-graduation work permit",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Start-up Visa Program",
+      "who": "Entrepreneurs; only holders of a 2025 commitment certificate could apply, until 30 June 2026",
+      "needs": [
+        "A valid 2025 commitment certificate",
+        "Closed to all other applications"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html",
+      "proof": "Canada’s Start-up Visa Program targets immigrant entrepreneurs",
+      "status": "paused"
+    },
+    {
+      "type": "family",
+      "name": "Sponsor your spouse, partner or child",
+      "who": "Spouses, partners and dependent children of a sponsor in Canada",
+      "needs": [
+        "An eligible sponsor",
+        "A spouse, common-law or conjugal partner, or dependent child"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children.html",
+      "proof": "Sponsor your spouse, partner or child",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Sponsor your parents and grandparents",
+      "who": "Parents and grandparents of a sponsor; no new applications are being accepted",
+      "needs": [
+        "Program paused until further notice"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/sponsor-parents-grandparents.html",
+      "proof": "Sponsor your parents and grandparents",
+      "status": "paused"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee protection (asylum) in Canada",
+      "who": "People in Canada who cannot safely return to their home country",
+      "needs": [
+        "Be in Canada, including at an airport or border",
+        "It is unsafe for you to return home"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/protection.html",
+      "proof": "Refugee protection (asylum) in Canada",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Canadian citizenship by descent (Bill C-3)",
+      "who": "People born or adopted outside Canada to a Canadian parent, including some later generations",
+      "needs": [
+        "A Canadian parent",
+        "If born from 15 Dec 2025 to a parent born abroad: parent had 1,095 days in Canada",
+        "Apply for a citizenship certificate to confirm"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/act-changes/rules-2025.html",
+      "proof": "Change to citizenship rules in 2025",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Canadian citizenship for adults",
+      "who": "Permanent residents aged 18 or over",
+      "needs": [
+        "Permanent resident status",
+        "1,095 days in Canada in the last 5 years",
+        "Tax filing if required",
+        "English or French if aged 18 to 54"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/who.html",
+      "proof": "To be a Canadian citizen as an adult",
+      "status": "open"
+    }
+  ]
+}

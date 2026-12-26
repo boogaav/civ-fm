@@ -1,0 +1,189 @@
+{
+  "iso": "ITA",
+  "authority": {
+    "name": "Ministry of the Interior (Ministero dell'Interno)",
+    "url": "https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza"
+  },
+  "hosts": {
+    "esteri.it": "Italian Ministry of Foreign Affairs (embassy and consulate sites)",
+    "poliziadistato.it": "Italian State Police, which issues residence permits"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Residence for EU citizens",
+      "who": "EU citizens and their family members",
+      "needs": [
+        "Valid ID document for stays up to three months",
+        "Over three months: meet the residence conditions and register"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.poliziadistato.it/articolo/view/10387",
+      "proof": "Cittadini della Unione Europea",
+      "status": "open",
+      "local": "Cittadini della Unione Europea"
+    },
+    {
+      "type": "work",
+      "name": "Subordinate work visa",
+      "who": "Non-EU nationals with a job in Italy and a work authorisation",
+      "needs": [
+        "Nulla osta (work authorisation) from the immigration desk in Italy",
+        "Contratto di soggiorno (job contract)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://conslondra.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/subordinate-employment/",
+      "proof": "SUBORDINATE WORK",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "EU Blue Card",
+      "who": "Highly qualified employees with at least three years of higher education",
+      "needs": [
+        "Higher education degree of at least 3 years",
+        "Paid employment in Italy",
+        "Employer requests the nulla osta"
+      ],
+      "stay": "2 years for permanent contracts; else contract plus 3 months",
+      "leads": "yes",
+      "url": "https://www.poliziadistato.it/articolo/31053",
+      "proof": "La carta blu UE",
+      "status": "open",
+      "local": "Carta blu UE"
+    },
+    {
+      "type": "remote",
+      "name": "Digital Nomad / Remote Worker visa",
+      "who": "Highly specialised non-EU freelancers or employees who work remotely",
+      "needs": [
+        "Highly qualified professional profile",
+        "Remote work, as freelancer or employee"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-to-enter-italy/digital-nomad-remote-worker-visa/",
+      "proof": "The digital nomad / remote worker visa is intended for",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Investor Visa",
+      "who": "Non-EU nationals who invest or donate in Italy",
+      "needs": [
+        "E.g. EUR 2m government bonds or EUR 500,000 in company shares",
+        "EUR 250,000 if investing in innovative start-ups",
+        "Nulla osta from the Investor Visa Committee"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://conslondra.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/investors/",
+      "proof": "The Investor Visa is an entry visa for non-EU nationals",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Study visa",
+      "who": "Students enrolling in Italian university or other study programmes",
+      "needs": [
+        "Enrolment or pre-enrolment, e.g. via Universitaly"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://conslondra.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study/",
+      "proof": "Students enrolling in Italian University Programs",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification visa",
+      "who": "Spouse, civil partner, minor children and some dependants of residents",
+      "needs": [
+        "Nulla osta from the Sportello Unico",
+        "Relative with a residence permit of at least one year",
+        "Apply for a residence card within 8 working days of arrival"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://conslondra.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/family-reunification/",
+      "proof": "The family reunification visa allows entrance in Italy",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Elective residence visa",
+      "who": "People with high self-sustaining income who want to live in Italy",
+      "needs": [
+        "Steady private income, not from employment",
+        "Intention to move permanently to Italy"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://conslondra.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/elective-residence/",
+      "proof": "individuals with high self-sustaining incomes and financial assets",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection",
+      "who": "People seeking asylum in Italy",
+      "needs": [
+        "Ask the border police or a Questura immigration office"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.interno.gov.it/sites/default/files/2024-09/guida_pratica_2024_italiano.pdf",
+      "proof": "GUIDA PRATICA PER RICHIEDENTI PROTEZIONE INTERNAZIONALE IN ITALIA",
+      "status": "open",
+      "local": "Protezione internazionale"
+    },
+    {
+      "type": "permanent",
+      "name": "EU long-term permit",
+      "who": "Holders of a residence permit for at least five years",
+      "needs": [
+        "At least 5 years of valid residence permit",
+        "Income of at least the annual social allowance",
+        "No danger to public order or state security"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.poliziadistato.it/articolo/permesso-di-soggiorno-ue-per-soggiornanti-di-lungo-periodo.--carta-di-soggiorno-per-cittadini-stranieri",
+      "proof": "Permesso di soggiorno UE per soggiornanti di lungo periodo",
+      "status": "open",
+      "local": "Permesso di soggiorno UE per soggiornanti di lungo periodo"
+    },
+    {
+      "type": "ancestry",
+      "name": "Citizenship iure sanguinis (by descent)",
+      "who": "Descendants of Italians who meet the limits set by Law 74/2025",
+      "needs": [
+        "Italian parent lived 2 years in Italy before your birth, or",
+        "A parent or grandparent held only Italian citizenship"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://conslondra.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/citizenship-iure-sanguinis-new-regulatory-framework/",
+      "proof": "introduced restrictions on the automatic transmission of Italian citizenship",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Citizenship by residence",
+      "who": "Long-term residents: usually 10 years for non-EU nationals, 4 for EU nationals",
+      "needs": [
+        "10 years legal residence (4 EU, 5 refugees and stateless)",
+        "Adequate income and no criminal record",
+        "Italian at level B1"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://prefettura.interno.gov.it/it/prefetture/roma/informazioni-generali-cittadinanza-residenza",
+      "proof": "cittadinanza per residenza",
+      "status": "open",
+      "local": "Cittadinanza per residenza"
+    }
+  ]
+}

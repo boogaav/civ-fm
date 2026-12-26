@@ -1,0 +1,144 @@
+{
+  "iso": "VNM",
+  "authority": {
+    "name": "Immigration Department, Ministry of Public Security",
+    "url": "https://dichvucong.bocongan.gov.vn/bocongan/bothutuc/tthc?matt=26285"
+  },
+  "hosts": {
+    "baochinhphu.vn": "Online newspaper of the Government of Viet Nam (official government outlet)"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Work permit (Decree No. 393/2026/ND-CP)",
+      "who": "Foreign employees who need a permit, or an exemption, to work in Vietnam",
+      "needs": [
+        "Work permit, or a listed exemption, under Decree 393 (from 5 December 2026)",
+        "Permit or exemption paper to apply for a temporary residence card"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://en.baochinhphu.vn/new-policies-to-take-effect-in-december-2026-111261130151742614.htm",
+      "proof": "Work permit rules for foreign workers",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "UĐ1 priority visa",
+      "who": "High-quality digital technology workers and others given priority by law",
+      "needs": [
+        "Qualify as digital technology talent or another priority case",
+        "Spouse and children under 18 get an UĐ2 visa"
+      ],
+      "stay": "Visa up to 5 years; residence card up to 10 years",
+      "leads": null,
+      "url": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/nhung-diem-moi-trong-quy-dinh-ve-nhap-canh-xuat-canh-qua-canh-cu-tru-cua-nguoi-nuoc-ngoai-tai-viet-nam-1786525485",
+      "proof": "thị thực UĐ1 được cấp cho người nước ngoài",
+      "status": "open",
+      "local": "Thị thực UĐ1"
+    },
+    {
+      "type": "talent",
+      "name": "Special visa exemption card (Decree 221/2025)",
+      "who": "Invitees of leaders, and selected experts, scholars, investors and cultural figures",
+      "needs": [
+        "Fall within a listed priority group",
+        "A host in Vietnam files the request"
+      ],
+      "stay": "Card valid up to 5 years",
+      "leads": null,
+      "url": "https://en.baochinhphu.vn/special-visa-exemption-policy-for-high-profile-foreigners-111260129111701685.htm",
+      "proof": "Special visa exemption policy for high-profile foreigners",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Investor visas (ĐT1, ĐT2)",
+      "who": "Foreign investors in Vietnam",
+      "needs": [
+        "Qualify for an investor visa category",
+        "ĐT1 holders can get the longest residence card"
+      ],
+      "stay": "Visa up to 5 years; ĐT1 residence card up to 10 years",
+      "leads": null,
+      "url": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/nhung-diem-moi-trong-quy-dinh-ve-nhap-canh-xuat-canh-qua-canh-cu-tru-cua-nguoi-nuoc-ngoai-tai-viet-nam-1786525485",
+      "proof": "Thị thực ký hiệu LS, ĐT1, ĐT2",
+      "status": "open",
+      "local": "Thị thực ĐT1, ĐT2"
+    },
+    {
+      "type": "family",
+      "name": "Dependant and family visa (TT)",
+      "who": "Spouses and minor children of listed visa holders, and relatives of Vietnamese citizens",
+      "needs": [
+        "Proof of family relationship",
+        "A sponsor in Vietnam"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://congan.ninhbinh.gov.vn/tthc/quan-ly-xuat-nhap-canh/cap-thi-thuc-cho-nguoi-nuoc-ngoai-tai-viet-nam-tai-cong-an-cap-tinh-96.html",
+      "proof": "Cấp thị thực cho người nước ngoài tại Việt Nam",
+      "status": "open",
+      "local": "Thị thực TT"
+    },
+    {
+      "type": "ancestry",
+      "name": "Visa exemption certificate for overseas Vietnamese and family",
+      "who": "Overseas Vietnamese, and foreign spouses or children of them or of Vietnamese citizens",
+      "needs": [
+        "Proof of Vietnamese origin or of the family relationship"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://dichvucong.bocongan.gov.vn/bocongan/bothutuc/tthc?matt=26279",
+      "proof": "Cấp giấy miễn thị thực cho người Việt Nam định cư",
+      "status": "open",
+      "local": "Giấy miễn thị thực"
+    },
+    {
+      "type": "study",
+      "name": "Study and internship visa (DH)",
+      "who": "Foreigners coming to study or intern in Vietnam",
+      "needs": [
+        "Written acceptance from a Vietnamese school or institution"
+      ],
+      "stay": "Visa up to 1 year",
+      "leads": null,
+      "url": "https://congan.angiang.gov.vn/mot-so-quy-dinh-cua-phap-luat-can-luu-y-doi-voi-co-so-giao-duc-co-sinh-vien-luu-hoc-sinh-nuoc-ngoai-hoc-tap",
+      "proof": "thị thực ký hiệu DH",
+      "status": "open",
+      "local": "Thị thực DH"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence card",
+      "who": "Honoured contributors to Vietnam, and scientists or experts living there",
+      "needs": [
+        "State medal or honorary title, or be a scientist or expert",
+        "Experts: recommendation by the minister of their field",
+        "Legal housing and a stable income"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://dichvucong.bocongan.gov.vn/bocongan/bothutuc/tthc?matt=26281",
+      "proof": "Cấp thẻ thường trú cho người nước ngoài tại Việt Nam",
+      "status": "open",
+      "local": "Cấp thẻ thường trú"
+    },
+    {
+      "type": "citizenship",
+      "name": "Vietnamese nationality (naturalisation)",
+      "who": "Foreigners holding a residence card, with exceptions for special cases",
+      "needs": [
+        "Vietnamese good enough to integrate",
+        "5 years' residence in Vietnam and a residence card",
+        "Able to make a living in Vietnam"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://en.baochinhphu.vn/conditions-for-applying-for-vietnamese-nationality-111250714135556582.htm",
+      "proof": "Conditions for applying for Vietnamese nationality",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "iso": "JPN",
+  "authority": {
+    "name": "Immigration Services Agency of Japan",
+    "url": "https://www.moj.go.jp/isa/applications/status/index.html"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Engineer / Specialist in Humanities / International Services",
+      "who": "Professionals under contract with a Japanese organisation",
+      "needs": [
+        "A contract with an organisation in Japan",
+        "Work needing science, humanities or foreign-culture knowledge"
+      ],
+      "stay": "5 years, 3 years, 1 year or 3 months",
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html",
+      "proof": "在留資格「技術・人文知識・国際業務」",
+      "status": "open",
+      "local": "技術・人文知識・国際業務"
+    },
+    {
+      "type": "work",
+      "name": "Specified Skilled Worker",
+      "who": "Skilled workers in designated industries that are short of staff",
+      "needs": [
+        "A qualifying employment contract in a designated industry",
+        "Level 1: considerable knowledge or experience; level 2: expert skills"
+      ],
+      "stay": "Level 1: up to 3 years; level 2: 3 years or less per permit",
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/applications/status/specifiedskilledworker.html",
+      "proof": "在留資格「特定技能」",
+      "status": "open",
+      "local": "特定技能"
+    },
+    {
+      "type": "talent",
+      "name": "Highly Skilled Professional, incl. J-Skip",
+      "who": "Professionals who reach the point threshold, or the J-Skip income and career bar",
+      "needs": [
+        "Enough points for education, career and income",
+        "J-Skip: master's or 10 years' work, plus JPY 20 million income (research/technical)",
+        "J-Skip managers: 5 years' experience and JPY 40 million income"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri01_00009.html",
+      "proof": "特別高度人材制度（J-Skip）",
+      "status": "open",
+      "local": "高度専門職"
+    },
+    {
+      "type": "jobseeker",
+      "name": "J-Find (graduates of top universities)",
+      "who": "Recent graduates of top-100 world universities looking for work or preparing a business",
+      "needs": [
+        "Degree from a university ranked top 100 in two of three world rankings",
+        "Degree awarded within the last 5 years",
+        "At least JPY 200,000 in savings"
+      ],
+      "stay": "Up to 2 years",
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/applications/status/designatedactivities51.html",
+      "proof": "未来創造人材制度（J-Find）",
+      "status": "open",
+      "local": "未来創造人材制度"
+    },
+    {
+      "type": "remote",
+      "name": "Designated Activities (Digital Nomad)",
+      "who": "Remote workers for foreign employers or clients, from listed countries",
+      "needs": [
+        "Annual income of at least JPY 10 million",
+        "Nationality with both visa exemption and a tax treaty with Japan",
+        "Private insurance with medical cover of at least JPY 10 million"
+      ],
+      "stay": "6 months, no extension",
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/applications/status/designatedactivities53_00001.html",
+      "proof": "Status of Residence of “Designated Activities” (for Digital Nomad",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student",
+      "who": "Students at Japanese universities, colleges, schools and vocational schools",
+      "needs": [
+        "Enrolment at a qualifying educational institution in Japan"
+      ],
+      "stay": "Set individually, up to 4 years 3 months",
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/applications/status/student.html",
+      "proof": "在留資格「留学」",
+      "status": "open",
+      "local": "留学"
+    },
+    {
+      "type": "business",
+      "name": "Business Manager",
+      "who": "People running or managing a business in Japan",
+      "needs": [
+        "At least JPY 30 million in capital or invested assets (since October 2025)",
+        "At least 1 full-time employee",
+        "Sufficient Japanese ability (applicant or full-time employee)"
+      ],
+      "stay": "5, 3 or 1 year, 6, 4 or 3 months",
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/applications/resources/10_00237.html",
+      "proof": "常勤職員を雇用することが必要になります",
+      "status": "open",
+      "local": "経営・管理"
+    },
+    {
+      "type": "family",
+      "name": "Spouse or Child of Japanese National",
+      "who": "Spouses, special adopted children and children of Japanese nationals",
+      "needs": [
+        "Be married to, or be a child of, a Japanese national"
+      ],
+      "stay": "5 years, 3 years, 1 year or 6 months",
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/applications/status/spouseorchildofjapanese.html",
+      "proof": "在留資格「日本人の配偶者等」",
+      "status": "open",
+      "local": "日本人の配偶者等"
+    },
+    {
+      "type": "ancestry",
+      "name": "Long-Term Resident: third-generation Japanese descendants",
+      "who": "Third-generation Japanese descendants (Nikkei) and spouses of 2nd or 3rd generation",
+      "needs": [
+        "Be a third-generation Japanese descendant, or married to a 2nd or 3rd generation one"
+      ],
+      "stay": "5 years, 3 years, 1 year, 6 months or set individually",
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/applications/status/longtermresident.html",
+      "proof": "日系3世",
+      "status": "open",
+      "local": "定住者"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent Residence",
+      "who": "Foreign residents who meet the conduct, income and national-interest tests",
+      "needs": [
+        "Usually 10 years in Japan, 5 of them on a work or residence status",
+        "Household income above the Japanese average for its size",
+        "Good conduct and taxes and insurance premiums paid"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.moj.go.jp/isa/10_00279.html",
+      "proof": "永住許可に関するガイドライン（令和８年１０月１日改定）",
+      "status": "open",
+      "local": "永住許可"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalization",
+      "who": "Foreigners resident in Japan who meet the Nationality Act conditions",
+      "needs": [
+        "Law says 5 years' residence; screening expects 10 or more",
+        "Age 18 or over, good conduct and ability to make a living",
+        "Give up other nationality in principle",
+        "Everyday Japanese, spoken and written"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://houmukyoku.moj.go.jp/tokyo/page000001_00885.html",
+      "proof": "帰化の一般的な条件とは",
+      "status": "open",
+      "local": "帰化"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee and Complementary Protection Recognition",
+      "who": "Foreigners in Japan seeking refugee or complementary protection",
+      "needs": [
+        "Be in Japan",
+        "Application form, photo and evidence or a statement of your claim"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.moj.go.jp/isa/refugee/procedures/16-6.html",
+      "proof": "難民認定手続・補完的保護対象者認定手続",
+      "status": "open",
+      "local": "難民認定・補完的保護対象者認定"
+    }
+  ]
+}

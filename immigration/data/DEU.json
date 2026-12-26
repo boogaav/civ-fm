@@ -1,0 +1,189 @@
+{
+  "iso": "DEU",
+  "authority": {
+    "name": "Federal Office for Migration and Refugees",
+    "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/migrationaufenthalt-node.html"
+  },
+  "hosts": {
+    "bamf.de": "Federal Office for Migration and Refugees, a federal authority",
+    "make-it-in-germany.com": "Federal Government portal for skilled workers, linked as such from bamf.de"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Freedom of movement for EU, EEA and Swiss nationals",
+      "who": "Citizens of the EU, the EEA or Switzerland",
+      "needs": [
+        "A valid identity card or passport",
+        "After 3 months: work, study, job search or enough means and health insurance"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererEuropa/zuwanderereuropa-node.html",
+      "proof": "you enjoy freedom of movement",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "EU Blue Card",
+      "who": "University graduates and some experienced professionals from outside the EU",
+      "needs": [
+        "Employment contract or binding job offer of at least 6 months",
+        "A salary that meets the minimum"
+      ],
+      "stay": "4 years, or contract length plus 3 months",
+      "leads": "yes",
+      "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/BlaueKarteEU/blauekarteeu-node.html",
+      "proof": "The EU Blue Card is a residence permit",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Residence title for employment (graduates)",
+      "who": "University graduates with a concrete job offer",
+      "needs": [
+        "A German, recognised or comparable university degree",
+        "A job offer for work that fits the degree",
+        "Aged 45 or over: a minimum salary or proof of pension provision"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Arbeit/Hochschulabsolvent/hochschulabsolvent-node.html",
+      "proof": "To obtain a residence title for employment",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Job search opportunity card (Chancenkarte)",
+      "who": "Non-EU nationals who want to look for a job inside Germany",
+      "needs": [
+        "Fully recognised qualification, or 6 points",
+        "Points route: a finished degree or 2 years of training",
+        "Points route: German A1 or English B2",
+        "About €1,091 net a month to live on (2026)"
+      ],
+      "stay": "Up to 1 year",
+      "leads": null,
+      "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
+      "proof": "Opportunity Card for Jobseekers in Germany",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "study",
+      "name": "Studying in Germany",
+      "who": "People admitted to a full-time course at a higher education institution",
+      "needs": [
+        "Admission to a full-time course",
+        "Means to support yourself"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Bildung/Studium/studium-node.html",
+      "proof": "you are admitted to a full-time course of study",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Coming to Germany for vocational training",
+      "who": "People learning an occupation in Germany, in school or in a company",
+      "needs": [
+        "A training place (up to 9 months are possible to look for one)",
+        "German language skills"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Bildung/Berufsausbildung/berufsausbildung-node.html",
+      "proof": "Coming to Germany for vocational training",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Self-employment and freelancing",
+      "who": "People who want to run a business or freelance in Germany",
+      "needs": [
+        "Financing of the enterprise is secured",
+        "A business plan with expected positive regional impact",
+        "Over 45: proof of old-age provision"
+      ],
+      "stay": "Up to 3 years",
+      "leads": "yes",
+      "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Arbeit/SelbstaendigeTaetigkeit/selbstaendigetaetigkeit-node.html",
+      "proof": "work here on a self-employed or freelance basis",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Spouses, registered partners, parents and minor unmarried children",
+      "needs": [
+        "A family member in Germany",
+        "Conditions depend on the family member's nationality"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Familie/familie-node.html",
+      "proof": "Spouses and registered partners, parents and minor",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Ethnic German resettlers (Spätaussiedler)",
+      "who": "Descendants of Germans from the former Soviet Union and other Eastern European countries",
+      "needs": [
+        "German descent",
+        "Born by the end of 1992",
+        "Acceptance procedure by the Federal Office of Administration"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/Spaetaussiedler/spaetaussiedler-node.html",
+      "proof": "Ethnic German resettlers are descendants of Germans",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum and international protection",
+      "who": "People persecuted or otherwise in need of protection",
+      "needs": [
+        "An asylum application in Germany"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.bamf.de/EN/Themen/Asyl/asyl-node.html",
+      "proof": "Asylum and international protection",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Settlement permit / EU long-term residence permit",
+      "who": "People who have held a German residence title for at least 5 years",
+      "needs": [
+        "5 years with a residence title (sooner in some cases)",
+        "Secure income and adequate housing",
+        "German B1 and basic knowledge of the legal and social system"
+      ],
+      "stay": "Open-ended",
+      "leads": "yes",
+      "url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/Niederlassen/niederlassen-node.html",
+      "proof": "you may be eligible for an open-ended residence permit",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Foreigners who have lived permanently in Germany",
+      "needs": [
+        "5 years of habitual and regular residence",
+        "German B1 and the naturalisation test",
+        "Able to support yourself without citizen's allowance",
+        "No criminal conviction"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html",
+      "proof": "Naturalisation in Germany",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "iso": "NOR",
+  "authority": {
+    "name": "Norwegian Directorate of Immigration (UDI)",
+    "url": "https://www.udi.no/en/want-to-apply/"
+  },
+  "hosts": {
+    "udi.no": "Norwegian Directorate of Immigration, the government agency that processes residence permit applications"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Nordic nationals who are going to live in Norway",
+      "who": "Swedish, Danish, Icelandic and Finnish citizens",
+      "needs": [
+        "Report a move to the National Registry",
+        "Visit a tax office if staying over six months"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.udi.no/en/want-to-apply/residence-under-the-eueeu-regulations/nordic-nationals-who-are-going-to-live-in-norway/",
+      "proof": "Nordic nationals who are going to live in Norway",
+      "status": "open"
+    },
+    {
+      "type": "free",
+      "name": "Residency according to the EU/EEA regulations",
+      "who": "EU/EEA nationals and their family members",
+      "needs": [
+        "EU/EEA citizenship",
+        "Family members apply for a card or register, depending on nationality"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.udi.no/en/want-to-apply/residence-under-the-eueeu-regulations/",
+      "proof": "you have the right to live, work and study",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Skilled worker with an employer in Norway",
+      "who": "Skilled workers with a job in Norway",
+      "needs": [
+        "Vocational training, a degree or special qualifications",
+        "A job with an employer in Norway",
+        "Application fee"
+      ],
+      "stay": "Up to 1 or 3 years, by job level",
+      "leads": "yes",
+      "url": "https://www.udi.no/en/want-to-apply/work-immigration/skilled-workers/skilled-worker-with-a-norwegian-employer/",
+      "proof": "Skilled worker with an employer in Norway",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Self-employed persons with a company in Norway",
+      "who": "Skilled people who run their own business in Norway",
+      "needs": [
+        "Vocational training, a degree or special qualifications",
+        "Your presence is needed to set up and run the business",
+        "Application fee"
+      ],
+      "stay": "1 year at a time",
+      "leads": "yes",
+      "url": "https://www.udi.no/en/want-to-apply/work-immigration/skilled-workers/self-employed-persons-with-a-company-in-norway/",
+      "proof": "Self-employed persons with a company in Norway",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "A job seeker who has recently graduated in Norway or is a researcher",
+      "who": "Graduates of Norwegian studies and certain researchers in Norway",
+      "needs": [
+        "A qualifying study or research permit",
+        "Apply before that permit expires",
+        "Looking for skilled work"
+      ],
+      "stay": "Up to 1 year",
+      "leads": "no",
+      "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/a-job-seeker-who-has-recently-graduated-or-is-a-researcher/",
+      "proof": "recently graduated in Norway or is a researcher",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Study permit for university college or university",
+      "who": "Full-time students admitted to a university or university college",
+      "needs": [
+        "Admission to full-time study",
+        "At least NOK 170,368 a year to live on (2025/2026 page)",
+        "Tuition fees covered, if any"
+      ],
+      "stay": null,
+      "leads": "no",
+      "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/university-college-or-university/",
+      "proof": "admitted to a university college or university",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Working holiday for young adults from Canada",
+      "who": "Canadian citizens aged 18 to 35 who live in Canada; some other countries have their own scheme",
+      "needs": [
+        "Canadian citizenship and residence",
+        "Money for the first three months",
+        "Medical and hospital insurance"
+      ],
+      "stay": "Up to 1 year",
+      "leads": "no",
+      "url": "https://www.udi.no/en/want-to-apply/work-immigration/exchange-programmes-culture-and-organisational-work/working-holiday-for-young-adults-from-canada/",
+      "proof": "Working holiday for young adults from Canada",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Au pair permit (discontinued)",
+      "who": "Closed to new applicants since 15 March 2024; only existing au pairs can renew",
+      "needs": [
+        "Scheme discontinued with effect from 15 March 2024"
+      ],
+      "stay": null,
+      "leads": "no",
+      "url": "https://www.udi.no/en/want-to-apply/au-pair/au-pair-permit/requirements-of-au-pairs-and-host-families/",
+      "proof": "The au pair scheme is discontinued",
+      "status": "closed"
+    },
+    {
+      "type": "family",
+      "name": "Family immigration: spouse or registered partner of a Norwegian or Nordic citizen",
+      "who": "Spouses and registered partners of Norwegian or Nordic citizens",
+      "needs": [
+        "Both at least 24 years old",
+        "Valid marriage or partnership and plans to live together",
+        "Partner earns at least NOK 436,957 a year (current rate)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.udi.no/en/want-to-apply/family-immigration/family-immigration-with-norwegian-or-nordic-citizen/spouses-and-registered-partners/",
+      "proof": "Spouse or registered partner",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Protection (asylum) in Norway",
+      "who": "People who are persecuted or fear persecution or inhumane treatment",
+      "needs": [
+        "A well-founded need for protection",
+        "Apply for protection (asylum)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.udi.no/en/want-to-apply/protection-asylum/protection-asylum-in-norway/",
+      "proof": "You can apply for protection (asylum) if you are persecuted",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence permit",
+      "who": "Adults who hold a qualifying residence permit",
+      "needs": [
+        "3 or 5 years of continuous residence",
+        "Income of at least NOK 341,373 last year (current rate)",
+        "Norwegian A2 oral test and social studies"
+      ],
+      "stay": "No time limit",
+      "leads": null,
+      "url": "https://www.udi.no/en/want-to-apply/permanent-residence/permanent-residence-permit/adult/",
+      "proof": "Requirements for a permanent residence permit",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Norwegian citizenship (over the age of 18)",
+      "who": "Adults with a residence permit who live in Norway",
+      "needs": [
+        "8 of the past 11 years in Norway (shorter for some groups)",
+        "Norwegian B1 oral test and citizenship test (ages 18 to 67)",
+        "Permanent residence or the conditions for it"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.udi.no/en/want-to-apply/citizenship/citizenship-for-people-who-hold-a-residence-permit-in-norway/over-the-age-of-18/",
+      "proof": "you can apply for Norwegian citizenship",
+      "status": "open"
+    }
+  ]
+}

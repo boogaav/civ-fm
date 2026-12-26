@@ -1,0 +1,181 @@
+{
+  "iso": "SGP",
+  "authority": {
+    "name": "Immigration and Checkpoints Authority (with the Ministry of Manpower for work passes)",
+    "url": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Employment Pass",
+      "who": "Foreign professionals, managers and executives with a job offer in Singapore",
+      "needs": [
+        "A job offer in Singapore",
+        "At least $5,600 a month, rising with age (2026)",
+        "Employer applies and considers local candidates fairly"
+      ],
+      "stay": "Up to 2 years at first",
+      "leads": null,
+      "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/key-facts",
+      "proof": "Key facts on Employment Pass",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "S Pass",
+      "who": "Skilled associate professionals and technicians hired within an employer quota",
+      "needs": [
+        "A job offer; the employer applies",
+        "At least $3,300 a month; $3,600 for new applications from 2027",
+        "Employer quota and levy apply"
+      ],
+      "stay": "Up to 2 years at first",
+      "leads": null,
+      "url": "https://www.mom.gov.sg/passes-and-permits/s-pass/key-facts",
+      "proof": "Fixed monthly salary comparable to top one-third of local APT salaries",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Overseas Networks & Expertise Pass",
+      "who": "Top talent in business, arts and culture, sports, academia and research",
+      "needs": [
+        "S$30,000 a month salary (2026), or outstanding achievements"
+      ],
+      "stay": "Up to 5 years",
+      "leads": null,
+      "url": "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/key-facts",
+      "proof": "Overseas Networks & Expertise Pass",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Personalised Employment Pass",
+      "who": "High-earning Employment Pass holders or overseas professionals, not tied to an employer",
+      "needs": [
+        "A fixed monthly salary of at least $22,500 (2026)"
+      ],
+      "stay": "Up to 3 years, issued only once",
+      "leads": null,
+      "url": "https://www.mom.gov.sg/passes-and-permits/personalised-employment-pass/key-facts",
+      "proof": "Key facts on Personalised Employment Pass",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Tech.Pass",
+      "who": "Established global tech founders, leaders and experts; no applications from 28 January 2027",
+      "needs": [
+        "Meet the salary, tech experience or product criteria",
+        "Apply before 28 January 2027"
+      ],
+      "stay": "2 years, renewable for 2",
+      "leads": null,
+      "url": "https://www.edb.gov.sg/en/how-we-help/incentives-and-schemes/tech-pass.html",
+      "proof": "established global tech talent",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "EntrePass",
+      "who": "Foreign entrepreneurs starting a venture-backed or innovative technology business",
+      "needs": [
+        "A venture-backed or innovative technology business",
+        "At least 30% of the registered company",
+        "Meet the founder, innovator or investor criteria"
+      ],
+      "stay": "Up to 1 year at first",
+      "leads": null,
+      "url": "https://www.mom.gov.sg/passes-and-permits/entrepass/eligibility",
+      "proof": "serial entrepreneurs, high-calibre innovators or experienced investors",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Global Investor Programme (GIP)",
+      "who": "Investors and business owners with a substantial business track record",
+      "needs": [
+        "A substantial business track record",
+        "A successful entrepreneurial background",
+        "Intention to grow your business and investments from Singapore"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://www.edb.gov.sg/en/how-we-help/global-investor-programme.html",
+      "proof": "The Global Investor Programme (GIP) accords Singapore Permanent Resident status",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Work Holiday Pass (Work Holiday Programme)",
+      "who": "Students and graduates aged 18 to 25 from universities in 10 listed countries and regions",
+      "needs": [
+        "Age 18 to 25",
+        "Student or graduate of a recognised university in a listed place",
+        "A place within the 2,000 pass capacity"
+      ],
+      "stay": "6 months, not renewable",
+      "leads": null,
+      "url": "https://www.mom.gov.sg/passes-and-permits/work-holiday-programme/eligibility",
+      "proof": "Eligibility for Work Holiday Programme",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student's Pass",
+      "who": "Foreigners accepted into an approved full-time course in Singapore",
+      "needs": [
+        "Acceptance into an approved full-time course",
+        "Meet the requirements of your type of institution"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass/student's-pass-application-renewal",
+      "proof": "to pursue full-time studies in Singapore",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Long-Term Visit Pass",
+      "who": "Spouses, children and parents of Singapore citizens or permanent residents, and some others",
+      "needs": [
+        "A qualifying family tie, or another listed category",
+        "A local sponsor in most cases"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/long-term-visit-pass/long-term-visit-pass-application-renewal",
+      "proof": "The Long-Term Visit Pass (LTVP) is granted to eligible foreigners",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent Residence",
+      "who": "Families of citizens and residents, pass holders, students and investors",
+      "needs": [
+        "Fall under an eligible category",
+        "A local sponsor for family categories",
+        "Sons may have National Service duties"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "proof": "Check your eligibility to apply for Singapore permanent residence",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Singapore Citizenship",
+      "who": "Permanent residents of at least 2 years aged 21 or over, and some family members",
+      "needs": [
+        "PR for at least 2 years",
+        "Age 21 or above, or an eligible family category"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/citizenship/singapore-citizenship-application",
+      "proof": "Check your eligibility and apply for Singapore citizenship",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "iso": "THA",
+  "authority": {
+    "name": "Immigration Bureau, Royal Thai Police",
+    "url": "https://www.immigration.go.th/en/"
+  },
+  "hosts": {
+    "thaiembassy.org": "Websites of Royal Thai Embassies and Consulates-General, hosted for the Ministry of Foreign Affairs"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Non-Immigrant Visa \"B\" (Employment)",
+      "who": "Foreigners invited to work by a company in Thailand",
+      "needs": [
+        "Invitation letter from the company in Thailand",
+        "Labour Ministry approval letter (WP32)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://copenhagen.thaiembassy.org/en/publicservice/visa-types-updated?cate=5d81e20015e39c161400213e",
+      "proof": "an invitation letter from the company in Thailand",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Long-Term Resident (LTR) Visa: Work-from-Thailand and Highly-Skilled Professionals",
+      "who": "High earners working remotely for overseas firms, or in Thailand's targeted industries",
+      "needs": [
+        "Average income of USD 80,000 a year over the past 2 years",
+        "USD 40,000 to 80,000 is possible with extra qualifications",
+        "Health insurance of USD 50,000, social security or a USD 100,000 deposit"
+      ],
+      "stay": "10 years",
+      "leads": null,
+      "url": "https://ltr.boi.go.th/index.html",
+      "proof": "Work-from-Thailand Professionals",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Destination Thailand Visa (DTV)",
+      "who": "Remote workers, freelancers, activity participants and their spouses and children",
+      "needs": [
+        "At least THB 500,000 in funds",
+        "Proof of foreign employment, portfolio or activity booking",
+        "Criminal record certificate and proof of residence"
+      ],
+      "stay": "180 days per entry, extendable by 180; visa valid 5 years",
+      "leads": null,
+      "url": "https://hochiminh.thaiembassy.org/en/page/destination-thailand-visa-dtv-th%E1%BB%8B-th%E1%BB%B1c-%C4%91i%E1%BB%83m-%C4%91%E1%BA%BFn-th",
+      "proof": "Destination Thailand Visa (DTV)",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Non-Immigrant Visa \"ED\" (Education)",
+      "who": "Students at Thai or international schools and other education institutions",
+      "needs": [
+        "Proof of funds for tuition and living costs",
+        "Letter from the school or the relevant education authority"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://copenhagen.thaiembassy.org/en/publicservice/visa-types-updated?cate=5d81e20015e39c161400213e",
+      "proof": "Studying at a Thai or an International School in Thailand",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "SMART Visa S (Startup)",
+      "who": "Founders of certified technology startups in targeted industries",
+      "needs": [
+        "A certified startup already established in Thailand",
+        "At least 25% of its capital, or a director post"
+      ],
+      "stay": "2 years",
+      "leads": null,
+      "url": "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+      "proof": "Technology-based startup entrepreneurs in the targeted industries",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Long-Term Resident (LTR) Visa: Wealthy Global Citizens",
+      "who": "Wealthy individuals who invest in Thailand",
+      "needs": [
+        "At least USD 1 million in assets",
+        "At least USD 500,000 invested in Thailand",
+        "Health insurance of USD 50,000, social security or a USD 100,000 deposit"
+      ],
+      "stay": "10 years",
+      "leads": null,
+      "url": "https://ltr.boi.go.th/index.html",
+      "proof": "Wealthy Global Citizens",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Non-Immigrant Visa \"O\" (Spouse/Dependent)",
+      "who": "Spouses of Thai citizens, parents of Thai children, and dependents of foreigners",
+      "needs": [
+        "Lawful marriage to a Thai, or a qualifying parent or dependent tie",
+        "Visa application with proof of the relationship and funds"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://pretoria.thaiembassy.org/en/page/non-immigrant-o-spouse-dependent-visa?menu=62abc071c881fd2cbe576df3",
+      "proof": "lawfully married to a Thai citizen",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Non-Immigrant Visa \"O-A\" (Long Stay)",
+      "who": "People aged 50 or over who will not work",
+      "needs": [
+        "Aged 50 or over",
+        "800,000 Baht deposit, 65,000 Baht monthly income, or a mix",
+        "No criminal record; medical certificate"
+      ],
+      "stay": "1 year",
+      "leads": null,
+      "url": "https://www.mfa.go.th/en/page/non-immigrant-visa-o-a?menu=5e1ff71bc4281a00c812e8e2",
+      "proof": "stay in Thailand for a period of not exceeding 1 year",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent Residence in the Kingdom of Thailand",
+      "who": "Foreigners applying within the yearly window and nationality quota",
+      "needs": [
+        "Apply while the yearly window is open (9 March to 3 April 2026)",
+        "Quota of 100 people per nationality, 50 for stateless people"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://chiangsaen.immigration.go.th/en/announcement-applications-for-permanent-residence-in-the-kingdom-of-thailand-for-the-year-2025-are-now-open/",
+      "proof": "Applications for Permanent Residence in the Kingdom of Thailand",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation (Nationality Act, Section 10)",
+      "who": "Adults with at least 5 consecutive years of domicile in Thailand",
+      "needs": [
+        "5 consecutive years of domicile, with residence or work papers",
+        "Honest occupation; 80,000 baht a month, or 40,000 with Thai ties",
+        "Clean criminal record",
+        "Able to speak and understand Thai"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://thailand.go.th/public/useful-information-detail/007_006?hl=en",
+      "proof": "at least five consecutive years",
+      "status": "open"
+    }
+  ]
+}

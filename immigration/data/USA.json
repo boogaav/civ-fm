@@ -1,0 +1,185 @@
+{
+  "iso": "USA",
+  "authority": {
+    "name": "U.S. Citizenship and Immigration Services",
+    "url": "https://www.usa.gov/agencies/u-s-citizenship-and-immigration-services"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "H-1B Program",
+      "who": "Workers in specialty occupations, and fashion models of distinguished merit",
+      "needs": [
+        "A U.S. employer",
+        "A job needing a bachelor's degree or higher in the specialty",
+        "Employer attests to paying the actual or prevailing wage",
+        "$100,000 payment for petitions under a September 2025 proclamation"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.dol.gov/agencies/whd/immigration/h1b",
+      "proof": "The H-1B program applies to employers seeking to hire nonimmigrant aliens",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "L-1 intracompany transferee (8 U.S.C. 1101(a)(15)(L))",
+      "who": "Managers, executives and specialized-knowledge staff moving to a U.S. branch or affiliate",
+      "needs": [
+        "1 continuous year with the company within the last 3 years",
+        "A managerial, executive or specialized knowledge role"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapI-sec1101.htm",
+      "proof": "employed continuously for one year by a firm or corporation",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "O-1 extraordinary ability (8 U.S.C. 1101(a)(15)(O))",
+      "who": "People of extraordinary ability in science, arts, education, business, athletics, film or TV",
+      "needs": [
+        "Sustained acclaim, or extraordinary achievement in film or TV",
+        "Extensive documentation of your achievements",
+        "Coming to continue work in that field"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapI-sec1101.htm",
+      "proof": "has extraordinary ability in the sciences, arts, education, business, or athletics",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "E-2 treaty investor (8 U.S.C. 1101(a)(15)(E))",
+      "who": "Nationals of a country with a U.S. commerce treaty who invest substantial capital",
+      "needs": [
+        "Nationality of the treaty country",
+        "A substantial amount of capital invested or being invested",
+        "Coming solely to develop and direct the business"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapI-sec1101.htm",
+      "proof": "provisions of a treaty of commerce and navigation",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student visas (F-1 and M-1)",
+      "who": "Full-time international students in academic (F-1) or vocational (M-1) studies",
+      "needs": [
+        "A school and courses certified by SEVP",
+        "A student visa"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.usa.gov/student-visa",
+      "proof": "F-1 visas are for full-time international students pursuing academic studies",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Immigrant visa to work in the U.S. (employment-based)",
+      "who": "People with the education or skills for a permanent worker visa",
+      "needs": [
+        "Fit one of the 5 permanent worker categories",
+        "A U.S. job offer for some categories",
+        "Labor certification (PERM) for some categories"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://www.usa.gov/immigrant-work-visa",
+      "proof": "you may be eligible for a permanent worker visa to immigrate",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Employment creation visa, EB-5 (8 U.S.C. 1153(b)(5))",
+      "who": "Investors in a new commercial enterprise that creates U.S. jobs",
+      "needs": [
+        "At least the statutory amount of capital, kept invested 2 years or more",
+        "Full-time jobs for at least 10 U.S. workers"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapII-partI-sec1153.htm",
+      "proof": "for the purpose of engaging in a new commercial enterprise",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Trump Gold Card",
+      "who": "Individuals applying for the Gold Card through trumpcard.gov",
+      "needs": [
+        "An application with payment on trumpcard.gov",
+        "Form I-140G to start vetting"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.trumpcard.gov/apply/gold",
+      "proof": "Trump Gold Card",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family-based immigrant visas",
+      "who": "Relatives of U.S. citizens and permanent residents",
+      "needs": [
+        "A U.S. citizen or permanent resident sponsor",
+        "Be an immediate relative or in a family preference category",
+        "Preference visas are limited each year"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://www.usa.gov/sponsor-family-member",
+      "proof": "Family-based immigrant visas and sponsoring a relative",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Diversity Visa (DV) Program",
+      "who": "Selected lottery entrants; no diversity visas are being issued for now",
+      "needs": [
+        "Selection in the lottery",
+        "Visa issuance is paused while screening is reviewed"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://travel.state.gov/content/travel/en/News/visas-news/diversity-visa-issuance-updated-guidance.html",
+      "proof": "Diversity Visa Issuance Updated Guidance",
+      "status": "paused"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum",
+      "who": "People already in the U.S. who were persecuted or fear persecution at home",
+      "needs": [
+        "Be inside the United States",
+        "Persecution or fear of it for a protected reason",
+        "File Form I-589, usually within 1 year of arriving"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.usa.gov/asylum",
+      "proof": "To seek asylum, you must already be in the U.S.",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "U.S. citizenship through naturalization",
+      "who": "Green card holders of 5 years, or 3 if married to a citizen, military members and some others",
+      "needs": [
+        "Age 18 or over when you apply",
+        "Basic English, depending on age",
+        "Good moral character"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.usa.gov/naturalization",
+      "proof": "Become a U.S. citizen through naturalization",
+      "status": "open"
+    }
+  ]
+}

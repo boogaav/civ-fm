@@ -1,0 +1,172 @@
+{
+  "iso": "BRA",
+  "authority": {
+    "name": "Departamento de Migrações, Ministério da Justiça e Segurança Pública",
+    "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Residence under a residence agreement or treaty",
+      "who": "Nationals of countries with a residence agreement or treaty with Brazil",
+      "needs": [
+        "Passport or official ID",
+        "Criminal record certificates as the agreement requires",
+        "Fees, when applicable"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/autorizacao-de-residencia",
+      "proof": "Autorização de residência com base em acordo ou tratado de residência",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Residence for work",
+      "who": "People with work or a job offer in Brazil",
+      "needs": [
+        "Work or a job offer",
+        "Application to the Ministry of Justice through MigranteWeb",
+        "Consular visa if applying from abroad"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/autorizacao-de-residencia-laboral-1/autorizacao-de-residencia-laboral",
+      "proof": "Em trabalho ou oferta de trabalho",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence for study",
+      "who": "Students on a regular course, internship, or study or research exchange",
+      "needs": [
+        "Proof of enrolment or of the internship or exchange",
+        "Own or sponsor funds, or a scholarship",
+        "Criminal records for the last 5 years"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/autorizacao-de-residencia",
+      "proof": "Autorização de residência para fins de estudo",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Working holiday residence",
+      "who": "Nationals aged 16+ of countries that give Brazilians the same benefit",
+      "needs": [
+        "Passport or official ID",
+        "Criminal records for the last 5 years",
+        "Other documents set by the agreement"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/autorizacao-de-residencia",
+      "proof": "Autorização de residência na hipótese de férias-trabalho",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family reunion residence",
+      "who": "Spouses, partners and close relatives of Brazilians or of residence holders",
+      "needs": [
+        "Proof of the family tie",
+        "Passport or official ID",
+        "Criminal record certificates"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/autorizacao-de-residencia",
+      "proof": "Autorização de residência com base em reunião familiar",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Digital nomad residence",
+      "who": "Remote workers for a foreign employer",
+      "needs": [
+        "Foreign income of US$1,500 a month, or US$18,000 in funds",
+        "Proof of remote work for a foreign employer",
+        "Health insurance (visa route)"
+      ],
+      "stay": "Up to 1 year, renewable",
+      "leads": null,
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/autorizacao-de-residencia-laboral-1/normas-de-imigracao-laboral/resolucoes-normativas/resolucao_cnig_mjsp_no_45_de_9_de_setembro_de_2021.pdf",
+      "proof": "denominado “nômade digital”",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Retiree or pensioner residence",
+      "who": "Retirees and death-pension beneficiaries",
+      "needs": [
+        "Proof of retirement or death pension",
+        "Monthly transfer to Brazil of at least US$2,000"
+      ],
+      "stay": "Up to 2 years",
+      "leads": null,
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/autorizacao-de-residencia-laboral-1/normas-de-imigracao-laboral/resolucoes-normativas/resolucao_normativa_no_40.pdf",
+      "proof": "com base em aposentadoria e/ou benefício de pensão por morte",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Company investor residence",
+      "who": "People investing their own foreign funds in a Brazilian company",
+      "needs": [
+        "R$500,000 invested; from R$150,000 for innovation or research ventures",
+        "3-year investment or business plan",
+        "Proof the foreign capital was transferred"
+      ],
+      "stay": "Indefinite",
+      "leads": "yes",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/autorizacao-de-residencia-laboral-1/normas-de-imigracao-laboral/resolucoes-normativas/resolucao_normativa_no_13_de_12_de_dezembro_de_2017.pdf",
+      "proof": "investimento de pessoa física em pessoa jurídica no País",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Real estate investor residence",
+      "who": "People buying urban property in Brazil with foreign funds",
+      "needs": [
+        "R$1,000,000 in property; up to 30% less in the North and Northeast",
+        "Proof of international transfer of the capital",
+        "14 days in Brazil in every 2 years"
+      ],
+      "stay": "4 years, then can become indefinite",
+      "leads": "yes",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/autorizacao-de-residencia-laboral-1/normas-de-imigracao-laboral/resolucoes-normativas/resolucao_normativa_no_36_de_9_de_outubro_de_2018.pdf",
+      "proof": "autorização de residência em decorrência de investimento imobiliário",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee status",
+      "who": "People fleeing persecution or grave, widespread human rights violations",
+      "needs": [
+        "Well-founded fear of persecution, or grave human rights violations",
+        "Refugee claim through the Sisconare system"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/refugio/o-que-e-refugio",
+      "proof": "por fundado temor de perseguição",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Adult foreigners holding indefinite-term residence",
+      "needs": [
+        "4 years of indefinite residence; 1 or 2 years in some cases",
+        "Able to communicate in Portuguese",
+        "No criminal conviction, or rehabilitated"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/naturalizacao/o-que-e-naturalizacao",
+      "proof": "Qual caminho leva você à nacionalidade brasileira?",
+      "status": "open"
+    }
+  ]
+}

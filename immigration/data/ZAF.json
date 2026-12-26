@@ -1,0 +1,183 @@
+{
+  "iso": "ZAF",
+  "authority": {
+    "name": "Department of Home Affairs",
+    "url": "https://www.dha.gov.za/index.php/immigration-services"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Critical Skills Work Visa",
+      "who": "People with a job offer in an occupation on the Critical Skills List",
+      "needs": [
+        "A signed job offer or employment contract",
+        "One occupation on the latest Critical Skills List",
+        "SAQA evaluation of foreign qualifications",
+        "Professional body confirmation and membership"
+      ],
+      "stay": "Up to 5 years",
+      "leads": null,
+      "url": "https://www.dha.gov.za/index.php/immigration-services/types-of-visas",
+      "proof": "Critical skills work visas are issued",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "General Work Visa",
+      "who": "Foreigners hired where South Africans with the skills are not available",
+      "needs": [
+        "A contract of employment",
+        "SAQA-evaluated qualifications",
+        "Undertakings from the employer"
+      ],
+      "stay": "Length of contract, up to 5 years",
+      "leads": null,
+      "url": "https://www.dha.gov.za/index.php/immigration-services/types-of-visas",
+      "proof": "General work visas are valid for the duration",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Intra-company Transfer Work Visa",
+      "who": "Employees moved by a multinational from a foreign branch to a South African one",
+      "needs": [
+        "At least 6 months' contract with the company abroad",
+        "Transfer letters from both offices",
+        "A skills transfer plan"
+      ],
+      "stay": "Up to 4 years, not renewable",
+      "leads": null,
+      "url": "https://www.dha.gov.za/index.php/immigration-services/types-of-visas",
+      "proof": "Intra-company Transfer Work Visa",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Remote Work Visitor Visa",
+      "who": "Highly paid people who are employed abroad",
+      "needs": [
+        "Employment with an employer outside South Africa",
+        "A high income"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.za/news/media-statements/minister-leon-schreiber-cutting-edge-visa-reform-combat-corruption-and-create",
+      "proof": "Remote Work Visitor Visa",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Study Visa",
+      "who": "Foreigners accepted by a South African learning institution",
+      "needs": [
+        "A letter of acceptance from the institution",
+        "Medical cover with a South African scheme",
+        "Police clearance and medical report"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.dha.gov.za/index.php/immigration-services/types-of-visas",
+      "proof": "The holder of a study visa may conduct part-time work",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Exchange Visa",
+      "who": "People aged 25 or under joining state or university exchange programmes",
+      "needs": [
+        "Age 25 or under",
+        "A place on an exchange programme run with a foreign state"
+      ],
+      "stay": "Usually up to 12 months, not renewable",
+      "leads": null,
+      "url": "https://www.dha.gov.za/index.php/immigration-services/types-of-visas",
+      "proof": "Exchange Visas may be issued to foreigners",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Business Visa",
+      "who": "People investing in or starting a business in South Africa",
+      "needs": [
+        "The prescribed capital contribution",
+        "At least 60% of staff South Africans or permanent residents",
+        "Trade and industry department recommendation"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.dha.gov.za/index.php/immigration-services/types-of-visas",
+      "proof": "must apply for a business visa",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Retired Person's Visa",
+      "who": "People who wish to retire in South Africa and meet the financial rules",
+      "needs": [
+        "The prescribed monthly income or net worth",
+        "Police clearance and medical reports"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.dha.gov.za/index.php/immigration-services/types-of-visas",
+      "proof": "Retired persons’ permits may be issued",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Relative's Visa",
+      "who": "Immediate family members of a South African citizen or permanent resident",
+      "needs": [
+        "Be immediate family of a citizen or permanent resident",
+        "Financial assurance from that relative"
+      ],
+      "stay": "Up to 2 years at a time",
+      "leads": null,
+      "url": "https://www.dha.gov.za/index.php/immigration-services/types-of-visas",
+      "proof": "member of the immediate family of a citizen",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee status and asylum",
+      "who": "People who have fled their country and seek recognition as refugees",
+      "needs": [
+        "A section 23 transit permit from a port of entry",
+        "Apply at a Refugee Reception Office within 14 days"
+      ],
+      "stay": "6 months while the claim is decided",
+      "leads": null,
+      "url": "https://www.dha.gov.za/index.php/immigration-services/refugee-status-asylum",
+      "proof": "APPLICATION FOR ASYLUM",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent Residence",
+      "who": "Long-term workers, spouses, skilled, business, retired, wealthy people and relatives",
+      "needs": [
+        "5 years on a work visa with a permanent job offer, or",
+        "5 years as spouse of a citizen or resident, or",
+        "Another category such as critical skills or relative"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://www.dha.gov.za/index.php/immigration-services/permanent-residency",
+      "proof": "General Information About Permanent Residency",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "South African citizenship",
+      "who": "People applying for citizenship by descent or naturalisation",
+      "needs": [
+        "Qualify by descent or naturalisation"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.za/services/services-residents/citizenship/personal-identification/apply-for-sa-citizenship",
+      "proof": "You can apply for South African citizenship by descent or naturalisation",
+      "status": "open"
+    }
+  ]
+}

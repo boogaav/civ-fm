@@ -1,0 +1,191 @@
+{
+  "iso": "SWE",
+  "authority": {
+    "name": "Swedish Migration Agency (Migrationsverket)",
+    "url": "https://www.migrationsverket.se/en/you-want-to-apply.html"
+  },
+  "hosts": {
+    "migrationsverket.se": "Swedish Migration Agency, the government agency that decides residence permits and citizenship"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Right of residence for EU/EEA citizens",
+      "who": "Citizens of EU/EEA countries",
+      "needs": [
+        "Valid passport or national ID card",
+        "Over 3 months: work, self-employment, studies or own funds"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/citizens-of-the-eu-eea-or-nordic-countries/eu-eea-citizens.html",
+      "proof": "without a residence permit",
+      "status": "open"
+    },
+    {
+      "type": "free",
+      "name": "Nordic citizens",
+      "who": "Citizens of Denmark, Finland, Norway or Iceland",
+      "needs": [
+        "No permit needed",
+        "Register in the Population Register if staying a year or more"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/citizens-of-the-eu-eea-or-nordic-countries/nordic-citizens.html",
+      "proof": "you do not need to apply for a permit",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Work permit for employees",
+      "who": "Non-EU/EEA nationals with a job in Sweden",
+      "needs": [
+        "Signed employment contract",
+        "Salary of at least 90% of the median (SEK 34,470 a month from June 2026)",
+        "Insurance provided by the employer",
+        "Valid passport"
+      ],
+      "stay": "Up to 2 years, not longer than the contract",
+      "leads": "yes",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/employees.html",
+      "proof": "Apply for a work permit in Sweden",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "EU Blue Card",
+      "who": "Highly qualified workers with an employment contract in Sweden",
+      "needs": [
+        "180 higher education credits or 5 years' professional experience",
+        "Highly qualified job for at least 6 months",
+        "Salary of at least 1.25 times the average Swedish salary",
+        "Health insurance"
+      ],
+      "stay": "9 months to 4 years at first",
+      "leads": null,
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/eu-blue-cards.html",
+      "proof": "Apply for an EU Blue Card",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Residence permit to look for work or start a business",
+      "who": "People with a second-cycle (master’s level) degree or higher",
+      "needs": [
+        "Degree at master's level or above",
+        "SEK 13,000 in the bank for each month applied for",
+        "Health insurance"
+      ],
+      "stay": "Up to 9 months",
+      "leads": null,
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/look-for-work/look-for-work-or-start-a-business.html",
+      "proof": "look for work or start a business",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence permit for higher education",
+      "who": "Non-EU/EEA students in first or second-cycle or exchange studies",
+      "needs": [
+        "Admission to a university or other higher education",
+        "Permit must be issued before travel"
+      ],
+      "stay": "1 or 2 years at most, not longer than the studies",
+      "leads": null,
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+      "proof": "residence permit for higher education",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Working holiday",
+      "who": "Ages 18 to 30 from Australia, Canada, Hong Kong, Japan, New Zealand or South Korea",
+      "needs": [
+        "At least SEK 15,000",
+        "Return ticket or money for one",
+        "Comprehensive health insurance",
+        "Work must not be the main purpose"
+      ],
+      "stay": "Up to 1 year",
+      "leads": null,
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/temporary-work-in-sweden/working-holiday-visa-for-young-people.html",
+      "proof": "permit for a working holiday",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Residence permit for self-employed people",
+      "who": "People who will run their own business in Sweden",
+      "needs": [
+        "Experience in the field and in running a business",
+        "Own at least 51% of the business and run it",
+        "SEK 200,000 in your name, more for family",
+        "Swedish or English"
+      ],
+      "stay": "Up to 2 years, extendable",
+      "leads": "yes",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/self-employed-people.html",
+      "proof": "residence permit to run your own business",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Residence permit to live with your partner",
+      "who": "Spouses and partners, or partners-to-be, of someone living in Sweden",
+      "needs": [
+        "Both over 21 (exceptions on special grounds)",
+        "Partner has an eligible status in Sweden",
+        "Valid passport"
+      ],
+      "stay": "Up to 2 years, extendable",
+      "leads": "yes",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/live-with-someone/live-with-a-partner-child-or-other-relative/live-with-a-partner.html",
+      "proof": "to live with your partner in Sweden",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection (asylum)",
+      "who": "People persecuted or at risk of persecution or inhumane treatment",
+      "needs": [
+        "Apply in Sweden or at its border"
+      ],
+      "stay": null,
+      "leads": "no",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/international-protection-asylum/applying-for-international-protection-asylum.html",
+      "proof": "You cannot apply for international protection",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence permit",
+      "who": "Residence permit holders; not those with protection-based permits (since 12 July 2026)",
+      "needs": [
+        "Residence permit for a certain period",
+        "Financial maintenance requirement",
+        "Good conduct requirement"
+      ],
+      "stay": "No time limit",
+      "leads": null,
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/permanent-residence-permit.html",
+      "proof": "Apply for a permanent residence permit",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Swedish citizenship for adults",
+      "who": "Adults; main rule is 8 years of continuous residence",
+      "needs": [
+        "Permanent residence, right of residence or an exemption",
+        "Proven identity",
+        "8 years in Sweden (less for some, such as Nordic citizens)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/citizenship-for-adults/citizenship-for-adults.html",
+      "proof": "To become a Swedish citizen",
+      "status": "open"
+    }
+  ]
+}

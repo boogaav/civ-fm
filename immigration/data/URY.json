@@ -1,0 +1,169 @@
+{
+  "iso": "URY",
+  "authority": {
+    "name": "Dirección Nacional de Migración (National Migration Directorate)",
+    "url": "https://www.gub.uy/ministerio-interior/direccion-nacional-migracion"
+  },
+  "hosts": {
+    "impo.com.uy": "IMPO, Uruguay's official gazette and state legal database (National Directorate of Official Printing)"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Mercosur temporary residence",
+      "who": "Nationals of Mercosur members and associated states",
+      "needs": [
+        "Nationality of a Mercosur or associated country",
+        "Criminal record certificate",
+        "Vaccination certificate"
+      ],
+      "stay": "Up to 2 years, renewable once",
+      "leads": "yes",
+      "url": "https://www.gub.uy/tramites/residencia-legal-temporaria-mercosur",
+      "proof": "países parte y asociados del Mercosur",
+      "status": "open",
+      "local": "Residencia Legal - Temporaria Mercosur"
+    },
+    {
+      "type": "free",
+      "name": "Mercosur permanent residence",
+      "who": "Nationals of Mercosur members and associated states who want to live in Uruguay for good",
+      "needs": [
+        "Nationality of a Mercosur or associated country",
+        "Criminal record certificate",
+        "Vaccination certificate"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur",
+      "proof": "Permanente Mercosur Dirigida a personas extranjeras",
+      "status": "open",
+      "local": "Residencia Legal - Permanente Mercosur"
+    },
+    {
+      "type": "work",
+      "name": "Temporary residence for workers and business people",
+      "who": "Foreigners of any nationality coming to work or run a business",
+      "needs": [
+        "Letter stating the activity and contract term",
+        "Income at least one national minimum wage",
+        "Criminal record and vaccination certificates"
+      ],
+      "stay": "6 months to 2 years, renewable",
+      "leads": null,
+      "url": "https://www.gub.uy/tramites/residencia-legal-temporaria",
+      "proof": "decidan radicarse en Uruguay por motivos laborales",
+      "status": "open",
+      "local": "Residencia Legal - Temporaria"
+    },
+    {
+      "type": "study",
+      "name": "Temporary residence for students",
+      "who": "Foreign students at an educational institution in Uruguay",
+      "needs": [
+        "Official certificate from the institution",
+        "Proof of enough means to live on"
+      ],
+      "stay": "Up to 1 year, renewable",
+      "leads": null,
+      "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencias-uruguay",
+      "proof": "Probar la calidad de estudiante mediante certificado oficial",
+      "status": "open",
+      "local": "Residencia temporaria para estudiantes"
+    },
+    {
+      "type": "remote",
+      "name": "Provisional identity card for digital nomads",
+      "who": "Foreigners working in the country for a limited time, including digital nomads",
+      "needs": [
+        "Identity document used to enter Uruguay",
+        "Sworn statement",
+        "Note proving the activity and its end date"
+      ],
+      "stay": "Up to 180 days, renewable once",
+      "leads": null,
+      "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencias-uruguay",
+      "proof": "También pueden acceder a ella los nómades digitales",
+      "status": "open",
+      "local": "Hoja de identidad provisoria"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence",
+      "who": "Foreigners outside Mercosur who intend to live in Uruguay permanently",
+      "needs": [
+        "Proof of income or means of support",
+        "Apostilled or legalised foreign documents",
+        "Criminal record and vaccination certificates"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente",
+      "proof": "con ánimo de residir en forma permanente",
+      "status": "open",
+      "local": "Residencia Legal - Permanente"
+    },
+    {
+      "type": "retire",
+      "name": "Permanent residence with income or pension from abroad",
+      "who": "Retirees, pensioners and people living on income paid from abroad",
+      "needs": [
+        "Notary certificate of the income source",
+        "Monthly amount and how it is received in Uruguay"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente",
+      "proof": "Rentista, jubilado y pensionista en el exterior",
+      "status": "open",
+      "local": "Residencia permanente: rentista, jubilado y pensionista"
+    },
+    {
+      "type": "family",
+      "name": "Family of a Uruguayan",
+      "who": "Spouse, partner, child, parent or sibling of a Uruguayan",
+      "needs": [
+        "Proof of the family tie",
+        "Criminal record certificate",
+        "Vaccination certificate"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente-vinculo-uruguayo",
+      "proof": "Permanente por vínculo uruguayo",
+      "status": "open",
+      "local": "Residencia Legal - Permanente por vínculo uruguayo"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee status",
+      "who": "People with well-founded fear of persecution or fleeing violence and rights violations",
+      "needs": [
+        "Request to a national authority or UNHCR",
+        "Meet the refugee definition in Law 18.076"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.impo.com.uy/bases/leyes/18076-2006",
+      "proof": "DERECHO AL REFUGIO Y A LOS REFUGIADOS",
+      "status": "open",
+      "local": "Refugio"
+    },
+    {
+      "type": "citizenship",
+      "name": "Uruguayan legal citizenship",
+      "who": "Adults of good conduct after 3 years of residence with a family in Uruguay, 5 without",
+      "needs": [
+        "Habitual residence, no absence over 6 months in a row",
+        "Capital, property, or a profession, art or trade",
+        "Ability to understand and speak Spanish"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gub.uy/tramites/carta-ciudadania-ciudadania-legal-uruguaya",
+      "proof": "ciudadanía legal uruguaya",
+      "status": "open",
+      "local": "Carta de ciudadanía"
+    }
+  ]
+}

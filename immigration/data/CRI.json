@@ -1,0 +1,88 @@
+{
+  "iso": "CRI",
+  "authority": {
+    "name": "Ministerio de Relaciones Exteriores y Culto",
+    "url": "https://www.rree.go.cr/?sec=servicios&cat=consulares"
+  },
+  "hosts": {
+    "visitcostarica.com": "Official tourism site of the Costa Rica Tourism Board (ICT), a government institute"
+  },
+  "routes": [
+    {
+      "type": "remote",
+      "name": "Digital nomad",
+      "who": "Remote workers who want to stay longer than a 90-day tourist visa",
+      "needs": [
+        "Stable net income of US$3,000 a month (US$4,000 with dependants)",
+        "Medical insurance for the whole stay",
+        "One-time government fee of US$100"
+      ],
+      "stay": "1 year, renewable for 1 more year",
+      "leads": null,
+      "url": "https://www.visitcostarica.com/digital-nomads",
+      "proof": "extends a 90-day tourist visa to a full year",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Provisional visa for students, researchers, teachers and volunteers",
+      "who": "People accepted by a recognised Costa Rican education centre",
+      "needs": [
+        "Acceptance letter from the education centre",
+        "Proof of means of support",
+        "Birth and criminal record certificates",
+        "Passport valid at least 6 months"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.rree.go.cr/files/includes/files.php?id=1678&tipo=documentos",
+      "proof": "visas provisionales para estudiante, investigador, docente, voluntario y dependiente",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Provisional visa for religious workers",
+      "who": "Religious personnel of a congregation registered with the Foreign Ministry, and dependants",
+      "needs": [
+        "Letter from the congregation",
+        "Certificate that the congregation is registered",
+        "Proof of means of support",
+        "Birth and criminal record certificates"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.rree.go.cr/files/includes/files.php?id=1678&tipo=documentos",
+      "proof": "visas provisionales para religiosos (as) y sus dependientes",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Provisional resident visa for relatives of Costa Ricans",
+      "who": "People with a first-degree family link to a Costa Rican",
+      "needs": [
+        "Civil Registry certificate of the marriage or birth link",
+        "Criminal record certificate",
+        "Proof of means of support",
+        "Passport valid at least 6 months"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.rree.go.cr/files/includes/files.php?id=1678&tipo=documentos",
+      "proof": "visas provisionales para residentes permanentes o temporales",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Recognition of statelessness",
+      "who": "People not recognised as nationals by any country",
+      "needs": [
+        "Application for recognition of stateless status"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.rree.go.cr/?sec=servicios&cat=apatrida",
+      "proof": "reconocimiento de la condición de apatridia",
+      "status": "open"
+    }
+  ]
+}

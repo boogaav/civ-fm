@@ -1,0 +1,185 @@
+{
+  "iso": "DNK",
+  "authority": {
+    "name": "Danish Agency for International Recruitment and Integration (SIRI) and Danish Immigration Service",
+    "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply"
+  },
+  "hosts": {
+    "nyidanmark.dk": "The official portal on entry and residence rules, run jointly by the Danish Immigration Service and SIRI",
+    "uim.dk": "Ministry of Immigration and Integration of Denmark"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Nordic citizens",
+      "who": "Citizens of Finland, Iceland, Norway or Sweden",
+      "needs": [
+        "No visa or residence permit needed",
+        "Be able to identify yourself if asked"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-as-a-Nordic-citizen-or-EU-or-EEA-citizen/Nordic-citizens",
+      "proof": "you are free to enter, live, study and work",
+      "status": "open"
+    },
+    {
+      "type": "free",
+      "name": "Residence as an EU/EEA, Swiss or Nordic citizen",
+      "who": "Citizens of EU/EEA countries and Switzerland (not UK citizens)",
+      "needs": [
+        "EU/EEA or Swiss citizenship",
+        "Apply for an EU residence document"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-as-a-Nordic-citizen-or-EU-or-EEA-citizen",
+      "proof": "Residence as an EU/EEA, Swiss or Nordic citizen",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "The Pay Limit Scheme",
+      "who": "People with a high-salary job offer in Denmark, in any field",
+      "needs": [
+        "Job offer of at least DKK 552,000 a year (2026)",
+        "No specific education or field required"
+      ],
+      "stay": "The job period, normally up to 4 years",
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Pay-limit-scheme",
+      "proof": "The Pay Limit Scheme",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "The Positive List for People with a Higher Education",
+      "who": "People offered a job in a shortage profession",
+      "needs": [
+        "Job offer with a title on the Positive List",
+        "Education that qualifies you for the job"
+      ],
+      "stay": "The job period, normally up to 4 years",
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education",
+      "proof": "The Positive List for People with a Higher Education",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Start-up Denmark",
+      "who": "Founders of innovative growth companies, alone or in teams of up to 3",
+      "needs": [
+        "Business idea approved by an expert panel",
+        "You run the business yourself"
+      ],
+      "stay": "Up to 2 years, extendable",
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Start-up-Denmark",
+      "proof": "Start-up Denmark",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Higher educational programmes (student residence permit)",
+      "who": "Non-EU/EEA students admitted to higher education in Denmark",
+      "needs": [
+        "Admission to a higher educational programme",
+        "Full-time study"
+      ],
+      "stay": "Nominal length of the programme",
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+      "proof": "admitted to a higher educational programme",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Job seeking permit for graduates",
+      "who": "Graduates of state-approved Danish higher education",
+      "needs": [
+        "Danish degree from a state-approved programme",
+        "Granted together with the student residence permit"
+      ],
+      "stay": "6 months or 1 year; 3 years after a PhD",
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education",
+      "proof": "This residence permit is called a job seeking permit",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Working Holiday - Australia, Canada, New Zealand or South Korea",
+      "who": "Young citizens of Australia, Canada, New Zealand or South Korea",
+      "needs": [
+        "Citizenship of one of these countries",
+        "Main purpose is a long holiday",
+        "No permanent job or own business"
+      ],
+      "stay": "Up to 1 year",
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Working-Holiday/Working-Holiday",
+      "proof": "Working Holiday agreement between Denmark",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification as a spouse",
+      "who": "Spouses and partners of people living in Denmark",
+      "needs": [
+        "Both normally at least 24 years old",
+        "Partner is Danish, Nordic or holds an eligible permit",
+        "Requirements for both of you"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner",
+      "proof": "Apply for family reunification as a spouse",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum",
+      "who": "People seeking protection in Denmark",
+      "needs": [
+        "Apply for asylum",
+        "Special rules for unaccompanied minors"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Asylum",
+      "proof": "apply for asylum in order to seek protection",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence permit",
+      "who": "Holders of a temporary residence permit, normally for 8 years or more",
+      "needs": [
+        "8 years on a temporary permit (4 in certain cases)",
+        "All basic requirements",
+        "At least 2 of 4 supplementary requirements"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence",
+      "proof": "Apply for a permanent residence permit",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Danish citizenship by naturalisation",
+      "who": "Most applications are on hold since March 2026 until new conditions are settled",
+      "needs": [
+        "Granted only by an act of parliament",
+        "Applications not processed until new conditions are clear"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://uim.dk/nyhedsarkiv/2026/marts/behandling-af-visse-sager-om-statsborgerskab-saettes-i-bero/",
+      "proof": "vil som udgangspunkt ikke behandle ansøgninger om dansk statsborgerskab",
+      "status": "paused",
+      "local": "Dansk statsborgerskab ved naturalisation"
+    }
+  ]
+}

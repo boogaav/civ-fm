@@ -1,0 +1,175 @@
+{
+  "iso": "LUX",
+  "authority": {
+    "name": "Guichet.lu (official administration portal of the Grand Duchy)",
+    "url": "https://guichet.public.lu/en/citoyens/immigration.html"
+  },
+  "hosts": {
+    "guichet.public.lu": "Official administration portal of the Luxembourg government"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Residence of EU citizens (salaried workers and other categories)",
+      "who": "EU, EEA and Swiss citizens",
+      "needs": [
+        "Work, self-employment, studies or sufficient financial means",
+        "Or be the family member of such an EU citizen"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/union-euro/travail/sejour-travail.html",
+      "proof": "right to move freely in the EU",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Residence permit for salaried workers",
+      "who": "Third-country nationals hired to work in Luxembourg",
+      "needs": [
+        "Employment contract",
+        "Long-stay visa (Visa D) before entry",
+        "Passport, criminal record extract, CV and diplomas"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/salarie/salarie-pays-tiers.html",
+      "proof": "residence permit for 'salaried workers'",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "EU Blue Card",
+      "who": "Highly qualified third-country nationals",
+      "needs": [
+        "Employment contract of at least 6 months",
+        "Gross annual salary of at least EUR 65,652",
+        "Required professional qualifications"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/hautement-qualifie/salarie-hautement-qualifie.html",
+      "proof": "en tant que travailleur hautement qualifié",
+      "status": "open",
+      "local": "Titre de séjour \"carte bleue européenne\""
+    },
+    {
+      "type": "talent",
+      "name": "Residence permit for researchers",
+      "who": "Third-country researchers with an accredited research institute",
+      "needs": [
+        "Hosting agreement with an accredited institute",
+        "Sufficient monthly resources",
+        "Not for doctoral students"
+      ],
+      "stay": "1 year or the length of the project",
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/chercheur/chercheur-pays-tiers.html",
+      "proof": "residence permit for 'researchers'",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Residence permit for self-employed workers",
+      "who": "Third-country nationals setting up as self-employed",
+      "needs": [
+        "Required qualifications",
+        "Activity serves the country's economic, social or cultural interest",
+        "Business plan, financing plan and resources"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/travailleur-independant/independant.html",
+      "proof": "residence permit for 'self-employed workers'",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence permit for students",
+      "who": "Third-country nationals admitted to higher education in Luxembourg",
+      "needs": [
+        "Proof of admission",
+        "Means for at least 12 months and the return trip",
+        "Long-stay visa (Visa D) before entry"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html",
+      "proof": "residence permit for 'students'",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Residence for private reasons",
+      "who": "Third-country nationals living on their own means, including some pensioners",
+      "needs": [
+        "Sufficient own resources, such as an EU or Schengen pension",
+        "Long-stay visa (Visa D) before entry"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/raisons-privees/sejour-raisons-privees.html",
+      "proof": "pour des raisons privées",
+      "status": "open",
+      "local": "Titre de séjour \"vie privée\""
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Family members of third-country nationals living in Luxembourg",
+      "needs": [
+        "Spouse or partner aged 18 or over, or unmarried children under 18",
+        "Sponsor's stable income and suitable housing"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/membre-famille/regroupement-familial.html",
+      "proof": "part of a family reunification process",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection",
+      "who": "People applying for refugee status or subsidiary protection",
+      "needs": [
+        "An application filed in Luxembourg",
+        "EU Pact rules for applications after 12 June 2026"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/immigration/protection-internationale/protection-internationale.html",
+      "proof": "applications for international protection",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Long-term resident status",
+      "who": "Third-country nationals with 5 years of continuous lawful residence",
+      "needs": [
+        "At least 5 years of uninterrupted lawful residence",
+        "Stable, regular and sufficient resources",
+        "Valid passport and health insurance"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/luxembourg/apres-5-ans/ressortissant-tiers/statut-resident-longue-duree-ressortissant-pays-tiers.html",
+      "proof": "After 5 years of a continuous lawful stay",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Non-Luxembourg adults with 5 years of legal residence",
+      "needs": [
+        "5 years of legal residence, the last year uninterrupted",
+        "Luxembourgish language test",
+        "\"Vivre ensemble\" course or test"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://guichet.public.lu/en/citoyens/citoyennete/nationalite-luxembourgeoise/acquisition-recouvrement/naturalisation.html",
+      "proof": "Luxembourgish nationality can be acquired through naturalisation",
+      "status": "open"
+    }
+  ]
+}

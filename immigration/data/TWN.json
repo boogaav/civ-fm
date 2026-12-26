@@ -1,0 +1,170 @@
+{
+  "iso": "TWN",
+  "authority": {
+    "name": "National Immigration Agency, Ministry of the Interior",
+    "url": "https://www.immigration.gov.tw/5475/5478/141465/"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Resident Visas for White Collar Workers",
+      "who": "Foreign professionals whose employer has a work permit for them",
+      "needs": [
+        "Work permit obtained by the employer",
+        "More than 6 months of employment left when applying for the visa"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boca.gov.tw/cp-166-276-48430-2.html",
+      "proof": "Resident Visas for White Collar Workers",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Taiwan Employment Gold Card",
+      "who": "Skilled professionals in listed fields, with no job offer needed",
+      "needs": [
+        "Meet the qualifications of one listed professional field",
+        "Apply online; no sponsor needed"
+      ],
+      "stay": "1 to 3 years",
+      "leads": "yes",
+      "url": "https://goldcard.nat.gov.tw/en/about/",
+      "proof": "The Taiwan Employment Gold Card is part of",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Visitor Visa for Employment-Seeking Purpose",
+      "who": "Experienced professionals and graduates of top universities looking for work",
+      "needs": [
+        "NT$47,971 average monthly pay, or a top-1,500 university degree in the past year",
+        "At least NT$100,000 in funds",
+        "Health and hospitalisation insurance",
+        "Certificate of good conduct and a job search plan"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boca.gov.tw/cp-158-4158-09d5a-2.html",
+      "proof": "Visitor Visa for Employment-Seeking Purpose",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Digital nomad visitor visa",
+      "who": "Remote workers from visa-exempt countries",
+      "needs": [
+        "Nationality of a visa-exempt country",
+        "US$40,000 a year (age 30+) or US$20,000 (20-29), or another nomad visa",
+        "Remote work contract or project contracts"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boca.gov.tw/cp-158-7718-c0382-2.html",
+      "proof": "digital nomad visitor visa",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Resident Visas for Foreign Students",
+      "who": "Full-time degree students and other long-term students admitted in Taiwan",
+      "needs": [
+        "Admission or enrolment record",
+        "Health certificate"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boca.gov.tw/cp-166-283-c4da3-2.html",
+      "proof": "Resident Visas for Foreign Students",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Working Holiday Scheme",
+      "who": "Young people from partner countries; page shows the terms for Australians",
+      "needs": [
+        "Nationality of a partner country",
+        "Holiday as the main purpose, work secondary",
+        "Apply only once"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boca.gov.tw/cp-153-385-82089-2.html",
+      "proof": "International youth working holiday schemes",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Resident visas for Entrepreneur",
+      "who": "Foreign entrepreneurs whose application passes government review",
+      "needs": [
+        "Apply through the Foreign Professionals Online Application Platform",
+        "Approval in the review of the application"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boca.gov.tw/cp-166-277-41131-2.html",
+      "proof": "Resident visas for Entrepreneur",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Resident Visas for Investment",
+      "who": "Foreign investors with an approved investment",
+      "needs": [
+        "Proof of investment from the central government authority",
+        "At least US$200,000 invested"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boca.gov.tw/cp-166-278-9b20e-2.html",
+      "proof": "Resident Visas for Investment",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Resident Visas for Foreign Spouses of R.O.C.(Taiwan) Citizens",
+      "who": "Foreign spouses of Taiwan citizens without household registration, and others listed",
+      "needs": [
+        "Marriage to a qualifying Taiwan citizen",
+        "Health certificate"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boca.gov.tw/cp-166-281-b948e-2.html",
+      "proof": "Resident Visas for Foreign Spouses",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Alien Permanent Resident Certificate (APRC)",
+      "who": "Foreign residents with 5 consecutive years in Taiwan",
+      "needs": [
+        "5 consecutive years of legal residence, at least 183 days a year",
+        "Age 18 or above",
+        "Meet the conduct, means and national-interest conditions"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.immigration.gov.tw/5475/5478/141465/141808/411648/",
+      "proof": "Guidelines for Foreign Nationals Applying for Permanent Residency",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalization (Nationality Act, Article 3)",
+      "who": "Foreigners domiciled in Taiwan with 5 consecutive years of legal residence",
+      "needs": [
+        "More than 183 days a year for at least 5 years",
+        "Legal capacity and no bad conduct or criminal record",
+        "Enough property or skills to support yourself",
+        "Basic national language and civic knowledge"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=D0030001",
+      "proof": "may apply for naturalization",
+      "status": "open"
+    }
+  ]
+}

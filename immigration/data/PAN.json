@@ -1,0 +1,179 @@
+{
+  "iso": "PAN",
+  "authority": {
+    "name": "Servicio Nacional de Migración (National Migration Service)",
+    "url": "https://www.migracion.gob.pa/home/procesosmigratorios/permisosmigratorios/"
+  },
+  "routes": [
+    {
+      "type": "permanent",
+      "name": "Permanent residence for listed nationalities (friendly nations)",
+      "who": "Nationals of listed countries with a job in Panama or a property or deposit investment",
+      "needs": [
+        "Job contract, or property worth B/.200,000, or a B/.200,000 fixed deposit",
+        "Criminal record and health certificates"
+      ],
+      "stay": "2 years provisional, then permanent",
+      "leads": "yes",
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/LE2.pdf",
+      "proof": "NACIONALES DE PAISES ESPECIFICOS",
+      "status": "open",
+      "local": "Residente permanente: nacionales de países específicos"
+    },
+    {
+      "type": "retire",
+      "name": "Retiree or pensioner permit",
+      "who": "Recipients of a lifetime pension from a foreign government, organisation or private company",
+      "needs": [
+        "Lifetime pension of at least B/.1,000 a month",
+        "Extra B/.250 a month for each dependant"
+      ],
+      "stay": "Indefinite, no renewal",
+      "leads": "yes",
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE2.pdf",
+      "proof": "REQUISITOS PARA JUBILDADO PENSIONADO",
+      "status": "open",
+      "local": "Jubilado o pensionado"
+    },
+    {
+      "type": "retire",
+      "name": "Retired person of independent means",
+      "who": "Foreigners living on interest from a fixed deposit at a Panamanian state bank",
+      "needs": [
+        "B/.850 a month in interest from Banco Nacional or Caja de Ahorros",
+        "Deposit held at least 5 years, free of liens"
+      ],
+      "stay": "5 years, renewable",
+      "leads": null,
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/PE1.pdf",
+      "proof": "REQUISITOS PARA RENTISTA RETIRADO",
+      "status": "open",
+      "local": "Rentista retirado"
+    },
+    {
+      "type": "work",
+      "name": "Work permit within the 10% staff quota",
+      "who": "Foreigners hired by private firms within the 10% quota of ordinary staff",
+      "needs": [
+        "Salary of at least B/.850 a month",
+        "Ministry of Labour endorsed contract and work permit"
+      ],
+      "stay": "2 years, then permanent residence possible",
+      "leads": "yes",
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/EL2.pdf",
+      "proof": "CONTRATADO POR EMPRESAS PRIVADAS DENTRO DEL",
+      "status": "open",
+      "local": "Personal extranjero dentro del 10% del personal ordinario"
+    },
+    {
+      "type": "work",
+      "name": "Work permit for small firms (Marrakesh Agreement)",
+      "who": "Foreigners working in firms with fewer than 10 Panamanian employees",
+      "needs": [
+        "Salary of at least B/.1,000 a month",
+        "Work permit and Ministry of Labour endorsed contract"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/RT6.pdf",
+      "proof": "EN VIRTUD DEL ACUERDO MARRAKECH",
+      "status": "open",
+      "local": "Acuerdo de Marrakech"
+    },
+    {
+      "type": "remote",
+      "name": "Digital nomad visa",
+      "who": "Remote employees of foreign firms or self-employed people paid from abroad",
+      "needs": [
+        "Foreign income of at least B/.36,000 a year",
+        "Contract or proof of self-employment",
+        "International medical insurance"
+      ],
+      "stay": "Up to 9 months, extendable by 9 months",
+      "leads": null,
+      "url": "https://propanama.mici.gob.pa/visa-para-nomadas-digitales/",
+      "proof": "Visa de Corta Estancia como Trabajador Remoto",
+      "status": "open",
+      "local": "Visa de Corta Estancia como Trabajador Remoto"
+    },
+    {
+      "type": "invest",
+      "name": "Qualified Investor",
+      "who": "Foreign investors who want permanent residence through a qualifying investment",
+      "needs": [
+        "First-sale property from B/.300,000 (2026), or",
+        "Fixed deposit from B/.500,000 (2026), or securities"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://mici.gob.pa/2026/09/28/panama-apuesta-por-mas-inversion-y-empleo-con-nuevo-decreto-de-inversionista-calificado/",
+      "proof": "Programa de Inversionista Calificado",
+      "status": "open",
+      "local": "Programa de Inversionista Calificado"
+    },
+    {
+      "type": "invest",
+      "name": "Reforestation investor",
+      "who": "Foreigners investing in reforestation or forest plantations",
+      "needs": [
+        "Investment of at least B/.100,000",
+        "B/.350,000 gives permanent residence directly",
+        "Investment kept at least 5 years"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/RP2.pdf",
+      "proof": "POR RAZONES DE INVERSIÓN FORESTAL",
+      "status": "open",
+      "local": "Inversionista forestal"
+    },
+    {
+      "type": "family",
+      "name": "Spouse of a Panamanian",
+      "who": "Foreigners married to and living with a Panamanian",
+      "needs": [
+        "Marriage and birth certificates",
+        "Spouse's responsibility letter",
+        "Proof of the shared home"
+      ],
+      "stay": "2 years provisional, then permanent",
+      "leads": "yes",
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/RD1.pdf",
+      "proof": "CASADO CON PANAMEÑO",
+      "status": "open",
+      "local": "Reagrupación familiar: casado con panameño o panameña"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee status",
+      "who": "People in Panama or at its borders who need international protection",
+      "needs": [
+        "Apply on the Ministry of Government website",
+        "Account of the facts behind the fear of persecution"
+      ],
+      "stay": "6 months provisional ID once admitted",
+      "leads": null,
+      "url": "https://www.mingob.gob.pa/onpar/cual-es-el-procedimiento-para-ser-reconocida-como-persona-refugiada/",
+      "proof": "podrá solicitar la condición de refugiado",
+      "status": "open",
+      "local": "Condición de refugiado"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Permanent residents qualifying under Article 10 of the Constitution (5, 3 or 2 years)",
+      "needs": [
+        "Permanent resident card",
+        "Renunciation of previous nationality",
+        "Proof of economic solvency",
+        "Basic knowledge exam, with exemptions"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/NAT2-1.pdf",
+      "proof": "REQUISITOS DE SOLICITUD DE CARTA DE NATURALEZA",
+      "status": "open",
+      "local": "Carta de Naturaleza"
+    }
+  ]
+}

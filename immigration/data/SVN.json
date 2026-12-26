@@ -1,0 +1,163 @@
+{
+  "iso": "SVN",
+  "authority": {
+    "name": "Ministry of the Interior and local administrative units",
+    "url": "https://www.gov.si/en/topics/entry-and-residence/"
+  },
+  "hosts": {
+    "infotujci.si": "Official information portal for foreigners, linked from the gov.si Entry and residence page"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Residence registration certificate for EU citizens",
+      "who": "EU and EEA citizens staying longer than three months",
+      "needs": [
+        "Apply at the administrative unit within three months",
+        "Work, study, job seeking, funds or family with an EU citizen"
+      ],
+      "stay": "Up to 5 years, renewable",
+      "leads": null,
+      "url": "https://www.gov.si/en/topics/entry-and-residence/",
+      "proof": "Residence registration certificate for EU citizens",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Single permit (residence and work)",
+      "who": "Third-country nationals employed or working in Slovenia",
+      "needs": [
+        "A job or work contract",
+        "Consent of the Employment Service"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.si/en/topics/employment-and-work-of-foreign-nationals/",
+      "proof": "single residence and work permit",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Single permit for highly qualified employment (EU Blue Card)",
+      "who": "Third-country nationals taking a job that needs high qualifications",
+      "needs": [
+        "A highly qualified job in Slovenia"
+      ],
+      "stay": "Contract plus 3 months, at most 2 years",
+      "leads": null,
+      "url": "https://infotujci.si/en/third-country-nationals/purposes-of-residence/purpose-of-residence-eu-blue-card/",
+      "proof": "Modra karta EU je namenjena",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Temporary residence for graduates seeking work or self-employment",
+      "who": "Third-country nationals who finished higher studies in Slovenia in the last two years",
+      "needs": [
+        "Higher education completed in Slovenia within the last 2 years"
+      ],
+      "stay": "Up to 9 months, not extendable",
+      "leads": null,
+      "url": "https://infotujci.si/en/third-country-nationals/purposes-of-residence/residence-of-a-foreigner-who-has-completed-his-or-her-studies-in-the-republic-of-slovenia-and-wants-to-reside-in-slovenia-to-seek-employment-or-self-employment/",
+      "proof": "Dovoljenje za začasno prebivanje študentov zaradi iskanja zaposlitve",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Temporary residence permit for digital nomads",
+      "who": "Non-EU/EEA remote workers for firms or clients outside Slovenia",
+      "needs": [
+        "Remote work for a business outside Slovenia or self-employment abroad",
+        "Monthly means of at least twice the average net salary"
+      ],
+      "stay": "Up to 1 year, not extendable",
+      "leads": null,
+      "url": "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+      "proof": "Temporary residence permit for digital nomads",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Temporary residence permit for studies",
+      "who": "Third-country students, exchange students and trainees",
+      "needs": [
+        "Enrolment in a recognised programme",
+        "Valid passport, health insurance and sufficient means"
+      ],
+      "stay": "Up to 1 year, extendable",
+      "leads": null,
+      "url": "https://infotujci.si/en/third-country-nationals/purposes-of-residence/purpose-of-residence-studies/",
+      "proof": "Dovoljenje za začasno prebivanje zaradi študija",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Spouses, partners and minor children of qualifying foreign residents",
+      "needs": [
+        "Sponsor holds a suitable temporary or a permanent permit",
+        "Proof of family relationship"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infotujci.si/en/third-country-nationals/purposes-of-residence/purpose-of-residence-family-reunification/",
+      "proof": "Združevanje družine in pravica do celovitosti družine",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection",
+      "who": "Foreigners or stateless people persecuted in their country of origin",
+      "needs": [
+        "An application for international protection"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.si/en/topics/international-protection/",
+      "proof": "Application for international protection",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence permit",
+      "who": "Third-country nationals with five years of continuous legal residence",
+      "needs": [
+        "5 years continuous legal residence (study years count half)",
+        "Health insurance and sufficient means",
+        "Slovene language and no convictions"
+      ],
+      "stay": "Unlimited",
+      "leads": "yes",
+      "url": "https://infotujci.si/en/third-country-nationals/permanent-residence-permit/",
+      "proof": "Dovoljenje za stalno prebivanje",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Citizenship for Slovenian expatriates and descendants",
+      "who": "Descendants of Slovenian expatriates up to the fourth degree",
+      "needs": [
+        "Direct-line descent up to the fourth degree",
+        "At least 1 year of continuous residence in Slovenia"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.si/en/topics/citizenship/",
+      "proof": "Slovenian expatriate or a descendant thereof in a direct line",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Citizenship by naturalisation",
+      "who": "Foreigners who have lived in Slovenia for at least ten years",
+      "needs": [
+        "10 years of residence, the last 5 continuous"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.si/en/topics/citizenship/",
+      "proof": "they have lived in Slovenia for at least ten years",
+      "status": "open"
+    }
+  ]
+}

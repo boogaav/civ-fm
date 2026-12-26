@@ -1,0 +1,183 @@
+{
+  "iso": "PRT",
+  "authority": {
+    "name": "Agency for Integration, Migration and Asylum (AIMA)",
+    "url": "https://aima.gov.pt/pt/viver"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "EU registration certificate",
+      "who": "EU, EEA, Swiss and Andorran citizens staying more than three months",
+      "needs": [
+        "Request within 30 days after the first three months in Portugal"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.pt/servicos/pedir-o-certificado-de-registo-para-cidadao-da-ue-eee-suica",
+      "proof": "certificado de registo para Cidadão da UE/EEE/Suíça",
+      "status": "open",
+      "local": "Certificado de Registo para Cidadão da UE/EEE/Suíça"
+    },
+    {
+      "type": "work",
+      "name": "Residency visa for subordinate work purposes",
+      "who": "Foreigners with an employment contract or job promise in Portugal",
+      "needs": [
+        "Work contract, work promise or demonstration of interest",
+        "Professional certificate if the profession is regulated",
+        "Passport, travel insurance and criminal record certificate"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://vistos.mne.gov.pt/en/national-visas/necessary-documentation/residency",
+      "proof": "Subordinate work activity",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Skilled Job Seeker Visa",
+      "who": "People with specialised technical qualifications looking for work in Portugal",
+      "needs": [
+        "Specialised technical qualifications"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://vistos.mne.gov.pt/en/national-visas/general-information/type-of-visa",
+      "proof": "The Skilled Job Seeker Visa (SUSPENDED)",
+      "status": "paused"
+    },
+    {
+      "type": "remote",
+      "name": "Residency visa for professional activity done remotely (digital nomads)",
+      "who": "People working remotely for an employer or clients, from Portugal",
+      "needs": [
+        "Proof of remote work (contract or services)",
+        "Average income of 4 minimum monthly wages over the last 3 months"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://vistos.mne.gov.pt/en/national-visas/necessary-documentation/residency",
+      "proof": "professional activity done remotely: digital nomads",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Residency visa for retirement or passive income",
+      "who": "Retirees and people living from passive income",
+      "needs": [
+        "Proof of retirement amount or passive income",
+        "Passport, travel insurance and criminal record certificate"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://vistos.mne.gov.pt/en/national-visas/necessary-documentation/residency",
+      "proof": "people living from passive income",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence for university students",
+      "who": "Higher education students holding a residence visa",
+      "needs": [
+        "Residence visa",
+        "Admission to a higher education institution",
+        "Sufficient resources for the study programme"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://aima.gov.pt/pt/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91",
+      "proof": "Estudantes do Ensino Superior",
+      "status": "open",
+      "local": "Autorização de Residência Emitida a Estudantes do Ensino Superior"
+    },
+    {
+      "type": "invest",
+      "name": "Golden Visa (ARI)",
+      "who": "Third-country nationals who make a qualifying investment",
+      "needs": [
+        "A qualifying investment, e.g. EUR 500,000 in a non-real-estate fund",
+        "At least 7 days in Portugal in year one, 14 in later years",
+        "Passport and health insurance"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-investimento-art-90-o-a",
+      "proof": "Autorização de Residência para Investimento",
+      "status": "open",
+      "local": "Autorização de Residência para Investimento"
+    },
+    {
+      "type": "family",
+      "name": "Residency visa for family reunification purposes",
+      "who": "Family of foreigners legally resident in Portugal",
+      "needs": [
+        "AIMA approval of the reunification request first",
+        "Proof of family ties"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://vistos.mne.gov.pt/en/national-visas/general-information/family-reunification",
+      "proof": "Family reunification",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection (asylum)",
+      "who": "People seeking asylum, applying from inside Portugal",
+      "needs": [
+        "Apply in Portugal at AIMA, police or a border post"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://aima.gov.pt/media/pages/documents/8fb15940fc-1738783097/international-protection.pdf",
+      "proof": "Can I apply for asylum/international protection?",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence permit",
+      "who": "Holders of a temporary residence permit for at least five years",
+      "needs": [
+        "Five years with a temporary residence permit",
+        "No prison sentences totalling over one year in that time",
+        "Basic Portuguese"
+      ],
+      "stay": "Card issued for 5 years, renewable",
+      "leads": "yes",
+      "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-permanente-art-80-o",
+      "proof": "Autorização de Residência Permanente",
+      "status": "open",
+      "local": "Autorização de Residência Permanente"
+    },
+    {
+      "type": "ancestry",
+      "name": "Nationality for grandchildren of Portuguese",
+      "who": "Grandchildren of a Portuguese national by origin",
+      "needs": [
+        "A grandparent who is Portuguese by origin",
+        "Effective ties to the Portuguese community"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
+      "proof": "Neto/a de avó/avô português originário",
+      "status": "open",
+      "local": "Nacionalidade portuguesa para netos de portugueses"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation by residence",
+      "who": "Legal residents: 7 years for Portuguese-speaking or EU nationals, 10 years for others",
+      "needs": [
+        "7 or 10 years of legal residence, depending on nationality"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
+      "proof": "Residente legal em território português há, pelo menos, sete anos",
+      "status": "open",
+      "local": "Pedir a nacionalidade portuguesa"
+    }
+  ]
+}
