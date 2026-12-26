@@ -225,6 +225,27 @@ doc("/calendar/", { title: "My calendar · CIV FM", noindex: true, stats: false,
 <p class="small muted">Signing in stores your Google name and email address with the events you save, so we can show your calendar and email you invitations. Nothing else is read from your Google account. You can delete it all here at any time.</p></section>`,
   tail: '<script src="/account.js"></script>\n' });
 
+/* ---------- /privacy/: keep this true whenever the site stores something new ---------- */
+doc("/privacy/", { title: "Privacy · CIV FM", desc: "What CIV FM stores about visitors, who handles it and how to delete it.",
+  body: `<section class="sec stack" style="max-width:800px;margin:0 auto"><h1>Privacy</h1>
+<p class="lead">You can use CIV FM without an account. We do not sell personal data or show ads.</p>
+<p class="small muted">Last updated 26 December 2026</p>
+<h2>If you sign in with Google</h2>
+<p>We get your name, email address and a Google account number. We store them with the events you save, only to run your CIV FM calendar and, when email is on, to send you invitations to events you add. We cannot see your Google Calendar, contacts, files or password.</p>
+<p>We never use your Google data for advertising, sell it, or use it to train AI models. The page with your calendar has no analytics.</p>
+<p>Your calendar has a private link for calendar apps. Anyone you give that link to can see your saved events.</p>
+<p><b>To delete it:</b> open <a href="/calendar/" style="text-decoration:underline">My calendar</a> and press Delete. Your name, email and saved events are removed. You are signed out after 30 days.</p>
+<h2>If you send us a message</h2>
+<p>We store your message, the page you came from and your email if you give it. The site owner reads it, with help from an AI assistant. Please do not include anything private.</p>
+<p><b>To delete it:</b> <a href="/feedback/" style="text-decoration:underline">ask us here</a>.</p>
+<h2>When you browse</h2>
+<p>We measure which pages and buttons are used, to improve the site. Google Analytics and Microsoft Clarity do this with cookies; Clarity also records how a page is scrolled and clicked. Our own counter keeps a random number in your browser, the pages and buttons you use, the page that sent you here and your browser type.</p>
+<p>Your browser also remembers settings, such as the globe theme. You can block or clear cookies and site data in your browser, and the site still works.</p>
+<h2>Who handles the data</h2>
+<p>Cloudflare stores accounts, messages and our own counter. GitHub hosts the pages. Google provides sign-in, fonts and analytics. Microsoft provides Clarity. CARTO provides map backgrounds and unpkg the map software. The live globe also loads radio and data straight from their providers. Like any website, they receive your IP address when your browser loads something from them.</p>
+<h2>Questions</h2>
+<p>To ask what we hold about you, correct it or have it deleted, <a href="/feedback/" style="text-decoration:underline">write to us</a> and leave your email so we can reply. If this page changes, the date at the top changes too.</p></section>` });
+
 /* ---------- /feedback/: missing data, mistakes and ideas (docs/FEEDBACK.md) ---------- */
 doc("/feedback/", { title: "Suggest a fix or an idea · CIV FM", desc: "Tell CIV FM about a missing event, a wrong date or a feature you would like.",
   body: `<section class="sec stack" style="max-width:800px;margin:0 auto"><h1>Help us get it right</h1>
