@@ -9,7 +9,7 @@ Input:  <path>/raw_*.json (see docs/EVENT_RESEARCH.md), api/v1/taxonomy.json
         (wording, colour and window for the subcategory), plan/plan.json, vendor/world-countries.json
 Output: <path>/index.html, <path>/<slug>/index.html, <path>/data.json, <path>/sitemap.xml
 """
-import datetime as dt, glob, html, json, math, os, re, subprocess, sys, urllib.parse
+import datetime as dt, glob, html, json, math, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TAX = json.load(open(os.path.join(ROOT, "api", "v1", "taxonomy.json")))
@@ -129,11 +129,6 @@ crumbs = lambda *a: '<nav class="crumbs" aria-label="Breadcrumb">' + "".join(f'<
 ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>"
 status_pill = lambda r: ('<span class="tag bad">Cancelled</span>' if r.get("status") == "cancelled" else '<span class="tag">Dates confirmed</span>' if conf(r) else '<span class="tag est">Dates estimated</span>')
 
-def gcal(r):
-    q = {"action": "TEMPLATE", "text": f"{r['name']} {r['_s'].year}", "dates": f"{r['_s']:%Y%m%d}/{r['_e'] + dt.timedelta(days=1):%Y%m%d}",
-         "location": f"{r['city']}, {r['country']}", "details": f"{SITE}{P}/{r['slug']}/"}
-    return "https://calendar.google.com/calendar/render?" + urllib.parse.urlencode(q)
-
 # ---------- one page per {N} ----------
 def page(r):
     y, c = r["_s"].year, W.get(r.get("iso3"), {})
@@ -189,8 +184,7 @@ def page(r):
 {fact('People a day' if r.get('capacity') else 'First held' if r.get('founded') else 'Length', f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or f"{days(r)} day{'s' if days(r) != 1 else ''}")}
 {fact('Starts in', '—' if cancelled else (f'{until} days' if until > 0 else 'On now'), f'as of {TODAY.isoformat()}')}
 </div>
-{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}" data-gcal="{esc(gcal(r))}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">Official site and tickets ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
-<p class="cap muted">No account needed: <a href="{esc(gcal(r))}" target="_blank" rel="noopener nofollow" style="text-decoration:underline">add it straight to Google Calendar</a></p>'''}
+{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">Official site and tickets ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
 {'' if conf(r) or cancelled else '<div class="note">The organiser has not announced these dates. They are our estimate from past editions. If you add this event, your calendar updates when the date is confirmed.</div>'}
 <h2>Key facts</h2>
 <table class="kv">

@@ -13,7 +13,6 @@
   const isoWeek = w0 => { const t = day(w0, 3), y = Date.UTC(t.getUTCFullYear(), 0, 4); return 1 + Math.round(((t - y) / 864e5 - 3 + ((new Date(y).getUTCDay() + 6) % 7)) / 7); };
   const href = e => e.page.replace(SITE, "");
   const cv = c => `style="--c:var(--${c})"`;
-  const gcal = e => "https://calendar.google.com/calendar/render?" + new URLSearchParams({ action: "TEMPLATE", text: e.name, dates: e.start.replace(/-/g, "") + "/" + iso(day(e.end, 1)).replace(/-/g, ""), location: `${e.place.name}, ${e.place.countryName}`, details: e.page });
   function status(e, d) { if (e.start === d) return "Starts today"; if (e.end === d) return "Last day"; if (e.start > d) return "From " + fmt(e.start);
     const n = Math.round((day(d) - day(e.start)) / 864e5) + 1, t = Math.round((day(e.end) - day(e.start)) / 864e5) + 1; return t > 21 ? "Until " + fmt(e.end) : `Day ${n} of ${t}`; }
 
@@ -24,7 +23,7 @@
     const where = e => `${e.place.name}, ${e.place.countryName}`;
     const card = (e, st) => `<article class="card"><div class="top"><span class="eyebrow"><i class="dot" ${cv(e.category)}></i>${esc(kind(e))}</span>${st ? `<span class="tag">${st}</span>` : e.certainty === "estimated" ? `<span class="tag est">Date estimated</span>` : ""}</div>
 <h3><a href="${href(e)}">${esc(e.name)}</a></h3><div class="small muted">${esc(where(e))}</div><div class="small" style="font-weight:500;margin-top:4px">${fmt(e.start, e.end)} ${e.end.slice(0, 4)}</div>
-<div class="acts cal-box"><button class="btn" data-event="${esc(e.slug)}" data-gcal="${esc(gcal(e))}">Add to calendar</button><a class="small" style="font-weight:500" href="${href(e)}">Open guide →</a><div class="cal-slot"></div><p class="cal-note" role="status"></p></div></article>`;
+<div class="acts cal-box"><button class="btn" data-event="${esc(e.slug)}">Add to calendar</button><a class="small" style="font-weight:500" href="${href(e)}">Open guide →</a><div class="cal-slot"></div><p class="cal-note" role="status"></p></div></article>`;
     const erow = e => `<a class="erow" href="${href(e)}"><i class="dot" ${cv(e.category)}></i><div>${esc(e.name)}<span>${esc(e.place.name)}${e.certainty === "estimated" ? " · date estimated" : ""}</span></div></a>`;
     const head = (t, link, to) => `<div class="between"><h2>${t}</h2>${link ? `<a class="small" style="font-weight:500" href="${to}">${link}</a>` : ""}</div>`;
     const monthPath = m => (cal.months || []).find(p => p === `/events/${m.slice(0, 4)}/${MONTH[+m.slice(5) - 1].toLowerCase()}/`);

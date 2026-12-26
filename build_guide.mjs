@@ -62,7 +62,7 @@ const trail = (url, body) => {
   return m && { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [...m[1].matchAll(/<(?:a href="([^"]+)"|span aria-current="page")>(.*?)<\/(?:a|span)>/g)]
     .map(([, h, t], i) => ({ "@type": "ListItem", position: i + 1, name: t.replaceAll("&amp;", "&"), item: h ? SITE + h : url })) };
 };
-function doc(path, { title, desc, ld, body, on = "", head = "", tail = "", noindex = false }) {
+function doc(path, { title, desc, ld, body, on = "", head = "", tail = "", noindex = false, stats = true }) {
   const url = SITE + path, mark = (s) => on ? s.replaceAll(`href="${on}">`, `href="${on}" aria-current="page">`) : s;
   fs.mkdirSync("." + path, { recursive: true });
   fs.writeFileSync("." + path + "index.html", `<!doctype html>
@@ -82,9 +82,9 @@ ${mark(CHROME.nav)}
 ${body}
 </main>
 ${mark(CHROME.foot)}
-<script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
+${stats ? `<script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/track.js" defer></script>
-${tail}</body>
+` : ""}${tail}</body>
 </html>
 `);
 }
@@ -218,7 +218,8 @@ const show = async () => { const v = q.value.trim().toLowerCase(); hits.hidden =
 q.value = new URLSearchParams(location.search).get("q") || ""; q.addEventListener("input", show); show(); }</script>\n` });
 
 /* ---------- /calendar/: the visitor's saved events and account (drawn by account.js) ---------- */
-doc("/calendar/", { title: "My calendar · CIV FM", noindex: true, on: "/calendar/",
+// no analytics here: the page shows a name, an email address and a private calendar link
+doc("/calendar/", { title: "My calendar · CIV FM", noindex: true, stats: false, on: "/calendar/",
   body: `<section class="sec stack" style="max-width:920px;margin:0 auto"><h1>My calendar</h1>
 <div id="mycal" class="stack" aria-live="polite"><noscript>This page needs JavaScript to show your saved events.</noscript></div>
 <p class="small muted">Signing in stores your Google name and email address with the events you save, so we can show your calendar and email you invitations. Nothing else is read from your Google account. You can delete it all here at any time.</p></section>`,

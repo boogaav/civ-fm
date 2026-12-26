@@ -36,7 +36,7 @@
     const say = html => { note.innerHTML = html; };
     const done = r => {
       btn.textContent = "✓ In your calendar"; btn.classList.add("ok"); btn.dataset.saved = "1";
-      say((r.first ? "Your CIV FM calendar is ready. " : "") + (r.emailed ? "We emailed the invitation to " + esc(r.email) + ". " : "") + '<a href="/calendar/">Open my calendar →</a>');
+      say((r.first ? "Your CIV FM calendar is ready. " : "") + (r.emailed ? "We emailed you the invitation. " : "") + '<a href="/calendar/">Open my calendar →</a>');
     };
     const save = async () => done(await call("/v1/me/events/" + btn.dataset.event, "PUT"));
     if (session()) (mine ??= call("/v1/me")).then(me => me.events.some(o => o.slug === btn.dataset.event) && done({})).catch(() => {});
@@ -44,11 +44,11 @@
       if (btn.dataset.saved) return void (location.href = "/calendar/");
       btn.disabled = true;
       try {
-        if (!session()) { say("Sign in with Google to keep your calendar:"); await signIn(slot); }
+        if (!session()) { say("Sign in to save this event to your calendar:"); await signIn(slot); }
         await save();
       } catch (e) {
         if (e.status === 401) { say("Please sign in again:"); try { await signIn(slot); await save(); } catch (x) { say(esc(x.message)); } }
-        else if (e.status === 503) { window.open(btn.dataset.gcal, "_blank", "noopener"); say("Accounts are coming soon, so we opened Google Calendar with this event filled in."); }
+        else if (e.status === 503) say("Saving events needs an account, and sign-in is not open yet. Please try again soon.");
         else say(esc(e.message));
       }
       btn.disabled = false;
@@ -80,7 +80,7 @@
       if (session()) return show(await call("/v1/me"));
     } catch (e) { if (e.status !== 401) return void (box.textContent = e.message); }
     box.innerHTML = '<div class="card" style="padding:24px;gap:12px;background:var(--soft);border:0"><h3>Sign in to see the events you saved.</h3><div id="gsi"></div><p class="small muted" id="msg"></p></div>';
-    signIn(document.getElementById("gsi")).then(show, e => { document.getElementById("msg").textContent = e.status === 503 ? "Accounts are coming soon." : e.message; });
+    signIn(document.getElementById("gsi")).then(show, e => { document.getElementById("msg").textContent = e.status === 503 ? "Sign-in is not open yet. Please try again soon." : e.message; });
   }
   start();
 })();
