@@ -1,6 +1,6 @@
 // CIV FM site v2: design pages. One shell (index.html?p=<screen>) drawing real data from /api/v1.
 // shortcut: client-rendered preview with a fixed globe view; the build writes static HTML per URL and uses the live globe.
-const Q = new URLSearchParams(location.search), PAGE = Q.get("p") || "home";
+const Q = new URLSearchParams(location.search), PAGE = Q.get("p") || "screens";
 const DEMO = "2027-03-10"; // preview date: the catalogue is 2027, so "today" is pinned here
 const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const MONTH = ["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -50,7 +50,7 @@ const chips = (cur, list) => `<div class="wrap scroll" role="group" aria-label="
   return n ? `<button class="chip" data-cat="${c.id}" aria-pressed="${cur === c.id}"><i class="dot" ${cv(c.id)}></i>${c.name} <b>${n}</b></button>` : ""; }).join("")}</div>`;
 const crumbs = (...a) => `<nav class="crumbs" aria-label="Breadcrumb">${a.map(([t, h]) => h ? `<a href="${h}">${esc(t)}</a><span>/</span>` : `<span aria-current="page">${esc(t)}</span>`).join("")}</nav>`;
 const NAV = [["home", "This week"], ["events", "Events"], ["world", "World data"], ["tools", "Tools"]];
-const navOn = { category: "events", section: "events", event: "events", month: "events", country: "events" }[PAGE] || PAGE;
+const navOn = { category: "events", section: "events", event: "events", month: "events", country: "events", ...Object.fromEntries(["brief", "passports", "safe", "gov", "civic", "reader", "shared", "atlas", "globe"].map(p => [p, "tools"])) }[PAGE] || PAGE;
 const shell = body => `<header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="${L("home")}">CIV FM</a><nav class="links">${NAV.map(([p, t]) => `<a href="${L(p)}"${navOn === p ? ' aria-current="page"' : ""}>${t}</a>`).join("")}</nav></div>
   <div class="rowx"><input class="search" type="search" placeholder="Search events, cities, countries" aria-label="Search"><a class="btn alt" href="${L("my")}">My calendar</a></div></header>
   <main>${body}</main>
@@ -164,7 +164,7 @@ P.profile = () => { const row = (t, d, ctl, isNew) => `<div class="li" style="gr
 
 const TOOLS = [["Civic", "Every constitution on Earth", "The full text of every national constitution in force, and the tools to read them side by side.", "/civic/"], ["Who governs", "Governments and budgets", "Who governs, and where the money goes. Ukraine is in; more countries are being added.", "/gov/"],
   ["Passport power", "Visa-free travel", "Pick your passport, and your partner's, and see which countries you can each enter without a visa.", "/passport/"], ["Survival plan", "Risks where you live", "What threatens your country most, and what to do before, during and after each disaster.", "/plan/"],
-  ["Relief map", "The shape of the planet", "Mountain ranges, plains and the ocean floor in 3D.", "/relief/"], ["Live globe", "Seven channels", "The interactive globe behind the world data pages.", "/globe/"]];
+  ["Live globe", "Seven channels", "The interactive globe behind the world data pages.", "/globe/"]];
 P.tools = () => `<section class="sec stack">${crumbs(["CIV FM", L("home")], ["Tools"])}<h1>Tools for understanding a place</h1><p class="lead">Each one answers a single question about a country, with its sources.</p></section>
   <section class="sec soft stack"><div class="grid" style="--n:3">${TOOLS.map(t => `<a class="tile" style="min-height:200px;padding:24px" href="${t[3]}"><span class="eyebrow">${t[1]}</span><h2>${t[0]}</h2><p class="small muted">${t[2]}</p><span class="go">Open →</span></a>`).join("")}</div></section>
   <section class="sec stack">${head("For builders")}<div class="grid" style="--n:3">${[["API", "Events, places and sources as JSON."], ["MCP", "The same data for AI assistants."], ["Embed", "A live events calendar for your own site."]].map(t => `<a class="tile" href="#"><h3>${t[0]}</h3><p class="small muted">${t[1]}</p><span class="go">Read the docs →</span></a>`).join("")}</div></section>
@@ -201,6 +201,6 @@ document.addEventListener("click", ev => { const t = ev.target.closest("[data-da
   if ("day" in d) S.day = S.day === d.day ? "" : d.day; if ("cat" in d) S.cat = d.cat; if ("sel" in d) S.sel = S.sel === d.sel ? "" : d.sel;
   if ("off" in d) { S.off = +d.off ? S.off + +d.off : 0; S.day = S.off ? "" : DEMO; S.sel = ""; } if ("month" in d) S.month = S.month === d.month ? "" : d.month; if ("conf" in d) S.conf = !S.conf; render(); });
 document.addEventListener("input", ev => { if (!ev.target.matches("[data-q]")) return; S.q = ev.target.value; render(); const i = document.querySelector("[data-q]"); i.focus(); i.setSelectionRange(S.q.length, S.q.length); });
-Promise.all([fetch("/api/v1/occurrences.json").then(r => r.json()), fetch("/api/v1/taxonomy.json").then(r => r.json())]).then(([o, t]) => {
+addEventListener("load", () => Promise.all([fetch("/api/v1/occurrences.json").then(r => r.json()), fetch("/api/v1/taxonomy.json").then(r => r.json())]).then(([o, t]) => {
   EV = o.results.filter(e => e.start && e.place && e.place.longitude != null).sort((a, b) => a.start.localeCompare(b.start)); TAX = t.categories;
-  TAX.forEach(c => c.subcategories.forEach(s => SUB[c.id + "/" + s.id] = s)); render(); });
+  TAX.forEach(c => c.subcategories.forEach(s => SUB[c.id + "/" + s.id] = s)); return toolsReady; }).then(() => go()));
