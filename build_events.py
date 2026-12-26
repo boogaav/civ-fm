@@ -33,6 +33,7 @@ esc = lambda s: html.escape(str(s if s is not None else ""), quote=True)
 
 # ---------- load and validate ----------
 SOFT = ("parklife", "benic", "mysteryland", "afrikaburn", "exit", "ultra europe", "pukkelpop", "osheaga", "shambhala", "outside lands", "movement", "all points east")
+TOPICS = {t["id"]: t for t in CFG.get("topics", [])}   # a section's standard topic list; every record must name one
 rows, seen = [], set()
 for f in sorted(glob.glob(os.path.join(HERE, "raw_*.json"))):
     for r in json.load(open(f)):
@@ -40,6 +41,7 @@ for f in sorted(glob.glob(os.path.join(HERE, "raw_*.json"))):
             r["slug"] = re.sub(r"[^a-z0-9]+", "-", r["slug"].lower()).strip("-")
             r["_s"], r["_e"] = dt.date.fromisoformat(r["start"]), dt.date.fromisoformat(r["end"])
             float(r["lat"]); float(r["lng"])
+            if TOPICS: r["genres"] = [TOPICS[r["topic"]]["name"].lower()] + [g for g in r.get("genres") or [] if g != TOPICS[r["topic"]]["name"].lower()]
         except Exception as e:
             print("skip (bad record):", r.get("name"), e); continue
         # confirmed only by listings, not an official page we could read: show as estimated until checked
@@ -90,6 +92,7 @@ GENRE_COL = [("electronic", "#7a5cd6"), ("edm", "#7a5cd6"), ("techno", "#7a5cd6"
              ("jazz", "#d9a21b"), ("folk", "#5aa02c"), ("country", "#5aa02c"), ("hip", "#c2417a"), ("rap", "#c2417a"), ("pop", "#2f6fdf")]
 def colour(r):
     g = " ".join(r.get("genres") or []).lower()
+    if TOPICS: return TOPICS[r["topic"]]["color"]
     return next((c for k, c in GENRE_COL if k in g), "#2aa5b8") if PATH == "music/festivals" else CFG.get("color", "#2aa5b8")
 
 HEAD = """<!doctype html>
@@ -273,10 +276,10 @@ total = (WIN_END - WIN_START).days + 1
 pos = lambda d: max(0, min(100, (d - WIN_START).days / total * 100))
 months = [(WIN_START.month - 1 + i) % 12 for i in range(12)]
 rows_html = "".join(
-    f'<i class="gb{"" if conf(r) else " est"}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" title="{esc(r["name"])} · {span(r)}" style="left:{pos(r["_s"]):.2f}%;width:{max(.5, pos(r["_e"] + dt.timedelta(days=1)) - pos(r["_s"])):.2f}%;background:{colour(r)};color:{colour(r)}"></i>'
+    f'<i class="gb{"" if conf(r) else " est"}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}" title="{esc(r["name"])} · {span(r)}" style="left:{pos(r["_s"]):.2f}%;width:{max(.5, pos(r["_e"] + dt.timedelta(days=1)) - pos(r["_s"])):.2f}%;background:{colour(r)};color:{colour(r)}"></i>'
     for r in live)
 cards = "".join(
-    f'<article class="card" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" style="--c:{colour(r)}"><h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3>'
+    f'<article class="card" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}" style="--c:{colour(r)}"><h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3>'
     f'<div class="d">{span(r)} {"" if conf(r) else "<span class=\'pill est\'>est.</span>"}</div><div class="w">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
     f'<div class="g">{esc(" · ".join(r.get("genres") or []))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div></article>'
     for r in live)
@@ -289,6 +292,7 @@ hub_ld = [ld({"@context": "https://schema.org", "@type": "ItemList", "name": tit
 hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".join(hub_ld)) + f"""<main>
 <h1>{T} around the world, {first} to {last}</h1>
 <p class="lede">{len(live)} major {NS} in {countries} countries, on one map and one calendar. {n_conf} have dates confirmed by the organiser; the rest are estimated from past editions and marked. Tap a dot, a bar or a card: all three are linked.</p>
+{('<div class="filters" id="fTopic"><button class="on" data-t="">All topics</button>' + ''.join(f'<button data-t="{k}"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:{t["color"]};margin-right:6px"></i>{esc(t["name"])} <small>{sum(r["topic"] == k for r in live)}</small></button>' for k, t in TOPICS.items() if any(r["topic"] == k for r in live)) + '</div>') if TOPICS else ''}
 <div class="filters" id="fRegion"><button class="on" data-r="">Everywhere</button>{''.join(f'<button data-r="{k}">{n} <small>{sum(region(r) == k for r in live)}</small></button>' for k, n in REGIONS if any(region(r) == k for r in live))}</div>
 <div class="filters" id="filters"><button class="on" data-m="0">Any month</button>{''.join(f'<button data-m="{m + 1}">{MON[m]}</button>' for m in months)}</div>
 <div class="stage">
@@ -366,8 +370,8 @@ document.getElementById("tlPrev").onclick = () => step(-1); document.getElementB
 document.querySelectorAll(".gb").forEach((b) => (b.onclick = () => select(b.dataset.s, "bar")));
 document.querySelectorAll(".card").forEach((c) => (c.onclick = (e) => {{ if (e.target.tagName !== "A") {{ select(c.dataset.s, "card"); document.getElementById("map").scrollIntoView({{ behavior: "smooth", block: "center" }}); }} }}));
 // filters: region and month narrow the globe, the timeline and the cards together
-const F = {{ r: "", m: "0" }};
-const ok = (f) => (!F.r || f.region === F.r) && (F.m === "0" || String(f.month) === F.m);
+const F = {{ r: "", m: "0", t: "" }};
+const ok = (f) => (!F.r || f.region === F.r) && (F.m === "0" || String(f.month) === F.m) && (!F.t || f.topic === F.t);
 function applyFilters() {{
   const vis = ALL.filter(ok), set = new Set(vis.map((f) => f.slug));
   document.querySelectorAll(".gb, .card").forEach((e) => (e.hidden = !set.has(e.dataset.s)));
@@ -375,21 +379,21 @@ function applyFilters() {{
   document.getElementById("count").textContent = `${{vis.length}} {N}${{vis.length === 1 ? "" : "s"}} shown`;
   if (vis.length && map.getLayer("f")) {{
     const b = new maplibregl.LngLatBounds(); vis.forEach((f) => b.extend([f.lng, f.lat]));
-    F.r || F.m !== "0" ? map.fitBounds(b, {{ padding: {{ top: 60, left: 60, right: 60, bottom: 200 }}, maxZoom: 4.5, duration: 800 }}) : map.easeTo({{ center: [10, 30], zoom: 1.5, duration: 800 }});
+    F.r || F.m !== "0" || F.t ? map.fitBounds(b, {{ padding: {{ top: 60, left: 60, right: 60, bottom: 200 }}, maxZoom: 4.5, duration: 800 }}) : map.easeTo({{ center: [10, 30], zoom: 1.5, duration: 800 }});
     const sc = document.getElementById("tlScroll"); sc.scrollTo({{ left: Math.max(0, (dayOf(vis[0].start) / {total}) * sc.scrollWidth - 40), behavior: "smooth" }});
   }}
 }}
 const bind = (sel, key, attr) => document.querySelectorAll(sel + " button").forEach((b) => (b.onclick = () => {{
   document.querySelectorAll(sel + " button").forEach((x) => x.classList.toggle("on", x === b)); F[key] = b.dataset[attr]; applyFilters();
 }}));
-bind("#fRegion", "r", "r"); bind("#filters", "m", "m");
+bind("#fRegion", "r", "r"); bind("#filters", "m", "m"); bind("#fTopic", "t", "t");
 map.on("load", () => setTimeout(applyFilters, 600));
 </script>
 """ + FOOT.format(today=TODAY.isoformat())
 open(os.path.join(HERE, "index.html"), "w").write(hub)
 
 json.dump([{"category": CAT, "subcategory": SUB, "slug": r["slug"], "name": r["name"], "city": r["city"], "country": r["country"], "iso3": r.get("iso3"), "lat": r["lat"], "lng": r["lng"],
-            "start": r["start"], "end": r["end"], "region": region(r), "month": r["_s"].month, "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
+            "start": r["start"], "end": r["end"], **({"topic": r["topic"]} if TOPICS else {}), "region": region(r), "month": r["_s"].month, "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
             "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     f"  <url><loc>{SITE}{P}/</loc><lastmod>{TODAY}</lastmod></url>\n" +

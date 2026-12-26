@@ -3963,6 +3963,1872 @@
    "slug": "comiket-winter",
    "name": "Comiket 111 (Winter)",
    "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "c503e59c-bac7-552e-84fa-a3301af893c6",
+   "slug": "1-billion-followers-summit",
+   "name": "1 Billion Followers Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7c7cdf35-4cec-5644-8ae0-7948dda83da3",
+   "slug": "nrf-big-show",
+   "name": "NRF: Retail's Big Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "0d74098d-da1b-5768-8ada-8ba2d86c5684",
+   "slug": "jpmorgan-healthcare-conference",
+   "name": "J.P. Morgan Healthcare Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "dd1bcad6-b5f7-5684-8986-b427d1208e2d",
+   "slug": "world-future-energy-summit",
+   "name": "World Future Energy Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "383dac23-04a8-5c33-83f6-c956a816090a",
+   "slug": "whx-dubai",
+   "name": "WHX Dubai",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "c6522e55-40d1-552e-8392-ff5e354a43e2",
+   "slug": "ndc-london",
+   "name": "NDC London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "0051bfaa-4cb0-5feb-852e-1c9477fb488e",
+   "slug": "affiliate-summit-west",
+   "name": "Affiliate Summit West",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "28a522c9-9abd-54cf-83ba-b636699aa81b",
+   "slug": "plan-b-forum-el-salvador",
+   "name": "Plan B Forum El Salvador",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4b10ab82-6a82-5c85-87ec-84022c7d15b4",
+   "slug": "ise-barcelona",
+   "name": "ISE (Integrated Systems Europe)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "8dc483a8-7577-5a79-8ff6-483810db0cab",
+   "slug": "step-dubai",
+   "name": "Step Dubai",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "de69734a-5dad-5c81-8e37-45fe6dc8dcb3",
+   "slug": "ai-big-data-expo-global",
+   "name": "AI & Big Data Expo Global",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2982dca8-15ec-5b09-8dc3-76672d2e7db1",
+   "slug": "european-film-market",
+   "name": "European Film Market (EFM)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "5b8b871d-6058-5de5-8b02-e122edb65504",
+   "slug": "africa-tech-summit-nairobi",
+   "name": "Africa Tech Summit Nairobi",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "99490c25-caa0-5617-8cbf-500d58c8f00e",
+   "slug": "aaai",
+   "name": "AAAI Conference on Artificial Intelligence",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9a58acbc-f3fb-52ca-8578-61ec2c0453e7",
+   "slug": "ai-engineer-europe",
+   "name": "AI Engineer Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "fed8a1ac-9e81-51f8-82d6-94c1864c1ef3",
+   "slug": "djangocon-europe",
+   "name": "DjangoCon Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "25d6ce6d-14e2-5182-8ca3-dacb833fd045",
+   "slug": "fintech-meetup",
+   "name": "Fintech Meetup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "8dcb8cc5-c711-5784-8f85-f4e6de503b7f",
+   "slug": "lagos-tech-fest",
+   "name": "Lagos Tech Fest",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ea0c5995-f71c-5d7a-88dd-b4a7fff36b7d",
+   "slug": "etail-palm-springs",
+   "name": "eTail Palm Springs",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "032d474b-1070-5640-81ac-9a4336a42842",
+   "slug": "productcon-london",
+   "name": "ProductCon London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "fec8b042-e400-524b-8acc-6efb75e59cc7",
+   "slug": "affiliate-world-dubai",
+   "name": "Affiliate World Dubai",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7a7e6986-55a4-5bb6-8d56-b966417b97fb",
+   "slug": "adopting-bitcoin-cape-town",
+   "name": "Adopting Bitcoin Cape Town",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6f95951b-d4a6-56ef-8160-c1697ad99988",
+   "slug": "nullcon-goa",
+   "name": "Nullcon Goa",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2df92609-9954-5532-83e3-3c0aa3eb422e",
+   "slug": "black-hat-asia",
+   "name": "Black Hat Asia",
+   "type": "certainty_changed",
+   "from": "estimated",
+   "to": "confirmed"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9fa090c6-6e3e-5461-8c4e-c0f565ac375f",
+   "slug": "4yfn",
+   "name": "4YFN",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "39e12f44-d841-5875-856b-2f9c3923f1dd",
+   "slug": "emerge-americas",
+   "name": "eMerge Americas",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "fbc41445-858a-5b8c-85e6-327fd856c4df",
+   "slug": "africa-energy-indaba",
+   "name": "Africa Energy Indaba",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "b9ac1d5c-aecf-5dbb-8d2d-da8a04b27b57",
+   "slug": "merge-buenos-aires",
+   "name": "MERGE Buenos Aires",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "bb0d6fc1-7237-5266-86ce-030bcf7a56fc",
+   "slug": "ceraweek",
+   "name": "CERAWeek",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d329634e-56b0-57bc-8140-f715e492576d",
+   "slug": "humanx",
+   "name": "HumanX",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "1e11a70e-285c-5332-85db-fa71b2a62a5b",
+   "slug": "eacl",
+   "name": "EACL",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7acc3d9a-b7c1-55c6-8097-98c8d1f5e578",
+   "slug": "radiodays-europe",
+   "name": "Radiodays Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "adff6610-7b32-52b8-8adf-e30e0f755dd8",
+   "slug": "vive",
+   "name": "ViVE",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "c6d71efe-516a-565f-8c5f-5110bfe55799",
+   "slug": "hong-kong-filmart",
+   "name": "Hong Kong FILMART",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "1d83fd2f-88ed-5fb6-8e82-28f2a1287cff",
+   "slug": "mip-london",
+   "name": "MIP London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2e821fca-3715-5aba-892e-d3059dcb0d41",
+   "slug": "embedded-world",
+   "name": "embedded world",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "5beb2f6e-8de0-5d32-8658-8d9bba12b09f",
+   "slug": "adtech-new-delhi",
+   "name": "ad:tech New Delhi",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "1bafb6be-72b2-5491-88a1-37506bf3b614",
+   "slug": "shoptalk-spring",
+   "name": "Shoptalk Spring",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7e25a810-b81c-5eac-86d2-66ec0c1f2fd7",
+   "slug": "advertising-week-europe",
+   "name": "Advertising Week Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "b9671172-416d-5c80-8f76-aff2a5735451",
+   "slug": "global-ai-show-abu-dhabi",
+   "name": "Global AI Show Abu Dhabi",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "889721c7-f005-56ad-8365-ac3c3c06dda4",
+   "slug": "semicon-west",
+   "name": "SEMICON West",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "fe770759-c8c5-56f5-815d-79dd21021d04",
+   "slug": "digital-asset-summit-new-york",
+   "name": "Digital Asset Summit New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "3eb2c9ca-f602-5c19-8538-71538cf45173",
+   "slug": "social-media-marketing-world",
+   "name": "Social Media Marketing World",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ee1e2732-b3bc-54a1-8031-8ef48caacd57",
+   "slug": "nab-show",
+   "name": "NAB Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "202afa90-0eb5-58b7-8616-04e3099dd559",
+   "slug": "possible-miami",
+   "name": "POSSIBLE",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "da8ca847-6643-50c7-8be3-48f25b716add",
+   "slug": "himss",
+   "name": "HIMSS Global Health Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f3b343af-3594-562b-8c1e-87b350019103",
+   "slug": "khipu",
+   "name": "Khipu",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ac06dfcb-d224-52fe-8742-b4655f8785a0",
+   "slug": "smx-munich",
+   "name": "SMX Munich",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ca91bc41-5e76-5d10-8177-69da249ff1b0",
+   "slug": "dc-blockchain-summit",
+   "name": "DC Blockchain Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d915cafb-0dbe-5280-8209-0d811b7aff7a",
+   "slug": "world-ai-film-festival-cannes",
+   "name": "World AI Film Festival (WAiFF) Grand Finale",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "368221f1-b5b4-506b-84ad-013560495bbc",
+   "slug": "wolves-summit",
+   "name": "Wolves Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4765dbf1-bac6-513f-819d-3005fed16835",
+   "slug": "world-summit-ai-americas",
+   "name": "World Summit AI Americas",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4d5621a7-038a-5a07-820d-ab0f8f5d3fc5",
+   "slug": "devoxx-france",
+   "name": "Devoxx France",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "fcd11400-d12c-5d17-8023-16cc83750eab",
+   "slug": "rio2c",
+   "name": "Rio2C",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "50a8f133-11d2-51e8-88df-6f383fab3094",
+   "slug": "qcon-london",
+   "name": "QCon London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "beb04f2f-9c61-57c4-845d-b30ce0fb9e9a",
+   "slug": "google-cloud-next",
+   "name": "Google Cloud Next",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "04405e63-c569-5751-8a98-4fa9d6fa3eed",
+   "slug": "south-summit-brazil",
+   "name": "South Summit Brazil",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4892748b-315a-56e0-889b-83ce197af9e0",
+   "slug": "rubykaigi",
+   "name": "RubyKaigi",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "a56f78c9-ef69-5841-8fd9-f3ccd28c36e7",
+   "slug": "stablecon-emea",
+   "name": "Stablecon EMEA",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ce3a3288-1393-5622-86df-3fea9f47bd65",
+   "slug": "ethglobal-cannes",
+   "name": "ETHGlobal Cannes",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "57ed5573-2f8b-5f8c-8965-b90609b38214",
+   "slug": "nerdearla-chile",
+   "name": "Nerdearla Chile",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7252bdba-4469-550d-8e55-99fa1753f45b",
+   "slug": "brightonseo",
+   "name": "brightonSEO",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2de9a948-930f-5e98-8024-91bd44c99d02",
+   "slug": "hong-kong-web3-festival",
+   "name": "Hong Kong Web3 Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "b7c79be2-53cf-56ec-8aa0-731dfd98b4de",
+   "slug": "beyond-tellerrand-dusseldorf",
+   "name": "beyond tellerrand Düsseldorf",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "dd9427b9-9299-597d-8d04-093b4df43cb9",
+   "slug": "marketing-festival-brno",
+   "name": "Marketing Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "23afe8ad-badf-5a30-82a7-6c96ebbcddb7",
+   "slug": "ai-expo-tokyo-spring",
+   "name": "AI EXPO TOKYO Spring (NexTech Week)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d265ef81-ce9a-50fb-8fa4-1b11655feaeb",
+   "slug": "blockchain-summit-latam",
+   "name": "Blockchain Summit Latam",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "90fb62b4-a821-58c9-8bf5-847a69424e06",
+   "slug": "southeast-asia-blockchain-week",
+   "name": "Southeast Asia Blockchain Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "3259019c-7084-515f-8f48-0a36de10cf31",
+   "slug": "iclr",
+   "name": "ICLR",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "83380839-44d7-5bd8-8fa7-5978593dbd20",
+   "slug": "changenow",
+   "name": "ChangeNOW",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "14d6ace2-3b10-5426-8ef0-d9784defabeb",
+   "slug": "startup-grind-conference",
+   "name": "Startup Grind Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4d6c5e3e-8c50-5596-8499-d1ac8873acce",
+   "slug": "money2020-asia",
+   "name": "Money20/20 Asia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7a352e84-f3c9-5dfe-8157-ba7e383f92a7",
+   "slug": "fmx-stuttgart",
+   "name": "FMX Film & Media Exchange",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4bfb497d-0db8-52f6-8d1c-12b4f67b449f",
+   "slug": "finovate-spring",
+   "name": "FinovateSpring",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9738769e-a3ff-50a8-8696-65a04dbf9253",
+   "slug": "omr-festival",
+   "name": "OMR Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "5c95ba9b-9558-5499-8f34-2c4c3c5602a4",
+   "slug": "mau-vegas",
+   "name": "MAU Vegas",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6490727d-0ec6-5e5b-8ae9-540d2d91fdd5",
+   "slug": "dmwf-global",
+   "name": "DMWF Global",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6857b064-96c6-5eda-86c3-11b74cfef7b9",
+   "slug": "gramado-summit",
+   "name": "Gramado Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "47d22082-1da5-594e-8ccd-4bb895aace2e",
+   "slug": "offf-barcelona",
+   "name": "OFFF Barcelona",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "878a3e04-b2d4-5d1d-8254-be88d2985c71",
+   "slug": "btc-prague",
+   "name": "BTC Prague",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9133e905-9768-5b97-8a05-d27df5b4cf83",
+   "slug": "coling",
+   "name": "COLING",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "0db6af84-13f5-5fea-8296-c2764ff22439",
+   "slug": "uxdx-usa",
+   "name": "UXDX USA",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "17e6aaed-fac6-54d5-8c80-5aedda5af09a",
+   "slug": "world-retail-congress",
+   "name": "World Retail Congress",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7023ed29-b60b-5137-8238-2d81e88ab038",
+   "slug": "automate",
+   "name": "Automate",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "21bc0cf9-3848-5680-8960-370fbc073992",
+   "slug": "saastr-annual",
+   "name": "SaaStr AI Annual",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "5201433c-0db6-59f9-84b1-e539852163d8",
+   "slug": "ecosperity-week",
+   "name": "Ecosperity Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "613db3bc-849c-50c6-8263-7c24a06d54ac",
+   "slug": "marche-du-film-cannes",
+   "name": "Marché du Film",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7a53903e-e42b-52c4-800f-fb7507e928e2",
+   "slug": "uxlx-lisbon",
+   "name": "UXLx: UX Lisbon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "0fd34b9a-3b39-5cba-8289-f2660ebe01b0",
+   "slug": "rise-of-ai",
+   "name": "Rise of AI Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "fb30621f-a11c-5ef3-8b1b-19d49e11d7a5",
+   "slug": "pycon-us",
+   "name": "PyCon US",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "be4bb663-2adc-5c61-8609-a6d6bea42660",
+   "slug": "ekoparty-miami",
+   "name": "Ekoparty Miami",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2fe813e2-49fd-5c9d-8a42-2e16f60fdacf",
+   "slug": "dutch-blockchain-week",
+   "name": "Dutch Blockchain Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "91a9b06e-e657-53a8-8781-54fae231d4dd",
+   "slug": "xponential",
+   "name": "XPONENTIAL",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "99823dc5-6579-5636-8428-f866a2813507",
+   "slug": "productcon-new-york",
+   "name": "ProductCon New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "b2069023-1878-5a24-87fa-f7516e74449f",
+   "slug": "open-source-summit-north-america",
+   "name": "Open Source Summit North America",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "838c3453-d097-574b-8eae-082046fe5ddd",
+   "slug": "next-block-expo",
+   "name": "Next Block Expo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9d3e417b-f1e0-5ec5-890b-c94f98c46772",
+   "slug": "hospitalar",
+   "name": "Hospitalar",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "b1323e3a-ada3-57a9-83fc-a2618d449cb0",
+   "slug": "smashingconf-amsterdam",
+   "name": "SmashingConf Amsterdam",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "e3e6e3c4-75b5-5757-8c46-972946238919",
+   "slug": "auscert",
+   "name": "AusCERT Cyber Security Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "14788ff1-79a8-5b36-8622-f4554707e1c2",
+   "slug": "ai-engineer-singapore",
+   "name": "AI Engineer Singapore",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "32897cfe-ca5b-5d0a-8323-45807fe660f1",
+   "slug": "react-summit",
+   "name": "React Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "efbcd1cd-f311-5dc4-8ac2-c1d1124832e6",
+   "slug": "offensivecon",
+   "name": "OffensiveCon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6a6c4dfc-e2f7-51d3-8892-97b5bd02379b",
+   "slug": "icra",
+   "name": "ICRA (IEEE International Conference on Robotics and Automation)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "15cc2d62-87e5-550a-8e28-c16e2a7d00c4",
+   "slug": "seamless-middle-east",
+   "name": "Seamless Digital Commerce ME",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "3710cf0b-dba5-5068-8fd5-c757d28f9785",
+   "slug": "figma-config",
+   "name": "Figma Config",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "957fe26b-9142-5591-8812-d7566b949dad",
+   "slug": "asia-tech-x-singapore",
+   "name": "Asia Tech x Singapore (BroadcastAsia)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "c81c419a-87af-5b88-8af3-1a4afcdf03cc",
+   "slug": "beyond-expo",
+   "name": "BEYOND Expo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9098e2c4-335b-5ffe-80aa-61f143be5a7e",
+   "slug": "ethprague",
+   "name": "ETHPrague",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2c3e8d03-546a-5c11-81fd-0bf6f568ba04",
+   "slug": "vtex-day",
+   "name": "VTEX Day",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "874ae06f-158a-5acc-8648-fe75878ab6fb",
+   "slug": "ndc-oslo",
+   "name": "NDC Oslo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4b73c48c-c145-5b33-8a52-1f96b0586703",
+   "slug": "naacl",
+   "name": "NAACL",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4b9375d6-1b0d-521a-8103-46e8f6b5243c",
+   "slug": "istanbul-blockchain-week",
+   "name": "Istanbul Blockchain Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ecb8cccc-3fbe-50d6-88ac-164ac6744db2",
+   "slug": "crypto-valley-conference",
+   "name": "Crypto Valley Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f1e94f6a-7964-5d20-8558-32c51c204971",
+   "slug": "nrf-big-show-asia-pacific",
+   "name": "NRF Retail's Big Show Asia Pacific",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "fb37fc63-0dbe-5e82-814f-9b6293350052",
+   "slug": "shoptalk-europe",
+   "name": "Shoptalk Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "1c0c0b9f-48d3-51af-84c5-a4a4006a51f6",
+   "slug": "proof-of-talk",
+   "name": "Proof of Talk",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7791473d-7163-5666-8778-8dfd4d5ed6c3",
+   "slug": "south-summit-madrid",
+   "name": "South Summit Madrid",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "5b47cb9b-1098-5fde-8557-7cb6bf0a1380",
+   "slug": "cine-gear-expo-la",
+   "name": "Cine Gear Expo LA",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "10a33c68-568e-50f1-8ba5-af94708962a8",
+   "slug": "snowflake-summit",
+   "name": "Snowflake Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "e5f3221a-20a3-5aa2-8560-a7937a8e444b",
+   "slug": "bio-international-convention",
+   "name": "BIO International Convention",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "71b81d0e-0804-52d4-83f8-582f042c893e",
+   "slug": "money2020-europe",
+   "name": "Money20/20 Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "8359e696-0389-5ff0-8259-8082ef4c9d81",
+   "slug": "intersolar-europe",
+   "name": "Intersolar Europe (The smarter E Europe)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "be1ebb2b-2a30-5019-8daa-9801a50ec0ca",
+   "slug": "infosecurity-europe",
+   "name": "Infosecurity Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9859046c-2f0e-5a13-8d56-9a192dba24b3",
+   "slug": "ai-summit-london",
+   "name": "The AI Summit London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "a93dca29-5e71-5ca1-8efd-65e683c36645",
+   "slug": "runway-ai-festival-new-york",
+   "name": "Runway AI Festival New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6298ce88-7f29-5cd1-87e4-fd4aa4fd095e",
+   "slug": "pixel-pioneers-bristol",
+   "name": "Pixel Pioneers Bristol",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "74819d43-8451-5b77-8e91-d230e62d0bfa",
+   "slug": "infocomm",
+   "name": "InfoComm",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d8b1ba65-100a-59a0-8be8-2e42287ebba2",
+   "slug": "first-conference",
+   "name": "FIRST Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "01ad1bfc-8097-5582-84cf-245a22574fc8",
+   "slug": "ethglobal-new-york",
+   "name": "ETHGlobal New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "285b12d6-0cf1-5fda-8805-5f96772fba7a",
+   "slug": "paris-air-show",
+   "name": "Paris Air Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "591e12fa-96b9-5114-8264-806efe740d75",
+   "slug": "ijcnn",
+   "name": "IJCNN",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "3137a66e-1c86-5fa0-8617-ff907961bd31",
+   "slug": "dappcon",
+   "name": "Dappcon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9284c432-9823-5e71-86b7-385a8396010d",
+   "slug": "mifa-annecy",
+   "name": "MIFA (Annecy International Animation Film Market)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "31945990-44d7-5904-8ae6-f54851da8339",
+   "slug": "arctic15",
+   "name": "Arctic15",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "b0c5ec23-0bca-51a0-8c5e-bc55d4ed67f2",
+   "slug": "token2049-new-york",
+   "name": "TOKEN2049 New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "78e3901f-d0a5-51d9-8c67-61d6ccbf731a",
+   "slug": "london-climate-action-week",
+   "name": "London Climate Action Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "003f5242-bb6d-5879-8e25-3544d22e3c6c",
+   "slug": "data-ai-summit",
+   "name": "Data + AI Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "05469d68-3595-57b5-8e40-63725d97b13a",
+   "slug": "geneva-ai-summit",
+   "name": "Geneva AI Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "24639a64-3a50-5716-840d-eef960325d8d",
+   "slug": "ai-for-good-global-summit",
+   "name": "AI for Good Global Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "5e5f6d88-cfe2-5fa0-8ed8-f905bc65db80",
+   "slug": "hlth-europe",
+   "name": "HLTH Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6ea7e3cb-5cfe-54a5-8f57-acc5aef3bc67",
+   "slug": "troopers",
+   "name": "TROOPERS",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "e3a0e488-5512-5399-85f1-8f5a5b90af65",
+   "slug": "cannes-lions",
+   "name": "Cannes Lions International Festival of Creativity",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "64a63588-77f5-5d1c-830b-af7cf7ceb86f",
+   "slug": "k5-conference",
+   "name": "K5 Future Retail Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "fe5b3c36-7068-516c-8e2f-1b8c13742028",
+   "slug": "automatica",
+   "name": "automatica",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "610c3e92-f61e-59db-8458-12ef305598a2",
+   "slug": "product-at-heart",
+   "name": "Product at Heart",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "27cff913-924f-5d19-8967-eddeb5900638",
+   "slug": "dandad-festival",
+   "name": "D&AD Alive",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "1a2a4ef7-b8c5-5368-8dc9-4bacf46145d4",
+   "slug": "gisec-global",
+   "name": "GISEC Global",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2dcb98ac-d728-5425-805b-dea4232c191a",
+   "slug": "ai-engineer-worlds-fair",
+   "name": "AI Engineer World's Fair",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ba95bf07-3e01-545f-8e77-8509183539c0",
+   "slug": "cabsat",
+   "name": "CABSAT",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ee07c4e2-78bf-5dea-89ba-207fd2e57363",
+   "slug": "ivs-kyoto",
+   "name": "IVS Kyoto",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ea79fbb6-61e6-5257-86f1-508434aa8201",
+   "slug": "runway-ai-festival-tokyo",
+   "name": "Runway AI Festival Tokyo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f4d7f18f-339d-5748-84bb-2b67f56c3cd0",
+   "slug": "fintech-meetup-europe",
+   "name": "Fintech Meetup Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "3000b12f-1348-563a-818e-d98fe89e7731",
+   "slug": "signal-week-paris",
+   "name": "Signal Week (formerly Paris Blockchain Week)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "3d36dc1e-ec31-5d74-8418-c47d79b5d358",
+   "slug": "raise-summit",
+   "name": "RAISE Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "5dea9b45-52ab-5927-8ec6-663630c5d6d8",
+   "slug": "rss-robotics",
+   "name": "Robotics: Science and Systems",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6472c72c-2c6f-5e44-8db9-553ccbc65841",
+   "slug": "ux-london",
+   "name": "UX London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7eee2124-6ce1-5d27-8160-bb81df303c1f",
+   "slug": "affiliate-world-europe",
+   "name": "Affiliate World Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f7c94607-1189-58aa-8938-f04f60193387",
+   "slug": "deep-learning-indaba",
+   "name": "Deep Learning Indaba",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "cb34fb55-771e-547b-895c-3c7c9dee8b28",
+   "slug": "wearedevelopers-world-congress",
+   "name": "WeAreDevelopers World Congress",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "19377ccb-7983-56a4-83cf-a1496acec351",
+   "slug": "world-artificial-intelligence-conference",
+   "name": "World Artificial Intelligence Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "eabc46f3-45d5-5216-8599-e52149934976",
+   "slug": "online-retailer-sydney",
+   "name": "Online Retailer Conference & Expo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "72626678-32d8-509b-8d66-a33314863310",
+   "slug": "affiliate-summit-east",
+   "name": "Affiliate Summit East",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "8c49919c-5e8d-5fc4-8c95-9aa2e24219dd",
+   "slug": "black-hat-usa",
+   "name": "Black Hat USA",
+   "type": "certainty_changed",
+   "from": "estimated",
+   "to": "confirmed"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "07403913-0961-5b9c-8c7c-a0a839a43fa5",
+   "slug": "kdd",
+   "name": "KDD",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ea671110-b7b8-5cf5-8626-8c14b65dd9ae",
+   "slug": "ai4",
+   "name": "Ai4",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f2f24bb8-c930-5a7d-8133-281c93e67610",
+   "slug": "ijcai",
+   "name": "IJCAI",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "18d20b1a-bb2e-5c6e-8097-ea3e954e6a6a",
+   "slug": "siggraph",
+   "name": "SIGGRAPH",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ee4ef954-f1e6-5a6f-8686-d7835e50c424",
+   "slug": "blockchain-rio",
+   "name": "Blockchain Rio",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "98419c90-2be7-5570-8995-7445199a2544",
+   "slug": "usenix-security",
+   "name": "USENIX Security Symposium",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "bb46de7f-61c5-5ddd-8785-e65270e33a14",
+   "slug": "ai-engineer-india",
+   "name": "AI Engineer India",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "c217c714-5aec-570e-8d90-83176056daea",
+   "slug": "acl",
+   "name": "ACL",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d7c554e2-3ed1-542d-87e9-0ac7dd183518",
+   "slug": "coinfest-asia",
+   "name": "Coinfest Asia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "a3b7e15e-4ead-5581-8a4e-03cf911d748d",
+   "slug": "hot-chips",
+   "name": "Hot Chips",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2f880bd9-250f-5939-8489-5a3967f01968",
+   "slug": "ai-summit-australia",
+   "name": "The AI Summit Australia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d72eddb2-2445-5a5e-8808-22d33f42c0de",
+   "slug": "ethglobal-tokyo",
+   "name": "ETHGlobal Tokyo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6ce50093-0212-5699-804c-4dc58d7ff842",
+   "slug": "stablecoin-conference-latam",
+   "name": "Stablecoin Conference LatAm",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6e404290-7784-55e4-8843-5be3fae4c3b1",
+   "slug": "webx",
+   "name": "WebX",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7519441c-7e20-528c-8f46-b66acb86cfc5",
+   "slug": "techsauce-global-summit",
+   "name": "Techsauce Global Summit",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ef133e12-757e-59ae-8f2a-26c4c610f739",
+   "slug": "mad-stars",
+   "name": "MAD STARS",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "a5690072-3f14-582e-8ae3-9babfcac3e67",
+   "slug": "interspeech",
+   "name": "Interspeech",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "90e0fda8-3f45-5175-85bf-03d3e69e7072",
+   "slug": "ecml-pkdd",
+   "name": "ECML PKDD",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d58496e5-1c18-50d2-89de-3a24f0de6583",
+   "slug": "global-fintech-fest",
+   "name": "Global Fintech Fest",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "3435978d-cad8-54ca-8020-7ff13f1620b5",
+   "slug": "smashingconf-freiburg",
+   "name": "SmashingConf Freiburg",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4a61c15f-7800-5810-8572-153624b27fa4",
+   "slug": "ardd",
+   "name": "ARDD (Aging Research and Drug Discovery)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9b17da9a-bd3a-57d2-8431-9e849273970f",
+   "slug": "rustconf",
+   "name": "RustConf",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f49f7942-ee35-5c5c-8911-d0bf7894c7ea",
+   "slug": "iaa-mobility",
+   "name": "IAA MOBILITY",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f9391fe1-7ad0-56b0-8126-9a62c3ce943a",
+   "slug": "global-ai-summit-gain",
+   "name": "Global AI Summit (GAIN)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "00c1040a-e54c-555a-866b-b01800e01d21",
+   "slug": "solana-breakpoint",
+   "name": "Solana Breakpoint",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "1d76a5a7-d8be-5b22-8f0c-5a93c93dfdb2",
+   "slug": "superai",
+   "name": "SuperAI",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "50417e55-ccd5-57d5-8f94-9903e62d7a7f",
+   "slug": "techbbq",
+   "name": "TechBBQ",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ec7ac729-dc5e-5d60-859f-da8e38ee664b",
+   "slug": "hubspot-unbound",
+   "name": "UNBOUND (formerly INBOUND)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "36276d88-2d07-5af5-8c47-af8108417722",
+   "slug": "european-blockchain-convention",
+   "name": "European Blockchain Convention",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6681afff-0cb3-5484-80e4-b739e33d068e",
+   "slug": "open-nexus-india",
+   "name": "Open Nexus India",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f0161d7b-b344-5d42-8afd-925ba92ff43b",
+   "slug": "brightonseo-san-diego",
+   "name": "brightonSEO San Diego",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "627103c1-2ac6-503c-8b6f-0665aba91399",
+   "slug": "ibc-amsterdam",
+   "name": "IBC",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "1f096bf1-809c-5c46-8761-4c0bd905e1f7",
+   "slug": "djangocon-us",
+   "name": "DjangoCon US",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ece4c65d-e28c-5546-8fdf-ee35aa28641c",
+   "slug": "finovate-fall",
+   "name": "FinovateFall",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4faa52cc-8a92-5447-8dc7-130860aede62",
+   "slug": "mip-africa",
+   "name": "MIP Africa",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d48eb4a9-a10e-549f-82d2-87a19514f51d",
+   "slug": "tech-in-asia-conference",
+   "name": "Tech in Asia Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d78fbc9e-e752-56eb-8f57-d33b85426672",
+   "slug": "money2020-middle-east",
+   "name": "Money20/20 Middle East",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f0e4914c-e8a4-5ead-8a18-daaef07e57ce",
+   "slug": "cypher",
+   "name": "Cypher",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2ed54efc-a818-5f2a-8d35-e2223f8b74a1",
+   "slug": "climate-week-nyc",
+   "name": "Climate Week NYC",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "60aaa1c1-4c21-5f6d-829c-6bd5e621977a",
+   "slug": "open-source-summit-europe",
+   "name": "Open Source Summit Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "a0fe291b-b262-5a6a-84c2-5e85afd41132",
+   "slug": "sibos",
+   "name": "Sibos",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "40eb8bac-d91d-5c72-872d-b3fd9b3d5064",
+   "slug": "ecommerce-expo-london",
+   "name": "eCommerce Expo",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ff18d1eb-f928-507a-8a74-88f75dfd3e5f",
+   "slug": "dmexco",
+   "name": "DMEXCO",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4f8ae2c1-98ac-5a29-800b-d16e8c8970ea",
+   "slug": "bits-and-pretzels",
+   "name": "Bits & Pretzels",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "b91b8372-dfa0-5afc-88fc-c77653d76016",
+   "slug": "international-astronautical-congress",
+   "name": "International Astronautical Congress (IAC)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "e8ece663-73eb-527c-848b-3e648592bcf8",
+   "slug": "advertising-week-new-york",
+   "name": "Advertising Week New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "98ea7b68-449b-580f-89ad-f1642dd8f656",
+   "slug": "korea-blockchain-week",
+   "name": "Korea Blockchain Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "955aac82-05c6-5e59-8d19-67e17b33009c",
+   "slug": "big-data-ai-paris",
+   "name": "Big Data & AI Paris",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "a4648528-834d-57dd-8475-fa24d47f14de",
+   "slug": "stablecon-us",
+   "name": "Stablecon US",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "e4a13b21-667b-573c-8189-9d8891efcabc",
+   "slug": "nab-show-new-york",
+   "name": "NAB Show New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "15eb5ccb-5174-5f5c-8642-54c8e461dbd1",
+   "slug": "iccv",
+   "name": "ICCV",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "cb9f1951-57f5-5c46-85bf-bd8d558f4688",
+   "slug": "loeries-creative-week",
+   "name": "Loeries Creative Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "482853a5-96b0-57b9-80b5-80f3cd909eae",
+   "slug": "adobe-max",
+   "name": "Adobe MAX",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "eddc4f4b-81d2-5692-843d-4a9c395be872",
+   "slug": "devoxx-belgium",
+   "name": "Devoxx Belgium",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6f97a01e-1291-5584-8c90-6bae79163f9e",
+   "slug": "how-to-web",
+   "name": "How to Web",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "71e4823c-8234-5bc3-8946-4af5dc8774e7",
+   "slug": "shoptalk-fall",
+   "name": "Shoptalk Fall",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2cb4618e-b78a-59cb-8723-bb08db461b2d",
+   "slug": "whx-johannesburg",
+   "name": "WHX Johannesburg",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "5af475bd-f393-5357-8b88-844cd1b0dfc1",
+   "slug": "world-summit-ai",
+   "name": "World Summit AI",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f018717b-f392-5c1a-863b-fbda40619bb4",
+   "slug": "brand-new-conference",
+   "name": "Brand New Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7d27ae6e-a666-5a7c-801c-f8eda583a6d7",
+   "slug": "acm-ccs",
+   "name": "ACM CCS",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "bec1893d-d0cb-5346-86b7-af5ebf4be381",
+   "slug": "view-conference",
+   "name": "VIEW Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ffc906b8-79a4-5764-807e-9f4d9e7171f9",
+   "slug": "mind-the-product-london",
+   "name": "Mind the Product London",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f1ade01a-7a20-5beb-88e3-d45eff8c4528",
+   "slug": "the-ai-conference",
+   "name": "The AI Conference",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "1f2300b2-a737-5d92-8f61-cc700958e7ba",
+   "slug": "eurorust",
+   "name": "EuroRust",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "549526f4-f924-5728-854c-a3297442d134",
+   "slug": "ethglobal-lisbon",
+   "name": "ETHGlobal Lisbon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f63de62e-0595-5c09-8193-3b9f0b0a94be",
+   "slug": "africa-blockchain-festival",
+   "name": "Africa Blockchain Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "cbd36b81-0c85-5bef-8013-14bd998f2823",
+   "slug": "all-things-open",
+   "name": "All Things Open",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "f9a9baeb-c5b0-5d71-8c1c-c0109f843849",
+   "slug": "hlth-usa",
+   "name": "HLTH USA",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "b2456d71-2e40-5d0c-8452-bfd190cdbbfb",
+   "slug": "mipcom",
+   "name": "MIPCOM Cannes",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "733fced8-22f2-57cb-8a76-667d69a0d709",
+   "slug": "money2020-usa",
+   "name": "Money20/20 USA",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "331c1332-525c-5bca-896d-ef66a9940238",
+   "slug": "blockchain-life",
+   "name": "Blockchain Life",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "adf452c4-70d0-5b41-890c-7f59af07af27",
+   "slug": "atypi",
+   "name": "ATypI Beijing",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "bbf2f972-960e-58da-8a7d-359d184776fd",
+   "slug": "blockfest-africa",
+   "name": "Blockfest Africa",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "62238d74-38a0-53f7-8b6a-fdd64591557b",
+   "slug": "plan-b-forum-lugano",
+   "name": "Plan B Forum Lugano",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "6a044d6b-2fe4-51b9-8416-717787ce9735",
+   "slug": "bio-europe",
+   "name": "BIO-Europe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "b2d2686b-f14d-51f8-85a5-425a87b3fbba",
+   "slug": "merge-madrid",
+   "name": "MERGE Madrid",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "724e4a71-5f3c-5993-8fc9-a635ce820aeb",
+   "slug": "all-energy-australia",
+   "name": "All-Energy Australia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "902671b6-76e8-5ebb-8d0b-9303ee97f445",
+   "slug": "ai-expo-africa",
+   "name": "AI Expo Africa",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "bd6e4576-a2f7-51cf-8587-72098750401a",
+   "slug": "github-universe",
+   "name": "GitHub Universe",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "759fe03a-03fe-5618-8151-65026108d954",
+   "slug": "japan-mobility-show",
+   "name": "Japan Mobility Show",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "a00d416b-6063-5688-83c2-559c98d3abe9",
+   "slug": "labitconf",
+   "name": "LABITCONF",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "affc1e8d-ef8e-5d7a-852d-6cb71707f37b",
+   "slug": "hong-kong-fintech-week",
+   "name": "Hong Kong FinTech Week",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ebdabcc1-87a9-5646-8033-b1b49391ce46",
+   "slug": "adipec",
+   "name": "ADIPEC",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "a0900086-d49d-5a1d-8ebf-705c4c84927e",
+   "slug": "emnlp",
+   "name": "EMNLP",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "ac34783c-79ad-5ed1-83f4-be0a06be756c",
+   "slug": "content-marketing-world",
+   "name": "Content Marketing World",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9be38236-f6ac-5fc6-834d-e9fb21784515",
+   "slug": "design-matters-copenhagen",
+   "name": "Design Matters Copenhagen",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "cea484f7-6653-58a5-8440-6c09c193071c",
+   "slug": "bitcoin-amsterdam",
+   "name": "Bitcoin Amsterdam",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4f1c54ef-da83-5af5-86bd-a9d8218eb6ea",
+   "slug": "adweek-brandweek",
+   "name": "ADWEEK Brandweek",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "729406cb-dd95-5803-8bd3-d936f4e1b7b6",
+   "slug": "cop32",
+   "name": "COP32 (UN Climate Change Conference)",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "07d7455a-65fe-5143-80c0-61e5db01f311",
+   "slug": "el-ojo-de-iberoamerica",
+   "name": "El Ojo de Iberoamérica",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "36c36de4-39cc-54f1-8b74-07e6579e1104",
+   "slug": "singapore-fintech-festival",
+   "name": "Singapore FinTech Festival",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "0510d402-cf2e-54ac-8ed4-8ce6ffe78035",
+   "slug": "australian-crypto-convention",
+   "name": "Australian Crypto Convention",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "2e056504-b6fa-5b09-8b60-81ff80f9f1a7",
+   "slug": "qcon-san-francisco",
+   "name": "QCon San Francisco",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "40947fbb-42af-5dbd-83df-4448711ee810",
+   "slug": "medica",
+   "name": "MEDICA",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "9a922c29-18e2-5e35-8196-4ddf40c65c11",
+   "slug": "re-plus",
+   "name": "RE+",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "92dc5ee0-db60-5d4b-8208-8a6502ca0108",
+   "slug": "microsoft-ignite",
+   "name": "Microsoft Ignite",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "87614c7d-bfdc-53d1-8726-8f0366dbd387",
+   "slug": "inter-bee",
+   "name": "Inter BEE",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "0f1cb8bd-58b4-5b9a-8b0e-596733999a73",
+   "slug": "siggraph-asia",
+   "name": "SIGGRAPH Asia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "7adabe79-ba3d-5b75-8f9a-3ea2faf1dce9",
+   "slug": "code-blue",
+   "name": "CODE BLUE",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "3916a81e-5028-5d3e-81d7-89f3025a258b",
+   "slug": "open-source-summit-japan",
+   "name": "Open Source Summit Japan",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "4865a4fd-d248-5ef7-82d9-cd13360ddd31",
+   "slug": "ai-summit-new-york",
+   "name": "The AI Summit New York",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "963390ca-46db-5a3e-88b4-082203b625a4",
+   "slug": "affiliate-world-asia",
+   "name": "Affiliate World Asia",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "d6c22ffa-55cc-5aa0-895a-c21e6c82b74d",
+   "slug": "droidcon-london",
+   "name": "droidcon London",
+   "type": "added"
   }
  ]
 }
