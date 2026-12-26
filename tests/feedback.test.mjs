@@ -60,3 +60,11 @@ test("the owner gets an email copy only when it is configured, and a mail failur
   assert.equal((await down.call("", "POST", good))[0], 200);
   assert.equal(down.store.size, 1);
 });
+
+test("every real page loads the Contact button", async () => {
+  const {execFileSync} = await import("node:child_process"), {readFileSync} = await import("node:fs");
+  const skip = /^(civic\/constitutions\/|design\/|embed\/events\/|google)/;   // text fragments, a mock-up, the widget other sites embed, a verification file
+  const missing = execFileSync("git", ["ls-files", "*.html"], {encoding: "utf8"}).trim().split("\n").filter(f => !skip.test(f))
+    .filter(f => { const h = readFileSync(f, "utf8"); return !h.includes('http-equiv="refresh"') && !h.includes('src="/contact.js"'); });
+  assert.deepEqual(missing, []);
+});

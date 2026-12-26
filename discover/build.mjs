@@ -78,6 +78,7 @@ ${rows.join("\n")}
 </section>
 ${figure()}
 </main>
+<script src="/contact.js" defer></script>
 </body>
 </html>
 `);

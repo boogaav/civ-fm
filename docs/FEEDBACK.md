@@ -1,6 +1,6 @@
 # Visitor feedback
 
-People send missing data, mistakes and ideas from https://civ.fm/feedback/, linked in every footer and on every event page.
+People send missing data, mistakes and ideas from https://civ.fm/feedback/, opened by the Contact button on every page (`contact.js`).
 
 1. The form posts to `POST /v1/feedback` on `civfm-api`, which saves the message and emails the owner a copy.
 2. `node feedback.mjs` lists new messages.
