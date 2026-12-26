@@ -103,11 +103,9 @@ All of it is moving. The last layer asks where a place is heading this century. 
 - [Gatherings › Wellness and spiritual](https://civ.fm/gatherings/wellness/): Pilgrimages, yoga festivals and spiritual gatherings with their dates. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/gatherings/wellness/data.json
 - [Gatherings › Alternative](https://civ.fm/gatherings/alternative/): Burning Man, the regional burns and transformational festivals. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/gatherings/alternative/data.json
 
-- [Relief](https://civ.fm/relief/): The shape of the land and where rivers flood.
 - [Survival plan](https://civ.fm/plan/): Your country's threats, ranked, and what to do before, during and after each.
 - [Civic](https://civ.fm/civic/): Every national constitution: read, compare, find a country's constitutional brother.
 - [Constitution Atlas](https://civ.fm/civic/atlas/): What the world's constitutions agree on and where they split.
-- [Country card](https://civ.fm/card/): Any country in one shareable image.
 - [Two passports](https://civ.fm/passport/): Pick yours and your partner's: where you can both travel without a visa.
 - [Government and budget](https://civ.fm/gov/): For every country: today's leaders and cabinet, how the state is built, where its money comes from and goes. Ukraine in full depth: each ministry's budget and programmes, city and regional budgets.
 - [About](https://civ.fm/about/): who builds CIV FM
