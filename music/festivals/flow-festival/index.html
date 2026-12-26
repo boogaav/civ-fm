@@ -59,7 +59,7 @@
 <div class="faq"><div><h3>When is Flow Festival 2027?</h3><p>Flow Festival 2027 is on 13–15 August 2027.</p></div><div><h3>Where is Flow Festival held?</h3><p>Flow Festival is held in Helsinki, Finland, at latitude 60.187, longitude 24.973.</p></div><div><h3>Are the Flow Festival 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>How big is Flow Festival?</h3><p>About 30,000 people a day, which makes it number 45 of the 50 festivals in this guide with a known capacity.</p></div><div><h3>Which festivals are on at the same time as Flow Festival?</h3><p>Sziget Festival (Budapest, 10–14 Aug 2027), Boomtown (Winchester, 11–15 Aug 2027), Øyafestivalen (Oslo, 11–14 Aug 2027), Way Out West (Gothenburg, 12–14 Aug 2027), Summer Sonic (Chiba (Tokyo) and Osaka, 13–15 Aug 2027).</p></div><div><h3>What is the emergency number in Finland?</h3><p>In Finland call 112. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [24.973, 60.187], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,8 +67,7 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "flow-festival"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "flow-festival"], paint: { "circle-radius": 11, "circle-color": "#7a5cd6", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/music/festivals/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/music/festivals", "Festivals"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/music/festivals/">All festivals</a></p></section>

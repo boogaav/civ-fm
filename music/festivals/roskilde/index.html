@@ -59,7 +59,7 @@
 <div class="faq"><div><h3>When is Roskilde Festival 2027?</h3><p>Roskilde Festival 2027 is on 26 June – 3 July 2027.</p></div><div><h3>Where is Roskilde Festival held?</h3><p>Roskilde Festival is held in Roskilde, Denmark, at latitude 55.622, longitude 12.078.</p></div><div><h3>Are the Roskilde Festival 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>How big is Roskilde Festival?</h3><p>About 130,000 people a day, which makes it number 2 of the 50 festivals in this guide with a known capacity.</p></div><div><h3>Which festivals are on at the same time as Roskilde Festival?</h3><p>Mawazine (Rabat, 18–26 Jun 2027), Glastonbury Festival (Pilton, Somerset, 23–27 Jun 2027), Defqon.1 (Biddinghuizen, 24–27 Jun 2027), Electric Forest (Rothbury, Michigan, 24–27 Jun 2027), Summerfest (Milwaukee, Wisconsin, 24 Jun – 10 Jul 2027).</p></div><div><h3>What is the emergency number in Denmark?</h3><p>In Denmark call 112. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [12.078, 55.6217], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,8 +67,7 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "roskilde"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "roskilde"], paint: { "circle-radius": 11, "circle-color": "#e8590c", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/music/festivals/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/music/festivals", "Festivals"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/music/festivals/">All festivals</a></p></section>
