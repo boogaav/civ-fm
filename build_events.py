@@ -212,7 +212,7 @@ def page(r):
 <div class="faq">{''.join(f'<div><h3>{esc(q)}</h3><p>{esc(a)}</p></div>' for q, a in faq)}</div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [{r['lng']}, {r['lat']}], zoom: 8, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
 m.on("load", async () => {{
@@ -220,8 +220,7 @@ m.on("load", async () => {{
   m.addSource("f", {{ type: "geojson", data: {{ type: "FeatureCollection", features: all.map((f) => ({{ type: "Feature", geometry: {{ type: "Point", coordinates: [f.lng, f.lat] }}, properties: f }})) }} }});
   m.addLayer({{ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], {json.dumps(r['slug'])}], paint: {{ "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 }} }});
   m.addLayer({{ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], {json.dumps(r['slug'])}], paint: {{ "circle-radius": 11, "circle-color": {json.dumps(colour(r))}, "circle-stroke-color": "#fff", "circle-stroke-width": 3 }} }});
-  m.on("click", "o", (e) => (location.href = "{P}/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "{P}", {json.dumps(CFG["name"])}));
 }});
 </script>
 """ + FOOT.format(today=TODAY.isoformat())
@@ -286,10 +285,10 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 </div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const map = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.5, attributionControl: false, cooperativeGestures: true }});
-let pick = () => {{}}, ALL = [];
+let pick = () => {{}}, closeCard = () => {{}}, ALL = [];
 map.on("style.load", () => map.setProjection({{ type: "globe" }}));
 map.addControl(new maplibregl.AttributionControl({{ compact: true }}), "top-right");
 map.on("load", async () => {{
@@ -297,13 +296,11 @@ map.on("load", async () => {{
   addSunShade(map, 0.16);
   map.addSource("f", {{ type: "geojson", data: {{ type: "FeatureCollection", features: all.map((f) => ({{ type: "Feature", geometry: {{ type: "Point", coordinates: [f.lng, f.lat] }}, properties: f }})) }} }});
   map.addLayer({{ id: "f", type: "circle", source: "f", paint: {{ "circle-radius": ["case", ["==", ["get", "slug"], ""], 12, 6], "circle-color": ["get", "color"], "circle-opacity": .85, "circle-stroke-color": "#fff", "circle-stroke-width": 1.5 }} }});
-  const pop = new maplibregl.Popup({{ closeButton: false, offset: 10 }});
-  const show = (f) => pop.setLngLat([f.lng, f.lat]).setHTML(`<b>${{f.name}}</b><br>${{f.when}}<br>${{f.city}}, ${{f.country}}<br><a href="{P}/${{f.slug}}/">Open guide →</a>`).addTo(map);
-  map.on("mouseenter", "f", () => (map.getCanvas().style.cursor = "pointer")); map.on("mouseleave", "f", () => (map.getCanvas().style.cursor = ""));
-  map.on("click", "f", (e) => select(e.features[0].properties.slug, "map"));
+  closeCard = civCard(map, "f", (slug) => civItem(all.find((f) => f.slug === slug), "{P}", {json.dumps(CFG["name"])}), (slug) => select(slug, "map")).close;
   pick = (slug, from) => {{
     const f = all.find((x) => x.slug === slug); if (!f) return;
     map.setPaintProperty("f", "circle-radius", ["case", ["==", ["get", "slug"], slug], 12, 6]);
+    if (from !== "map") closeCard();
     if (from !== "map") map.easeTo({{ center: [f.lng, f.lat], zoom: Math.max(map.getZoom(), 2.6), duration: 700, padding: {{ bottom: 170 }} }});
   }};
 }});
@@ -345,6 +342,7 @@ const ok = (f) => (!F.r || f.region === F.r) && (F.m === "0" || String(f.month) 
 function applyFilters() {{
   const vis = ALL.filter(ok), set = new Set(vis.map((f) => f.slug));
   document.querySelectorAll(".gb, .card").forEach((e) => (e.hidden = !set.has(e.dataset.s)));
+  closeCard();
   if (map.getLayer("f")) map.setFilter("f", ["in", ["get", "slug"], ["literal", [...set]]]);
   document.getElementById("count").textContent = `${{vis.length}} {N}${{vis.length === 1 ? "" : "s"}} shown`;
   if (vis.length && map.getLayer("f")) {{

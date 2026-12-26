@@ -59,7 +59,7 @@
 <div class="faq"><div><h3>When is Open Nexus India 2027?</h3><p>Open Nexus India 2027 is on 9–10 September 2027.</p></div><div><h3>Where is Open Nexus India held?</h3><p>Open Nexus India is held in Bengaluru, India, at latitude 12.970, longitude 77.590.</p></div><div><h3>Are the Open Nexus India 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which conferences are on at the same time as Open Nexus India?</h3><p>SmashingConf Freiburg (Freiburg, 6–9 Sep 2027), ARDD (Aging Research and Drug Discovery) (Boston, 7–10 Sep 2027), Global AI Summit (GAIN) (Riyadh, 7–9 Sep 2027), IAA MOBILITY (Munich, 7–12 Sep 2027), RustConf (Vancouver, 7–10 Sep 2027).</p></div><div><h3>What is the emergency number in India?</h3><p>In India call 100 or 101 or 102. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [77.59, 12.97], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,8 +67,7 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "open-nexus-india"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "open-nexus-india"], paint: { "circle-radius": 11, "circle-color": "#0f9d8a", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/tech/conferences/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/tech/conferences", "Conferences"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/tech/conferences/">All conferences</a></p></section>

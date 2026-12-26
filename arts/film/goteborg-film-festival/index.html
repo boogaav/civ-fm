@@ -59,7 +59,7 @@
 <div class="faq"><div><h3>When is Göteborg Film Festival 2027?</h3><p>Göteborg Film Festival 2027 is on 29 January – 7 February 2027.</p></div><div><h3>Where is Göteborg Film Festival held?</h3><p>Göteborg Film Festival is held in Gothenburg, Sweden, at latitude 57.710, longitude 11.970.</p></div><div><h3>Are the Göteborg Film Festival 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which festivals are on at the same time as Göteborg Film Festival?</h3><p>Sundance Film Festival (Boulder, 21–31 Jan 2027), International Film Festival Rotterdam (Rotterdam, 28 Jan – 7 Feb 2027), Clermont-Ferrand International Short Film Festival (Clermont-Ferrand, 29 Jan – 6 Feb 2027).</p></div><div><h3>What is the emergency number in Sweden?</h3><p>In Sweden call 112. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [11.97, 57.71], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,8 +67,7 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "goteborg-film-festival"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "goteborg-film-festival"], paint: { "circle-radius": 11, "circle-color": "#c43c3c", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/arts/film/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/arts/film", "Film festivals"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/arts/film/">All festivals</a></p></section>
