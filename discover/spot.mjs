@@ -57,6 +57,7 @@ ${metadata(path, spot.name + " kitesurfing area · CIV.FM", spot.summary)}
 </main>
 <footer>Explore another area · ${spots.filter(s => s.id !== spot.id)
     .map(s => `<a href="../${s.slug}/">${escape(s.name)}</a>`).join(" · ")}</footer>
+<script src="/contact.js" defer></script>
 </body>
 </html>
 `);
