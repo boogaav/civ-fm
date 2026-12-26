@@ -1,0 +1,199 @@
+{
+  "iso": "CYP",
+  "authority": {
+    "name": "Migration Department",
+    "url": "https://www.gov.cy/mip-md/en/documents/residence-permits-documents/"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Registration of E.U. citizens (MEU1)",
+      "who": "EU, EEA and Swiss citizens and their EU family members, for more than three months",
+      "needs": [
+        "Work or self-employment, or enough money and full health insurance",
+        "Valid ID card or passport",
+        "Apply within four months of arrival"
+      ],
+      "stay": "Certificate has no expiry date",
+      "leads": null,
+      "url": "https://www.gov.cy/mip-md/en/documents/e-u-e-e-a-citizens-and-family-members-2/e-u-e-e-a-citizens-family-member/registration-of-e-u-citizens-and-members-of-their-families-who-are-also-e-u-e-e-a-citizens-meu1/",
+      "proof": "Registration of E.U. citizens and members of their families",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "work",
+      "name": "Remunerated employment (single permit)",
+      "who": "Third-country workers hired by an employer in Cyprus",
+      "needs": [
+        "An entry permit before you travel",
+        "A signed employment contract",
+        "Fingerprints and photo after arrival"
+      ],
+      "stay": "Up to 3 years; 4 years at most for most jobs",
+      "leads": null,
+      "url": "https://www.gov.cy/mip-md/en/documents/remunerated-employment-single-permit-gen/",
+      "proof": "Remunerated employment (single permit",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "talent",
+      "name": "EU Blue Card",
+      "who": "Highly qualified workers in IT, pharmaceutical research or shipping",
+      "needs": [
+        "A highly qualified job in one of the three sectors",
+        "Gross salary of at least €43,632 a year (July 2025)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.cy/en/migration/press-release-by-the-deputy-ministry-of-migration-and-international-protection-on-the-eu-blue-card/",
+      "proof": "on the EU Blue Card",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "remote",
+      "name": "Digital nomads and family members",
+      "who": "Non-EU/EEA remote workers whose employer or clients are abroad",
+      "needs": [
+        "At least €3,500 net a month",
+        "An employer or clients outside Cyprus",
+        "A free place: at most 500 permits in total"
+      ],
+      "stay": "1 year, renewable for 2 more",
+      "leads": null,
+      "url": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
+      "proof": "Digital nomads and family members",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "retire",
+      "name": "Immigration Permit (Category F)",
+      "who": "People with a secure income from abroad who do not work in Cyprus",
+      "needs": [
+        "Secure yearly income from abroad, enough to live on",
+        "No work or business in Cyprus",
+        "Move within one year of approval"
+      ],
+      "stay": "No time limit; the card is renewed every 10 years",
+      "leads": "yes",
+      "url": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits/",
+      "proof": "Immigration Permits",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "invest",
+      "name": "Immigration Permit for Investors (Regulation 6(2))",
+      "who": "Third-country nationals investing at least EUR 300,000 (2023 criteria)",
+      "needs": [
+        "At least €300,000 in new housing, other property, a company or a fund",
+        "Income of at least €50,000 a year, more with family",
+        "Money sent from abroad",
+        "Clean criminal record"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.gov.cy/mip-md/en/documents/companies-investors-permanent-residence-3/immigration-permits-for-investors/",
+      "proof": "Immigration Permits for Investors",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "study",
+      "name": "Students (temporary residence permit)",
+      "who": "Non-EU students accepted for a full-time higher education course",
+      "needs": [
+        "The college or university applies for your entry permit",
+        "Register within 7 days of arrival",
+        "Photo and fingerprints"
+      ],
+      "stay": "Up to 1 year, renewable",
+      "leads": null,
+      "url": "https://www.gov.cy/mip-md/en/documents/students/",
+      "proof": "Students - Migration Department",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification (FR)",
+      "who": "Spouses aged 21 or over and children under 18 of non-EU nationals living in Cyprus",
+      "needs": [
+        "Sponsor: usually 2 years of legal residence and a 1-year permit",
+        "Married at least one year before applying",
+        "Entry permit before travel"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.cy/mip-md/en/documents/family-members-of-certain-third-country-nationals-that-are-legally-residing-in-cypurs-fr-family-reunification/",
+      "proof": "Family members of certain third country nationals that are legally residing",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "protection",
+      "name": "International protection (asylum)",
+      "who": "People who need protection from war or persecution",
+      "needs": [
+        "An application in Cyprus, decided by the Asylum Service"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.cy/mip-as/en/asylum-service/who-we-are/",
+      "proof": "applications for international protection submitted to the Republic of Cyprus",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "permanent",
+      "name": "Acquisition of the status of long-term resident",
+      "who": "Third-country nationals with five years of continuous legal residence",
+      "needs": [
+        "5 years of continuous legal residence",
+        "A valid residence permit",
+        "Time as a student does not count"
+      ],
+      "stay": "5 years",
+      "leads": "yes",
+      "url": "https://www.gov.cy/mip-md/en/documents/acquisition-of-the-status-of-long-term-resident-in-the-republic-2/",
+      "proof": "Acquisition of the status of long-term resident",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "ancestry",
+      "name": "Acquisition of Cypriot Citizenship by Descent",
+      "who": "People born abroad with Cypriot parents or origin",
+      "needs": [
+        "Proof of Cypriot origin",
+        "The form depends on your birth date and nationality"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.cy/moi/en/documents/acquisition-of-cypriot-citizenship-by-descent/",
+      "proof": "Acquisition of Cypriot Citizenship by Descent",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "citizenship",
+      "name": "Cypriot Citizenship by Naturalization due to years of residence (M127)",
+      "who": "Adults with long legal residence in Cyprus",
+      "needs": [
+        "12 months without a break, plus 7 of the 10 years before that",
+        "Greek at level B1",
+        "Exam on life in Cyprus",
+        "Stable income and a home"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.cy/moi/en/documents/acquisition-of-cypriot-citizenship-by-naturalization-due-to-years-of-residence-form-m127/",
+      "proof": "Acquisition of Cypriot Citizenship By Naturalization",
+      "status": "open",
+      "seen": "2026-12-27"
+    }
+  ]
+}

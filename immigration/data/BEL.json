@@ -1,0 +1,169 @@
+{
+  "iso": "BEL",
+  "authority": {
+    "name": "Immigration Office (DVZ)",
+    "url": "https://dofi.ibz.be/en/themes"
+  },
+  "hosts": {
+    "dofi.ibz.be": "Immigration Office of the Belgian Federal Public Service Interior"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Right of entry and residence for EU citizens",
+      "who": "Citizens of the EU, Norway, Iceland, Liechtenstein and Switzerland",
+      "needs": [
+        "A valid ID card or passport, or other proof of identity and nationality"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://dofi.ibz.be/en/themes/citizens-european-union/right-entry-and-residence",
+      "proof": "right to freely enter and stay on the territory",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Single Permit",
+      "who": "Non-EU nationals coming to work for more than 90 days",
+      "needs": [
+        "An employer based in Belgium applies",
+        "Approval by the competent Region and the Immigration Office"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://dofi.ibz.be/en/themas/onderdanen-van-derde-landen/werk/single-permit",
+      "proof": "must be a single permit holder",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Researchers (authorisation for researcher)",
+      "who": "Non-EU researchers with a hosting agreement with a recognised research organisation",
+      "needs": [
+        "A hosting agreement",
+        "The research organisation applies to the Region"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/travail/researchers",
+      "proof": "hosting agreement to a research organisation recognised in Belgium",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Professional card",
+      "who": "Non-EU/EEA freelancers, entrepreneurs and self-employed people",
+      "needs": [
+        "Choose the region where the business will be",
+        "File with the documents that region requires"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://verenigdearabischeemiraten.diplomatie.belgium.be/en/travel-belgium/visa-belgium/professional-card",
+      "proof": "A professional card (beroepskaart / carte professionnelle)",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Higher education (student residence)",
+      "who": "Non-EU students admitted to higher education",
+      "needs": [
+        "Admission to a recognised higher education institution",
+        "Meet the legal conditions; private schools are examined strictly"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://dofi.ibz.be/en/themes/third-country-nationals/study/higher-education",
+      "proof": "authorized to stay in Belgium as students",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Search year after higher studies",
+      "who": "Non-EU graduates who studied in Belgium",
+      "needs": [
+        "A higher education degree",
+        "Health insurance covering Belgium",
+        "Apply at least 15 days before the A card expires"
+      ],
+      "stay": "Up to 12 months",
+      "leads": null,
+      "url": "https://dofi.ibz.be/en/themes/third-country-nationals/study/search-year-after-higher-studies",
+      "proof": "look for work or set up a company",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Working Holiday Program",
+      "who": "Canadians aged 18 to 30 (this page covers the Canada programme)",
+      "needs": [
+        "Canadian citizen living in Canada",
+        "Aged 18 to 30",
+        "Insurance and sufficient funds"
+      ],
+      "stay": "Up to 1 year",
+      "leads": null,
+      "url": "https://canada.diplomatie.belgium.be/en/working-holiday-program-belgium",
+      "proof": "Working Holiday Program (WHP)",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Family members of Belgians and of foreigners legally living in Belgium",
+      "needs": [
+        "A qualifying family tie",
+        "Documents proving the conditions are met"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://dofi.ibz.be/en/themes/third-country-nationals/family-reunification",
+      "proof": "right to come and live with their family in Belgium",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection (asylum)",
+      "who": "People fleeing persecution or a risk of serious harm",
+      "needs": [
+        "Apply in person to the Immigration Office or border control"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://dofi.ibz.be/en/themes/international-protection/application-international-protection",
+      "proof": "the application will be registered",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Long-term resident status",
+      "who": "Non-EU nationals with 5 years of legal, uninterrupted residence",
+      "needs": [
+        "5 years of legal and uninterrupted residence",
+        "Valid residence or settlement permit",
+        "Sufficient means and health insurance"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://dofi.ibz.be/en/themes/third-country-nationals/long-term-resident/acquisition-long-term-resident-status-belgium",
+      "proof": "long-term resident status must be granted",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Declaration of acquisition of Belgian nationality",
+      "who": "Adults with an unlimited right of residence and 5 or 10 years in Belgium",
+      "needs": [
+        "Aged 18 or over with an unlimited right of residence",
+        "5 or 10 years of legal residence",
+        "Language and integration or participation conditions",
+        "A EUR 1000 fee"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://justice.belgium.be/en/themes_and_files/children_and_youth/citizenship/become_belgian/declaration_of_acquisition",
+      "proof": "Declaration of citizenship",
+      "status": "open"
+    }
+  ]
+}

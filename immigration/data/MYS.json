@@ -1,0 +1,146 @@
+{
+  "iso": "MYS",
+  "authority": {
+    "name": "Immigration Department of Malaysia",
+    "url": "https://www.imi.gov.my/index.php/en/"
+  },
+  "hosts": {
+    "mdec.my": "Malaysia Digital Economy Corporation, the government agency that runs DE Rantau",
+    "talentcorp.com.my": "TalentCorp, the government agency that runs the Residence Pass-Talent with the Home Ministry"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Employment Pass (EP)",
+      "who": "Expatriates hired by a Malaysian organisation",
+      "needs": [
+        "Employer applies; the Expatriate Committee or authority approves",
+        "Basic salary from RM5,000 a month (from 1 June 2026)"
+      ],
+      "stay": "Up to 10 years, depending on salary category",
+      "leads": null,
+      "url": "https://esd.imi.gov.my/portal/latest-news/announcement/announcement-266-ep-salary-policy-2026/",
+      "proof": "REVISED EMPLOYMENT PASS SALARY POLICY EFFECTIVE 1 JUNE 2026",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Residence Pass-Talent (RP-T)",
+      "who": "Highly skilled expatriates already working in Malaysia",
+      "needs": [
+        "3 consecutive years of work in Malaysia on an Employment Pass",
+        "Basic salary of RM15,000 a month",
+        "At least 2 years of income tax paid",
+        "A degree, diploma or professional certificate and 5 years' work"
+      ],
+      "stay": "Up to 10 years",
+      "leads": null,
+      "url": "https://www.talentcorp.com.my/our-initiatives/for-professionals/rpt/",
+      "proof": "Residence Pass-Talent (RP-T)",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "DE Rantau Nomad Pass",
+      "who": "Foreign digital nomads with employers or clients outside Malaysia",
+      "needs": [
+        "At least USD 36,000 a year for tech work (from December 2026)",
+        "At least USD 60,000 a year for other work",
+        "Contract or client contracts with 3 months of payment proof"
+      ],
+      "stay": "3 to 12 months, renewable up to 48 months in total",
+      "leads": "no",
+      "url": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+      "proof": "DE Rantau Pass FAQ Version 11.0",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student Pass",
+      "who": "Foreigners with an offer to study in Malaysia",
+      "needs": [
+        "An offer from an institution in Malaysia",
+        "Apply at Immigration or through Education Malaysia Global Services"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://rai.malaysia.gov.my/study",
+      "proof": "Step-By-Step to Get Your Student Pass",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Premium Visa Program (PVIP)",
+      "who": "Investors, entrepreneurs and foreign talent",
+      "needs": [
+        "Annual income of at least MYR 480,000",
+        "MYR 1 million fixed deposit in a Malaysian bank",
+        "Participant fee of MYR 200,000"
+      ],
+      "stay": "Up to 20 years",
+      "leads": null,
+      "url": "https://rai.malaysia.gov.my/enter",
+      "proof": "Premium Visa Program (PVIP)",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Malaysia My 2nd Home (MM2H)",
+      "who": "Retirees, high earners and qualified foreigners with their families",
+      "needs": [
+        "Fixed deposit of USD 32,000 to 1,000,000, by category",
+        "House purchase of RM600,000 to RM2,000,000"
+      ],
+      "stay": "5 to 20 years, by category",
+      "leads": null,
+      "url": "https://rai.malaysia.gov.my/enter",
+      "proof": "Malaysia My 2nd Home (MM2H)",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Long-Term Social Visit Pass (Spouse of Malaysian Citizen)",
+      "who": "Foreign husbands and wives of Malaysian citizens",
+      "needs": [
+        "Legal marriage to a Malaysian citizen"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://rai.malaysia.gov.my/live",
+      "proof": "Long-Term Social Visit Pass (Spouse of Malaysian Citizen)",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Entry Permit (Permanent Residence)",
+      "who": "Spouses and children of citizens, experts and others in listed categories",
+      "needs": [
+        "Fit one of the Entry Permit categories",
+        "Spouses: 3 years married (wives) or 5 years (husbands)",
+        "Spouses: 12 months on a Long-Term Social Visit Pass"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://rai.malaysia.gov.my/live",
+      "proof": "you must first obtain an Entry Permit",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation Citizenship (Article 19 of the Federal Constitution)",
+      "who": "Foreign nationals aged 21 and above",
+      "needs": [
+        "At least 12 years' residence in Malaysia",
+        "Good character",
+        "Good command of the Malay language",
+        "Two Malaysian sponsors who are not relatives"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.malaysia.gov.my/en/categories/personal-identification/kewarganegaraan/applying-for-malaysian-citizenship",
+      "proof": "Demonstrate a good command of the Malay language",
+      "status": "open",
+      "seen": "2026-12-27"
+    }
+  ]
+}

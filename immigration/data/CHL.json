@@ -1,0 +1,162 @@
+{
+  "iso": "CHL",
+  "authority": {
+    "name": "Servicio Nacional de Migraciones (National Migration Service)",
+    "url": "https://serviciomigraciones.cl/residencia-temporal/"
+  },
+  "hosts": {
+    "serviciomigraciones.cl": "Official site of Chile's National Migration Service; gob.cl services such as ChileAtiende refer to it"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Mercosur residence",
+      "who": "Citizens of Argentina, Bolivia, Brazil, Paraguay and Uruguay",
+      "needs": [
+        "Citizenship of one of those countries",
+        "Apply from outside Chile",
+        "Passport valid at least one year"
+      ],
+      "stay": "Up to 2 years",
+      "leads": null,
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/",
+      "proof": "principio de reciprocidad internacional",
+      "status": "open",
+      "local": "Residencia Temporal Mercosur: principio de reciprocidad internacional"
+    },
+    {
+      "type": "work",
+      "name": "Residence for paid work",
+      "who": "Foreigners with an employment contract, job offer or service contract in Chile",
+      "needs": [
+        "Contract with a Chile-based employer, or a formally accepted job offer"
+      ],
+      "stay": "Up to 2 years, renewable",
+      "leads": null,
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/actividades-remuneradas/",
+      "proof": "desarrollar actividades lícitas remuneradas",
+      "status": "open",
+      "local": "Residencia Temporal: actividades lícitas remuneradas"
+    },
+    {
+      "type": "work",
+      "name": "Seasonal work residence",
+      "who": "Foreigners coming for seasonal jobs for limited periods",
+      "needs": [
+        "Contract with a Chile-based employer registered for tax",
+        "Job offer is enough for some nationals with bilateral agreements"
+      ],
+      "stay": "Up to 5 years, at most 6 months in each calendar year",
+      "leads": "no",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/trabajadores-de-temporada/",
+      "proof": "permiso para trabajadores de temporada",
+      "status": "open",
+      "local": "Residencia Temporal: trabajadores de temporada"
+    },
+    {
+      "type": "study",
+      "name": "Student residence",
+      "who": "Foreigners studying at establishments recognised by the Chilean state",
+      "needs": [
+        "Enrolment or regular-student certificate",
+        "Apply from outside Chile",
+        "Passport valid at least one year"
+      ],
+      "stay": "Up to 2 years",
+      "leads": null,
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/estudiantes/",
+      "proof": "estudiar en establecimientos educacionales reconocidos por el Estado",
+      "status": "open",
+      "local": "Residencia Temporal: estudiantes"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Spouse, partner, parent or child of a Chilean or a permanent resident",
+      "needs": [
+        "Proof of the family tie",
+        "Children up to 24 only if studying, unless disabled"
+      ],
+      "stay": "Up to 2 years",
+      "leads": null,
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reunificacion-familiar/",
+      "proof": "reunificación familiar",
+      "status": "open",
+      "local": "Residencia Temporal: reunificación familiar"
+    },
+    {
+      "type": "retire",
+      "name": "Residence for retirees and people with their own income",
+      "who": "Retirees with a pension, or people with regular income from property or financial assets",
+      "needs": [
+        "Pension or regular income covering at least basic needs"
+      ],
+      "stay": "Up to 2 years",
+      "leads": null,
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/jubilados-y-rentistas/",
+      "proof": "rentas constantes derivadas de la explotación de bienes raíces",
+      "status": "open",
+      "local": "Residencia Temporal: jubilados y rentistas"
+    },
+    {
+      "type": "invest",
+      "name": "Investor residence",
+      "who": "Managers of foreign firms investing USD 500,000 or more, and staff of foreign-owned firms",
+      "needs": [
+        "Investment of at least USD 500,000 in goods or services, or",
+        "Management or specialist job in a foreign-controlled company"
+      ],
+      "stay": "Up to 2 years",
+      "leads": null,
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/inversionistas/",
+      "proof": "buscan invertir en Chile",
+      "status": "open",
+      "local": "Residencia Temporal: inversionistas y personal relacionado"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence",
+      "who": "Holders of temporary residence whose subcategory allows it",
+      "needs": [
+        "Current temporary residence in a qualifying subcategory",
+        "Apply up to 90 days before it expires"
+      ],
+      "stay": "Indefinite",
+      "leads": "yes",
+      "url": "https://serviciomigraciones.cl/residencia-definitiva/",
+      "proof": "para residir indefinidamente",
+      "status": "open",
+      "local": "Residencia Definitiva"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee status",
+      "who": "People persecuted or fleeing violence who fear for life, safety or freedom",
+      "needs": [
+        "Apply in person within 7 working days of entering Chile",
+        "Admissibility check, then a compulsory interview"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://serviciomigraciones.cl/refugio/",
+      "proof": "La solicitud de refugio es para personas que son perseguidas",
+      "status": "open",
+      "local": "Solicitud de refugio"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Permanent residents aged 18+ with 5 years in Chile, or 2 years with certain Chilean family ties",
+      "needs": [
+        "Valid Residencia Definitiva",
+        "5 years of residence, or 2 with Chilean family ties"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.chileatiende.gob.cl/fichas/3811-solicitud-de-carta-de-nacionalizacion",
+      "proof": "Carta de Nacionalización",
+      "status": "open",
+      "local": "Carta de Nacionalización"
+    }
+  ]
+}

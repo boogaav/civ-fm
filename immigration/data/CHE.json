@@ -1,0 +1,157 @@
+{
+  "iso": "CHE",
+  "authority": {
+    "name": "State Secretariat for Migration (SEM)",
+    "url": "https://www.sem.admin.ch/en/working-in-switzerlan"
+  },
+  "hosts": {
+    "ch.ch": "Official portal of the Swiss federal, cantonal and communal authorities"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Free movement of persons for EU/EFTA citizens",
+      "who": "Citizens of EU and EFTA states",
+      "needs": [
+        "An employment contract, self-employment or sufficient means"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.sem.admin.ch/en/eu-efta-citizens-living-and-working-in-switzerland",
+      "proof": "EU/EFTA Citizens: Living and Working in Switzerland",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Work permit for non-EU/EFTA nationals",
+      "who": "Highly qualified managers, specialists and skilled professionals; numbers are limited",
+      "needs": [
+        "University degree and several years of experience as a rule",
+        "An employer applies and shows no Swiss or EU/EFTA candidate fits",
+        "Customary pay and conditions"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.sem.admin.ch/en/non-eu-efta-nationals",
+      "proof": "you may only do so if you are highly qualified",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Self-employment for non-EU/EFTA nationals",
+      "who": "Non-EU/EFTA nationals whose business will benefit the Swiss economy",
+      "needs": [
+        "A review of labour market conditions",
+        "Lasting positive impact on the Swiss labour market",
+        "Documents on finances and business operations"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.sem.admin.ch/en/faq-working",
+      "proof": "would like to work in Switzerland on a self-employed basis",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Job search after graduating from a Swiss university",
+      "who": "Non-EU/EFTA graduates of Swiss higher education institutions",
+      "needs": [
+        "A degree from a Swiss higher education institution"
+      ],
+      "stay": "6 months",
+      "leads": null,
+      "url": "https://www.sem.admin.ch/en/faq-working",
+      "proof": "have a six-month period from the end of their course",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence permit for studies",
+      "who": "Students admitted to a recognised educational institution",
+      "needs": [
+        "Proof of admission, study plan and CV",
+        "Sufficient means and accident and health insurance",
+        "Commitment to leave after studies (non-EU/EFTA)"
+      ],
+      "stay": "Length of studies, or 1 year renewable",
+      "leads": null,
+      "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/",
+      "proof": "proof of admission to a recognised educational institution",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Residence permit for retired persons",
+      "who": "Third-country nationals aged 55 or over with personal ties to Switzerland",
+      "needs": [
+        "Aged 55 or over",
+        "Personal relations with Switzerland",
+        "The required financial means"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.sem.admin.ch/en/faq-united-kingdom",
+      "proof": "want to spend my retirement in Switzerland",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Spouses, partners and children of Swiss citizens and foreign residents",
+      "needs": [
+        "A recognised marriage or registered partnership",
+        "Large enough accommodation",
+        "No dependence on social assistance"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/family-reunification/",
+      "proof": "How to bring family members to Switzerland",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum",
+      "who": "People persecuted for race, religion, nationality, political opinion or social group",
+      "needs": [
+        "Apply in Switzerland or at its border, not from abroad",
+        "Explain your reasons for fleeing, with evidence if possible"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/applying-for-asylum-in-switzerland/",
+      "proof": "Who can apply for asylum in Switzerland?",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "C permit (settlement permit)",
+      "who": "Foreign nationals settling in Switzerland; rules depend on nationality",
+      "needs": [
+        "Apply to the cantonal migration authority",
+        "Requirements depend on nationality, duration and purpose of stay"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.ch.ch/en/documents-and-register-extracts/permits-for-living-in-switzerland/",
+      "proof": "C permit (settlement permit)",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Ordinary naturalisation",
+      "who": "Holders of a C permit who have lived in Switzerland for ten years",
+      "needs": [
+        "10 years of residence",
+        "A C settlement permit",
+        "Successful integration",
+        "2 to 5 years in the canton and commune, depending on the canton"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.sem.admin.ch/en/ordinary-naturalisation",
+      "proof": "can submit an application for ordinary naturalisation",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "iso": "KOR",
+  "authority": {
+    "name": "Korea Immigration Service (Ministry of Justice)",
+    "url": "https://www.immigration.go.kr/immigration_eng/index.do"
+  },
+  "hosts": {
+    "korea.net": "Official website of the Republic of Korea, named as such in its page title",
+    "investkorea.org": "Invest KOREA, the government's investment promotion agency under KOTRA"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "E-7 (Specially Designated Activities)",
+      "who": "Foreigners hired for activities the Minister of Justice has designated",
+      "needs": [
+        "A contract with a public or private organisation in Korea",
+        "A job in a designated activity"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.hikorea.go.kr/info/InfoDatail.pt?locale=EN&CAT_SEQ=527&PARENT_ID=1278",
+      "proof": "Specially designated activities (E-7)",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "E-9 (Employment Permit System)",
+      "who": "Non-professional workers hired by small firms that cannot find Korean staff",
+      "needs": [
+        "Korean language test and a place on the jobseeker roster",
+        "A labour contract with an employer holding an employment permit"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.moel.go.kr/english/policy/international.do",
+      "proof": "Employment Permit System (E-9)",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "F-2 Top-Tier Visa",
+      "who": "Senior engineers in semiconductors, bio, batteries, displays and other advanced fields",
+      "needs": [
+        "Top global degree or career record, as listed on the page",
+        "Salary of 3 times GNI per capita (KRW 149,865,000 in 2025)",
+        "At 4 times GNI, education and experience conditions are waived"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.korea.net/NewsFocus/policies/view?articleId=269172",
+      "proof": "'Top-tier' visa system launched to attract superior global talent",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "D-10-1 Job Seeker Visa",
+      "who": "People seeking work or training in E-1 to E-7 professional fields",
+      "needs": [
+        "One of the following, within the last 3 years:",
+        "1+ year at a Fortune Global 500 company, or",
+        "a degree from a Times top-200 university, or",
+        "a Korean community college degree or higher"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761423&page=3",
+      "proof": "D-10-1 Job Seeker Visa",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "D-2 Student Visa (Full-time degree/Exchange program)",
+      "who": "Degree or exchange students studying for more than 90 days",
+      "needs": [
+        "A degree or exchange programme of more than 90 days",
+        "Apply in your own country or that of your home university"
+      ],
+      "stay": "As long as the studies on the admission certificate",
+      "leads": null,
+      "url": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761428&page=2",
+      "proof": "D-2 Student Visa (Full-time degree/Exchange program)",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "F-1-D Workation (Digital Nomad) Visa",
+      "who": "Remote employees or owners of foreign companies, with close family",
+      "needs": [
+        "Over 1 year employed by, or owning, a foreign company",
+        "Income of 1 to 2 times GNI per capita, by age and region (2026)",
+        "Medical insurance covering over KRW 100 million",
+        "Criminal record certificate"
+      ],
+      "stay": "1 year",
+      "leads": null,
+      "url": "https://www.mofa.go.kr/ph-en/brd/m_3277/view.do?seq=738705",
+      "proof": "Workation: Digital Nomad",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "D-8 (Corporate Investor Visa)",
+      "who": "Foreign investors and essential staff of foreign-invested or certified venture companies",
+      "needs": [
+        "KRW 100 million or more invested in a company you run, or",
+        "dispatch as an essential professional, or",
+        "founding a certified venture with intellectual property"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.investkorea.org/ik-en/cntnts/i-358/web.do",
+      "proof": "Corporate Investor Visa (D-8)",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "F-6 Marriage Migrant Visa",
+      "who": "Foreigners married to a Korean who will continue the marriage in Korea",
+      "needs": [
+        "A marriage valid in Korea",
+        "Invitation and guarantee from the Korean spouse",
+        "The inviter's proof of income and housing"
+      ],
+      "stay": "90 days on the entry visa",
+      "leads": null,
+      "url": "https://overseas.mofa.go.kr/us-seattle-en/brd/m_23042/view.do?seq=2",
+      "proof": "F-6 Marriage Migrant Visa",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "F-4 Overseas Korean Visa",
+      "who": "Former Korean nationals, and children or grandchildren of former nationals",
+      "needs": [
+        "Foreign nationality",
+        "You, a parent or a grandparent once held Korean nationality"
+      ],
+      "stay": "Up to 2 years per stay, on a 5-year multiple-entry visa",
+      "leads": null,
+      "url": "https://www.mofa.go.kr/us-en/brd/m_4502/view.do?seq=715891",
+      "proof": "Overseas Korean (F-4) Visa",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "General Naturalization (Resident of 5 Years)",
+      "who": "Adult permanent residents with more than 5 consecutive years in Korea",
+      "needs": [
+        "Permanent residency status",
+        "More than 5 consecutive years of address in Korea",
+        "Good conduct and ability to make a living",
+        "Basic Korean language, customs and culture"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.hikorea.go.kr/info/InfoDatail.pt?locale=EN&CAT_SEQ=200&PARENT_ID=148",
+      "proof": "General Naturalization (Resident of 5 Years)",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee Status Recognition",
+      "who": "Foreigners with a well-founded fear of persecution",
+      "needs": [
+        "Well-founded fear for race, religion, nationality, group or opinion",
+        "Apply in person, at a port of entry or an immigration office"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.hikorea.go.kr/info/InfoDatail.pt?locale=EN&CAT_SEQ=286&PARENT_ID=162",
+      "proof": "Refugee Recognition Application and Procedures",
+      "status": "open"
+    }
+  ]
+}

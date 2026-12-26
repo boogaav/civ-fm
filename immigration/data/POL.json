@@ -1,0 +1,184 @@
+{
+  "iso": "POL",
+  "authority": {
+    "name": "Office for Foreigners (Urząd do Spraw Cudzoziemców)",
+    "url": "https://www.gov.pl/web/udsc-en"
+  },
+  "hosts": {},
+  "routes": [
+    {
+      "type": "free",
+      "name": "Registration of residence of an EU citizen",
+      "who": "Citizens of other EU states and, under the same rules, EEA and Swiss citizens",
+      "needs": [
+        "Up to 3 months without formalities",
+        "Register to stay longer",
+        "Meet conditions, e.g. as employee or student"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/i-hold-the-citizenship-of-the-eu-no-li-is-ch-and-their-family-members/temporary-stay-90-days/registration-of-residence-of-an-eu-citizen/",
+      "proof": "registration of residence for an EU citizen",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Temporary residence and work permit (single permit)",
+      "who": "Non-EU nationals who intend to live and work in Poland",
+      "needs": [
+        "A job in Poland",
+        "Health insurance"
+      ],
+      "stay": "Over 3 months and up to 3 years",
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/work/single-permit/",
+      "proof": "intend to live and work in Poland",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Temporary residence permit for highly qualified work (EU Blue Card)",
+      "who": "Non-EU nationals in professions needing higher qualifications",
+      "needs": [
+        "Higher education or professional experience",
+        "Contract of at least 6 months",
+        "Required level of pay"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/work/blue-card/",
+      "proof": "in a profession requiring higher qualifications",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Temporary residence permit for graduates of Polish universities",
+      "who": "Non-EU graduates who want to look for work or start a business",
+      "needs": [
+        "Degree from a Polish university",
+        "Apply immediately after receiving the diploma"
+      ],
+      "stay": "9 months, once only",
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/graduate-or-scientist/permit-absolute/",
+      "proof": "for the purpose of job seeking or commencement of business activity",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Temporary residence permit for the purpose of studying",
+      "who": "Full-time students starting or continuing studies in Poland",
+      "needs": [
+        "Admission at an approved institution",
+        "Health insurance",
+        "Tuition paid, for paid studies"
+      ],
+      "stay": "First permit usually 15 months",
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/",
+      "proof": "temporary residence permit for the purpose of studying",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Temporary residence permit for conducting business activity",
+      "who": "Foreigners running a business in Poland that benefits the economy",
+      "needs": [
+        "Business meets income or employment conditions, or will",
+        "Stable and regular income",
+        "Health insurance"
+      ],
+      "stay": "Over 3 months and up to 3 years",
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/activity-business/",
+      "proof": "for the purpose of conducting business activity",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Temporary residence permit for the spouse of a Polish citizen",
+      "who": "Non-EU spouses of Polish citizens",
+      "needs": [
+        "Marriage recognised by Polish law",
+        "Marriage not contracted to get around the rules"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/staying-with-family/spouse-ob-rp/",
+      "proof": "marriage recognised by Polish law with a Polish citizen",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Permanent residence for people of Polish origin or with the Card of the Pole (Karta Polaka)",
+      "who": "People of Polish origin or holders of a valid Pole’s Card who want to settle",
+      "needs": [
+        "Valid Pole’s Card or Polish origin",
+        "Intention to settle permanently in Poland"
+      ],
+      "stay": "Permanent",
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permanent-residence-permit/",
+      "proof": "person of Polish origin",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection (restricted at the Belarus border)",
+      "who": "Applications can be temporarily restricted, as at the Belarus border",
+      "needs": [
+        "Apply to the Border Guard",
+        "Restriction applies only where and while it is in force"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.pl/web/udsc-en/restriction-of-the-right-to-make-an-application-for-international-protection",
+      "proof": "Restriction of the right to make an application for international protection",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence permit",
+      "who": "Non-EU nationals in categories set by law who intend to settle",
+      "needs": [
+        "Fit a category listed by law (e.g. spouse of a Pole)",
+        "Intention to settle in Poland"
+      ],
+      "stay": "Permanent",
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permanent-residence-permit/",
+      "proof": "foreigners who intend to settle in Poland",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permit for residence of a long-term EU resident",
+      "who": "Non-EU nationals with usually 5 years of legal, continuous residence",
+      "needs": [
+        "Usually 5 years of legal residence",
+        "Stable income and health insurance",
+        "Confirmed knowledge of Polish"
+      ],
+      "stay": "Indefinite",
+      "leads": null,
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-for-residence-of-a-long-term-eu-resident/",
+      "proof": "long-term EU resident",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Recognition as a Polish citizen",
+      "who": "Long-settled foreigners, applying to the voivode",
+      "needs": [
+        "Usually 3 years on a permanent or EU long-term permit",
+        "Steady income and a right to housing",
+        "Certified Polish at B1 or higher"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gov.pl/web/mswia-en/apply-to-be-recognised-as-a-polish-citizen",
+      "proof": "recognition as a Polish citizen",
+      "status": "open"
+    }
+  ]
+}

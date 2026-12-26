@@ -1,0 +1,180 @@
+{
+  "iso": "HUN",
+  "authority": {
+    "name": "National Directorate-General for Aliens Policing (NDGAP)",
+    "url": "https://oif.gov.hu/en/factsheets"
+  },
+  "hosts": {
+    "kormany.hu": "Official portal of the Government of Hungary"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "EEA registration certificate",
+      "who": "EU, EEA and Swiss citizens staying more than three months",
+      "needs": [
+        "Gainful activity, studies or sufficient resources"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://oif.gov.hu/egt-allampolgar-regisztracios-igazolas-2",
+      "proof": "EGT-állampolgár regisztrációs igazolás",
+      "status": "open",
+      "local": "EGT-állampolgár regisztrációs igazolás"
+    },
+    {
+      "type": "work",
+      "name": "Residence permit for Hungarian Card",
+      "who": "Third-country nationals in jobs requiring higher professional qualifications",
+      "needs": [
+        "Work contract or preliminary agreement for a qualified job",
+        "Certificate of the required higher education or qualification"
+      ],
+      "stay": "Up to 3 years, extendable by 3",
+      "leads": null,
+      "url": "https://oif.gov.hu/en/residence-permit-for-hungarian-card",
+      "proof": "Residence permit for Hungarian Card",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "EU Blue Card",
+      "who": "Third-country nationals in work needing a high level of professional qualification",
+      "needs": [
+        "Tertiary qualification or relevant high-level experience",
+        "A position requiring it"
+      ],
+      "stay": "Up to 4 years, extendable",
+      "leads": null,
+      "url": "https://oif.gov.hu/en/eu-blue-card",
+      "proof": "An EU Blue Card shall be granted to a third-country national",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Residence permit for guest workers",
+      "who": "Guest workers; no third country's nationals are currently eligible",
+      "needs": [
+        "Nationality listed by government decree (none at present)",
+        "A preferential employer or qualified temporary work agency"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://oif.gov.hu/en/residence-permit-for-guest-workers",
+      "proof": "there are no third countries whose nationals may be employed",
+      "status": "paused"
+    },
+    {
+      "type": "remote",
+      "name": "White Card (residency for digital nomads)",
+      "who": "Remote workers employed by, or owning, a company outside Hungary",
+      "needs": [
+        "Verified job or company share outside Hungary",
+        "No gainful activity or company share in Hungary"
+      ],
+      "stay": "Up to 1 year, extendable once for 1 year",
+      "leads": null,
+      "url": "https://oif.gov.hu/en/white-card---residency-for-digital-nomads",
+      "proof": "A White Card shall be granted to a third-country national",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence permit for the purpose of studies",
+      "who": "Third-country students at Hungarian schools or universities",
+      "needs": [
+        "Enrolment in full-time studies or a preparatory course",
+        "Language knowledge needed for the studies"
+      ],
+      "stay": "1 to 3 years, or the length of a shorter course",
+      "leads": null,
+      "url": "https://oif.gov.hu/en/residence-of-the-student-pupil",
+      "proof": "A residence permit for the purpose of studies may be issued",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Residence permit for guest investor",
+      "who": "Third-country nationals whose investment is in Hungary's economic interest",
+      "needs": [
+        "E.g. EUR 250,000 in real estate fund shares (2026)",
+        "Or a EUR 1,000,000 donation to a higher education institution",
+        "Entry with a guest investor visa or visa-free"
+      ],
+      "stay": "Up to 10 years, extendable by 10",
+      "leads": null,
+      "url": "https://oif.gov.hu/en/residence-permit-for-guest-investor",
+      "proof": "residence permit for guest investors may be granted",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Residence permit for the purpose of family reunification",
+      "who": "Family members of residents and of Hungarian citizens",
+      "needs": [
+        "Family tie with a qualifying sponsor"
+      ],
+      "stay": "Up to 3 to 10 years, depending on the sponsor",
+      "leads": null,
+      "url": "https://oif.gov.hu/en/residence-permit-for-the-purpose-of-family-reunification",
+      "proof": "residence permit for the purpose of family reunification may be granted",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum, starting at an embassy",
+      "who": "People who want to travel to Hungary to claim asylum",
+      "needs": [
+        "Statement of intent filed in person at a designated Hungarian embassy"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://oif.gov.hu/a-menedekjogi-kerelem-altalanos-szabalyoktol-eltero-atmeneti-szabalyozas-alapjan-torteno-benyujtasanak-feltetelei",
+      "proof": "A menedékjogi kérelem általános szabályoktól eltérő, átmeneti szabályozás alapján",
+      "status": "open",
+      "local": "A menedékjogi kérelem benyújtása"
+    },
+    {
+      "type": "permanent",
+      "name": "National residence card",
+      "who": "Holders of a residence permit with 3 years of uninterrupted legal stay",
+      "needs": [
+        "3 years of uninterrupted legal residence",
+        "Secured housing, subsistence and health cover"
+      ],
+      "stay": "Card up to 10 years, extendable",
+      "leads": null,
+      "url": "https://oif.gov.hu/en/national-residence-card",
+      "proof": "eligible to be granted a national residence card",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Simplified naturalization",
+      "who": "People with a Hungarian citizen ancestor or likely Hungarian origin",
+      "needs": [
+        "Ancestor who was Hungarian, or likely Hungarian origin",
+        "Knowledge of the Hungarian language"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://edinburgh.mfa.gov.hu/en/simplified-naturalisation",
+      "proof": "is likely to be of Hungarian origin",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Foreigners living in Hungary; shorter periods for some groups",
+      "needs": [
+        "8 years of residence unless a preferential rule applies",
+        "3 years for refugees and some family members"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://emberijogok.kormany.hu/the-acquisition-of-hungarian-nationality",
+      "proof": "may submit an application for naturalisation after eight years",
+      "status": "open"
+    }
+  ]
+}

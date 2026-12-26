@@ -1,0 +1,169 @@
+{
+  "iso": "ARE",
+  "authority": {
+    "name": "The Official Platform of the UAE Government",
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id"
+  },
+  "hosts": {
+    "u.ae": "The Official Platform of the UAE Government"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Standard work visa",
+      "who": "Foreigners hired by a UAE employer",
+      "needs": [
+        "A UAE employer",
+        "The employer applies for the visa"
+      ],
+      "stay": "2 years, renewable",
+      "leads": null,
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-working-in-the-uae",
+      "proof": "The employer must apply for the standard work visa",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Green visa (no sponsor)",
+      "who": "Skilled workers, freelancers, self-employed, investors and business partners",
+      "needs": [
+        "Fall in one of the eligible categories",
+        "No sponsor needed"
+      ],
+      "stay": "5 years, renewable",
+      "leads": null,
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Investor-visa/Green-visa",
+      "proof": "The Green visa is a type of long-term residence visa",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Golden visa: exceptional talent, students and others",
+      "who": "Scientists, doctors, creatives, executives, PhD holders, top students",
+      "needs": [
+        "Meet the conditions of one Golden visa category",
+        "Recommendation letters, experience or degrees, by category"
+      ],
+      "stay": "5 or 10 years, renewable",
+      "leads": null,
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+      "proof": "Those with exceptional talent or rare specialisations",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Golden visa: investors and entrepreneurs",
+      "who": "Public-fund or real-estate investors, and entrepreneurs",
+      "needs": [
+        "Investors: capital of at least AED 2 million",
+        "Or pay at least AED 250,000 a year in taxes",
+        "Entrepreneurs: innovative project and incubator or authority letter"
+      ],
+      "stay": "5 or 10 years, renewable",
+      "leads": null,
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+      "proof": "Minimum capital of AED 2 million",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Blue visa",
+      "who": "People with exceptional environmental and sustainability contributions",
+      "needs": [
+        "Apply to ICP or be nominated by a competent authority"
+      ],
+      "stay": "10 years",
+      "leads": null,
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/the-blue-visa",
+      "proof": "The Blue visa is a 10-year residence visa",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Jobseeker visit visa",
+      "who": "MOHRE skill levels 1-3, or recent graduates of top 500 universities",
+      "needs": [
+        "Bachelor's degree or equivalent",
+        "Financial guarantee",
+        "No host or sponsor needed"
+      ],
+      "stay": "60, 90 or 120 days",
+      "leads": "no",
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa",
+      "proof": "search for a job without requiring a host/sponsor",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Virtual work visa",
+      "who": "People living in the UAE while working for a company abroad",
+      "needs": [
+        "Salary of at least US$3,500 a month",
+        "Proof of work outside the UAE",
+        "Health insurance and medical fitness test"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae",
+      "proof": "Under a virtual work visa, a foreigner may live in the UAE",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student visa",
+      "who": "Students sponsored by a resident parent or an accredited university",
+      "needs": [
+        "University certificate stating length of study",
+        "A sponsor: parent or university"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-studying-in-the-uae",
+      "proof": "under the sponsorship of the accredited university",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family residence visa",
+      "who": "Spouses and children of residents, or family of UAE citizens",
+      "needs": [
+        "Sponsor salary of AED 4,000, or AED 3,000 plus accommodation",
+        "Medical fitness test from age 18"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members",
+      "proof": "The sponsor must have a minimum salary of AED 4,000",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Retirement visa",
+      "who": "Retirees aged 55+ with at least 15 years of work",
+      "needs": [
+        "AED 1 million property plus AED 1 million savings",
+        "Or yearly income of AED 180,000 (Dubai: AED 240,000)"
+      ],
+      "stay": "5 years",
+      "leads": null,
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-the-retired",
+      "proof": "Retired foreigners can apply for a long-term visa of 5 years",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Emirati nationality by nomination",
+      "who": "Investors, doctors, scientists, inventors and creatives who are nominated",
+      "needs": [
+        "Nomination by Rulers' Courts, Executive Councils or Cabinet",
+        "Category conditions, such as owning UAE property for investors",
+        "Oath of allegiance; original nationality may be kept"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://u.ae/en/information-and-services/Passport-and-travel/The-UAE-Passport/emirati-nationality",
+      "proof": "foreigners can be nominated for the UAE nationality",
+      "status": "open"
+    }
+  ]
+}

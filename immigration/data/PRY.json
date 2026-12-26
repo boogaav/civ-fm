@@ -1,0 +1,151 @@
+{
+  "iso": "PRY",
+  "authority": {
+    "name": "Dirección Nacional de Migraciones (National Migration Directorate)",
+    "url": "https://migraciones.gov.py/residencia-temporal/"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Mercosur temporary residence",
+      "who": "Nationals of countries that signed the Mercosur Residence Agreement",
+      "needs": [
+        "Birth certificate and civil status certificate",
+        "Police or criminal record certificates",
+        "Proof of entry to Paraguay"
+      ],
+      "stay": "2 years, no extension",
+      "leads": "yes",
+      "url": "https://migraciones.gov.py/residencia-temporaria-mercosur/",
+      "proof": "Residencia Temporaria para extranjeros de los países suscriptos",
+      "status": "open",
+      "local": "Residencia Temporaria MERCOSUR"
+    },
+    {
+      "type": "free",
+      "name": "Mercosur permanent residence",
+      "who": "Holders of Mercosur temporary residence, filing from 90 days before it expires",
+      "needs": [
+        "Current Mercosur temporary residence card",
+        "Valid ID or passport",
+        "Police certificate for foreigners",
+        "Proof of economic solvency"
+      ],
+      "stay": "Permanent; card renewed every 10 years",
+      "leads": "yes",
+      "url": "https://migraciones.gov.py/residencia-permanente-mercosur/",
+      "proof": "Residencia Permanente para extranjeros de los países suscriptos",
+      "status": "open",
+      "local": "Residencia Permanente MERCOSUR"
+    },
+    {
+      "type": "work",
+      "name": "Temporary residence",
+      "who": "Foreigners who want to live in Paraguay temporarily, the step before permanent residence",
+      "needs": [
+        "Valid ID or passport, and a visa where required",
+        "Proof of entry to Paraguay",
+        "Criminal record certificates, including Interpol"
+      ],
+      "stay": "Up to 2 years, extendable",
+      "leads": "yes",
+      "url": "https://migraciones.gov.py/residencia-temporal/",
+      "proof": "Residencia Temporal establecida por la Ley N° 6984/2022",
+      "status": "open",
+      "local": "Residencia Temporal, Ley N° 6984/2022"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence after temporary",
+      "who": "Holders of temporary residence under Law 6984/2022",
+      "needs": [
+        "Temporary residence",
+        "Proof of income or means to support yourself"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://migraciones.gov.py/residencia-permanente-para-el-cambio-de-categoria-de-residente-temporal/",
+      "proof": "Residencia Permanente para el cambio de categoría de residencia temporal",
+      "status": "open",
+      "local": "Residencia Permanente para el cambio de categoría"
+    },
+    {
+      "type": "invest",
+      "name": "Permanent residence for investors",
+      "who": "Foreign investors with a certificate from the Ministry of Industry and Commerce",
+      "needs": [
+        "Investor certificate processed through SUACE",
+        "Valid ID or passport and birth certificate",
+        "Criminal record certificates, including Interpol"
+      ],
+      "stay": "Permanent; card renewed every 10 years",
+      "leads": "yes",
+      "url": "https://migraciones.gov.py/residencia-permanente-para-inversionistas-extranjeros-suace/",
+      "proof": "inversionistas extranjeros bajo el Sistema Unificado",
+      "status": "open",
+      "local": "Residencia Permanente para Inversionistas Extranjeros"
+    },
+    {
+      "type": "invest",
+      "name": "Paraguay Investor Pass (Constancia de Inversionista Extranjero, Res. 283/2026)",
+      "who": "Foreigners investing from USD 70,000 to 200,000 by type of investment (2026)",
+      "needs": [
+        "Productive: USD 70,000, 5 formal jobs and a business plan",
+        "Financial or real estate: USD 200,000",
+        "Tourism: USD 150,000 and a business plan"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.mic.gov.py/paraguay-fortalece-la-atraccion-de-inversiones-extranjeras-con-el-nuevo-investor-pass/",
+      "proof": "nuevo marco normativo para la obtención de la Constancia de Inversionista",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Permanent residence for spouses and children of Paraguayans",
+      "who": "Spouses and children of Paraguayans (no temporary residence first)",
+      "needs": [
+        "Family tie with a Paraguayan"
+      ],
+      "stay": "Permanent",
+      "leads": "yes",
+      "url": "https://migraciones.gov.py/residencia-permanente-para-hijos-y-conyuges-de-paraguayos/",
+      "proof": "Residencia Permanente para Hijos y Cónyuges de Paraguayos",
+      "status": "open",
+      "local": "Residencia Permanente para Hijos y Cónyuges de Paraguayos, Ley N° 2193/2003"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee status",
+      "who": "People at the border or inside Paraguay who seek refugee protection",
+      "needs": [
+        "Apply in Paraguay, not at an embassy or consulate",
+        "Passport or ID, or an explanation why you have none",
+        "Personal interview"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www2.mre.gov.py/conare/index.php/solicitar-refugio",
+      "proof": "SOLICITAR REFUGIO",
+      "status": "open",
+      "local": "Solicitar refugio"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Adults with 3 years of permanent residence, a regular occupation and good conduct",
+      "needs": [
+        "3 years counted from the permanent admission decision",
+        "Paraguayan ID and permanent admission card",
+        "Proof of work, business, studies or profession",
+        "Petition filed with a lawyer"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.pj.gov.py/contenido/463-carta-de-naturalizacion/463",
+      "proof": "Carta de Naturalización",
+      "status": "open",
+      "local": "Carta de Naturalización"
+    }
+  ]
+}

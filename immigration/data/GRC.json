@@ -1,0 +1,154 @@
+{
+  "iso": "GRC",
+  "authority": {
+    "name": "Ministry of Migration and Asylum",
+    "url": "https://migration.gov.gr/en/"
+  },
+  "hosts": {
+    "mfa.gr": "Hellenic Republic Ministry of Foreign Affairs",
+    "studyingreece.edu.gr": "Study in Greece, the Greek state-endorsed body of the public universities"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Residence of EU citizens and family members",
+      "who": "EU, EEA and Swiss citizens and their family members",
+      "needs": [
+        "Valid ID card or passport for up to 3 months",
+        "Longer: work, study or sufficient funds and health insurance"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://migration.gov.gr/en/polites-ee-meli-oikogeneias/",
+      "proof": "Free movement and residence of EU citizens and family members",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Residence permit for dependent employment ('E.4')",
+      "who": "Third-country nationals with a national visa after an employer's request is approved",
+      "needs": [
+        "Employer's request approved",
+        "National visa",
+        "Full-time contract of at least one year"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Residence_permit_following_approval_of_an_invitation_for_dependent_employment_%E2%80%93_Initial_granting_(%E2%80%98E.4%E2%80%99)",
+      "proof": "Residence permit following approval of an invitation for dependent employment",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Residence permit for highly qualified employees ('E.1', EU Blue Card)",
+      "who": "Highly qualified workers whose employer's request has been approved",
+      "needs": [
+        "Employment approved by the Ministry of Migration and Asylum",
+        "National visa and valid travel document"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Residence_permit_for_highly_qualified_employees_(%E2%80%98E.1%E2%80%99)_following_approval_of_the_employer%E2%80%99s_request_%E2%80%93_Initial_granting",
+      "proof": "Residence permit for highly qualified employees",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Digital Nomad Visa",
+      "who": "Non-EU professionals who work remotely",
+      "needs": [
+        "Remote work",
+        "A digital nomad visa, then a residence permit"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.mfa.gr/en/services/working-in-greece-as-a-digital-nomad/",
+      "proof": "Digital Nomad Visa",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "invest",
+      "name": "Golden visa programme (investment in real property)",
+      "who": "Third-country nationals who invest in Greek real property",
+      "needs": [
+        "A qualifying property investment",
+        "Valid national visa, residence permit or visa-free entry"
+      ],
+      "stay": "5 years",
+      "leads": null,
+      "url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Golden_visa_programme_(investment_in_a_listed_real_property)_%E2%80%93_Initial_issuance",
+      "proof": "Golden visa programme (investment in a listed real property)",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student visa",
+      "who": "Non-EU students accepted by a Greek university",
+      "needs": [
+        "Official acceptance letter from a recognised university",
+        "Student visa from the Greek consulate"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://studyingreece.edu.gr/before-arrival/",
+      "proof": "a student visa is required for the non-EU citizens",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Residence permit for family members of a highly qualified permit holder ('E.1')",
+      "who": "Family members of an EU Blue Card holder",
+      "needs": [
+        "Proof of family relationship",
+        "National or uniform visa, visa-free entry or EU Blue Card permit"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Residence_permit_for_family_members_of_a_highly_qualified_residence_permit_holder_(%E2%80%98E.1%E2%80%99)_%E2%80%93_Initial_granting",
+      "proof": "family members of a highly qualified residence permit holder",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Naturalisation of expatriates residing abroad",
+      "who": "People of Greek origin living abroad",
+      "needs": [
+        "Greek origin",
+        "Apply at the Greek consulate where you live"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Naturalisation_of_expatriates_residing_abroad",
+      "proof": "Naturalisation of expatriates residing abroad",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Applying for Asylum",
+      "who": "People seeking international protection in Greece",
+      "needs": [
+        "An asylum application and interview"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://migration.gov.gr/en/gas/diadikasia-asyloy/",
+      "proof": "Applying for Asylum",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation (Greek citizenship)",
+      "who": "Foreigners with 7 years of legal residence; 3 years for some groups, such as EU nationals",
+      "needs": [
+        "7 years of legal, permanent residence in most cases",
+        "Proof of economic integration"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Multilingualization_of_Alien_Immigration",
+      "proof": "residing legally and permanently in Greece for seven (7) years",
+      "status": "open"
+    }
+  ]
+}

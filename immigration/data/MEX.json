@@ -1,0 +1,161 @@
+{
+  "iso": "MEX",
+  "authority": {
+    "name": "Instituto Nacional de Migración (National Migration Institute)",
+    "url": "https://www.gob.mx/inm"
+  },
+  "routes": [
+    {
+      "type": "family",
+      "name": "Temporary residence by family unity",
+      "who": "Relatives of a person living in Mexico who want temporary residence",
+      "needs": [
+        "Apply in person at a Mexican consulate",
+        "Proof of the family tie",
+        "Sponsor savings of 220 UMA days average balance over 12 months"
+      ],
+      "stay": "Up to 4 years",
+      "leads": null,
+      "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SRE-01-033",
+      "proof": "Visa de residente temporal",
+      "status": "open",
+      "local": "Visa de residente temporal: unidad familiar"
+    },
+    {
+      "type": "retire",
+      "name": "Temporary residence with income, pension or savings",
+      "who": "People who live on a pension, job income or savings and want temporary residence",
+      "needs": [
+        "Monthly income over 680 UMA days for 6 months, or",
+        "Average balance of 11,460 UMA days over 12 months"
+      ],
+      "stay": "Up to 4 years",
+      "leads": null,
+      "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SRE-01-033",
+      "proof": "ingresos mensuales libres de gravámenes mayores",
+      "status": "open",
+      "local": "Visa de residente temporal: solvencia económica"
+    },
+    {
+      "type": "invest",
+      "name": "Temporary residence for investors and property owners",
+      "who": "Investors in a Mexican company or assets, and owners of property in Mexico",
+      "needs": [
+        "Capital stake or business assets in Mexico above the UMA minimum, or",
+        "Property worth more than 91,710 UMA days"
+      ],
+      "stay": "Up to 4 years",
+      "leads": null,
+      "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SRE-01-033",
+      "proof": "Bienes inmuebles en territorio nacional",
+      "status": "open",
+      "local": "Visa de residente temporal: inversionista o bienes inmuebles"
+    },
+    {
+      "type": "work",
+      "name": "Visa by job offer",
+      "who": "Foreigners with a job offer from an employer registered with the Institute",
+      "needs": [
+        "Original job offer on letterhead",
+        "Employer's registration with the National Migration Institute"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=INM-03-011",
+      "proof": "Autorización de visa por oferta de empleo",
+      "status": "open",
+      "local": "Autorización de visa por oferta de empleo"
+    },
+    {
+      "type": "study",
+      "name": "Student residence",
+      "who": "Foreigners accepted by an institution of the National Education System",
+      "needs": [
+        "Acceptance letter",
+        "Income of 220 UMA days a month or 2,290 UMA days in savings"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SRE-01-034",
+      "proof": "Visa de residente temporal estudiante",
+      "status": "open",
+      "local": "Visa de residente temporal estudiante"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence visa",
+      "who": "Applicants from abroad with high savings, a large pension or family unity",
+      "needs": [
+        "Savings of 45,850 UMA days over 12 months, or",
+        "Pension of 1,140 UMA days a month for 6 months, or family tie"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SRE-01-038",
+      "proof": "Visa de residente permanente",
+      "status": "open",
+      "local": "Visa de residente permanente"
+    },
+    {
+      "type": "permanent",
+      "name": "From temporary to permanent residence",
+      "who": "Temporary residents after 4 years, or retirees and pensioners with income from abroad",
+      "needs": [
+        "4 consecutive years as temporary resident, or pension income, or points",
+        "Temporary resident card, form, passport and fee"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=INM-03-010-B",
+      "proof": "Cambio de residente temporal a residente permanente",
+      "status": "open",
+      "local": "Cambio de residente temporal a residente permanente"
+    },
+    {
+      "type": "family",
+      "name": "Permanent residence through family",
+      "who": "Visitors or temporary residents related to a Mexican or a foreign permanent resident",
+      "needs": [
+        "Proof of the family tie",
+        "ID of the Mexican or residence card of the permanent resident"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=INM-03-010-A",
+      "proof": "Cambio a residente permanente por vínculo familiar",
+      "status": "open",
+      "local": "Cambio a residente permanente por vínculo familiar"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee status",
+      "who": "People in Mexico who ask to be recognised as refugees",
+      "needs": [
+        "Apply to COMAR, in person",
+        "The procedure is free"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gob.mx/comar",
+      "proof": "solicitudes de reconocimiento de la condición de refugiado",
+      "status": "open",
+      "local": "Reconocimiento de la condición de refugiado"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Residents with temporary or permanent status, or married to a Mexican",
+      "needs": [
+        "Temporary or permanent resident status",
+        "Criminal record letters, federal and local",
+        "History and culture exam, and Spanish"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=SRE-02-011",
+      "proof": "Solicitud de cartas de naturalización",
+      "status": "open",
+      "local": "Carta de naturalización"
+    }
+  ]
+}

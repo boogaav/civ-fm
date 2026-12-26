@@ -1,0 +1,186 @@
+{
+  "iso": "FIN",
+  "authority": {
+    "name": "Finnish Immigration Service (Migri)",
+    "url": "https://migri.fi/en/home"
+  },
+  "hosts": {
+    "migri.fi": "Finnish Immigration Service, the government agency that decides residence permits and citizenship",
+    "infofinland.fi": "InfoFinland, the official multilingual public information service published by the City of Helsinki; migri.fi refuses automatic visits"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Nordic citizens",
+      "who": "Citizens of Sweden, Norway, Denmark and Iceland",
+      "needs": [
+        "No residence permit needed",
+        "Register if staying more than six months"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/nordic-citizens",
+      "proof": "you do not need to apply for a residence permit",
+      "status": "open"
+    },
+    {
+      "type": "free",
+      "name": "EU citizens (registration of right of residence)",
+      "who": "Citizens of EU countries, Switzerland and Liechtenstein",
+      "needs": [
+        "Valid ID card or passport",
+        "Register if staying over three months",
+        "Job, business, study place, family ties or funds"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/eu-citizens",
+      "proof": "you must register your right of residence",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Residence permit for an employed person",
+      "who": "Non-EU nationals who have found a job in Finland",
+      "needs": [
+        "A job in Finland before the permit is granted",
+        "Some jobs involve a labour market test"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/work-in-finland",
+      "proof": "Residence permit for an employed person",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Specialist residence permit (fast track)",
+      "who": "Specialists such as IT experts and graduates in jobs needing special skills",
+      "needs": [
+        "A specialist job in Finland",
+        "Fast-track processing takes at most two weeks"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/work-in-finland",
+      "proof": "If you come to Finland to work as a specialist",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Residence permit for job search",
+      "who": "Students without a job when they graduate",
+      "needs": [
+        "A Finnish student residence permit",
+        "Apply within five years of that permit expiring"
+      ],
+      "stay": "Up to 2 years",
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/study-in-finland",
+      "proof": "residence permit to look for a job or start a business",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student’s residence permit",
+      "who": "Non-EU students with a study place in Finland",
+      "needs": [
+        "A study place at an approved institution",
+        "Private medical insurance"
+      ],
+      "stay": "Usually the duration of studies",
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/study-in-finland",
+      "proof": "A student’s residence permit is usually granted",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Entrepreneur’s and start-up residence permits",
+      "who": "Entrepreneurs and founders of fast-growing start-ups who work in their company",
+      "needs": [
+        "Profitable business, or other income for a start-up",
+        "You work in the company yourself",
+        "Business Finland statement for the start-up permit",
+        "Apply before coming to Finland"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/entrepreneur-in-finland",
+      "proof": "you will need an entrepreneur’s residence permit",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Residence permit for a spouse",
+      "who": "Spouses and partners of people living in Finland",
+      "needs": [
+        "Marriage, registered partnership or qualifying cohabitation",
+        "Aged at least 21 (exception with a joint-custody child)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/residence-permit-for-a-spouse",
+      "proof": "Residence permit for a spouse",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Returnee’s residence permit (remigration)",
+      "who": "Former Finnish citizens and people with a Finnish-born parent or grandparent",
+      "needs": [
+        "Proof of Finnish ancestry or former citizenship"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/remigration-to-finland",
+      "proof": "If you have Finnish ancestry or a close connection",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum in Finland",
+      "who": "People with a justified fear of persecution",
+      "needs": [
+        "Apply inside Finland",
+        "The land border with Russia is closed"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/asylum-in-finland",
+      "proof": "You can only apply for asylum in Finland if you",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence permit",
+      "who": "Holders of a continuous (A) permit who meet one of the application paths",
+      "needs": [
+        "Usually 4 or 6 years on an A permit, or a Finnish higher degree",
+        "Language, work history or income conditions by path",
+        "Apply while in Finland"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/permanent-residence-permit",
+      "proof": "You can obtain a permanent residence permit in Finland",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Finnish citizenship by application",
+      "who": "Adults who have lived in Finland long enough",
+      "needs": [
+        "5 or 8 years of residence in most cases",
+        "Proven identity and no crimes",
+        "Satisfactory Finnish, Swedish or sign language",
+        "Account of income; limits on benefit use"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://infofinland.fi/en/settling-in-finland/finnish-citizenship/how-to-apply-for-finnish-citizenship",
+      "proof": "you can apply for Finnish citizenship",
+      "status": "open"
+    }
+  ]
+}

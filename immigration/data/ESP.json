@@ -1,0 +1,195 @@
+{
+  "iso": "ESP",
+  "authority": {
+    "name": "Ministry of Inclusion, Social Security and Migration",
+    "url": "https://www.inclusion.gob.es/web/migraciones"
+  },
+  "hosts": {
+    "boe.es": "Boletín Oficial del Estado, the official state gazette of Spain"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Registering your residence (EU citizens)",
+      "who": "EU citizens staying in Spain for more than 3 months",
+      "needs": [
+        "A valid passport or identity document",
+        "Apply in person within 3 months of entry",
+        "Documents for your case, such as work, study or means"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/obtencion-residencia/inscribirte-residente",
+      "proof": "registration in the Central Register of Non-nationals",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Residence for highly qualified professionals",
+      "who": "Highly qualified professionals, including EU Blue Card applicants",
+      "needs": [
+        "A company that needs you for highly qualified work",
+        "Higher education of 3 years or more, or equivalent experience"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074#a71",
+      "proof": "Autorización de residencia para profesionales altamente cualificados",
+      "status": "open",
+      "local": "Autorización de residencia para profesionales altamente cualificados"
+    },
+    {
+      "type": "work",
+      "name": "Work as an employee",
+      "who": "Foreigners hired by an employer in Spain",
+      "needs": [
+        "A signed employment contract",
+        "The job market situation allows the hire, unless exempt",
+        "Required qualification and no criminal record in Spain"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099#a7-6",
+      "proof": "autorización inicial de residencia temporal y trabajo por cuenta ajena",
+      "status": "open",
+      "local": "Residencia temporal y trabajo por cuenta ajena"
+    },
+    {
+      "type": "business",
+      "name": "Entrepreneur residence",
+      "who": "Foreigners starting or running a business as entrepreneurs",
+      "needs": [
+        "The general residence requirements",
+        "The legal requirements for the activity"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074#a69",
+      "proof": "Residencia para emprendedores",
+      "status": "open",
+      "local": "Residencia para emprendedores"
+    },
+    {
+      "type": "remote",
+      "name": "Digital Nomad Visa (international teleworking)",
+      "who": "People working remotely for companies outside Spain",
+      "needs": [
+        "Degree from a recognised school, or 3 years of experience",
+        "At least 3 months of work for the foreign company",
+        "Health insurance",
+        "Self-employed: at most 20% of work for Spanish clients"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.exteriores.gob.es/Consulados/londres/en/ServiciosConsulares/Paginas/Consular/Digital-Nomad-Visa.aspx",
+      "proof": "Digital Nomad Visa",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Non-lucrative residence",
+      "who": "People with enough means to live in Spain without working, such as retirees",
+      "needs": [
+        "Monthly means of 400% of IPREM, plus 100% per family member",
+        "Health insurance",
+        "No work or professional activity"
+      ],
+      "stay": "1 year",
+      "leads": null,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099#a6-3",
+      "proof": "situación de residencia temporal no lucrativa",
+      "status": "open",
+      "local": "Residencia temporal no lucrativa"
+    },
+    {
+      "type": "study",
+      "name": "Student stay",
+      "who": "Students admitted to recognised higher or post-compulsory secondary education",
+      "needs": [
+        "Admission to a recognised centre",
+        "Enrolment fees paid"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099#a5-4",
+      "proof": "autorización de estancia de larga duración por estudios",
+      "status": "open",
+      "local": "Estancia de larga duración por estudios"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Family members of foreigners residing in Spain",
+      "needs": [
+        "A qualifying family relationship",
+        "Sponsor has sufficient fixed and regular resources"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099#a6-9",
+      "proof": "Familiares reagrupables",
+      "status": "open",
+      "local": "Reagrupación familiar"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum and subsidiary protection",
+      "who": "Non-EU nationals and stateless people in Spain who need protection",
+      "needs": [
+        "An application made in Spanish territory"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242#a16",
+      "proof": "Derecho a solicitar protección internacional",
+      "status": "open",
+      "local": "Protección internacional"
+    },
+    {
+      "type": "permanent",
+      "name": "Long-term residence",
+      "who": "Foreigners with 5 years of continuous legal residence",
+      "needs": [
+        "5 years of legal and continuous residence",
+        "Absences within the permitted limits"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099#a1-95",
+      "proof": "autorización de residencia de larga duración nacional",
+      "status": "open",
+      "local": "Residencia de larga duración"
+    },
+    {
+      "type": "citizenship",
+      "name": "Nationality by residence",
+      "who": "Legal residents; shorter periods for some nationalities and family links",
+      "needs": [
+        "10 years; 2 for Ibero-American, Andorran, Philippine and some others",
+        "5 years for refugees",
+        "1 year if married to a Spaniard, or a parent or grandparent was originally Spanish",
+        "Residence legal, continuous and immediately before applying"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art22",
+      "proof": "Para la concesión de la nacionalidad por residencia",
+      "status": "open",
+      "local": "Nacionalidad por residencia"
+    },
+    {
+      "type": "invest",
+      "name": "Investor visa (golden visa)",
+      "who": "Closed: the investor visa was removed from the law on 3 April 2025",
+      "needs": [
+        "No new applications under this article"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074#a63",
+      "proof": "Visado de residencia para inversores",
+      "status": "closed",
+      "local": "Visado de residencia para inversores"
+    }
+  ]
+}

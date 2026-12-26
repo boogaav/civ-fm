@@ -1,0 +1,185 @@
+{
+  "iso": "FRA",
+  "authority": {
+    "name": "Service-Public.gouv.fr (official French administration)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N110?lang=en"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Long-term stay of a European in France",
+      "who": "Citizens of the EEA and Switzerland",
+      "needs": [
+        "A valid identity document or passport",
+        "Over 3 months: conditions such as working, studying or sufficient resources",
+        "No threat to public order"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35600/0?lang=en",
+      "proof": "a citizen of the European Economic Area or a Swiss",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Talent card (multi-year residence card)",
+      "who": "Skilled employees, EU Blue Card holders, researchers, founders, investors and others",
+      "needs": [
+        "A stay of at least 1 year",
+        "Conditions of one talent category",
+        "Skilled employee: at least EUR 39,582 gross a year",
+        "EU Blue Card: at least EUR 59,373 gross a year"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922?lang=en",
+      "proof": "Talent card: multi-year residence card of a foreigner",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Residence card \"employee\" or \"temporary worker\"",
+      "who": "Non-European nationals who have found a job in France",
+      "needs": [
+        "A job in France",
+        "A work authorisation",
+        "A VLS-TS employee visa for a first entry"
+      ],
+      "stay": "1 year, renewable",
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898?lang=en",
+      "proof": "a residence permit employee or temporary worker",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Residence card \"entrepreneur / liberal profession\"",
+      "who": "Foreigners running a commercial, craft, industrial or liberal activity",
+      "needs": [
+        "Economically viable main activity, registered",
+        "Activity provides sufficient livelihood",
+        "Matches your qualifications or experience"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35795?lang=en",
+      "proof": "residence card entrepreneur/liberal profession",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student long-stay visa (VLS-TS) or residence card",
+      "who": "Foreigners registered in higher education or initial training",
+      "needs": [
+        "Registration or pre-registration with an institution",
+        "Meet the resource requirements"
+      ],
+      "stay": "4 months to 1 year",
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en",
+      "proof": "Foreigners student in France: long-stay visa or residence permit",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Job search / company creation card or VLS-TS",
+      "who": "Non-European graduates of French institutions at master's level or equivalent",
+      "needs": [
+        "Degree obtained in the past 12 months",
+        "Student residence card or student mobility programme"
+      ],
+      "stay": "1 year, not renewable",
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en",
+      "proof": "job search or company creation",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Temporary residence card \"visitor\"",
+      "who": "Non-European inactive people, including pensioners, who will not work",
+      "needs": [
+        "Resources of at least EUR 18,023.34 net a year for one person",
+        "No work in France"
+      ],
+      "stay": "Up to 1 year, renewable",
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302?lang=en",
+      "proof": "temporary residence card visitor",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Non-European residents bringing a spouse and minor children",
+      "needs": [
+        "The sponsor holds a qualifying residence permit",
+        "Meet the conditions of the procedure"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=en",
+      "proof": "bring your spouse and minor children to France",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Residence card \"private and family life\"",
+      "who": "Non-European nationals with family ties in France",
+      "needs": [
+        "A qualifying family tie, such as marriage to a French national",
+        "Conditions depend on your visa or permit"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2209?lang=en",
+      "proof": "residence card private and family life",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum",
+      "who": "People seeking refugee status or protection",
+      "needs": [
+        "Tell border police, or register at the prefecture",
+        "The request then goes to Ofpra"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35534/0?lang=en",
+      "proof": "You want to apply for asylum",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Long-term resident card - EU",
+      "who": "Non-European nationals with 5 years of legal stay, or EU Blue Card holders",
+      "needs": [
+        "At least 5 years of regular, uninterrupted stay",
+        "Resources and health coverage",
+        "French at level B1 and a civic examination"
+      ],
+      "stay": "10 years, renewable",
+      "leads": "yes",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17359?lang=en",
+      "proof": "resident mention card long-term resident - UE",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "French naturalisation by decree",
+      "who": "Adult foreigners living in France",
+      "needs": [
+        "Aged 18 or over and living in France",
+        "Sufficient knowledge of French",
+        "Civic examination and prefecture interview",
+        "Professional integration"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213?lang=en",
+      "proof": "Naturalization by decree is a procedure",
+      "status": "open"
+    }
+  ]
+}

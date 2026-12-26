@@ -1,0 +1,183 @@
+{
+  "iso": "AUT",
+  "authority": {
+    "name": "Federal Government migration platform (migration.gv.at)",
+    "url": "https://www.migration.gv.at/en/types-of-immigration/"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Mobility of EU citizens and their family members within the EU",
+      "who": "EEA and Swiss citizens and their family members",
+      "needs": [
+        "Visa-free entry and residence for 3 months",
+        "Longer: a job, self-employment, study or enough means with health insurance"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/types-of-immigration/mobility-within-the-eu/",
+      "proof": "Mobility of EU citizens and their family members",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Red-White-Red Card for Very Highly Qualified Workers",
+      "who": "Highly qualified non-EU nationals with a job offer",
+      "needs": [
+        "At least 70 points",
+        "A job offer from an Austrian company"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/very-highly-qualified-workers/",
+      "proof": "Very Highly Qualified Workers",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Job seeker visa for very highly qualified workers",
+      "who": "Highly qualified non-EU nationals without an employer in Austria yet",
+      "needs": [
+        "At least 70 points",
+        "Apply in person at an Austrian representation"
+      ],
+      "stay": "Up to 6 months",
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/very-highly-qualified-workers/",
+      "proof": "apply for a job seeker visa",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Red-White-Red Card for Skilled Workers in Shortage Occupations",
+      "who": "Non-EU nationals trained in a shortage occupation",
+      "needs": [
+        "Completed training in a shortage occupation",
+        "A binding job offer at the legal minimum pay",
+        "At least 55 points"
+      ],
+      "stay": "24 months",
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/skilled-workers-in-shortage-occupations/",
+      "proof": "Skilled Workers in Shortage Occupations",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "EU Blue Card",
+      "who": "Degree holders (or experienced ICT specialists) with a binding job offer",
+      "needs": [
+        "3-year degree, or 3 years' experience for some ICT roles",
+        "A binding job offer matching your education",
+        "Gross annual pay of at least EUR 55,678 (2026)",
+        "Passes the labour market test"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/eubluecard/",
+      "proof": "granted an EU Blue Card",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Red-White-Red Card for start-up founders",
+      "who": "Non-EU nationals founding a company with an innovative product or technology",
+      "needs": [
+        "A business plan and controlling influence on management",
+        "At least EUR 30,000 capital with 50% equity share",
+        "At least 50 points"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/start-up-founders/",
+      "proof": "Red-White-Red Card for start-up founders",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence permit for students",
+      "who": "Non-EU students",
+      "needs": [
+        "Enough regular means of subsistence",
+        "Health insurance covering Austria"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/types-of-immigration/temporary-residence/",
+      "proof": "are for temporary, time-limited residence",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Family members of residents with qualifying titles and of people with protection",
+      "needs": [
+        "Spouses and partners aged 21 or over, children under 18",
+        "Meet the general requirements; some permits are under a quota"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/family-reunification/",
+      "proof": "Which residence title will be granted to family members",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Settlement Permit - Gainful employment excepted",
+      "who": "Pensioners and financially independent people who will not work in Austria",
+      "needs": [
+        "Regular income of EUR 2,616.78 a month for a single person (2026)",
+        "A place under the yearly quota",
+        "Health insurance and accommodation"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/other-forms-of-settlement/",
+      "proof": "settlement permit - gainful employment excepted",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum (refugee status and subsidiary protection)",
+      "who": "People at risk of persecution or serious harm in their country",
+      "needs": [
+        "An application for international protection",
+        "Case-by-case examination"
+      ],
+      "stay": "Refugees 3 years; subsidiary protection 1 year",
+      "leads": null,
+      "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/asyl-in-oesterreich/Seite.3210001",
+      "proof": "General information on asylum",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Long-term Resident - EU",
+      "who": "Non-EU nationals with 5 years of uninterrupted right of residence",
+      "needs": [
+        "5 years without interruption",
+        "General requirements",
+        "Module 2 of the Integration Agreement"
+      ],
+      "stay": "Card issued for 5 years",
+      "leads": "yes",
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/other-forms-of-settlement/",
+      "proof": "long-term resident – EU",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Austrian citizenship (naturalisation)",
+      "who": "Long-term residents of Austria",
+      "needs": [
+        "10 years' legal, continuous residence, 5 with a residence permit",
+        "No conviction or pending criminal action"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.migration.gv.at/en/living-and-working-in-austria/integration-and-citizenship/citizenship/",
+      "proof": "General requirements for naturalization",
+      "status": "open"
+    }
+  ]
+}

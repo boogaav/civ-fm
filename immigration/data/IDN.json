@@ -1,0 +1,165 @@
+{
+  "iso": "IDN",
+  "authority": {
+    "name": "Directorate General of Immigration",
+    "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Work visa (E23)",
+      "who": "Foreigners with a sponsor (employer) in Indonesia",
+      "needs": [
+        "Sponsor in Indonesia",
+        "Sponsor files the visa on evisa.imigrasi.go.id"
+      ],
+      "stay": "180 days, 1 year or 2 years, extendable",
+      "leads": null,
+      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E23",
+      "proof": "Dengan visa E23",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Investor visa (E28A)",
+      "who": "Foreign shareholders in an Indonesian company",
+      "needs": [
+        "Shares of at least Rp10 billion in the sponsoring company",
+        "Company registered with the Investment Ministry/BKPM",
+        "Sponsor"
+      ],
+      "stay": "1 or 2 years, extendable",
+      "leads": null,
+      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E28A",
+      "proof": "Bukti kepemilikan saham paling sedikit",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Golden Visa",
+      "who": "Investors and global talent who want to stay for years",
+      "needs": [
+        "An investment commitment; the amount depends on the category"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.imigrasi.go.id/wna/golden-visa-indonesia",
+      "proof": "Golden Visa Indonesia",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Remote Worker visa (E33G)",
+      "who": "People working from Indonesia for a company abroad",
+      "needs": [
+        "Income of at least US$60,000 a year, shown by bank account",
+        "Employment contract with a company set up outside Indonesia"
+      ],
+      "stay": "1 year, extendable",
+      "leads": null,
+      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G",
+      "proof": "penghasilan senilai paling sedikit US$60.000 per tahun",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Second Home visa (E33)",
+      "who": "Foreigners settling in Indonesia without a sponsor",
+      "needs": [
+        "US$130,000 in a state bank, or an apartment worth US$1,000,000",
+        "Guarantee shown within 90 days of the stay permit"
+      ],
+      "stay": "Up to 5 years, 10 in total",
+      "leads": null,
+      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33",
+      "proof": "ingin tinggal dan menetap di Indonesia tanpa memerlukan penjamin",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Senior Second Home visa (E33E)",
+      "who": "Foreigners aged 55 or older",
+      "needs": [
+        "US$50,000 in a state bank",
+        "Income or pension of at least US$3,000 a month"
+      ],
+      "stay": "Up to 5 years, 10 in total",
+      "leads": null,
+      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33E",
+      "proof": "orang asing berusia 55 tahun atau lebih",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "University study visa (E30B)",
+      "who": "Bachelor, master and doctoral students",
+      "needs": [
+        "Admission letter stating length of study",
+        "Guarantee from a sponsor (person or institution)"
+      ],
+      "stay": "1, 2 or 4 years, extendable",
+      "leads": null,
+      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E30B",
+      "proof": "jenjang sarjana, pascasarjana hingga doktoral",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Spouse of an Indonesian citizen (E31A)",
+      "who": "Husbands and wives of Indonesian citizens",
+      "needs": [
+        "Marriage certificate, recorded with the authorities",
+        "Sponsor"
+      ],
+      "stay": "1 or 2 years, extendable",
+      "leads": null,
+      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E31A",
+      "proof": "akta perkawinan yang telah diterjemahkan",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Global Citizen of Indonesia (former citizens and descendants)",
+      "who": "Former Indonesians, descendants to the 2nd degree, certain spouses and children",
+      "needs": [
+        "Proof of former citizenship or blood relationship",
+        "Own income of at least US$1,500 a month",
+        "Immigration guarantee for some categories"
+      ],
+      "stay": "Unlimited (permanent stay permit)",
+      "leads": "yes",
+      "url": "https://www.imigrasi.go.id/en/global-citizen-of-indonesia",
+      "proof": "Proof of own income of at least US$1,500 per month",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent Stay Permit (ITAP)",
+      "who": "Eligible limited-permit holders and certain family cases",
+      "needs": [
+        "Convert from a limited stay permit (ITAS) once conditions are met",
+        "Or direct grant for certain children and former citizens"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.imigrasi.go.id/wna/izin-tinggal-keimigrasian/izin-tinggal-tetap",
+      "proof": "Izin Tinggal Tetap (ITAP) adalah izin yang diberikan kepada Orang Asing tertentu",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Adults (18+ or married) with long residence",
+      "needs": [
+        "5 consecutive or 10 non-consecutive years of residence",
+        "Indonesian language, health, job or income",
+        "No dual citizenship; fee of Rp50 million"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://aceh.kemenkum.go.id/adm-hukum-umum/perseroan-perorangan",
+      "proof": "Pewarganegaraan / Naturalisasi",
+      "status": "open"
+    }
+  ]
+}

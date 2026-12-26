@@ -1,0 +1,191 @@
+{
+  "iso": "NZL",
+  "authority": {
+    "name": "Immigration New Zealand",
+    "url": "https://www.immigration.govt.nz/about-us/"
+  },
+  "routes": [
+    {
+      "type": "work",
+      "name": "Accredited Employer Work Visa",
+      "who": "People with a full-time job offer from an accredited New Zealand employer",
+      "needs": [
+        "A job offer of at least 30 hours a week from an accredited employer",
+        "Work experience or qualifications for the job",
+        "English for skill level 3 to 5 jobs"
+      ],
+      "stay": "Up to 5 years",
+      "leads": "yes",
+      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
+      "proof": "Accredited Employer Work Visa",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Skilled Migrant Category Resident Visa",
+      "who": "Skilled workers aged 55 or under with a job or offer from an accredited employer",
+      "needs": [
+        "Age 55 or younger",
+        "A job or job offer from an accredited employer",
+        "Qualify under one of the 3 pathways",
+        "English language ability"
+      ],
+      "stay": "Indefinite",
+      "leads": "yes",
+      "url": "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/",
+      "proof": "Skilled Migrant Category Resident Visa",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Straight to Residence Visa",
+      "who": "People aged 55 or under with a job or offer in a Green List Tier 1 role",
+      "needs": [
+        "Age 55 or younger",
+        "A Green List Tier 1 job with an accredited employer",
+        "English language ability"
+      ],
+      "stay": "Indefinite",
+      "leads": "yes",
+      "url": "https://www.immigration.govt.nz/visas/straight-to-residence-visa/",
+      "proof": "Straight to Residence Visa",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Fee Paying Student Visa",
+      "who": "International students with a place from an approved education provider",
+      "needs": [
+        "An offer of place from an approved provider",
+        "Money for tuition and living costs",
+        "Acceptable insurance"
+      ],
+      "stay": "Up to 4 years",
+      "leads": null,
+      "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+      "proof": "Fee Paying Student Visa",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Post-Study Work Visa",
+      "who": "People who recently finished an eligible qualification in New Zealand",
+      "needs": [
+        "A recent eligible New Zealand qualification",
+        "Apply within 3, 6 or 12 months after your student visa expires",
+        "NZD $5,000 to support yourself (2026)"
+      ],
+      "stay": "Up to 3 years (4 for Indian PhD graduates)",
+      "leads": "yes",
+      "url": "https://www.immigration.govt.nz/visas/post-study-work-visa/",
+      "proof": "Post-Study Work Visa",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Working holiday visas",
+      "who": "Young people, usually 18 to 30, from countries with a working holiday agreement",
+      "needs": [
+        "Citizenship of a country with an agreement",
+        "Age 18 to 30, or up to 35 for a few countries"
+      ],
+      "stay": "Generally up to 12 months",
+      "leads": null,
+      "url": "https://www.immigration.govt.nz/work/working-holiday-visas/who-can-apply-for-a-working-holiday-visa/",
+      "proof": "Who can apply for a working holiday visa",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Active Investor Plus Visa",
+      "who": "Investors with at least NZD $5 million to invest in New Zealand",
+      "needs": [
+        "NZD $5 million (Growth) or $10 million (Balanced) invested (2026)",
+        "Lawfully earned funds",
+        "Be a fit and proper person"
+      ],
+      "stay": "Indefinite",
+      "leads": "yes",
+      "url": "https://www.immigration.govt.nz/visas/active-investor-plus-visa/",
+      "proof": "Active Investor Plus Visa",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Business Investor Work Visa",
+      "who": "People aged 55 or under who will invest in and run an established business",
+      "needs": [
+        "NZD $1 million invested in an established business (2026)",
+        "NZD $500,000 to support yourself",
+        "Business experience and English"
+      ],
+      "stay": "Up to 4 years",
+      "leads": "yes",
+      "url": "https://www.immigration.govt.nz/visas/business-investor-work-visa/",
+      "proof": "Business Investor Work Visa",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Partner of a New Zealander Resident Visa",
+      "who": "Partners of New Zealand citizens or residents",
+      "needs": [
+        "A partner who is a New Zealand citizen or resident",
+        "Living together for at least 12 months",
+        "Your partner supports the application"
+      ],
+      "stay": "Indefinite",
+      "leads": "yes",
+      "url": "https://www.immigration.govt.nz/visas/partner-of-a-new-zealander-resident-visa/",
+      "proof": "Partner of a New Zealander Resident Visa",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Claiming refugee or protected person status",
+      "who": "People in New Zealand who fear returning to their own country",
+      "needs": [
+        "Be in New Zealand",
+        "A Confirmation of Claim form",
+        "A written statement and supporting evidence"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.immigration.govt.nz/live/refugees-and-asylum-seeker-information/claiming-refugee-or-protected-person-status/",
+      "proof": "Claiming refugee or protected person status",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "New Zealand citizenship by grant",
+      "who": "People with the right to live in New Zealand indefinitely who meet the presence rule",
+      "needs": [
+        "Living as a New Zealand resident for the last 5 years",
+        "1,350 days in the country over 5 years, 240 in each year",
+        "Plan to keep living there",
+        "Language and character requirements"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/requirements-for-nz-citizenship/presence-requirements/",
+      "proof": "Presence in NZ requirements",
+      "status": "open",
+      "seen": "2026-12-27"
+    },
+    {
+      "type": "ancestry",
+      "name": "Citizenship by descent",
+      "who": "People born overseas to a parent who is a New Zealand citizen by birth or grant",
+      "needs": [
+        "A parent who was not a citizen by descent only",
+        "Register your citizenship"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/types-of-citizenship-grant-birth-and-descent/",
+      "proof": "register as citizens by descent",
+      "status": "open",
+      "seen": "2026-12-27"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 Usage: python3 immigration/check.py [ISO3 ...] [--offline]     exit code 1 if anything must be fixed
 Results go to immigration/checked.json (one key per address), which the site shows next to each link.
 """
-import datetime, html, json, pathlib, re, sys, unicodedata, urllib.error, urllib.parse, urllib.request
+import collections, datetime, html, json, pathlib, re, shutil, subprocess, sys, tempfile, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = pathlib.Path(__file__).parent
@@ -50,20 +50,54 @@ def shape(iso, d):
     if len(d.get("routes", [])) < 3: bad.append("fewer than 3 routes")
     return bad
 
-def fetch(url):
+def lane(urls):
+    """One site, one page after another. After two failures in a row the rest of that site is left for a person."""
+    out, failed = {}, 0
+    for u in urls:
+        got = visit(u) if failed < 2 else ("retry", "")
+        if got[0] == "retry" and failed < 2:
+            time.sleep(3); got = visit(u)
+        failed = failed + 1 if got[0] == "retry" else 0
+        out[u] = ("blocked", "") if got[0] == "retry" else got
+    return out
+
+def fetch(urls):
+    """At most two visits at a time per site."""
+    sites = collections.defaultdict(list)
+    for u in urls: sites[urllib.parse.urlparse(u).hostname].append(u)
+    lanes = [s[i::2] for s in sites.values() for i in (0, 1) if s[i::2]]
+    pages = {}
+    for got in ThreadPoolExecutor(64).map(lane, lanes): pages.update(got)
+    return pages
+
+AGENT = "civ-fm-link-check/1.0 (+https://civ.fm)"
+
+def pdf(body):
+    """Text of a PDF through macOS PDFKit; on another system PDF routes show as missing."""
+    if not shutil.which("osascript"): return ""
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+        f.write(body); f.flush()
+        js = "ObjC.import('PDFKit');function run(a){return $.PDFDocument.alloc.initWithURL($.NSURL.fileURLWithPath(a[0])).string.js}"
+        return norm(subprocess.run(["osascript", "-l", "JavaScript", "-e", js, f.name], capture_output=True, text=True).stdout)
+
+def visit(url):
     try:
         u = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
-        req = urllib.request.Request(u, headers={"User-Agent": "civ-fm-link-check/1.0 (+https://civ.fm)", "Accept-Language": "en"})
-        with urllib.request.urlopen(req, timeout=40) as r:
+        req = urllib.request.Request(u, headers={"User-Agent": AGENT, "Accept-Language": "en"})
+        with urllib.request.urlopen(req, timeout=15) as r:
             body = r.read(6_000_000)
-            if r.headers.get_content_type() == "application/pdf": return "blocked", ""  # opens, but the text cannot be read here
-            page = text(body.decode(r.headers.get_content_charset() or "utf-8", "replace"))
+            page = pdf(body) if body[:5] == b"%PDF-" else text(body.decode(r.headers.get_content_charset() or "utf-8", "replace"))
             # an anti-robot page is not the page we asked for
-            return ("blocked", "") if re.search(r"radware page|just a moment\.\.\.|incapsula|captcha-delivery|request unsuccessful", page[:3000]) else ("ok", page)
+            return ("blocked", "") if re.search(r"radware page|just a moment\.\.\.|incapsula|captcha-delivery|request unsuccessful|request access|access denied", page[:3000]) else ("ok", page)
     except urllib.error.HTTPError as e:
-        return ("dead" if e.code in (404, 410) else "blocked"), ""
-    except Exception:
-        return "blocked", ""
+        return ("dead" if e.code in (404, 410) else "retry" if e.code == 429 or e.code >= 500 else "blocked"), ""
+    except urllib.error.URLError as e:
+        if "CERTIFICATE_VERIFY" not in str(e): return "retry", ""
+        # curl uses the computer's own list of authorities, which knows more of them; it still refuses a bad certificate
+        got = subprocess.run(["curl", "-sfL", "--max-time", "15", "-A", AGENT, "--", u], capture_output=True)
+        return ("blocked", "") if got.returncode else ("ok", pdf(got.stdout) if got.stdout[:5] == b"%PDF-" else text(got.stdout.decode("utf-8", "replace")))
+    except Exception:  # time-outs and dropped connections
+        return "retry", ""
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("-")]
@@ -73,18 +107,26 @@ def main():
     for iso, b in bad.items(): print(iso, *b, sep="\n   ")
     if "--offline" in sys.argv: return bool(bad)
     urls = sorted({r["url"] for d in data.values() for r in d["routes"]})
-    pages = dict(zip(urls, ThreadPoolExecutor(12).map(fetch, urls)))
+    pages = fetch(urls)
     # with a country list, print only, so that parallel runs do not overwrite each other's results
-    store = {}
+    store, saved = {}, HERE / "checked.json"
+    before = json.loads(saved.read_text()) if saved.exists() else {}
     today, count = datetime.date.today().isoformat(), {}
+    recent = (datetime.date.today() - datetime.timedelta(days=60)).isoformat()
     for iso, d in data.items():
         for r in d["routes"]:
             state, body = pages[r["url"]]
             if state == "ok" and norm(r["proof"]) not in body: state = "missing"
-            store[f"{iso}|{r['name']}"] = [state, today]
+            old = before.get(f"{iso}|{r['name']}", ["", "", ""])
+            # `seen`: a person opened the page in a browser on that day and compared every field
+            if state in ("blocked", "missing") and r.get("seen"): state, day = "seen", r["seen"]
+            # a site that is busy today keeps its last good check, with the date of that check
+            elif state == "blocked" and old[0] == "ok" and old[1] >= recent and old[2:] == [r["url"]]: state, day = "earlier", old[1]
+            else: day = today
+            store[f"{iso}|{r['name']}"] = ["ok" if state in ("seen", "earlier") else state, day, r["url"]]
             count[state] = count.get(state, 0) + 1
-            if state != "ok": print(f"{state:8}{iso} {r['name']}  {r['url']}")
-    if not args: (HERE / "checked.json").write_text(json.dumps(store, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
+            if state not in ("ok", "seen", "earlier"): print(f"{state:8}{iso} {r['name']}  {r['url']}")
+    if not args: saved.write_text(json.dumps(store, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
     print(len(data), "countries,", sum(len(d["routes"]) for d in data.values()), "routes:", count)
     return bool(bad) or "dead" in count
 

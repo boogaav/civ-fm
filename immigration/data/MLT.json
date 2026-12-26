@@ -1,0 +1,178 @@
+{
+  "iso": "MLT",
+  "authority": {
+    "name": "Identità, Expatriates Unit",
+    "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Registration Certificate & eResidence Document",
+      "who": "EU and EEA nationals living or working in Malta for more than three months",
+      "needs": [
+        "Register residence with Identità"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://identita.gov.mt/expatriates-unit-main-page/eu-nationals/registration-certificate-and-eresidence-document/",
+      "proof": "Registration Certificate & eResidence Document",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Single Permit",
+      "who": "Third-country nationals with a job offer from a company operating in Malta",
+      "needs": [
+        "Job offer from an employer registered with Jobsplus",
+        "The employer applies online"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/employment-related-permits/single-permit/who-is-eligible/",
+      "proof": "eligible to apply for a Single Permit",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Key Employee Initiative",
+      "who": "Third-country nationals offered a managerial or highly technical job",
+      "needs": [
+        "Job offer for a managerial or highly technical position",
+        "Relevant qualifications or adequate experience"
+      ],
+      "stay": "1 year, renewable for up to 3 years",
+      "leads": null,
+      "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/employment-related-permits/highly-qualified-individuals/key-employee-initiative/who-is-eligible/",
+      "proof": "Key Employee Initiative",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Nomad Residence Permit",
+      "who": "Non-EU adults who work remotely for foreign employers or clients",
+      "needs": [
+        "Gross yearly income of at least EUR 42,000 (2026)",
+        "Property rental or purchase agreement",
+        "Health insurance"
+      ],
+      "stay": "1 year, renewable",
+      "leads": null,
+      "url": "https://nomad.residencymalta.gov.mt/new-faqs/",
+      "proof": "a minimum gross yearly income of €42,000",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence permit for students",
+      "who": "Third-country nationals accepted to a full-time higher education course",
+      "needs": [
+        "Acceptance by a licensed institution",
+        "Recognised qualification at MQF level 5",
+        "Apply in person in Malta"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/non-employment-permits/study-research-trainees-volunteers-interns/",
+      "proof": "Study, Research, Trainees, Volunteers",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Malta Permanent Residence Programme (MPRP)",
+      "who": "Non-EU, non-EEA, non-Swiss nationals who invest to live in Malta",
+      "needs": [
+        "Buy or rent a qualifying property",
+        "Not from a sanctioned country"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://residencymalta.gov.mt/legal-framework-mprp-2/",
+      "proof": "Malta Permanent Residence Programme (MPRP)",
+      "status": "open"
+    },
+    {
+      "type": "retire",
+      "name": "Malta Retirement Programme",
+      "who": "EU, EEA, Swiss and non-EU pensioners not in employment",
+      "needs": [
+        "Pension as the regular source of income",
+        "Not in an employment relationship"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/economically-self-sufficient/",
+      "proof": "Malta Retirement Programme (MRP)",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Family Reunification",
+      "who": "Family members of third-country nationals living in Malta",
+      "needs": [
+        "Application under Subsidiary Legislation 217.06 (Form G.01)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/non-employment-permits/family-member/family-reunification/",
+      "proof": "Family Reunification",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee and Subsidiary Protection",
+      "who": "People granted protection status by the International Protection Agency",
+      "needs": [
+        "Protection status from the International Protection Agency",
+        "Form I submitted in person to Identità"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/international-and-other-types-of-protection/refugee-and-subsidiary-protection/",
+      "proof": "The granting of Refugee and Subsidiary Protection status",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Long-term residence permit",
+      "who": "Third-country nationals with five years of continuous legal residence",
+      "needs": [
+        "5 years continuous legal residence",
+        "Stable and regular financial resources"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/long-term/",
+      "proof": "long-term residence permit in Malta",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Citizenship by Descent",
+      "who": "People born abroad with a Maltese parent, grandparent or further ancestor",
+      "needs": [
+        "Proof of an unbroken line of descent",
+        "Form K with birth and marriage certificates"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://komunita.gov.mt/citizenship-by-registration/citizenship-by-descent/",
+      "proof": "Citizenship by descent is acquired through registration",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation on the Basis of Residence",
+      "who": "Adult foreigners or stateless people with long residence in Malta",
+      "needs": [
+        "12 months residence immediately before applying",
+        "4 years in total during the 6 years before that",
+        "Knowledge of Maltese or English and good character"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://komunita.gov.mt/naturalisation-on-the-basis-of-residence/",
+      "proof": "Naturalisation on the Basis of Residence",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "iso": "ISL",
+  "authority": {
+    "name": "Directorate of Immigration (Útlendingastofnun)",
+    "url": "https://island.is/en/o/directorate-of-immigration"
+  },
+  "hosts": {
+    "island.is": "Ísland.is, the Government of Iceland's official digital service portal, which hosts the Directorate of Immigration",
+    "skra.is": "Registers Iceland (Þjóðskrá), the government agency that keeps the national register"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "I am a Nordic national",
+      "who": "Nationals of Denmark, Finland, Norway and Sweden",
+      "needs": [
+        "Nordic nationality",
+        "Rules differ for stays under and over 6 months"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.skra.is/english/people/change-of-address/moving-to-iceland/i-am-a-nordic-national/",
+      "proof": "I am a Nordic national",
+      "status": "open"
+    },
+    {
+      "type": "free",
+      "name": "Registration of EEA/EFTA citizens at Registers Iceland",
+      "who": "Citizens of EEA/EFTA states and Switzerland",
+      "needs": [
+        "Register if staying longer than three months"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://island.is/en/registration-of-eea-efta-foreign-nationals",
+      "proof": "must register with Registers Iceland",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Residence permit based on work",
+      "who": "People with a job offer on the Icelandic labour market",
+      "needs": [
+        "Job offer in Iceland",
+        "Work permit",
+        "Means of support: 259,951 ISK a month (current page)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://island.is/en/permit-based-on-work",
+      "proof": "received a job offer on the Icelandic labour market",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Residence permit for work requiring expert knowledge",
+      "who": "Specialists with university, artistic, industrial or technical training",
+      "needs": [
+        "Employment agreement for an expert job",
+        "Recognised specialist education",
+        "Search for staff in Iceland and the EEA first"
+      ],
+      "stay": "Usually 1 year, up to 4 years",
+      "leads": "yes",
+      "url": "https://island.is/en/apply-for-a-work-permit/expert-knowledge",
+      "proof": "performing it to have a certain level of expertise",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Long-term visa for teleworkers",
+      "who": "Non-EEA nationals exempt from visa requirements who work for a foreign company",
+      "needs": [
+        "Permanent employment with a foreign company",
+        "Proof of income",
+        "Health insurance"
+      ],
+      "stay": "Up to 6 months",
+      "leads": "no",
+      "url": "https://www.government.is/news/article/2020-10-27--Foreign-experts-can-work-remotely-in-Iceland/",
+      "proof": "long-term visa in Iceland for teleworkers",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Residence permit for Working Holiday / Youth Mobility",
+      "who": "Young people from Andorra, the United Kingdom, Chile, Japan and Canada",
+      "needs": [
+        "Citizenship of an agreement country",
+        "A place within the yearly limit (Chile is full for 2026 and 2027)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://island.is/en/permit-for-working-holiday",
+      "proof": "Working Holiday / Youth Mobility",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence permit for students",
+      "who": "People admitted to full-time university or other recognised studies",
+      "needs": [
+        "Admission to a recognised programme",
+        "Means of support and health insurance",
+        "Criminal record certificate",
+        "Apply by 1 May (autumn) or 1 October (spring)"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://island.is/en/residence-permit-students",
+      "proof": "Residence permits for students are granted for",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Residence permit for spouse",
+      "who": "Married or cohabiting partners of people with a right to reside in Iceland",
+      "needs": [
+        "Marriage or cohabitation",
+        "Means of support",
+        "Health insurance and criminal record certificate"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://island.is/en/residence-permit-for-spouse",
+      "proof": "Residence permit for spouse",
+      "status": "open"
+    },
+    {
+      "type": "ancestry",
+      "name": "Residence permit based on special ties to Iceland",
+      "who": "Exceptional cases, weighing family ties and earlier stays in Iceland",
+      "needs": [
+        "Special ties to Iceland",
+        "Granted only in exceptional cases"
+      ],
+      "stay": "Up to 1 year, renewable",
+      "leads": "yes",
+      "url": "https://island.is/en/permit-based-on-special-ties",
+      "proof": "only granted in exceptional cases",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection",
+      "who": "People with reason to fear persecution, and stateless people",
+      "needs": [
+        "Be in Iceland or at its border",
+        "Apply in person"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://island.is/en/international-protection-rights-and-applications",
+      "proof": "have the right to international protection",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence permit",
+      "who": "Holders of a residence permit that counts towards permanent residence",
+      "needs": [
+        "A valid permit that can lead to permanent residence",
+        "Meet the requirements for renewing it"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://island.is/en/permanent-residence-permit/requirements",
+      "proof": "To be granted a permanent residence permit",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Application for Icelandic citizenship",
+      "who": "Residents; usually after 7 years of legal domicile (less for some)",
+      "needs": [
+        "7 years of continuous residence (4 for Nordic citizens)",
+        "Permanent residence, or exemption from needing a permit",
+        "Passed Icelandic language test"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://island.is/en/electronic-application-for-icelandic-citizenship/when-can-I-apply",
+      "proof": "You can apply for Icelandic citizenship when",
+      "status": "open"
+    }
+  ]
+}

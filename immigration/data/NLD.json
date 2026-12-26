@@ -1,0 +1,190 @@
+{
+  "iso": "NLD",
+  "authority": {
+    "name": "Immigration and Naturalisation Service (IND)",
+    "url": "https://ind.nl/en/residence-permits"
+  },
+  "hosts": {
+    "ind.nl": "Immigration and Naturalisation Service of the Dutch government"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Staying in the Netherlands as an EU, EEA or Swiss citizen",
+      "who": "EU, EEA and Swiss nationals",
+      "needs": [
+        "A valid passport or ID card",
+        "Over 3 months: extra requirements, such as being economically active"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/eu-eea-or-swiss-citizens/staying-in-the-netherlands-as-an-eu-eea-or-swiss-citizen",
+      "proof": "You do not need a residence permit to live",
+      "status": "open"
+    },
+    {
+      "type": "talent",
+      "name": "Highly skilled migrant",
+      "who": "Employees of an IND-recognised sponsor who meet the salary requirement",
+      "needs": [
+        "An employment contract with a recognised sponsor",
+        "Salary that meets the income requirement and market rate"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "proof": "highly skilled migrant, you need a residence permit",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Single permit (GVVA)",
+      "who": "Non-EU nationals in paid employment",
+      "needs": [
+        "Employer first looked for candidates in the Netherlands and EU/EEA",
+        "A normal salary under the collective labour agreement",
+        "Employer arranges suitable housing"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/work/single-permit-gvva",
+      "proof": "The single permit combines the residence permit and the work permit",
+      "status": "open"
+    },
+    {
+      "type": "jobseeker",
+      "name": "Residence permit for orientation year",
+      "who": "Recent graduates and researchers who want to look for work",
+      "needs": [
+        "Qualifying degree, doctorate or research in the past 3 years",
+        "Meet the general requirements"
+      ],
+      "stay": "1 year",
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+      "proof": "Residence permit for orientation year",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Start-up",
+      "who": "Founders of an innovative business working with a facilitator",
+      "needs": [
+        "A signed contract with a reliable facilitator",
+        "An innovative product or service",
+        "An active role and a step-by-step plan"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/work/start-up",
+      "proof": "You want to start an innovative business",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Residence permit self-employed person",
+      "who": "Entrepreneurs and artists; US and Japanese nationals can use trade treaties",
+      "needs": [
+        "Work of essential interest to the Dutch economy or culture",
+        "Registration with the Chamber of Commerce",
+        "Income requirement shown in a business plan",
+        "Treaty route: usually at least EUR 4,500 investment"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+      "proof": "Residence permit self-employed person",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Student residence permit for university or higher professional education",
+      "who": "Students at a university or institute of higher professional education",
+      "needs": [
+        "Registration in an accredited full-time programme",
+        "The institution is an IND-recognised sponsor",
+        "Meet the income requirements",
+        "At least 50% of credits each year"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+      "proof": "Student residence permit for university or higher professional education",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Residence permit Working Holiday",
+      "who": "People aged 18 to 30 from a list of countries",
+      "needs": [
+        "Nationality of a participating country",
+        "Aged 18 to 30",
+        "A free place where the country has a yearly maximum"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday",
+      "proof": "Working Holiday (WHP or WHS) is a cultural exchange programme",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Residence permit for partner",
+      "who": "Partners of people living in the Netherlands; marriage is not required",
+      "needs": [
+        "A relationship with the sponsor",
+        "Requirements depend on both partners' situation"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner",
+      "proof": "Residence permit for partner",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "Asylum residence permit",
+      "who": "Refugees and people at risk of serious harm",
+      "needs": [
+        "Refugee under the Geneva Convention or need of subsidiary protection",
+        "Different procedure for applications made before 12 June 2026"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/residence-permits/asylum/apply-for-asylum-in-the-netherlands",
+      "proof": "asylum residence permit because you need protection",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence permit",
+      "who": "People with 5 consecutive years on a Dutch residence permit",
+      "needs": [
+        "At least 5 consecutive years with a valid permit (some exceptions)",
+        "Main residence in the Netherlands throughout",
+        "Permits always extended on time"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://ind.nl/en/replace-extend-renew-and-change/permanent-residency/permanent-residence-permit",
+      "proof": "You want to apply for a permanent residence permit",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Becoming a Dutch national through naturalisation",
+      "who": "Residents with 5 years on a valid permit",
+      "needs": [
+        "5 consecutive years with a valid permit (some exceptions)",
+        "Civic integration exam at A2 or higher",
+        "No danger to public order",
+        "Renounce your current nationality, unless exempt"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+      "proof": "Becoming a Dutch national through naturalisation",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "iso": "ARG",
+  "authority": {
+    "name": "Dirección Nacional de Migraciones (National Migration Directorate)",
+    "url": "https://www.argentina.gob.ar/migraciones/residencias"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "Mercosur residence",
+      "who": "Native nationals of Mercosur and associated states, or naturalised there for at least 5 years",
+      "needs": [
+        "Passport or Mercosur travel document",
+        "Argentine and home-country criminal record certificates"
+      ],
+      "stay": "2 years, renewable",
+      "leads": "yes",
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-por-nacionalidad-mercosur",
+      "proof": "residencia temporaria por nacionalidad",
+      "status": "open",
+      "local": "Residencia temporaria por nacionalidad Mercosur"
+    },
+    {
+      "type": "work",
+      "name": "Residence for work",
+      "who": "Foreigners hired as employees by an employer in Argentina",
+      "needs": [
+        "Signed pre-employment contract",
+        "Employer registered with ARCA and as a requirer of foreigners"
+      ],
+      "stay": "1 year, renewable",
+      "leads": "yes",
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-trabajador-migrante",
+      "proof": "residencia temporaria como trabajador migrante",
+      "status": "open",
+      "local": "Residencia temporaria como trabajador migrante"
+    },
+    {
+      "type": "talent",
+      "name": "Residence for scientists and specialists",
+      "who": "Scientists, researchers, technicians and advisers contracted by public or private bodies",
+      "needs": [
+        "Contract stating tasks and term",
+        "Contracting body registered in RENURE"
+      ],
+      "stay": "1 year, renewable",
+      "leads": "yes",
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-cientifico-yo-personal-especializado-yo-personal-de",
+      "proof": "actividades científicas, técnicas, de investigación o asesoría",
+      "status": "open",
+      "local": "Residencia temporaria como científico o personal especializado"
+    },
+    {
+      "type": "remote",
+      "name": "Digital nomad",
+      "who": "Visa-exempt nationals working remotely for people or companies abroad",
+      "needs": [
+        "Nationality that needs no tourist visa",
+        "Proof of the remote activity, such as contract or pay receipts"
+      ],
+      "stay": "Up to 180 days, renewable",
+      "leads": null,
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+      "proof": "residencia transitoria como nómada digital",
+      "status": "open",
+      "local": "Residencia transitoria como nómada digital"
+    },
+    {
+      "type": "study",
+      "name": "Student residence",
+      "who": "Regular students at recognised secondary, tertiary or university programmes",
+      "needs": [
+        "Electronic enrolment certificate from a registered institution"
+      ],
+      "stay": "1 year, renewable",
+      "leads": null,
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-estudiante",
+      "proof": "residencia temporaria como estudiante",
+      "status": "open",
+      "local": "Residencia temporaria como estudiante"
+    },
+    {
+      "type": "invest",
+      "name": "Investor residence",
+      "who": "Foreigners investing their own assets in a productive, commercial or service activity",
+      "needs": [
+        "Documents of the investment project or completed investment",
+        "Bank proof of enough funds"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-inversionista",
+      "proof": "residencia temporaria como inversionista",
+      "status": "open",
+      "local": "Residencia temporaria como inversionista"
+    },
+    {
+      "type": "retire",
+      "name": "Residence with your own income",
+      "who": "Foreigners living on their own funds or lawful income from abroad",
+      "needs": [
+        "Income of at least 5 minimum wages",
+        "Passport and criminal record certificates"
+      ],
+      "stay": "1 year, renewable",
+      "leads": "yes",
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-rentista",
+      "proof": "residencia temporaria como rentista",
+      "status": "open",
+      "local": "Residencia temporaria como rentista"
+    },
+    {
+      "type": "retire",
+      "name": "Pensioner residence",
+      "who": "Holders of a regular pension from a government, international body or company abroad",
+      "needs": [
+        "Pension of at least 5 minimum wages",
+        "Certificate from the paying body"
+      ],
+      "stay": "1 year, renewable",
+      "leads": "yes",
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-pensionado",
+      "proof": "residencia temporaria como pensionado",
+      "status": "open",
+      "local": "Residencia temporaria como pensionado"
+    },
+    {
+      "type": "family",
+      "name": "Family reunification",
+      "who": "Spouse, parent or child of an Argentine or of a resident",
+      "needs": [
+        "Legalised birth or marriage certificate",
+        "Passport and criminal record certificate"
+      ],
+      "stay": "As the sponsor's; up to 3 years if Argentine or permanent",
+      "leads": "yes",
+      "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-por-reunificacion-familiar",
+      "proof": "residencia temporaria por reunificación familiar",
+      "status": "open",
+      "local": "Residencia temporaria por reunificación familiar"
+    },
+    {
+      "type": "permanent",
+      "name": "Permanent residence",
+      "who": "Children of Argentines, and temporary residents after 2 (Mercosur) or 3 years",
+      "needs": [
+        "2 or 3 years of temporary residence, or an Argentine parent",
+        "Enough means to live on",
+        "At least half of the permit period spent in Argentina"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.argentina.gob.ar/servicio/radicaciones-residencia-permanente",
+      "proof": "Residencia permanente para hijos de argentinos",
+      "status": "open",
+      "local": "Residencia permanente"
+    },
+    {
+      "type": "protection",
+      "name": "Refugee status",
+      "who": "People who left their country for fear of persecution or threats to their life",
+      "needs": [
+        "Fear of persecution or threat to life in the home country"
+      ],
+      "stay": null,
+      "leads": "yes",
+      "url": "https://www.argentina.gob.ar/migraciones/comision-nacional-para-los-refugiados/preguntas-frecuentes-conare",
+      "proof": "El reconocimiento de la condición de refugiado",
+      "status": "open",
+      "local": "Reconocimiento de la condición de refugiado"
+    },
+    {
+      "type": "citizenship",
+      "name": "Naturalisation",
+      "who": "Adults with 2 years of continuous legal residence before applying",
+      "needs": [
+        "Age 18 or over",
+        "2 years of legal residence without leaving the country",
+        "Declare the wish to be a citizen before Migraciones"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion",
+      "proof": "Son ciudadanos por naturalización",
+      "status": "open",
+      "local": "Ciudadanía por naturalización, Ley 346"
+    },
+    {
+      "type": "citizenship",
+      "name": "Citizenship by investment",
+      "who": "Investors; the government said applications would be received from Q4 2026",
+      "needs": [
+        "USD 350,000 contribution or USD 800,000 bond (2026)",
+        "Due diligence on identity and source of funds"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.argentina.gob.ar/noticias/luis-caputo-anuncio-la-puesta-en-marcha-del-programa-de-ciudadania-por-inversion-de",
+      "proof": "Programa de Ciudadanía por Inversión",
+      "status": "open",
+      "local": "Programa de Ciudadanía por Inversión"
+    }
+  ]
+}

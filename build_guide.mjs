@@ -35,6 +35,7 @@ const LAYERS = [
     { system: "System", vote: "Vote", parties: "Parties", power: "Power", tax: "Tax", passport: "Passport", citizenship: "Citizenship", immigration: "Immigration" },
     [["civic/", "Constitutions", "Every national constitution: read, compare, find a country's constitutional brother."],
      ["civic/atlas/", "Constitution Atlas", "What the world's constitutions agree on and where they split."],
+     ["immigration/", "Moving abroad", "The legal ways to live in each country, linked to the government pages."],
      ["passport/", "Two passports", "Pick yours and your partner's: where you can both travel without a visa."],
      ["gov/", "Who governs", "For every country: today's leaders and cabinet, how the state is built, where its money comes from and goes. Ukraine in full depth: each ministry's budget and programmes, city and regional budgets."]]],
   ["mind", "Mind", "103.0", "The meaning", "Above the rules sit beliefs: what people worship, read, listen to and talk about.",

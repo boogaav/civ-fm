@@ -1,0 +1,188 @@
+{
+  "iso": "EST",
+  "authority": {
+    "name": "Police and Border Guard Board",
+    "url": "https://www.politsei.ee/en/instructions/applying-for-a-residence-permit"
+  },
+  "hosts": {
+    "politsei.ee": "Police and Border Guard Board of Estonia, the government authority that issues residence permits and citizenship documents",
+    "vm.ee": "Estonian Ministry of Foreign Affairs"
+  },
+  "routes": [
+    {
+      "type": "free",
+      "name": "EU citizens temporary right of residence",
+      "who": "Citizens of EU states, Iceland, Liechtenstein, Norway and Switzerland",
+      "needs": [
+        "Up to 3 months without registering",
+        "Register your place of residence to stay longer"
+      ],
+      "stay": "5 years, automatically extended",
+      "leads": "yes",
+      "url": "https://www.politsei.ee/en/eu-citizens-temporary-right-of-residence",
+      "proof": "temporary right of residence",
+      "status": "open"
+    },
+    {
+      "type": "work",
+      "name": "Residence permit for employment",
+      "who": "Non-EU nationals working in Estonia",
+      "needs": [
+        "Education, experience and health suited to the job",
+        "Conditions for your ground of employment (e.g. Blue Card)",
+        "Employer meets its conditions"
+      ],
+      "stay": "Up to 5 years",
+      "leads": "yes",
+      "url": "https://www.politsei.ee/en/instructions/residence-permit-for-employment",
+      "proof": "Residence permit for employment",
+      "status": "open"
+    },
+    {
+      "type": "remote",
+      "name": "Long-term (D) visa for teleworking (digital nomad visa)",
+      "who": "People who work remotely for a foreign employer, own foreign company or foreign clients",
+      "needs": [
+        "Proof that the work does not depend on location",
+        "Proof of income for the past six months",
+        "CV and written explanation"
+      ],
+      "stay": "Up to 12 months",
+      "leads": null,
+      "url": "https://www.politsei.ee/en/instructions/visa-and-extending-period-of-stay/long-term-visa",
+      "proof": "for the purpose of teleworking",
+      "status": "open"
+    },
+    {
+      "type": "youth",
+      "name": "Youth visa with the right to work",
+      "who": "Australians and New Zealanders aged 18 to 30; Canadians aged 18 to 35",
+      "needs": [
+        "Citizenship of an agreement country",
+        "Age within the limit"
+      ],
+      "stay": "Up to 12 months",
+      "leads": null,
+      "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
+      "proof": "young citizens of the following countries",
+      "status": "open"
+    },
+    {
+      "type": "study",
+      "name": "Residence permit for study",
+      "who": "Non-EU full-time students whose study lasts more than a year",
+      "needs": [
+        "Admission to a recognised Estonian school",
+        "Full-time study"
+      ],
+      "stay": "The whole study period, up to 5 years",
+      "leads": null,
+      "url": "https://www.politsei.ee/en/instructions/residence-permit-for-study",
+      "proof": "Residence permit for study",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Residence permit for business (start-up entrepreneurs)",
+      "who": "Shareholders of an Estonian start-up",
+      "needs": [
+        "Shareholding in an Estonian registered company",
+        "Positive start-up committee evaluation or exemption",
+        "Income of four times the subsistence level",
+        "Health insurance"
+      ],
+      "stay": "Up to 5 years",
+      "leads": "yes",
+      "url": "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs",
+      "proof": "For start-up entrepreneurs",
+      "status": "open"
+    },
+    {
+      "type": "business",
+      "name": "Residence permit for business (shareholders)",
+      "who": "Shareholders active in business in Estonia",
+      "needs": [
+        "At least EUR 65,000 invested in the company",
+        "Company in the Estonian Business Register",
+        "Income of six times the subsistence level",
+        "Health insurance"
+      ],
+      "stay": "Up to 5 years",
+      "leads": "yes",
+      "url": "https://www.politsei.ee/en/instructions/residence-permit-for-business",
+      "proof": "invested at least EUR 65,000",
+      "status": "open"
+    },
+    {
+      "type": "invest",
+      "name": "Residence permit for business (large investors)",
+      "who": "Large investors",
+      "needs": [
+        "Invest one million euros in an Estonian company or linked fund"
+      ],
+      "stay": "Up to 5 years",
+      "leads": null,
+      "url": "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-large-investors",
+      "proof": "Invest one million euros",
+      "status": "open"
+    },
+    {
+      "type": "family",
+      "name": "Residence permit for a family member (spouse)",
+      "who": "Spouses of Estonian citizens or of foreigners with an Estonian residence permit",
+      "needs": [
+        "Invitation from the spouse",
+        "Income of double the subsistence level",
+        "Register your residence after the permit"
+      ],
+      "stay": "Up to 5 years",
+      "leads": "yes",
+      "url": "https://www.politsei.ee/en/instructions/residence-permit-for-a-family-member/for-a-spouse",
+      "proof": "residence permit to settle with a family member",
+      "status": "open"
+    },
+    {
+      "type": "protection",
+      "name": "International protection (asylum)",
+      "who": "People with a well-founded fear of persecution or otherwise needing protection",
+      "needs": [
+        "Apply for asylum to the Police and Border Guard Board"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.politsei.ee/en/instructions/international-protection",
+      "proof": "Applying for asylum",
+      "status": "open"
+    },
+    {
+      "type": "permanent",
+      "name": "Long-term resident’s residence permit",
+      "who": "Non-EU nationals with 5 years on temporary residence permits",
+      "needs": [
+        "5 years on a temporary residence permit",
+        "Stable legal income and registered residence",
+        "Estonian at level B1 and integration requirement"
+      ],
+      "stay": "Permanent",
+      "leads": null,
+      "url": "https://www.politsei.ee/en/instructions/residence-permit-for-a-permanent-resident/long-term-resident-s-residence-permit",
+      "proof": "When can you apply for a long-term resident",
+      "status": "open"
+    },
+    {
+      "type": "citizenship",
+      "name": "Estonian citizenship for an adult",
+      "who": "Holders of long-term or permanent residence",
+      "needs": [
+        "8 years of residence, at least 5 of them permanent",
+        "Estonian language and Constitution exams",
+        "Permanent legal income and registered residence"
+      ],
+      "stay": null,
+      "leads": null,
+      "url": "https://www.politsei.ee/en/instructions/estonian-citizenship-for-an-adult",
+      "proof": "You can apply for Estonian citizenship",
+      "status": "open"
+    }
+  ]
+}
