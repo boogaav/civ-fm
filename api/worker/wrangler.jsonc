@@ -3,5 +3,8 @@
   "main": "src/index.js",
   "compatibility_date": "2026-08-01",
   // World Bank tables come from civfm-proxy's 12-hour cache
-  "services": [{ "binding": "PROXY", "service": "civfm-proxy" }]
+  "services": [{ "binding": "PROXY", "service": "civfm-proxy" }],
+  // visitor feedback (docs/FEEDBACK.md); the namespace is created on the first deploy
+  "kv_namespaces": [{ "binding": "FEEDBACK" }],
+  "ratelimits": [{ "name": "FEEDBACK_LIMIT", "namespace_id": "4101", "simple": { "limit": 5, "period": 60 } }]
 }

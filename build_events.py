@@ -203,6 +203,7 @@ def page(r):
 </div>
 <aside class="stack" style="--g:16px">
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>{esc(r['city'])}, {esc(cname)}</h3><div id="map" class="map small"></div><p class="cap muted">Other {NS} in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page={P}/{r['slug']}/" rel="nofollow">Tell us</a></div>
 {f'<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div>' + ''.join(erow(x) for x in clash[:5]) + '</div>' if clash else ''}
 <div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small"><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><br><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><br><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><br><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
 </aside></section>
