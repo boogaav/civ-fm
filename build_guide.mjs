@@ -18,7 +18,7 @@ const LIVE = JSON.parse(fs.readFileSync("api/v1/taxonomy.json", "utf8")).categor
 const LAYERS = [
   ["earth", "Earth", "88.0", "The planet", "Everything else stands on this: air to breathe, ground that holds, water to drink.",
     "Can I breathe, is the ground safe, can I drink?", { air: "Air", ground: "Ground", water: "Water", risk: "Risk" },
-    [["relief/", "Relief", "The shape of the land and where rivers flood."], ["plan/", "Survival plan", "Your country's threats, ranked, and what to do before, during and after each."]]],
+    [["plan/", "Survival plan", "Your country's threats, ranked, and what to do before, during and after each."]]],
   ["body", "Body", "91.0", "The species", "On that planet live eight billion bodies. How long they last, who heals them, what they put into themselves.",
     "Will this place keep me healthy, and what may I legally consume?",
     { life: "Life", care: "Care", cannabis: "Cannabis", alcohol: "Alcohol", tobacco: "Tobacco", psychedelics: "Psychedelics" }, []],
@@ -33,7 +33,6 @@ const LAYERS = [
     { system: "System", vote: "Vote", parties: "Parties", power: "Power", tax: "Tax", passport: "Passport", citizenship: "Citizenship", immigration: "Immigration" },
     [["civic/", "Civic", "Every national constitution: read, compare, find a country's constitutional brother."],
      ["civic/atlas/", "Constitution Atlas", "What the world's constitutions agree on and where they split."],
-     ["card/", "Country card", "Any country in one shareable image."],
      ["passport/", "Two passports", "Pick yours and your partner's: where you can both travel without a visa."],
      ["gov/", "Government and budget", "For every country: today's leaders and cabinet, how the state is built, where its money comes from and goes. Ukraine in full depth: each ministry's budget and programmes, city and regional budgets."]]],
   ["mind", "Mind", "103.0", "The meaning", "Above the rules sit beliefs: what people worship, read, listen to and talk about.",
@@ -111,7 +110,7 @@ fs.writeFileSync("guide/index.html", `<!doctype html><html lang="en"><meta chars
 /* ---------- /tools/ ---------- */
 const ROOMS = LAYERS.flatMap(([, name, , , , , , rooms]) => rooms.map((r) => [...r, name]));
 doc("/tools/", { title: "Tools for understanding a country · CIV FM", on: "/tools/",
-  desc: "Free tools for understanding a country: every constitution, who governs and where the money goes, passport power, a survival plan, a relief map and the live globe.",
+  desc: "Free tools for understanding a country: every constitution, who governs and where the money goes, passport power, a survival plan and the live globe.",
   ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "CIV FM tools", url: SITE + "/tools/", hasPart: ROOMS.map(([href, label]) => ({ "@type": "WebPage", name: label, url: `${SITE}/${href}` })) },
   body: `<section class="sec stack">${crumbs(["CIV FM", "/"], ["Tools"])}<h1>Tools for understanding a place</h1>
 <p class="lead">Each one answers a single question about a country, with its sources. They are free, need no account, and open on any country in the world.</p></section>
@@ -252,7 +251,7 @@ document.addEventListener("click", e => { const t = e.target.closest("[data-day]
 fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => { ev = o.results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start)); draw(); }); }</script>\n` });
 
 /* ---------- sitemap.xml + robots.txt ---------- */
-const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "card/", "passport/", "relief/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/"];
+const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "passport/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/"];
 const dated = new Set(["", "events/", ...LIVE.map((c) => c.path.slice(1))]); // pages rebuilt from the event data
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

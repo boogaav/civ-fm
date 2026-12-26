@@ -2272,7 +2272,7 @@ const CHANNELS = {
 
   earth: {
     num: "88.0", name: "Earth",
-    rooms: [{ href: "relief/", label: "Relief" }, { href: "plan/", label: "Survival plan" }],
+    rooms: [{ href: "plan/", label: "Survival plan" }],
     q: "Can I breathe, is the ground safe, can I drink?",
     subs: [
       { id: "air", label: "Air" },
