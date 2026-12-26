@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suggest a fix or an idea · CIV FM</title>
+<meta name="description" content="Tell CIV FM about a missing event, a wrong date or a feature you would like.">
+<link rel="canonical" href="https://civ.fm/feedback/">
+<meta property="og:title" content="Suggest a fix or an idea · CIV FM">
+<meta property="og:description" content="Tell CIV FM about a missing event, a wrong date or a feature you would like.">
+<meta property="og:url" content="https://civ.fm/feedback/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ds.css">
+</head>
+<body>
+<header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="/">CIV FM</a><nav class="links" aria-label="Main"><a href="/">This week</a><a href="/events/">Events</a><a href="/world/">World data</a><a href="/tools/">Tools</a></nav></div><div class="rowx"><form action="/events/" role="search"><input class="search" type="search" name="q" placeholder="Search events, cities, countries" aria-label="Search events"></form><a class="btn alt" href="/calendar/">My calendar</a></div></header>
+<main>
+<section class="sec stack" style="max-width:800px;margin:0 auto"><h1>Help us get it right</h1>
+<p class="lead">Is an event missing, a date wrong, or do you want something new? Tell us. A person reads every message.</p>
+<form id="fb" class="fb">
+<fieldset class="wrap"><legend>What is it about?</legend><label class="chip"><input type="radio" name="kind" value="missing" checked>Missing data</label><label class="chip"><input type="radio" name="kind" value="wrong">Something is wrong</label><label class="chip"><input type="radio" name="kind" value="idea">An idea</label></fieldset>
+<label for="fb-m">Your message</label><textarea id="fb-m" name="message" rows="6" required minlength="10" maxlength="3000" placeholder="For example: the Songkran festival in Chiang Mai is missing. Dates and a link help us most."></textarea>
+<label for="fb-e">Your email <span class="muted">(optional, only to reply to you)</span></label><input id="fb-e" name="email" type="email" maxlength="200" autocomplete="email">
+<input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="small muted" id="fb-p" hidden></p>
+<div class="acts"><button class="btn">Send</button><span class="small" id="fb-s" role="status"></span></div>
+<p class="cap muted">We store your message, the page you came from and your email if you give it. Ask us here to delete them.</p></form></section>
+</main>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav><a class="btn alt" href="/feedback/">Suggest a fix or an idea</a></footer>
+<nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
+<script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
+<script src="/track.js" defer></script>
+<script>{ const f = document.getElementById("fb"), s = document.getElementById("fb-s"), q = new URLSearchParams(location.search);
+let page = q.get("page") || ""; try { const r = new URL(document.referrer); if (!page && r.origin === location.origin) page = r.pathname; } catch {}
+if (page && page !== "/feedback/") { const p = document.getElementById("fb-p"); p.textContent = "About the page: " + page; p.hidden = false; } else page = "";
+const k = [...f.kind].find(i => i.value === q.get("kind")); if (k) k.checked = true;
+f.onsubmit = async e => { e.preventDefault(); const b = f.querySelector("button"); b.disabled = true; s.textContent = "Sending…";
+  try { const r = await fetch("https://civfm-api.boogaav.workers.dev/v1/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...Object.fromEntries(new FormData(f)), page }) });
+    const j = await r.json(); if (!r.ok) throw new Error(j.error); f.innerHTML = '<div class="card" style="padding:24px;background:var(--soft);border:0" role="status" tabindex="-1"><h3>Thank you, we got it.</h3><p class="muted">We check every suggestion against a source before changing the site.</p><div class="acts"><a class="btn" href="/">See this week</a></div></div>'; f.firstChild.focus(); }
+  catch (x) { s.textContent = x instanceof TypeError ? "Could not send. Check your connection and try again; your text is still here." : x.message; b.disabled = false; } }; }</script>
+</body>
+</html>

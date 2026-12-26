@@ -49,6 +49,7 @@
 </div>
 <aside class="stack" style="--g:16px">
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Milan, Italy</h3><div id="map" class="map small"></div><p class="cap muted">Other fashion weeks in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/arts/fashion/milan-fashion-week-womens-ss28/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/arts/fashion/paris-fashion-week-womenswear-ss28/"><i class="dot" style="--c:#c2417a"></i><div>Paris Fashion Week Womenswear Spring/Summer 2028<span>27 Sep – 5 Oct 2027 · Paris</span></div></a></div>
 <div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to Italy</div><div class="plain prose small"><a href="/passport/#ITA">Do you need a visa?</a><br><a href="/plan/#ITA">Safety and what to do in an emergency</a><br><a href="/gov/#ITA">Who governs Italy</a><br><a href="/globe/?ch=earth&c=ITA">Weather and air right now</a></div></div>
 </aside></section>
@@ -58,7 +59,7 @@
 <div class="faq"><div><h3>When is Milan Fashion Week Women&#x27;s Spring/Summer 2028 2027?</h3><p>Milan Fashion Week Women&#x27;s Spring/Summer 2028 2027 is on 21–27 September 2027 (estimated, not yet officially announced). The organiser has not announced the dates yet; this estimate follows the fashion week&#x27;s usual calendar slot.</p></div><div><h3>Where is Milan Fashion Week Women&#x27;s Spring/Summer 2028 held?</h3><p>Milan Fashion Week Women&#x27;s Spring/Summer 2028 is held in Milan, Italy, at latitude 45.464, longitude 9.190.</p></div><div><h3>Are the Milan Fashion Week Women&#x27;s Spring/Summer 2028 2027 dates confirmed?</h3><p>Not yet. They are estimated from previous editions and will be updated when the organiser announces them.</p></div><div><h3>Which fashion weeks are on at the same time as Milan Fashion Week Women&#x27;s Spring/Summer 2028?</h3><p>Paris Fashion Week Womenswear Spring/Summer 2028 (Paris, 27 Sep – 5 Oct 2027).</p></div><div><h3>What is the emergency number in Italy?</h3><p>In Italy call 112 or 113 or 115. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [9.19, 45.464], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -66,12 +67,11 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "milan-fashion-week-womens-ss28"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "milan-fashion-week-womens-ss28"], paint: { "circle-radius": 11, "circle-color": "#c2417a", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/arts/fashion/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/arts/fashion", "Fashion weeks"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/arts/fashion/">All fashion weeks</a></p></section>
-<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav><a class="btn alt" href="/feedback/">Suggest a fix or an idea</a></footer>
 <nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/account.js" defer></script>

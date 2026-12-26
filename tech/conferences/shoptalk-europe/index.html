@@ -50,6 +50,7 @@
 </div>
 <aside class="stack" style="--g:16px">
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Barcelona, Spain</h3><div id="map" class="map small"></div><p class="cap muted">Other conferences in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/tech/conferences/shoptalk-europe/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/tech/conferences/ndc-oslo/"><i class="dot" style="--c:#0f9d8a"></i><div>NDC Oslo<span>31 May – 4 Jun 2027 · Oslo</span></div></a><a class="erow" href="/tech/conferences/vtex-day/"><i class="dot" style="--c:#b8860b"></i><div>VTEX Day<span>31 May – 3 Jun 2027 · São Paulo</span></div></a><a class="erow" href="/tech/conferences/computex-taipei/"><i class="dot" style="--c:#6e6e80"></i><div>COMPUTEX Taipei<span>1–4 Jun 2027 · Taipei</span></div></a><a class="erow" href="/tech/conferences/crypto-valley-conference/"><i class="dot" style="--c:#f7931a"></i><div>Crypto Valley Conference<span>1 Jun 2027 · Rotkreuz</span></div></a><a class="erow" href="/tech/conferences/istanbul-blockchain-week/"><i class="dot" style="--c:#f7931a"></i><div>Istanbul Blockchain Week<span>1–2 Jun 2027 · Istanbul</span></div></a></div>
 <div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to Spain</div><div class="plain prose small"><a href="/passport/#ESP">Do you need a visa?</a><br><a href="/plan/#ESP">Safety and what to do in an emergency</a><br><a href="/gov/#ESP">Who governs Spain</a><br><a href="/globe/?ch=earth&c=ESP">Weather and air right now</a></div></div>
 </aside></section>
@@ -59,7 +60,7 @@
 <div class="faq"><div><h3>When is Shoptalk Europe 2027?</h3><p>Shoptalk Europe 2027 is on 1–3 June 2027.</p></div><div><h3>Where is Shoptalk Europe held?</h3><p>Shoptalk Europe is held in Barcelona, Spain, at latitude 41.385, longitude 2.173.</p></div><div><h3>Are the Shoptalk Europe 2027 dates confirmed?</h3><p>Yes, the organiser has announced them.</p></div><div><h3>Which conferences are on at the same time as Shoptalk Europe?</h3><p>NDC Oslo (Oslo, 31 May – 4 Jun 2027), VTEX Day (São Paulo, 31 May – 3 Jun 2027), COMPUTEX Taipei (Taipei, 1–4 Jun 2027), Crypto Valley Conference (Rotkreuz, 1 Jun 2027), Istanbul Blockchain Week (Istanbul, 1–2 Jun 2027).</p></div><div><h3>What is the emergency number in Spain?</h3><p>In Spain call 061 or 091 or 112. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [2.173, 41.385], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
@@ -67,12 +68,11 @@ m.on("load", async () => {
   m.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   m.addLayer({ id: "o", type: "circle", source: "f", filter: ["!=", ["get", "slug"], "shoptalk-europe"], paint: { "circle-radius": 5, "circle-color": "#6e6e80", "circle-opacity": .6, "circle-stroke-color": "#fff", "circle-stroke-width": 1 } });
   m.addLayer({ id: "me", type: "circle", source: "f", filter: ["==", ["get", "slug"], "shoptalk-europe"], paint: { "circle-radius": 11, "circle-color": "#b8860b", "circle-stroke-color": "#fff", "circle-stroke-width": 3 } });
-  m.on("click", "o", (e) => (location.href = "/tech/conferences/" + e.features[0].properties.slug + "/"));
-  m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
+  civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/tech/conferences", "Conferences"));
 });
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/tech/conferences/">All conferences</a></p></section>
-<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav><a class="btn alt" href="/feedback/">Suggest a fix or an idea</a></footer>
 <nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/account.js" defer></script>
