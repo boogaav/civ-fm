@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://civ.fm/</loc></url>
-  <url><loc>https://civ.fm/guide/</loc></url>
+  <url><loc>https://civ.fm/world/</loc></url>
+  <url><loc>https://civ.fm/globe/</loc></url>
+  <url><loc>https://civ.fm/tools/</loc></url>
   <url><loc>https://civ.fm/civic/</loc></url>
   <url><loc>https://civ.fm/civic/atlas/</loc></url>
   <url><loc>https://civ.fm/civic/compare/</loc></url>

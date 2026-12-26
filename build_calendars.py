@@ -17,7 +17,8 @@ def when(o):
     s, e = D(o["start"]), D(o["end"])
     return f"{s.day} {s:%b}" if s == e else f"{s.day}–{e.day} {s:%b}" if s.month == e.month else f"{s.day} {s:%b} – {e.day} {e:%b}"
 slug = lambda name: re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
-STYLE = "body{margin:0 auto;max-width:980px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}a{color:#0a58ca}nav a{margin-right:14px}h1{font-size:34px;line-height:1.15;margin:18px 0 8px}h2{font-size:21px;margin:32px 0 8px}.lead{font-size:19px;color:#333}.small{color:#556;font-size:14px}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:7px 8px 7px 0;border-bottom:1px solid #e6e6ea;vertical-align:top}td:first-child{white-space:nowrap;color:#556}.est{font-size:11px;font-weight:600;color:#8a5a00;border:1px solid currentColor;border-radius:3px;padding:0 4px}.pills a{display:inline-block;border:1px solid #d0d0d6;border-radius:999px;padding:3px 11px;margin:0 6px 6px 0;font-size:14px;text-decoration:none;color:#111}"
+CHROME = json.load(open(os.path.join(ROOT, "chrome.json")))   # header, footer and style sheet shared by every page
+on = lambda h: h.replace('href="/events/">', 'href="/events/" aria-current="page">')
 written = []
 def page(path, title, h1, answer, rows, faq, more, crumb):
     assert len(title) <= 65, title
@@ -27,8 +28,8 @@ def page(path, title, h1, answer, rows, faq, more, crumb):
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
     by = collections.defaultdict(list)
     for o in rows: by[(o["category"], o["subcategory"])].append(o)
-    body = "".join(f'<h2><a href="{SUB[k][1]["path"]}">{esc(SUB[k][1].get("title", SUB[k][1]["name"]))}</a></h2><table>' + "".join(
-        f'<tr><td>{when(o)}</td><td><a href="{esc(o["page"].replace(SITE, ""))}">{esc(o["name"])}</a>{"" if o["certainty"] == "confirmed" else " <span class=est>dates not confirmed</span>"}</td><td>{esc(o["place"]["name"])}, {esc(o["place"]["countryName"])}</td></tr>' for o in v) + "</table>"
+    body = "".join(f'<div class="stack" style="--g:8px"><h2><a href="{SUB[k][1]["path"]}">{esc(SUB[k][1].get("title", SUB[k][1]["name"]))}</a> <span class="muted" style="font-weight:400">· {len(v)}</span></h2><div class="list">' + "".join(
+        f'<div class="li"><time datetime="{o["start"]}">{when(o)}</time><div><div class="t"><i class="dot" style="--c:var(--{k[0]})"></i><a href="{esc(o["page"].replace(SITE, ""))}">{esc(o["name"])}</a>{"" if o["certainty"] == "confirmed" else "<span class=\'tag est\'>Dates not confirmed</span>"}</div><div class="p">{esc(o["place"]["name"])}, {esc(o["place"]["countryName"])}</div></div><a class="btn alt" href="{esc(o["page"].replace(SITE, ""))}">Open</a></div>' for o in v) + "</div></div>"
         for k, v in sorted(by.items(), key=lambda kv: -len(kv[1])))
     out = os.path.join(ROOT, path.strip("/")); os.makedirs(out, exist_ok=True)
     open(os.path.join(out, "index.html"), "w").write(f"""<!doctype html>
@@ -43,19 +44,23 @@ def page(path, title, h1, answer, rows, faq, more, crumb):
 <meta property="og:description" content="{esc(answer[:290])}">
 <meta property="og:url" content="{url}">
 {chr(10).join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' for x in ld)}
-<style>{STYLE}</style>
+{CHROME["head"]}
 </head>
 <body>
-<nav><a href="/"><b>CIV FM</b></a><a href="/events/">Events</a></nav>
+{on(CHROME["nav"])}
+<main>
+<section class="sec stack"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">CIV FM</a><span>/</span><a href="/events/">Events</a><span>/</span><span aria-current="page">{esc(crumb)}</span></nav>
 <h1>{esc(h1)}</h1>
 <p class="lead">{esc(answer)}</p>
-<p class="small">Dates checked {data["retrieved"]}. Each event page links to the source of its dates. Dates marked "not confirmed" are projected from past editions.</p>
-{body}
-<h2>Questions</h2>
-{"".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq)}
-<h2>More calendars</h2>
-<p class="pills">{more}</p>
-<p class="small">The same list as data: <a href="https://civfm-api.boogaav.workers.dev/v1/occurrences">API</a> · <a href="/events/">All categories</a></p>
+<p class="cap muted">Dates checked {data["retrieved"]}. Each event page links to the source of its dates. Dates marked "not confirmed" are projected from past editions.</p></section>
+<section class="sec line stack" style="--g:40px">{body}</section>
+<section class="sec soft stack"><h2>Questions</h2>
+<div class="faq">{"".join(f"<div><h3>{esc(q)}</h3><p>{esc(a)}</p></div>" for q, a in faq)}</div></section>
+<section class="sec stack"><h2>More calendars</h2>
+<div class="wrap">{more}</div>
+<p class="small muted prose">The same list as data: <a href="https://civfm-api.boogaav.workers.dev/v1/occurrences">API</a> · <a href="/events/">All categories</a></p></section>
+</main>
+{on(CHROME["foot"])}
 <script src="/track.js" defer></script>
 </body>
 </html>
@@ -67,8 +72,8 @@ names = lambda rows, n=3: ", ".join(o["name"] for o in rows[:n])
 kinds = lambda rows: ", ".join(f"{n} {SUB[k][1]['plural'] if k in SUB else 'events'} ({SUB[k][0]['name'].lower()})" for k, n in collections.Counter((o["category"], o["subcategory"]) for o in rows).most_common(3))
 countries = collections.Counter(o["place"]["countryName"] for o in ev)
 big = sorted(c for c, n in countries.items() if n >= MIN_COUNTRY)
-month_links = "".join(f'<a href="/events/2027/{m}/">{m.title()}</a>' for m in MONTHS)
-country_links = "".join(f'<a href="/events/in/{slug(c)}/">{esc(c)}</a>' for c in big)
+month_links = "".join(f'<a class="pill" href="/events/2027/{m}/">{m.title()}</a>' for m in MONTHS)
+country_links = "".join(f'<a class="pill" href="/events/in/{slug(c)}/">{esc(c)}</a>' for c in big)
 for i, m in enumerate(MONTHS, 1):
     first, last = dt.date(2027, i, 1), (dt.date(2027 + i // 12, i % 12 + 1, 1) - dt.timedelta(days=1))
     rows = sorted((o for o in ev if D(o["start"]) <= last and D(o["end"]) >= first), key=lambda o: o["start"])

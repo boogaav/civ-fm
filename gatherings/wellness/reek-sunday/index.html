@@ -14,91 +14,47 @@
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ds.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CIV FM", "item": "https://civ.fm/"}, {"@type": "ListItem", "position": 2, "name": "Wellness and spiritual gatherings", "item": "https://civ.fm/gatherings/wellness/"}, {"@type": "ListItem", "position": 3, "name": "Reek Sunday", "item": "https://civ.fm/gatherings/wellness/reek-sunday/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When is Reek Sunday 2027?", "acceptedAnswer": {"@type": "Answer", "text": "Reek Sunday 2027 is on 25 July 2027 (estimated, not yet officially announced). The organiser has not announced the dates yet; this estimate follows the gathering's usual calendar slot."}}, {"@type": "Question", "name": "Where is Reek Sunday held?", "acceptedAnswer": {"@type": "Answer", "text": "Reek Sunday is held in Croagh Patrick (Westport), Ireland, at latitude 53.760, longitude -9.660."}}, {"@type": "Question", "name": "Are the Reek Sunday 2027 dates confirmed?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. They are estimated from previous editions and will be updated when the organiser announces them."}}, {"@type": "Question", "name": "Which gatherings are on at the same time as Reek Sunday?", "acceptedAnswer": {"@type": "Answer", "text": "Feast of St James, Compostela Holy Year (Santiago de Compostela, 25 Jul 2027)."}}, {"@type": "Question", "name": "What is the emergency number in Ireland?", "acceptedAnswer": {"@type": "Answer", "text": "In Ireland call 112. 112 also works from most mobile phones."}}]}</script>
-<style>
-:root { --bg:#fff; --surface:#f7f7f8; --ink:#0d0d0d; --body:#353740; --muted:#6e6e80; --faint:#acacbe; --rule:#ececf1; --sans:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",sans-serif; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased; }
-a { color:inherit; }
-.bar { display:flex; justify-content:space-between; align-items:center; max-width:1100px; margin:0 auto; padding:20px 16px; }
-.bar a { text-decoration:none; } .bar b { font-weight:600; } .bar nav { display:flex; gap:22px; font-size:14px; color:var(--muted); }
-main { max-width:1100px; margin:0 auto; padding:8px 16px 80px; }
-h1 { font-size:clamp(30px,5.4vw,48px); line-height:1.08; letter-spacing:-.03em; font-weight:600; margin:14px 0 10px; }
-h2 { font-size:25px; letter-spacing:-.02em; font-weight:600; margin:44px 0 6px; }
-h3 { font-size:17px; margin:22px 0 4px; }
-.lede { font-size:18px; color:var(--body); max-width:760px; margin:0 0 20px; }
-.sub { color:var(--muted); margin:0 0 14px; max-width:760px; }
-.crumb { font-size:13px; color:var(--muted); } .crumb a { color:var(--muted); }
-.pill { display:inline-block; font-size:12px; font-weight:600; border-radius:999px; padding:2px 10px; background:var(--surface); color:var(--muted); }
-.pill.ok { background:#e6f6ef; color:#0e7a55; } .pill.est { background:#fdf6e3; color:#8a6a00; } .pill.off { background:#fdecea; color:#c43c3c; }
-#map { height:640px; background:#e9ecef; border-radius:14px; overflow:hidden; border:1px solid var(--rule); }
-.big { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
-.stat { background:var(--surface); border-radius:14px; padding:14px 16px; } .stat b { display:block; font-size:22px; letter-spacing:-.02em; } .stat span { font-size:13px; color:var(--muted); }
-table { width:100%; border-collapse:collapse; font-size:15px; } th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--rule); vertical-align:top; } th { width:190px; color:var(--muted); font-weight:500; }
-.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; }
-.card { border:1px solid var(--rule); border-radius:14px; padding:14px 16px; background:#fff; cursor:pointer; scroll-margin-top:80px; border-left:4px solid var(--c,#2aa5b8); }
-.card:hover, .card.on { border-color:var(--ink); border-left-color:var(--c); box-shadow:0 2px 14px rgba(0,0,0,.06); }
-.card h3 { margin:0 0 2px; font-size:17px; } .card h3 a { text-decoration:none; } .card h3 a:hover { text-decoration:underline; }
-.card .d { font-weight:600; font-size:14px; } .card .w { color:var(--muted); font-size:14px; } .card .g { color:var(--faint); font-size:12.5px; margin-top:4px; }
-.stage { position:relative; }
-.tl { position:absolute; left:12px; right:12px; bottom:12px; background:rgba(255,255,255,.92); backdrop-filter:blur(12px); border:1px solid var(--rule); border-radius:14px; padding:10px 12px 6px; box-shadow:0 6px 24px rgba(0,0,0,.08); }
-.tl-top { display:flex; align-items:center; gap:10px; }
-.tl-top button { flex:none; width:36px; height:36px; border-radius:50%; border:1px solid var(--rule); background:#fff; font-size:20px; line-height:1; cursor:pointer; } .tl-top button:hover { background:var(--surface); }
-.tl-now { flex:1; min-width:0; font-size:15px; line-height:1.25; } .tl-now b { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .tl-now span { color:var(--muted); font-size:13px; }
-.tl-open { flex:none; font-size:13px; font-weight:600; background:var(--ink); color:#fff; border-radius:999px; padding:7px 13px; text-decoration:none; }
-.tl-scroll { overflow-x:auto; margin-top:4px; scrollbar-width:thin; } .tl-in { width:200%; }
-.tl-track { position:relative; height:54px; margin-top:6px; background:repeating-linear-gradient(to right, transparent 0, transparent calc(100%/12 - 1px), var(--rule) calc(100%/12 - 1px), var(--rule) calc(100%/12)); }
-.tl-months { display:grid; grid-template-columns:repeat(12,1fr); font-size:11px; color:var(--muted); font-weight:600; } .tl-months span { padding-left:4px; }
-.gb[hidden], .card[hidden] { display:none; }
-.gb { position:absolute; top:24px; height:20px; min-width:4px; border-radius:4px; opacity:.55; cursor:pointer; } .gb.est { opacity:.25; } .gb.on { opacity:1; outline:2px solid var(--ink); outline-offset:1px; z-index:2; }
-.now { position:absolute; top:18px; bottom:0; width:2px; background:#c43c3c; pointer-events:none; }
-.tl-cur { position:absolute; top:14px; bottom:-4px; width:3px; margin-left:-1px; background:var(--ink); border-radius:2px; pointer-events:none; z-index:3; }
-#tl { width:100%; margin:6px 0 0; accent-color:var(--ink); }
-.filters { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; } .filters button { font:500 13px var(--sans); border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 13px; cursor:pointer; } .filters button small { color:var(--faint); } .filters button.on small { color:#ccc; } .filters button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
-.cal-box { margin:22px 0 10px; } .cal { display:block; width:100%; max-width:520px; font:600 21px var(--sans); color:#fff; background:var(--ink); border:0; border-radius:16px; padding:20px 24px; cursor:pointer; } .cal:hover { opacity:.88; } .cal:focus-visible { outline:3px solid #2f6fdf; outline-offset:3px; } .cal.ok { background:#0e7a55; } .cal:disabled { opacity:.6; } .cal-slot { margin-top:10px; } .cal-note { margin:8px 0 0; font-size:15px; } .cal-alt { margin:6px 0 0; font-size:13px; color:var(--muted); } .cta.alt { background:#fff; color:var(--ink); border:1px solid var(--ink); }
-.cta { display:inline-block; background:var(--ink); color:#fff; border-radius:999px; padding:10px 18px; font-weight:500; font-size:14px; text-decoration:none; }
-.faq h3 { margin-top:18px; } .faq p { margin:4px 0 0; color:var(--body); max-width:760px; }
-footer { max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--rule); line-height:1.6; }
-@media (max-width:720px) { .tl-in { width:400%; } .tl-open { display:none; } .big { grid-template-columns:1fr 1fr; } th { width:120px; } #map { height:340px; } }
-</style>
 </head>
 <body>
-<header class="bar"><a href="/"><b>CIV FM</b></a><nav><a href="/gatherings/">Gatherings</a><a href="/gatherings/wellness/">Wellness and spiritual</a><a href="/calendar/">My calendar</a><a href="/">Globe</a></nav></header>
+<header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="/">CIV FM</a><nav class="links" aria-label="Main"><a href="/">This week</a><a href="/events/" aria-current="page">Events</a><a href="/world/">World data</a><a href="/tools/">Tools</a></nav></div><div class="rowx"><form action="/events/" role="search"><input class="search" type="search" name="q" placeholder="Search events, cities, countries" aria-label="Search events"></form><a class="btn alt" href="/calendar/">My calendar</a></div></header>
 <main>
-<p class="crumb"><a href="/gatherings/wellness/">Wellness and spiritual gatherings</a> › Ireland</p>
+<section class="sec side"><div class="stack">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/events/">Events</a><span>/</span><a href="/gatherings/">Gatherings</a><span>/</span><a href="/gatherings/wellness/">Wellness and spiritual</a><span>/</span><span aria-current="page">Reek Sunday</span></nav>
+<div class="eyebrow"><i class="dot" style="--c:#d9a21b"></i>Gatherings · Wellness and spiritual · Ireland</div>
 <h1>Reek Sunday 2027</h1>
-<p class="lede">Reek Sunday 2027 takes place on 25 July 2027 (estimated, not yet officially announced) in Croagh Patrick (Westport), Ireland. It runs for 1 day.</p>
-<p><span class="pill est">dates estimated</span> <span class="pill">pilgrimage</span> <span class="pill">catholic</span> <span class="pill">mountain</span></p>
-<div class="big" style="margin:18px 0">
-  <div class="stat"><b>25 Jul 2027</b><span>estimated dates</span></div>
-  <div class="stat"><b>Croagh Patrick (Westport)</b><span>Ireland 🇮🇪</span></div>
-  <div class="stat"><b>1 day</b><span>long</span></div>
-  <div class="stat"><b>211 days</b><span>until it starts</span></div>
+<p class="lead">Reek Sunday 2027 takes place on 25 July 2027 (estimated, not yet officially announced) in Croagh Patrick (Westport), Ireland. It runs for 1 day.</p>
+<div class="wrap"><span class="tag est">Dates estimated</span> <span class="tag new">pilgrimage</span> <span class="tag new">catholic</span> <span class="tag new">mountain</span></div>
+<div class="grid" style="--n:4;--g:24px">
+<div class="fact"><span class="small muted">When</span><span class="num">25 Jul 2027</span><span class="small muted">estimated dates</span></div>
+<div class="fact"><span class="small muted">Where</span><span class="num">Croagh Patrick (Westport)</span><span class="small muted">Ireland 🇮🇪</span></div>
+<div class="fact"><span class="small muted">Length</span><span class="num">1 day</span><span class="small muted"></span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num">211 days</span><span class="small muted">as of 2026-12-26</span></div>
 </div>
-<div class="cal-box"><button class="cal" data-event="reek-sunday" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reek+Sunday+2027&amp;dates=20270725%2F20270726&amp;location=Croagh+Patrick+%28Westport%29%2C+Ireland&amp;details=https%3A%2F%2Fciv.fm%2Fgatherings%2Fwellness%2Freek-sunday%2F">＋ Add to my calendar</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p>
-<p class="cal-alt">No account needed: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reek+Sunday+2027&amp;dates=20270725%2F20270726&amp;location=Croagh+Patrick+%28Westport%29%2C+Ireland&amp;details=https%3A%2F%2Fciv.fm%2Fgatherings%2Fwellness%2Freek-sunday%2F" target="_blank" rel="noopener nofollow">Google Calendar</a></p></div>
-
-<h2>Where Reek Sunday takes place</h2>
-<p class="sub">Croagh Patrick (Westport), Ireland. Other gatherings in this guide are shown as small dots.</p>
-<div id="map"></div>
+<div class="cal-box"><button class="btn big" data-event="reek-sunday" data-gcal="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reek+Sunday+2027&amp;dates=20270725%2F20270726&amp;location=Croagh+Patrick+%28Westport%29%2C+Ireland&amp;details=https%3A%2F%2Fciv.fm%2Fgatherings%2Fwellness%2Freek-sunday%2F">Add to calendar</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
+<p class="cap muted">No account needed: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reek+Sunday+2027&amp;dates=20270725%2F20270726&amp;location=Croagh+Patrick+%28Westport%29%2C+Ireland&amp;details=https%3A%2F%2Fciv.fm%2Fgatherings%2Fwellness%2Freek-sunday%2F" target="_blank" rel="noopener nofollow" style="text-decoration:underline">add it straight to Google Calendar</a></p>
+<div class="note">The organiser has not announced these dates. They are our estimate from past editions. If you add this event, your calendar updates when the date is confirmed.</div>
 <h2>Key facts</h2>
-<table>
+<table class="kv">
 <tr><th>Dates</th><td>25 July 2027 (estimated)</td></tr><tr><th>Length</th><td>1 day</td></tr><tr><th>Location</th><td>Croagh Patrick (Westport), Ireland</td></tr>
 <tr><th>Type</th><td>pilgrimage, catholic, mountain</td></tr>
 <tr><th>Good to know</th><td>Pilgrims climb the 764 m Croagh Patrick on the last Sunday in July, which is 25 July in 2027.</td></tr><tr><th>Local currency</th><td>Euro (EUR)</td></tr><tr><th>Emergency numbers</th><td>112</td></tr>
 
 <tr><th>Dates source</th><td><a href="https://en.wikipedia.org/wiki/Reek_Sunday" rel="noopener nofollow">where we checked</a>, 2026-12-26</td></tr>
 </table>
-<h2>Before you travel to Ireland</h2>
-<p class="sub">From the rest of CIV FM, for Ireland:</p>
-<p><a href="/passport/#IRL">Do you need a visa?</a> · <a href="/plan/#IRL">Safety and what to do in an emergency</a> · <a href="/gov/#IRL">Who governs Ireland</a> · <a href="/?ch=earth&c=IRL">Weather and air right now</a></p>
-<h2>On the same dates</h2><p class="sub">Gatherings that overlap with Reek Sunday.</p><ul><li><a href="/gatherings/wellness/st-james-day-santiago/">Feast of St James, Compostela Holy Year</a> · Santiago de Compostela, Spain · 25 Jul 2027</li></ul>
-<h2>Nearest gatherings</h2><ul><li><a href="/gatherings/wellness/summer-solstice-stonehenge/">Summer Solstice at Stonehenge</a> · Amesbury, United Kingdom · 20–21 Jun 2027 · 603 km away</li><li><a href="/gatherings/wellness/mind-body-spirit-london/">Mind Body Spirit Festival London</a> · London, United Kingdom · 28–31 May 2027 · 685 km away</li><li><a href="/gatherings/wellness/st-james-day-santiago/">Feast of St James, Compostela Holy Year</a> · Santiago de Compostela, Spain · 25 Jul 2027 · 1,213 km away</li><li><a href="/gatherings/wellness/lourdes-feast/">Feast of Our Lady of Lourdes</a> · Lourdes, France · 11 Feb 2027 · 1,378 km away</li><li><a href="/gatherings/wellness/fatima-may-pilgrimage/">Fátima International Anniversary Pilgrimage (May)</a> · Fátima, Portugal · 12–13 May 2027 · 1,573 km away</li></ul>
+</div>
+<aside class="stack" style="--g:16px">
+<div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Croagh Patrick (Westport), Ireland</h3><div id="map" class="map small"></div><p class="cap muted">Other gatherings in this guide are the small dots.</p></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/gatherings/wellness/st-james-day-santiago/"><i class="dot" style="--c:#d9a21b"></i><div>Feast of St James, Compostela Holy Year<span>25 Jul 2027 · Santiago de Compostela</span></div></a></div>
+<div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to Ireland</div><div class="plain prose small"><a href="/passport/#IRL">Do you need a visa?</a><br><a href="/plan/#IRL">Safety and what to do in an emergency</a><br><a href="/gov/#IRL">Who governs Ireland</a><br><a href="/globe/?ch=earth&c=IRL">Weather and air right now</a></div></div>
+</aside></section>
+<section class="sec soft stack"><h2>Nearest gatherings</h2><div class="list"><div class="li"><time datetime="2027-06-20">20–21 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#d9a21b"></i><a href="/gatherings/wellness/summer-solstice-stonehenge/">Summer Solstice at Stonehenge</a><span class='tag est'>Date estimated</span></div><div class="p">Amesbury, United Kingdom · 603 km away</div></div><a class="btn alt" href="/gatherings/wellness/summer-solstice-stonehenge/">Open</a></div><div class="li"><time datetime="2027-05-28">28–31 May 2027</time><div><div class="t"><i class="dot" style="--c:#d9a21b"></i><a href="/gatherings/wellness/mind-body-spirit-london/">Mind Body Spirit Festival London</a><span class='tag est'>Date estimated</span></div><div class="p">London, United Kingdom · 685 km away</div></div><a class="btn alt" href="/gatherings/wellness/mind-body-spirit-london/">Open</a></div><div class="li"><time datetime="2027-07-25">25 Jul 2027</time><div><div class="t"><i class="dot" style="--c:#d9a21b"></i><a href="/gatherings/wellness/st-james-day-santiago/">Feast of St James, Compostela Holy Year</a></div><div class="p">Santiago de Compostela, Spain · 1,213 km away</div></div><a class="btn alt" href="/gatherings/wellness/st-james-day-santiago/">Open</a></div><div class="li"><time datetime="2027-02-11">11 Feb 2027</time><div><div class="t"><i class="dot" style="--c:#d9a21b"></i><a href="/gatherings/wellness/lourdes-feast/">Feast of Our Lady of Lourdes</a><span class='tag est'>Date estimated</span></div><div class="p">Lourdes, France · 1,378 km away</div></div><a class="btn alt" href="/gatherings/wellness/lourdes-feast/">Open</a></div><div class="li"><time datetime="2027-05-12">12–13 May 2027</time><div><div class="t"><i class="dot" style="--c:#d9a21b"></i><a href="/gatherings/wellness/fatima-may-pilgrimage/">Fátima International Anniversary Pilgrimage (May)</a></div><div class="p">Fátima, Portugal · 1,573 km away</div></div><a class="btn alt" href="/gatherings/wellness/fatima-may-pilgrimage/">Open</a></div></div></section>
 
-<h2>Questions</h2>
-<div class="faq"><h3>When is Reek Sunday 2027?</h3><p>Reek Sunday 2027 is on 25 July 2027 (estimated, not yet officially announced). The organiser has not announced the dates yet; this estimate follows the gathering&#x27;s usual calendar slot.</p><h3>Where is Reek Sunday held?</h3><p>Reek Sunday is held in Croagh Patrick (Westport), Ireland, at latitude 53.760, longitude -9.660.</p><h3>Are the Reek Sunday 2027 dates confirmed?</h3><p>Not yet. They are estimated from previous editions and will be updated when the organiser announces them.</p><h3>Which gatherings are on at the same time as Reek Sunday?</h3><p>Feast of St James, Compostela Holy Year (Santiago de Compostela, 25 Jul 2027).</p><h3>What is the emergency number in Ireland?</h3><p>In Ireland call 112. 112 also works from most mobile phones.</p></div>
+<section class="sec line stack"><h2>Questions</h2>
+<div class="faq"><div><h3>When is Reek Sunday 2027?</h3><p>Reek Sunday 2027 is on 25 July 2027 (estimated, not yet officially announced). The organiser has not announced the dates yet; this estimate follows the gathering&#x27;s usual calendar slot.</p></div><div><h3>Where is Reek Sunday held?</h3><p>Reek Sunday is held in Croagh Patrick (Westport), Ireland, at latitude 53.760, longitude -9.660.</p></div><div><h3>Are the Reek Sunday 2027 dates confirmed?</h3><p>Not yet. They are estimated from previous editions and will be updated when the organiser announces them.</p></div><div><h3>Which gatherings are on at the same time as Reek Sunday?</h3><p>Feast of St James, Compostela Holy Year (Santiago de Compostela, 25 Jul 2027).</p></div><div><h3>What is the emergency number in Ireland?</h3><p>In Ireland call 112. 112 also works from most mobile phones.</p></div></div></section>
 </main>
 <script>
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-9.66, 53.76], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
@@ -111,7 +67,9 @@ m.on("load", async () => {
   m.on("mouseenter", "o", () => (m.getCanvas().style.cursor = "pointer")); m.on("mouseleave", "o", () => (m.getCanvas().style.cursor = ""));
 });
 </script>
-<footer>CIV FM is an independent guide and is not affiliated with any event listed. Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/gatherings/wellness/">All gatherings</a> · <a href="/">CIV FM globe</a></footer>
+<section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-26. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/gatherings/wellness/">All gatherings</a></p></section>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/account.js" defer></script>
 <script src="/track.js" defer></script>

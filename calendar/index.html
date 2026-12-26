@@ -6,25 +6,23 @@
 <meta name="robots" content="noindex,follow">
 <title>My calendar · CIV FM</title>
 <link rel="canonical" href="https://civ.fm/calendar/">
-<style>
-body{margin:0 auto;max-width:760px;padding:28px 20px 60px;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111;background:#fff}
-nav a{margin-right:14px}a{color:#0a58ca}h1{font-size:34px;margin:18px 0 12px}h2{font-size:20px;margin:34px 0 6px}
-ol{list-style:none;margin:0;padding:0;border-top:1px solid #e6e6ea}
-li{display:grid;grid-template-columns:10.5em 1fr auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid #e6e6ea;align-items:start}
-time{color:#556;font-variant-numeric:tabular-nums}li span{display:block;color:#556;font-size:15px}
-.who,.small{color:#556;font-size:14px}code{word-break:break-all;font-size:13px}
-.link{font:inherit;font-size:14px;color:#556;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
-.cta{display:inline-block;background:#111;color:#fff;border-radius:999px;padding:11px 20px;font-weight:600;font-size:15px;text-decoration:none;margin:0 6px 8px 0}.cta.alt{background:#fff;color:#111;border:1px solid #111}
-.tag{font-size:11px;font-weight:600;color:#8a5a00;border:1px solid currentColor;border-radius:3px;padding:0 4px}.tag.bad{color:#b3261e}
-@media (max-width:520px){li{grid-template-columns:1fr auto}time{grid-column:1/-1}}
-</style>
+<meta property="og:title" content="My calendar · CIV FM">
+<meta property="og:url" content="https://civ.fm/calendar/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%230d0d0d' stroke-width='8'/><circle cx='50' cy='50' r='8' fill='%230d0d0d'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ds.css">
 </head>
 <body>
-<nav><a href="/"><b>CIV FM</b></a><a href="/events/">Events</a></nav>
-<h1>My calendar</h1>
-<div id="mycal" aria-live="polite"><noscript>This page needs JavaScript to show your saved events.</noscript></div>
-<p class="small" style="margin-top:40px">Signing in stores your Google name and email address with the events you save, so we can show your calendar and email you invitations. Nothing else is read from your Google account. You can delete it all here at any time.</p>
-<script src="/account.js"></script>
+<header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="/">CIV FM</a><nav class="links" aria-label="Main"><a href="/">This week</a><a href="/events/">Events</a><a href="/world/">World data</a><a href="/tools/">Tools</a></nav></div><div class="rowx"><form action="/events/" role="search"><input class="search" type="search" name="q" placeholder="Search events, cities, countries" aria-label="Search events"></form><a class="btn alt" href="/calendar/" aria-current="page">My calendar</a></div></header>
+<main>
+<section class="sec stack" style="max-width:920px;margin:0 auto"><h1>My calendar</h1>
+<div id="mycal" class="stack" aria-live="polite"><noscript>This page needs JavaScript to show your saved events.</noscript></div>
+<p class="small muted">Signing in stores your Google name and email address with the events you save, so we can show your calendar and email you invitations. Nothing else is read from your Google account. You can delete it all here at any time.</p></section>
+</main>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a></nav></footer>
+<nav class="tabs" aria-label="Sections"><a href="/"><i class="dot" style="--c:var(--rule)"></i>This week</a><a href="/events/"><i class="dot" style="--c:var(--rule)"></i>Events</a><a href="/world/"><i class="dot" style="--c:var(--rule)"></i>World data</a><a href="/tools/"><i class="dot" style="--c:var(--rule)"></i>Tools</a><a href="/calendar/" aria-current="page"><i class="dot" style="--c:var(--rule)"></i>Me</a></nav>
+<script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/track.js" defer></script>
+<script src="/account.js"></script>
 </body>
 </html>

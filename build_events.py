@@ -95,6 +95,7 @@ def colour(r):
     if TOPICS: return TOPICS[r["topic"]]["color"]
     return next((c for k, c in GENRE_COL if k in g), "#2aa5b8") if PATH == "music/festivals" else CFG.get("color", "#2aa5b8")
 
+CHROME = json.load(open(os.path.join(ROOT, "chrome.json")))   # header, footer and style sheet shared by every page
 HEAD = """<!doctype html>
 <html lang="en">
 <head>
@@ -111,68 +112,25 @@ HEAD = """<!doctype html>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+__HEAD__
 {ld}
-<style>
-:root {{ --bg:#fff; --surface:#f7f7f8; --ink:#0d0d0d; --body:#353740; --muted:#6e6e80; --faint:#acacbe; --rule:#ececf1; --sans:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",sans-serif; }}
-* {{ box-sizing:border-box; }}
-body {{ margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased; }}
-a {{ color:inherit; }}
-.bar {{ display:flex; justify-content:space-between; align-items:center; max-width:1100px; margin:0 auto; padding:20px 16px; }}
-.bar a {{ text-decoration:none; }} .bar b {{ font-weight:600; }} .bar nav {{ display:flex; gap:22px; font-size:14px; color:var(--muted); }}
-main {{ max-width:1100px; margin:0 auto; padding:8px 16px 80px; }}
-h1 {{ font-size:clamp(30px,5.4vw,48px); line-height:1.08; letter-spacing:-.03em; font-weight:600; margin:14px 0 10px; }}
-h2 {{ font-size:25px; letter-spacing:-.02em; font-weight:600; margin:44px 0 6px; }}
-h3 {{ font-size:17px; margin:22px 0 4px; }}
-.lede {{ font-size:18px; color:var(--body); max-width:760px; margin:0 0 20px; }}
-.sub {{ color:var(--muted); margin:0 0 14px; max-width:760px; }}
-.crumb {{ font-size:13px; color:var(--muted); }} .crumb a {{ color:var(--muted); }}
-.pill {{ display:inline-block; font-size:12px; font-weight:600; border-radius:999px; padding:2px 10px; background:var(--surface); color:var(--muted); }}
-.pill.ok {{ background:#e6f6ef; color:#0e7a55; }} .pill.est {{ background:#fdf6e3; color:#8a6a00; }} .pill.off {{ background:#fdecea; color:#c43c3c; }}
-#map {{ height:640px; background:#e9ecef; border-radius:14px; overflow:hidden; border:1px solid var(--rule); }}
-.big {{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }}
-.stat {{ background:var(--surface); border-radius:14px; padding:14px 16px; }} .stat b {{ display:block; font-size:22px; letter-spacing:-.02em; }} .stat span {{ font-size:13px; color:var(--muted); }}
-table {{ width:100%; border-collapse:collapse; font-size:15px; }} th, td {{ text-align:left; padding:8px 6px; border-bottom:1px solid var(--rule); vertical-align:top; }} th {{ width:190px; color:var(--muted); font-weight:500; }}
-.cards {{ display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; }}
-.card {{ border:1px solid var(--rule); border-radius:14px; padding:14px 16px; background:#fff; cursor:pointer; scroll-margin-top:80px; border-left:4px solid var(--c,#2aa5b8); }}
-.card:hover, .card.on {{ border-color:var(--ink); border-left-color:var(--c); box-shadow:0 2px 14px rgba(0,0,0,.06); }}
-.card h3 {{ margin:0 0 2px; font-size:17px; }} .card h3 a {{ text-decoration:none; }} .card h3 a:hover {{ text-decoration:underline; }}
-.card .d {{ font-weight:600; font-size:14px; }} .card .w {{ color:var(--muted); font-size:14px; }} .card .g {{ color:var(--faint); font-size:12.5px; margin-top:4px; }}
-.stage {{ position:relative; }}
-.tl {{ position:absolute; left:12px; right:12px; bottom:12px; background:rgba(255,255,255,.92); backdrop-filter:blur(12px); border:1px solid var(--rule); border-radius:14px; padding:10px 12px 6px; box-shadow:0 6px 24px rgba(0,0,0,.08); }}
-.tl-top {{ display:flex; align-items:center; gap:10px; }}
-.tl-top button {{ flex:none; width:36px; height:36px; border-radius:50%; border:1px solid var(--rule); background:#fff; font-size:20px; line-height:1; cursor:pointer; }} .tl-top button:hover {{ background:var(--surface); }}
-.tl-now {{ flex:1; min-width:0; font-size:15px; line-height:1.25; }} .tl-now b {{ display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }} .tl-now span {{ color:var(--muted); font-size:13px; }}
-.tl-open {{ flex:none; font-size:13px; font-weight:600; background:var(--ink); color:#fff; border-radius:999px; padding:7px 13px; text-decoration:none; }}
-.tl-scroll {{ overflow-x:auto; margin-top:4px; scrollbar-width:thin; }} .tl-in {{ width:200%; }}
-.tl-track {{ position:relative; height:54px; margin-top:6px; background:repeating-linear-gradient(to right, transparent 0, transparent calc(100%/12 - 1px), var(--rule) calc(100%/12 - 1px), var(--rule) calc(100%/12)); }}
-.tl-months {{ display:grid; grid-template-columns:repeat(12,1fr); font-size:11px; color:var(--muted); font-weight:600; }} .tl-months span {{ padding-left:4px; }}
-.gb[hidden], .card[hidden] {{ display:none; }}
-.gb {{ position:absolute; top:24px; height:20px; min-width:4px; border-radius:4px; opacity:.55; cursor:pointer; }} .gb.est {{ opacity:.25; }} .gb.on {{ opacity:1; outline:2px solid var(--ink); outline-offset:1px; z-index:2; }}
-.now {{ position:absolute; top:18px; bottom:0; width:2px; background:#c43c3c; pointer-events:none; }}
-.tl-cur {{ position:absolute; top:14px; bottom:-4px; width:3px; margin-left:-1px; background:var(--ink); border-radius:2px; pointer-events:none; z-index:3; }}
-#tl {{ width:100%; margin:6px 0 0; accent-color:var(--ink); }}
-.filters {{ display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; }} .filters button {{ font:500 13px var(--sans); border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 13px; cursor:pointer; }} .filters button small {{ color:var(--faint); }} .filters button.on small {{ color:#ccc; }} .filters button.on {{ background:var(--ink); color:#fff; border-color:var(--ink); }}
-.cal-box {{ margin:22px 0 10px; }} .cal {{ display:block; width:100%; max-width:520px; font:600 21px var(--sans); color:#fff; background:var(--ink); border:0; border-radius:16px; padding:20px 24px; cursor:pointer; }} .cal:hover {{ opacity:.88; }} .cal:focus-visible {{ outline:3px solid #2f6fdf; outline-offset:3px; }} .cal.ok {{ background:#0e7a55; }} .cal:disabled {{ opacity:.6; }} .cal-slot {{ margin-top:10px; }} .cal-note {{ margin:8px 0 0; font-size:15px; }} .cal-alt {{ margin:6px 0 0; font-size:13px; color:var(--muted); }} .cta.alt {{ background:#fff; color:var(--ink); border:1px solid var(--ink); }}
-.cta {{ display:inline-block; background:var(--ink); color:#fff; border-radius:999px; padding:10px 18px; font-weight:500; font-size:14px; text-decoration:none; }}
-.faq h3 {{ margin-top:18px; }} .faq p {{ margin:4px 0 0; color:var(--body); max-width:760px; }}
-footer {{ max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--rule); line-height:1.6; }}
-@media (max-width:720px) {{ .tl-in {{ width:400%; }} .tl-open {{ display:none; }} .big {{ grid-template-columns:1fr 1fr; }} th {{ width:120px; }} #map {{ height:340px; }} }}
-</style>
 </head>
 <body>
-<header class="bar"><a href="/"><b>CIV FM</b></a><nav>__NAV__<a href="/calendar/">My calendar</a><a href="/">Globe</a></nav></header>
+__NAV__
 """
-FOOT = """<footer>CIV FM is an independent guide and is not affiliated with any event listed. Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked {today}. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="__P__/">All __NS__</a> · <a href="/">CIV FM globe</a></footer>
+FOOT = """<section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked {today}. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="__P__/">All __NS__</a></p></section>
+__FOOT__
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/account.js" defer></script>
 <script src="/track.js" defer></script>
 </body></html>
 """
-HEAD = HEAD.replace("__NAV__", f'<a href="{CATEGORY["path"]}">{CATEGORY["name"]}</a><a href="{P}/">{CFG["name"]}</a>').replace("__EMOJI__", CFG.get("emoji", "📍"))
-FOOT = FOOT.replace("__P__", P).replace("__NS__", NS)
+on = lambda h: h.replace('href="/events/">', 'href="/events/" aria-current="page">')
+HEAD = HEAD.replace("__HEAD__", CHROME["head"]).replace("__NAV__", on(CHROME["nav"])).replace("__EMOJI__", CFG.get("emoji", "📍"))
+FOOT = FOOT.replace("__FOOT__", on(CHROME["foot"])).replace("__P__", P).replace("__NS__", NS)
+crumbs = lambda *a: '<nav class="crumbs" aria-label="Breadcrumb">' + "".join(f'<a href="{h}">{esc(t)}</a><span>/</span>' if h else f'<span aria-current="page">{esc(t)}</span>' for t, h in a) + "</nav>"
 ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>"
-status_pill = lambda r: ('<span class="pill off">cancelled</span>' if r.get("status") == "cancelled" else '<span class="pill ok">dates confirmed</span>' if conf(r) else '<span class="pill est">dates estimated</span>')
+status_pill = lambda r: ('<span class="tag bad">Cancelled</span>' if r.get("status") == "cancelled" else '<span class="tag">Dates confirmed</span>' if conf(r) else '<span class="tag est">Dates estimated</span>')
 
 def gcal(r):
     q = {"action": "TEMPLATE", "text": f"{r['name']} {r['_s'].year}", "dates": f"{r['_s']:%Y%m%d}/{r['_e'] + dt.timedelta(days=1):%Y%m%d}",
@@ -214,44 +172,47 @@ def page(r):
                        "location": {"@type": "Place", "name": r["city"], "address": {"@type": "PostalAddress", "addressLocality": r["city"], "addressCountry": c.get("cca2", cname)},
                                     "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lng"]}},
                        **({"maximumAttendeeCapacity": r["capacity"]} if r.get("capacity") else {})}))
-    li = lambda x, extra="": f'<li><a href="{P}/{x["slug"]}/">{esc(x["name"])}</a> · {esc(x["city"])}, {esc(x["country"])} · {span(x)}{extra}</li>'
+    li = lambda x, extra="": f'<div class="li"><time datetime="{x["start"]}">{span(x)}</time><div><div class="t"><i class="dot" style="--c:{colour(x)}"></i><a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>{"" if conf(x) else "<span class=\'tag est\'>Date estimated</span>"}</div><div class="p">{esc(x["city"])}, {esc(x["country"])}{extra}</div></div><a class="btn alt" href="{P}/{x["slug"]}/">Open</a></div>'
+    erow = lambda x: f'<a class="erow" href="{P}/{x["slug"]}/"><i class="dot" style="--c:{colour(x)}"></i><div>{esc(x["name"])}<span>{span(x)} · {esc(x["city"])}</span></div></a>'
+    fact = lambda k, v, sub="": f'<div class="fact"><span class="small muted">{k}</span><span class="num">{v}</span><span class="small muted">{sub}</span></div>'
     tr = lambda k, v: f"<tr><th>{k}</th><td>{v}</td></tr>" if v else ""
     title = next(t for t in (f"{r['name']} {y}: dates, location and travel guide", f"{r['name']} {y}: dates and location", f"{r['name']} {y}") if len(t) <= 60 or t.endswith(str(y)))
     desc = (answer + f" Map, nearby {NS}, what else is on that weekend, and local emergency numbers.")[:300]
     h = HEAD.format(title=esc(title), desc=esc(desc), url=url, ld="\n".join(lds))
     h += f"""<main>
-<p class="crumb"><a href="{P}/">{T}</a> › {esc(cname)}</p>
+<section class="sec side"><div class="stack">
+{crumbs(("Events", "/events/"), (CATEGORY["name"], CATEGORY["path"]), (CFG["name"], P + "/"), (r["name"], ""))}
+<div class="eyebrow"><i class="dot" style="--c:{colour(r)}"></i>{esc(CATEGORY["name"])} · {esc(CFG["name"])} · {esc(cname)}</div>
 <h1>{esc(r['name'])} {y}</h1>
-<p class="lede">{esc(answer)}</p>
-<p>{status_pill(r)} {' '.join(f'<span class="pill">{esc(g)}</span>' for g in r.get('genres') or [])}</p>
-<div class="big" style="margin:18px 0">
-  <div class="stat"><b>{span(r)}</b><span>{'confirmed dates' if conf(r) else 'estimated dates'}</span></div>
-  <div class="stat"><b>{esc(r['city'])}</b><span>{esc(cname)} {c.get('flag', '')}</span></div>
-  <div class="stat"><b>{f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or f"{days(r)} day{'s' if days(r) != 1 else ''}"}</b><span>{'people a day' if r.get('capacity') else 'first held' if r.get('founded') else 'long'}</span></div>
-  <div class="stat"><b>{'—' if cancelled else (f'{until} days' if until > 0 else 'on now')}</b><span>{'until it starts' if until > 0 else ''}</span></div>
+<p class="lead">{esc(answer)}</p>
+<div class="wrap">{status_pill(r)} {' '.join(f'<span class="tag new">{esc(g)}</span>' for g in r.get('genres') or [])}</div>
+<div class="grid" style="--n:4;--g:24px">
+{fact('When', span(r), 'confirmed dates' if conf(r) else 'estimated dates')}
+{fact('Where', esc(r['city']), f"{esc(cname)} {c.get('flag', '')}")}
+{fact('People a day' if r.get('capacity') else 'First held' if r.get('founded') else 'Length', f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or f"{days(r)} day{'s' if days(r) != 1 else ''}")}
+{fact('Starts in', '—' if cancelled else (f'{until} days' if until > 0 else 'On now'), f'as of {TODAY.isoformat()}')}
 </div>
-{'' if cancelled else f'''<div class="cal-box"><button class="cal" data-event="{esc(r["slug"])}" data-gcal="{esc(gcal(r))}">＋ Add to my calendar</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p>
-<p class="cal-alt">No account needed: <a href="{esc(gcal(r))}" target="_blank" rel="noopener nofollow">Google Calendar</a></p></div>'''}
-{f'''<p><a class="cta alt" href="{esc(r["website"])}" rel="noopener nofollow">Official site and tickets ↗</a></p>''' if r.get("website") else ""}
-<h2>Where {esc(r['name'])} takes place</h2>
-<p class="sub">{esc(r['city'])}, {esc(cname)}. Other {NS} in this guide are shown as small dots.</p>
-<div id="map"></div>
+{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}" data-gcal="{esc(gcal(r))}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">Official site and tickets ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
+<p class="cap muted">No account needed: <a href="{esc(gcal(r))}" target="_blank" rel="noopener nofollow" style="text-decoration:underline">add it straight to Google Calendar</a></p>'''}
+{'' if conf(r) or cancelled else '<div class="note">The organiser has not announced these dates. They are our estimate from past editions. If you add this event, your calendar updates when the date is confirmed.</div>'}
 <h2>Key facts</h2>
-<table>
+<table class="kv">
 {tr('Dates', span(r, True) + ('' if conf(r) else ' (estimated)'))}{tr('Length', f"{days(r)} day{'s' if days(r) != 1 else ''}")}{tr('Location', f"{esc(r['city'])}, {esc(cname)}")}
 {tr(TAGS, esc(', '.join(r.get('genres') or [])))}{tr('Daily capacity', f"{r['capacity']:,}" if r.get('capacity') else '')}{tr('First held', r.get('founded') or '')}
 {tr('Good to know', esc(r.get('note') or ''))}{tr('Local currency', esc(f"{cur[1].get('name')} ({cur[0]})") if cur else '')}{tr('Emergency numbers', esc(' · '.join(nums[:4])) if nums else '')}
 {tr('Official site', f'<a href="{esc(r.get("website"))}" rel="noopener nofollow">{esc(re.sub(r"^https?://(www[.])?|/$", "", r.get("website") or ""))}</a>' if r.get('website') else '')}
 {tr('Dates source', f'<a href="{esc(r.get("source"))}" rel="noopener nofollow">where we checked</a>, {TODAY.isoformat()}' if r.get('source') else '')}
 </table>
-<h2>Before you travel to {esc(cname)}</h2>
-<p class="sub">From the rest of CIV FM, for {esc(cname)}:</p>
-<p><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a> · <a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a> · <a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a> · <a href="/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></p>
-{f'<h2>On the same dates</h2><p class="sub">{NSC} that overlap with {esc(r["name"])}.</p><ul>' + ''.join(li(x) for x in clash) + '</ul>' if clash else ''}
-<h2>Nearest {NS}</h2><ul>{''.join(li(x, f" · {km(r, x):,.0f} km away") for x in near)}</ul>
-{f'<h2>More {NS} in {esc(cname)}</h2><ul>' + ''.join(li(x) for x in same_country) + '</ul>' if same_country else ''}
-<h2>Questions</h2>
-<div class="faq">{''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in faq)}</div>
+</div>
+<aside class="stack" style="--g:16px">
+<div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>{esc(r['city'])}, {esc(cname)}</h3><div id="map" class="map small"></div><p class="cap muted">Other {NS} in this guide are the small dots.</p></div>
+{f'<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div>' + ''.join(erow(x) for x in clash[:5]) + '</div>' if clash else ''}
+<div class="card" style="padding:16px;gap:8px;background:var(--soft);border:0"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small"><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><br><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><br><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><br><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
+</aside></section>
+<section class="sec soft stack"><h2>Nearest {NS}</h2><div class="list">{''.join(li(x, f" · {km(r, x):,.0f} km away") for x in near)}</div></section>
+{f'<section class="sec stack"><h2>More {NS} in {esc(cname)}</h2><div class="list">' + ''.join(li(x) for x in same_country) + '</div></section>' if same_country else ''}
+<section class="sec line stack"><h2>Questions</h2>
+<div class="faq">{''.join(f'<div><h3>{esc(q)}</h3><p>{esc(a)}</p></div>' for q, a in faq)}</div></section>
 </main>
 <script>
 const m = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [{r['lng']}, {r['lat']}], zoom: 8, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
@@ -279,9 +240,10 @@ rows_html = "".join(
     f'<i class="gb{"" if conf(r) else " est"}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}" title="{esc(r["name"])} · {span(r)}" style="left:{pos(r["_s"]):.2f}%;width:{max(.5, pos(r["_e"] + dt.timedelta(days=1)) - pos(r["_s"])):.2f}%;background:{colour(r)};color:{colour(r)}"></i>'
     for r in live)
 cards = "".join(
-    f'<article class="card" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}" style="--c:{colour(r)}"><h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3>'
-    f'<div class="d">{span(r)} {"" if conf(r) else "<span class=\'pill est\'>est.</span>"}</div><div class="w">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
-    f'<div class="g">{esc(" · ".join(r.get("genres") or []))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div></article>'
+    f'<article class="card pick" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}">'
+    f'<div class="top"><span class="eyebrow"><i class="dot" style="--c:{colour(r)}"></i>{esc((r.get("genres") or [N])[0])}</span>{"" if conf(r) else "<span class=\'tag est\'>Date estimated</span>"}</div>'
+    f'<h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3><div class="small muted">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
+    f'<div class="small" style="font-weight:500;margin-top:4px">{span(r)}</div><div class="cap faint">{esc(" · ".join((r.get("genres") or [])[1:]))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div></article>'
     for r in live)
 n_conf, countries = sum(conf(r) for r in live), len({r.get("iso3") for r in live})
 first, last = MON[WIN_START.month - 1] + f" {WIN_START.year}", MON[WIN_END.month - 1] + f" {WIN_END.year}"
@@ -290,32 +252,37 @@ desc = f"{len(live)} major {TL} in {countries} countries from {first} to {last},
 hub_ld = [ld({"@context": "https://schema.org", "@type": "ItemList", "name": title, "numberOfItems": len(live),
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{r['name']} {r['_s'].year}", "url": f"{SITE}{P}/{r['slug']}/"} for i, r in enumerate(live)]})]
 hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".join(hub_ld)) + f"""<main>
+<section class="sec stack">
+{crumbs(("CIV FM", "/"), ("Events", "/events/"), (CATEGORY["name"], CATEGORY["path"]), (CFG["name"], ""))}
+<div class="eyebrow"><i class="dot" style="--c:var(--{CAT})"></i>{esc(CATEGORY["name"])} · {first} to {last}</div>
 <h1>{T} around the world, {first} to {last}</h1>
-<p class="lede">{len(live)} major {NS} in {countries} countries, on one map and one calendar. {n_conf} have dates confirmed by the organiser; the rest are estimated from past editions and marked. Tap a dot, a bar or a card: all three are linked.</p>
-{('<div class="filters" id="fTopic"><button class="on" data-t="">All topics</button>' + ''.join(f'<button data-t="{k}"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:{t["color"]};margin-right:6px"></i>{esc(t["name"])} <small>{sum(r["topic"] == k for r in live)}</small></button>' for k, t in TOPICS.items() if any(r["topic"] == k for r in live)) + '</div>') if TOPICS else ''}
-<div class="filters" id="fRegion"><button class="on" data-r="">Everywhere</button>{''.join(f'<button data-r="{k}">{n} <small>{sum(region(r) == k for r in live)}</small></button>' for k, n in REGIONS if any(region(r) == k for r in live))}</div>
-<div class="filters" id="filters"><button class="on" data-m="0">Any month</button>{''.join(f'<button data-m="{m + 1}">{MON[m]}</button>' for m in months)}</div>
+<p class="lead">{len(live)} major {NS} in {countries} countries, on one map and one calendar. {n_conf} have dates confirmed by the organiser; the rest are estimated from past editions and marked. Tap a dot, a bar or a card: all three are linked.</p>
+<div class="grid" style="--n:3;max-width:720px"><div class="fact"><span class="num">{len(live)}</span><span class="small muted">{NS} listed</span></div><div class="fact"><span class="num">{n_conf}</span><span class="small muted">with confirmed dates</span></div><div class="fact"><span class="num">{countries}</span><span class="small muted">countries</span></div></div>
+{('<div class="wrap scroll" id="fTopic"><button class="chip on" data-t="">All topics</button>' + ''.join(f'<button class="chip" data-t="{k}"><i class="dot" style="--c:{t["color"]}"></i>{esc(t["name"])} <b>{sum(r["topic"] == k for r in live)}</b></button>' for k, t in TOPICS.items() if any(r["topic"] == k for r in live)) + '</div>') if TOPICS else ''}
+<div class="wrap scroll" id="fRegion"><button class="chip on" data-r="">Everywhere</button>{''.join(f'<button class="chip" data-r="{k}">{n} <b>{sum(region(r) == k for r in live)}</b></button>' for k, n in REGIONS if any(region(r) == k for r in live))}</div>
+<div class="wrap scroll" id="filters"><button class="chip on" data-m="0">Any month</button>{''.join(f'<button class="chip" data-m="{m + 1}">{MON[m]}</button>' for m in months)}</div>
 <div class="stage">
-<div id="map"></div>
+<div id="map" class="map wide"></div>
 <div class="tl">
-  <div class="tl-top"><button id="tlPrev" aria-label="Previous {N}">‹</button><div class="tl-now"><b id="tlName">Drag the bar or press › to travel through the year</b><span id="tlWhen"></span></div><a id="tlOpen" class="tl-open" hidden>Open guide →</a><button id="tlNext" aria-label="Next {N}">›</button></div>
+  <div class="tl-top"><button id="tlPrev" aria-label="Previous {N}">‹</button><div class="tl-now"><b id="tlName">Drag the bar or press › to travel through the year</b><span id="tlWhen"></span></div><a id="tlOpen" class="btn" hidden>Open guide →</a><button id="tlNext" aria-label="Next {N}">›</button></div>
   <div class="tl-scroll" id="tlScroll"><div class="tl-in">
     <div class="tl-track"><div class="tl-months">{''.join(f'<span>{MON[m]}</span>' for m in months)}</div>{rows_html}<div class="now" style="left:{pos(TODAY):.2f}%"></div><div class="tl-cur" id="tlCur"></div></div>
     <input id="tl" type="range" min="0" max="{total - 1}" value="{(TODAY - WIN_START).days}" aria-label="Date in the next 12 months">
   </div></div>
 </div>
 </div>
-<p class="sub" style="margin-top:10px">Six months show at a time: scroll the line sideways for the rest. Solid bars are confirmed dates, faded ones are estimates, the red line is today.</p>
-<h2>Every {N}</h2>
-<p class="sub" id="count"></p>
+<p class="cap muted">Six months show at a time: scroll the line sideways for the rest. Solid bars are confirmed dates, faded ones are estimates, the red line is today.</p>
+</section>
+<section class="sec soft stack"><div class="between"><h2>Every {N}</h2><span class="small muted" id="count"></span></div>
 <div class="cards" id="cards">{cards}</div>
-{('<h2>Not happening this year</h2><ul>' + ''.join(f'<li>{f"""<a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>""" if x.get("status") == "cancelled" else esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain")) + '</ul>') if any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
-<h2>Questions</h2>
+{('<h3>Not happening this year</h3><ul class="prose">' + ''.join(f'<li>{f"""<a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>""" if x.get("status") == "cancelled" else esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain")) + '</ul>') if any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
+</section>
+<section class="sec stack"><h2>Questions</h2>
 <div class="faq">
-<h3>What is the biggest {TL1} in this list?</h3><p>{(lambda b: f"By daily capacity, {b['name']} in {b['city']}, {b['country']}, with about {b['capacity']:,} people a day." if b else "Capacity figures are not available.")(max((r for r in live if r.get('capacity')), key=lambda r: r['capacity'], default=None))}</p>
-<h3>Which month has the most {NS}?</h3><p>{(lambda m: f"{dt.date(2000, m[0], 1).strftime('%B')}, with {m[1]} of the {len(live)} {NS} starting that month.")(max(((mm, sum(r['_s'].month == mm for r in live)) for mm in range(1, 13)), key=lambda x: x[1]))}</p>
-<h3>How reliable are the dates?</h3><p>Dates marked confirmed were announced by the organiser and checked on {TODAY.isoformat()}. Estimated dates follow each {N}'s usual weekend and change once the organiser announces them. Each {N} page links to its source.</p>
-</div>
+<div><h3>What is the biggest {TL1} in this list?</h3><p>{(lambda b: f"By daily capacity, {b['name']} in {b['city']}, {b['country']}, with about {b['capacity']:,} people a day." if b else "Capacity figures are not available.")(max((r for r in live if r.get('capacity')), key=lambda r: r['capacity'], default=None))}</p></div>
+<div><h3>Which month has the most {NS}?</h3><p>{(lambda m: f"{dt.date(2000, m[0], 1).strftime('%B')}, with {m[1]} of the {len(live)} {NS} starting that month.")(max(((mm, sum(r['_s'].month == mm for r in live)) for mm in range(1, 13)), key=lambda x: x[1]))}</p></div>
+<div><h3>How reliable are the dates?</h3><p>Dates marked confirmed were announced by the organiser and checked on {TODAY.isoformat()}. Estimated dates follow each {N}'s usual weekend and change once the organiser announces them. Each {N} page links to its source.</p></div>
+</div></section>
 </main>
 <script>
 const map = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.5, attributionControl: false, cooperativeGestures: true }});

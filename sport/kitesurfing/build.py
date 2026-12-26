@@ -249,7 +249,7 @@ footer {{ max-width:1100px; margin:0 auto; padding:24px 16px 48px; color:var(--m
 </style>
 </head>
 <body>
-<header class="bar"><a href="/"><b>CIV FM</b></a><nav><a href="/sport/">Sport</a><a href="/sport/kitesurfing/">Kitesurfing</a><a href="/music/festivals/">Festivals</a><a href="/">Globe</a></nav></header>
+<header class="bar"><a href="/"><b>CIV FM</b></a><nav><a href="/sport/">Sport</a><a href="/sport/kitesurfing/">Kitesurfing</a><a href="/music/festivals/">Festivals</a><a href="/globe/">Globe</a></nav></header>
 <main>
 <h1>Kitesurfing spots around the world</h1>
 <p class="lede">{len(spots)} well-known spots with the months the wind blows, the kind of water and who they suit, plus {len(osm)} more kite beaches, schools and clubs mapped in OpenStreetMap. {len(in_season)} of the known spots are in season this month.</p>

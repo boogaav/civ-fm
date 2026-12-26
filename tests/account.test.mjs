@@ -90,6 +90,6 @@ test("without the account store or a client id the API says so and event pages s
   delete env.CALENDAR;
   assert.equal((await call("/v1/me"))[0], 503);
   const page = readFileSync("music/festivals/" + (first.subcategory === "festivals" ? first.slug : "glastonbury") + "/index.html", "utf8");
-  assert.match(page, /<button class="cal" data-event="[a-z0-9-]+" data-gcal="https:\/\/calendar\.google\.com\/calendar\/render\?action=TEMPLATE/);
+  assert.match(page, /<button class="btn big" data-event="[a-z0-9-]+" data-gcal="https:\/\/calendar\.google\.com\/calendar\/render\?action=TEMPLATE/);
   assert.ok(page.includes('src="/account.js"') && readFileSync("calendar/index.html", "utf8").includes('content="noindex,follow"'));
 });

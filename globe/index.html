@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="/">
+<script>try { if (localStorage.getItem("civfm-theme") === "day") document.documentElement.dataset.theme = "day"; } catch (e) {}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIV FM: the living globe of how the human world works</title>
+<meta name="description" content="Explore the Earth live: air, water and risk, health, money, governments and constitutions for every country, plus a world calendar of festivals, sport, carnivals and conferences.">
+<link rel="canonical" href="https://civ.fm/globe/">
+<meta property="og:title" content="CIV FM: the living globe of how the human world works">
+<meta property="og:description" content="Explore the Earth live: air, water and risk, health, money, governments and constitutions for every country, plus a world calendar of festivals, sport, carnivals and conferences.">
+<meta property="og:url" content="https://civ.fm/globe/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "CIV FM live globe", "url": "https://civ.fm/globe/", "description": "Explore the Earth live: air, water and risk, health, money, governments and constitutions for every country, plus a world calendar of festivals, sport, carnivals and conferences."}</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"><h1>CIV FM, a live globe of how the human world works</h1><p>A live globe with seven channels (Earth, Body, Home, Money, State, Mind, Future) for every country, and a world events calendar. <a href="/events/">World events calendar</a> · <a href="/world/">Field guide</a> · <a href="/civic/">Constitutions</a> · <a href="/gov/">Governments and budgets</a> · <a href="/passport/">Passport</a> · <a href="/plan/">Survival plan</a></p></div>
+
+<div id="map"></div>
+
+<!-- brand + active frequency -->
+<header id="brand">
+  <div class="logo">CIV FM</div>
+  <div class="freq-readout">
+    <span id="freq-name">Air</span>
+    <span id="freq-num">88.0</span>
+  </div>
+  <div id="freq-question" class="freq-question"></div>
+  <div id="subdial" class="hidden"></div>
+</header>
+
+<!-- HERE panel -->
+<aside id="here-panel">
+  <div class="here-head">
+    <span class="here-label">Here</span>
+    <span id="here-place" class="here-place">No location</span>
+    <button id="btn-locate" title="Use my location">Locate</button>
+  </div>
+  <div id="here-hint" class="here-hint">Click anywhere on the globe to set your point on Earth, or use Locate.</div>
+  <div id="here-body" class="here-body hidden"></div>
+</aside>
+
+<!-- legend -->
+<div id="legend"></div>
+
+<!-- status line -->
+<div id="statusline">
+  <button id="btn-spin" aria-pressed="true">Spin</button>
+  <button id="btn-borders" aria-pressed="false">Borders</button>
+  <button id="btn-links" aria-pressed="false" title="Click a country to see its strongest links: trade on Money, migration on Home">Links</button>
+  <button id="btn-theme" aria-pressed="false" aria-label="Day mode">Day</button>
+  <span id="status-text">Starting…</span>
+</div>
+
+<!-- global disaster alerts (GDACS) -->
+<button id="alerts" class="hidden"></button>
+
+<!-- People › Ballot: next-election countdown -->
+<button id="ballot" class="hidden"></button>
+
+<!-- Signal: live Wikipedia edit ticker -->
+<div id="ticker" class="hidden">
+  <button id="btn-sound" title="Listen — a note per edit">🔈</button>
+  <div id="ticker-lines"></div>
+</div>
+
+<!-- Future: year + sensitivity -->
+<div id="future-bar" class="hidden">
+  <button id="fut-play" aria-label="Play years"></button>
+  <div class="fut-yearbox"><b id="fut-year">2100</b><span id="fut-global"></span></div>
+  <input type="range" id="fut-slider" min="2026" max="2125" step="1" value="2100" aria-label="Projection year">
+  <div class="fut-mode" role="group" aria-label="Climate sensitivity">
+    <button data-mode="central">Central</button>
+    <button data-mode="high">High-end</button>
+  </div>
+</div>
+<!-- dial -->
+<nav id="dial">
+  <div class="dial-track">
+    <button class="chan" data-ch="earth"><span class="n">Earth</span><span class="f">88.0</span></button>
+    <button class="chan" data-ch="body"><span class="n">Body</span><span class="f">91.0</span></button>
+    <button class="chan" data-ch="home"><span class="n">Home</span><span class="f">93.0</span></button>
+    <button class="chan" data-ch="money"><span class="n">Money</span><span class="f">98.0</span></button>
+    <button class="chan" data-ch="state"><span class="n">State</span><span class="f">100.5</span></button>
+    <button class="chan" data-ch="mind"><span class="n">Mind</span><span class="f">103.0</span></button>
+    <button class="chan" data-ch="future"><span class="n">Future</span><span class="f">106.5</span></button>
+  </div>
+  <!-- tuning knob: scroll or drag it to move along the dial -->
+  <div id="knob" role="slider" tabindex="0" aria-label="Tuning knob" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" title="Scroll or drag to tune">
+    <div class="knob-ring"></div>
+    <div class="knob-cap"><i class="knob-mark"></i></div>
+  </div>
+</nav>
+
+<footer class="pages">
+  <a href="/discover/" title="Explore kitesurfing in Vietnam">Discover</a>
+  <a href="/world/">Guide</a>
+  <a href="/civic/">Civic</a>
+  <a href="/passport/" title="Where your passport, and your partner's, can take you without a visa">Passport</a>
+  <a href="/events/" title="Festivals, sport, carnivals and more on a globe and a calendar">Events</a>
+  <a href="/about/">About</a>
+  <a href="https://civfm-api.boogaav.workers.dev/" title="Free JSON API and MCP server for AI assistants">API</a>
+</footer>
+
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="cities.js"></script>
+<script src="substances.js"></script>
+<script src="taxes.js"></script>
+<script src="passport-data.js"></script>
+<script src="sun.js"></script>
+<script src="app.js"></script>
+<script src="https://unpkg.com/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="future/model.js"></script>
+<script src="future/future.js"></script>
+<script src="radio.js"></script>
+<script src="links.js"></script>
+<script src="place/place.js"></script>
+<script src="explain.js"></script>
+<script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
+<script src="track.js" defer></script>
+</body>
+</html>
