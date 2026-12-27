@@ -8,3 +8,9 @@ develop/civ-platform for PR review. Never force push or publish credentials.
 GitHub Pages serves main from root. Treat every tracked file as public.
 Require approval for merge, production deployment, destructive data operations,
 secrets changes, paid services, payments, public statements or major changes.
+
+## Kaizen
+Booga approved on 2026-12-27 that the Kaizen workflow (.github/workflows/kaizen.yml)
+merges and publishes its own checked fixes and features to main without separate
+approval. This covers that workflow only. Its goal and limits are in .kaizen/, and
+only the owner changes them. Everyone else still needs approval as above.

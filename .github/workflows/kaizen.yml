@@ -1,0 +1,22 @@
+# The site improves itself, one small checked change at a time: https://github.com/boogaav/kaizen
+# Goal and limits: .kaizen/    Stop it: gh workflow disable kaizen.yml
+name: Kaizen
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 */3 * * *'   # a backup: each turn starts the next one itself
+concurrency:
+  group: kaizen
+permissions:
+  contents: write
+  actions: write
+  pages: read
+  issues: write
+jobs:
+  turn:
+    uses: boogaav/kaizen/.github/workflows/improve.yml@main
+    with:
+      live: ${{ vars.KAIZEN_LIVE == 'true' }}
+      live_url: https://civ.fm
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
