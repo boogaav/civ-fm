@@ -1,0 +1,178 @@
+{
+  "ARE": {
+    "own": "limits",
+    "rule": "Depends on the emirate: freehold only in designated areas (Dubai); apartments but not land in Abu Dhabi; usufruct only in Sharjah.",
+    "url": "https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae",
+    "proof": "in Dubai, foreign ownership is permitted in areas designated as freehold.",
+    "source": "UAE government portal: Expatriates buying a property in the UAE",
+    "hosts": {
+      "u.ae": "official portal of the UAE government"
+    }
+  },
+  "KOR": {
+    "own": "limits",
+    "rule": "Allowed, but in Seoul and much of Gyeonggi and Incheon a foreigner needs a permit to buy a home and must then live in it.",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148947982",
+    "proof": "외국인이 토지를 거래하려면 사전에 부동산 소재 시·군·구청의 허가를 받아야 하며",
+    "source": "MOLIT foreigner permit zones, korea.kr policy news, 21 August 2025",
+    "hosts": {
+      "korea.kr": "Korea's government policy briefing portal"
+    }
+  },
+  "LKA": {
+    "own": "lease",
+    "rule": "Title to land cannot be transferred to foreigners, with narrow exceptions; they can lease it for up to 99 years.",
+    "url": "https://www.ird.gov.lk/en/publications/Acts_Land%20Tax/Land_Act_No._38(E).pdf",
+    "proof": "the transfer of title of any land situated in Sri Lanka, shall be prohibited",
+    "source": "Land (Restrictions on Alienation) Act No. 38 of 2014, sections 2 and 5"
+  },
+  "MAC": {
+    "own": "lease",
+    "rule": "Land is state property, apart from private titles recognised before 1999; the government leases or grants it to people and companies.",
+    "url": "https://bo.dsaj.gov.mo/bo/i/1999/leibasica/index_uk.asp",
+    "proof": "natural resources within the Macao Special Administrative Region shall be State property",
+    "source": "Basic Law of the Macao SAR, Article 7"
+  },
+  "MDV": {
+    "own": "lease",
+    "rule": "Foreigners cannot hold title to land; they can lease islands or land for up to 99 years for tourism development.",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s461_e.pdf",
+    "proof": "Foreigners are not allowed to hold titles to land in Maldives",
+    "source": "WTO Trade Policy Review of Maldives, WT/TPR/S/461 (2024)"
+  },
+  "MMR": {
+    "own": "no",
+    "rule": "Foreigners cannot buy or receive land or buildings, and may not lease them for more than one year.",
+    "url": "https://faolex.fao.org/docs/pdf/mya139126.pdf",
+    "proof": "No foreigner or foreign owned company shall acquire immovable property by way of purchase",
+    "source": "Transfer of Immoveable Property Restriction Law 1987, sections 3-5"
+  },
+  "MNG": {
+    "own": "no",
+    "rule": "Foreigners cannot own land. Residents of 183+ days can only get use rights to small plots, on contracts of up to 5 years, renewable.",
+    "url": "https://legalinfo.mn/en/edtl/16231470738171",
+    "proof": "foreign citizens and stateless persons permanently residing in Mongolia (for more than 183 days)",
+    "source": "Law on Land, Articles 6.3, 44.4 and 44.6",
+    "hosts": {
+      "legalinfo.mn": "Mongolia's official legal information database"
+    }
+  },
+  "MYS": {
+    "own": "limits",
+    "rule": "Foreigners can acquire land only with prior approval from the State Authority; conditions differ from state to state.",
+    "url": "https://ptg.kedah.gov.my/wp-content/uploads/2024/11/PEKELILING-PTG-PORTAL-24-33.pdf",
+    "proof": "tanah hanya dengan kelulusan pihak berkuasa negeri.",
+    "source": "National Land Code s. 433B, in Kedah Land and Mines Director circular"
+  },
+  "OMN": {
+    "own": "limits",
+    "rule": "Foreign land ownership is generally banned, except in integrated tourism complexes; elsewhere long leases or use rights are the route.",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s418_e.pdf",
+    "proof": "Since land ownership by foreigners is generally prohibited",
+    "source": "WTO Trade Policy Review of Oman, WT/TPR/S/418 (2021)"
+  },
+  "PAK": {
+    "own": "limits",
+    "rule": "Foreigners can generally own land in their own name only with permission from the Ministry of Interior and the provincial government.",
+    "url": "https://www.invest.gov.pk/FAQS",
+    "proof": "foreign nationals can own land in individual capacity with the permission",
+    "source": "Board of Investment, frequently asked questions"
+  },
+  "PHL": {
+    "own": "lease",
+    "rule": "The constitution (Article XII) bars foreigners from owning land. Investors with an approved project can lease private land for up to 99 years.",
+    "url": "https://www.wto.org/english/news_e/news_docs/G487_e.pdf",
+    "proof": "by extending the maximum lease period of private lands to foreign investors",
+    "source": "Philippine government report to the WTO, G/487, para 2.8 (Republic Act 12252)"
+  },
+  "PRK": {
+    "own": "no",
+    "rule": "No ordinary private land ownership: the means of production belong to the state and social, cooperative organisations.",
+    "url": "https://www.constituteproject.org/constitution/Peoples_Republic_of_Korea_2016",
+    "proof": "the means of production are owned by the State and social, cooperative organizations.",
+    "source": "Constitution (2016 text), Article 20"
+  },
+  "QAT": {
+    "own": "limits",
+    "rule": "Foreigners can own only in listed areas and units in residential or commercial complexes; other listed areas give use rights up to 99 years.",
+    "url": "https://www.aqarat.gov.qa/en/investors-journey/choose-your-project/",
+    "proof": "Non-Qataris are allowed to own real estate in (9) specific areas",
+    "source": "Real Estate Regulatory Authority: areas open to non-Qataris (Law 16 of 2018)"
+  },
+  "SAU": {
+    "own": "limits",
+    "rule": "Since January 2026 foreigners can own only in designated geographic areas; in Makkah and Madinah only Muslim individuals can.",
+    "url": "https://rega.gov.sa/media/z1kaovag/qa-about-updated-law-of-real-estate-ownership-by-non-saudis.pdf",
+    "proof": "delineates the geographical areas where ownership is permitted under the law",
+    "source": "REGA Q&A on Law of Real Estate Ownership by Non-Saudis, Royal Decree M/14 (2025)"
+  },
+  "SGP": {
+    "own": "limits",
+    "rule": "Foreigners need approval to buy landed residential property, including at Sentosa Cove.",
+    "url": "https://www.sla.gov.sg/regulatory/foreign-ownership-of-property/",
+    "proof": "is required to seek approval under the Residential Property Act",
+    "source": "Singapore Land Authority: foreign ownership of property"
+  },
+  "THA": {
+    "own": "lease",
+    "rule": "Foreigners generally cannot own land; leases run up to 30 years. Exceptions: industrial estates, promoted firms, 40m-baht investors.",
+    "url": "https://www.boi.go.th/upload/content/A_Business_Guide_to_Thailand.pdf",
+    "proof": "non-Thai businesses and citizens are not permitted to own land in Thailand",
+    "source": "Board of Investment, A Business Guide to Thailand 2023, section 5.10"
+  },
+  "TJK": {
+    "own": "no",
+    "rule": "Nobody owns land privately: it is exclusively state property.",
+    "url": "https://www.constituteproject.org/constitution/Tajikistan_2016",
+    "proof": "The land, its resources, water, airspace, fauna and flora, and other natural resources",
+    "source": "Constitution, Article 13"
+  },
+  "TKM": {
+    "own": "lease",
+    "rule": "Only citizens can own land privately; all other land belongs to the state, which can grant possession or use of plots.",
+    "url": "https://invest.gov.tm/norm/view?id=19",
+    "proof": "except for lands granted to citizens of Turkmenistan in private ownership, are owned",
+    "source": "Law on property, published by invest.gov.tm"
+  },
+  "TLS": {
+    "own": "lease",
+    "rule": "Only Timorese citizens can own land; foreigners can lease it.",
+    "url": "https://www.tradeinvest.tl/node/files/Reports/timor-leste_investment_guide.pdf",
+    "proof": "Foreigners cannot own land/real estate property in Timor-Leste.",
+    "source": "TradeInvest Timor-Leste, Investment Guide 2023",
+    "hosts": {
+      "tradeinvest.tl": "TradeInvest, the government's investment and export agency"
+    }
+  },
+  "TUR": {
+    "own": "limits",
+    "rule": "Only nationals of approved countries can buy, up to 30 hectares nationwide; military zones are excluded and other limits apply.",
+    "url": "https://www.invest.gov.tr/en/investmentguide/pages/acquiring-property-and-citizenship.aspx",
+    "proof": "Countries whose nationals are eligible to acquire real estate in Türkiye are determined",
+    "source": "Investment Office guide; Land Registry Law 2644, Article 35"
+  },
+  "TWN": {
+    "own": "limits",
+    "rule": "Only on reciprocity: for nationals of countries that let Taiwanese acquire land. Forests, fisheries, water sources and border land are barred.",
+    "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=D0060001",
+    "proof": "entitle Republic of China nationals to the same rights may acquire land",
+    "source": "Land Act, Articles 17 to 19"
+  },
+  "UZB": {
+    "own": "lease",
+    "rule": "Foreigners cannot privatise land or acquire privatised plots unless another law allows it; one who comes to hold a plot may lease it.",
+    "url": "https://lex.uz/en/docs/6116222",
+    "proof": "do not have the right to acquire privatized land plots, unless otherwise provided",
+    "source": "Law on Privatization of Non-Agricultural Land Plots, LRU-728 (2021), Art. 14, 33",
+    "hosts": {
+      "lex.uz": "Uzbekistan's national legislation database (Ministry of Justice)"
+    }
+  },
+  "VNM": {
+    "own": "lease",
+    "rule": "Nobody owns land privately: it is public property of the entire people, managed by the state, which assigns and leases it.",
+    "url": "https://www.constituteproject.org/constitution/Socialist_Republic_of_Vietnam_2013",
+    "proof": "coming under ownership by the entire people represented and uniformly managed",
+    "source": "Constitution, Articles 53 and 54"
+  }
+}

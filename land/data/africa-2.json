@@ -1,0 +1,141 @@
+{
+  "COG": {
+    "own": "limits",
+    "rule": "Rural land is closed to foreigners. Urban plots only for foreigners lawfully settled in Congo, and only where their country lets Congolese buy.",
+    "url": "https://www.sgg.cg/JO/2018/congo-jo-2018-25.pdf",
+    "proof": "acquisition des terres du domaine rural par toute personne étrangère régulièrement établie",
+    "source": "Loi n° 21-2018, articles 37 to 41 (Journal officiel 2018-25)",
+    "hosts": {
+      "sgg.cg": "Secrétariat général du gouvernement of the Republic of the Congo"
+    }
+  },
+  "MAR": {
+    "own": "limits",
+    "rule": "Foreigners cannot buy farmland, but can lease it for up to 99 years.",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s329_e.pdf",
+    "proof": "foreigners are not allowed to purchase agricultural land",
+    "source": "WTO Trade Policy Review of Morocco, 2015, para 4.8"
+  },
+  "MDG": {
+    "own": "lease",
+    "rule": "Foreigners cannot own land directly. They can freely take an emphyteutic lease of up to 99 years, renewable.",
+    "url": "https://cnlegis.gov.mg/uploads/L2023-002-VF.pdf",
+    "proof": "les personnes physiques ou morales étrangères ne peuvent accéder directement à la propriété",
+    "source": "Loi n° 2023-002 sur les investissements, article 18"
+  },
+  "MOZ": {
+    "own": "lease",
+    "rule": "Nobody owns land: it belongs to the State and may not be sold. People can only be granted rights to use it.",
+    "url": "https://www.constituteproject.org/constitution/Mozambique_2007",
+    "proof": "all ownership of land shall vest in the state",
+    "source": "Constitution of Mozambique, article 109"
+  },
+  "MUS": {
+    "own": "limits",
+    "rule": "A non-citizen needs authorisation from the Prime Minister's Office to buy or hold property.",
+    "url": "https://dha.govmu.org/Pages/Services/PRA.aspx",
+    "proof": "non-citizen who wishes to hold, purchase or otherwise acquire a property has to make",
+    "source": "Prime Minister's Office, Non-Citizens (Property Restriction) Act guidance",
+    "hosts": {
+      "govmu.org": "official domain of the Government of Mauritius"
+    }
+  },
+  "MWI": {
+    "own": "lease",
+    "rule": "Foreigners cannot acquire freehold. Leases run up to 50 years or longer; since 2022 amendments a foreigner must qualify as an investor.",
+    "url": "https://www.trade.gov/country-commercial-guides/malawi-selling-factors-and-techniques",
+    "proof": "foreigners are not permitted to acquire freehold land",
+    "source": "US Commercial Service, Malawi country commercial guide (Land Act 2016)"
+  },
+  "NAM": {
+    "own": "limits",
+    "rule": "A foreign national needs the land reform minister's prior consent to acquire agricultural land.",
+    "url": "https://www.trade.gov/country-commercial-guides/namibia-selling-factors-and-techniques",
+    "proof": "no foreign national is allowed to acquire agricultural land without the prior consent",
+    "source": "US Commercial Service, Namibia country commercial guide (Land Reform Act)"
+  },
+  "NGA": {
+    "own": "lease",
+    "rule": "Land is vested in state governors and aliens cannot apply for rights of occupancy. Some states, such as Lagos, allow limited terms with approval.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "bars aliens from applying for statutory or customary right of occupancy",
+    "source": "Library of Congress, Restrictions on Land Ownership by Foreigners, 2023 (Nigeria)"
+  },
+  "RWA": {
+    "own": "lease",
+    "rule": "Foreigners get emphyteutic leases (up to 99 years) or concessions, for investment. Freehold only by presidential order in strategic cases.",
+    "url": "https://www.rema.gov.rw/fileadmin/user_upload/REMA/Publications/Laws_and_Regulations/Laws/5-Land_Law_2021.pdf",
+    "proof": "a presidential order may, for exceptional circumstances of strategic national interest",
+    "source": "Law n° 27/2021 governing land, articles 6, 10 and 16"
+  },
+  "SLE": {
+    "own": "lease",
+    "rule": "Non-citizens cannot buy freehold in the Western Area (Freetown). Leases with over 21 years to run need a licence.",
+    "url": "https://documents1.worldbank.org/curated/en/125631504857436914/pdf/119632-WP-P095390-PUBLIC-7-9-2017-10-32-42-SierraLeoneFinalReport.pdf",
+    "proof": "non-citizen shall purchase or receive in exchange or as a gift any freehold",
+    "source": "World Bank land governance assessment of Sierra Leone; Non-Citizens Act 1966, s. 3"
+  },
+  "SSD": {
+    "own": "lease",
+    "rule": "Foreigners cannot hold freehold. They can take leases or other interests for a set period, for homes, investment or similar purposes.",
+    "url": "https://faolex.fao.org/docs/pdf/ssd181072.pdf",
+    "proof": "for a specified period and not freehold in land",
+    "source": "Land Act 2009, section 14"
+  },
+  "SYC": {
+    "own": "limits",
+    "rule": "Non-Seychellois need government sanction to buy. Homes and plots must meet minimum values and plot sizes; subsidised state land is closed.",
+    "url": "https://spa.gov.sc/resources/lifting-of-moratorium-on-purchase-of-residential-land-by-non-seychellois",
+    "proof": "a minimum market value of SCR10 million for immovable property containing",
+    "source": "Ministry of Lands and Housing press release, March 2025"
+  },
+  "TGO": {
+    "own": "limits",
+    "rule": "A sale of land between a Togolese and a foreigner is void without prior official authorisation; so is a lease over nine years.",
+    "url": "https://faolex.fao.org/docs/pdf/Tog182170.pdf",
+    "proof": "étranger doit, à peine de nullité, être soumis à l'autorisation préalable",
+    "source": "Code foncier et domanial (Loi n° 2018-005), article 317"
+  },
+  "TUN": {
+    "own": "limits",
+    "rule": "Foreigners may not buy or rent farmland. Foreign agri-food processors may buy the industrial land they need.",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s341_e.pdf",
+    "proof": "foreigners may not buy or rent agricultural land in Tunisia",
+    "source": "WTO Trade Policy Review of Tunisia, 2016, para 4.10"
+  },
+  "TZA": {
+    "own": "lease",
+    "rule": "Foreigners cannot be granted land except for investment, through the state investment authority, which gives them a derivative right of use.",
+    "url": "https://www.oag.go.tz/uploads/documents/en-1771907993-THE%20LAND%20ACT.pdf",
+    "proof": "a non-citizen shall not be allocated or granted land unless it is for investment",
+    "source": "Land Act, Cap. 113, section 20"
+  },
+  "UGA": {
+    "own": "lease",
+    "rule": "Non-citizens cannot own land; they may only acquire leases.",
+    "url": "https://www.constituteproject.org/constitution/Uganda_2017",
+    "proof": "non-citizens may acquire leases in land in accordance with the laws",
+    "source": "Constitution of Uganda, article 237(2)(c)"
+  },
+  "ZAF": {
+    "own": "yes",
+    "rule": "Foreigners can own land. The main restriction concerns people in the country illegally.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "South Africa permits foreigners to own land",
+    "source": "Library of Congress, Restrictions on Land Ownership by Foreigners, 2023"
+  },
+  "ZMB": {
+    "own": "lease",
+    "rule": "All land is vested in the President. A non-Zambian can get it only if a permanent resident, an investor or with the President's written consent.",
+    "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Lands%20Act.pdf",
+    "proof": "the president may alienate land to a non-zambian under the following circumstances",
+    "source": "Lands Act, Cap. 184, section 3"
+  },
+  "ZWE": {
+    "own": "limits",
+    "rule": "Anyone may own property, but farmland is subject to state acquisition and the constitutional right to it is given only to citizens.",
+    "url": "https://www.constituteproject.org/constitution/Zimbabwe_2017",
+    "proof": "every Zimbabwean citizen has a right to acquire, hold, occupy, use, transfer",
+    "source": "Constitution of Zimbabwe, sections 71, 72 and 289"
+  }
+}

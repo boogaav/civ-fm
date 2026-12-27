@@ -1,0 +1,155 @@
+{
+  "AGO": {
+    "own": "lease",
+    "rule": "Only Angolan nationals can own land; all land originally belongs to the state. Others are limited to use rights granted under the law.",
+    "url": "https://www.constituteproject.org/constitution/Angola_2010",
+    "proof": "shall only grant private ownership of land and its transmission to national citizens",
+    "source": "Constitution, Article 98"
+  },
+  "BEN": {
+    "own": "limits",
+    "rule": "Non-nationals can buy property only in urban areas, and only under reciprocity or a treaty. Rural land is left to Beninese.",
+    "url": "https://faolex.fao.org/docs/pdf/ben141755.pdf",
+    "proof": "les non nationaux peuvent acquérir un immeuble en milieu urbain",
+    "source": "Code foncier et domanial, Law 2013-01, Article 14"
+  },
+  "BWA": {
+    "own": "limits",
+    "rule": "A non-citizen acquiring agricultural land needs the Minister's consent, which can be refused; without it the deal is void.",
+    "url": "https://faolex.fao.org/docs/pdf/bot39063.pdf",
+    "proof": "not a citizen of botswana, be void for all purposes unless the minister",
+    "source": "Land Control Act (Cap. 32:11), section 3"
+  },
+  "BFA": {
+    "own": "limits",
+    "rule": "Under the 2025 land reform, foreigners cannot hold title to rural land. Long leases of 18 to 99 years are provided for farming.",
+    "url": "https://gouvernement.gov.bf/actualites/reorganisation-agraire-et-fonciere-vers-une-reprise-en-main-par-letat/",
+    "proof": "l'impossibilité pour un étranger de posséder un titre de propriété sur la terre rurale",
+    "source": "Council of Ministers, land reform bill, 2025"
+  },
+  "BDI": {
+    "own": "limits",
+    "rule": "Under reciprocity, foreigners can get state land in freehold only for non-farm uses such as business or a residence.",
+    "url": "https://amategeko.gov.bi/wp-content/uploads/2019/11/BOB_No8-2011.pdf",
+    "proof": "ne peuvent obtenir de cession foncière en pleine propriété que pour un usage",
+    "source": "Land Code, Law 1/13 of 2011, Article 13"
+  },
+  "CMR": {
+    "own": "limits",
+    "rule": "Foreigners wishing to invest may buy property or lease, except in border zones; the deed needs the lands minister's visa.",
+    "url": "https://faolex.fao.org/docs/pdf/cmr1139.pdf",
+    "proof": "peuvent conclure des baux ou acquérir des propriétés immobilières, sauf dans les zones",
+    "source": "Ordinance 74-1, Article 10 (as amended by Law 80-21)"
+  },
+  "CPV": {
+    "own": "yes",
+    "rule": "Foreigners are allowed to own land, and privately owned land can be traded.",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s322_e.pdf",
+    "proof": "foreigners are allowed to own land in cabo verde",
+    "source": "WTO Trade Policy Review, Cabo Verde, 2015"
+  },
+  "TCD": {
+    "own": "limits",
+    "rule": "In principle land cannot be sold to nationals of countries without a reciprocity agreement with Chad, though this is not applied in practice.",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s445-06_e.pdf",
+    "proof": "prohibited to sell land to nationals of countries with which chad does not",
+    "source": "WTO Trade Policy Review, CEMAC, 2023, Chad annex"
+  },
+  "DJI": {
+    "own": "limits",
+    "rule": "Foreigners cannot buy farmland, although it may be granted to them for 99 years.",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s430_e.pdf",
+    "proof": "farmland cannot be purchased by foreigners, it may be ceded for 99 years",
+    "source": "WTO Trade Policy Review, Djibouti, 2022"
+  },
+  "COD": {
+    "own": "lease",
+    "rule": "All land belongs to the state. Foreigners can hold concessions (use rights); the perpetual concession is reserved to Congolese nationals.",
+    "url": "https://www.wipo.int/edocs/lexdocs/laws/fr/cd/cd003fr.pdf",
+    "proof": "le sol est la propriété exclusive, inaliénable et imprescriptible de l'etat",
+    "source": "Law 73-021 as amended, Articles 53, 61 and 80",
+    "hosts": {
+      "wipo.int": "UN agency; reproduces the Official Journal"
+    }
+  },
+  "EGY": {
+    "own": "limits",
+    "rule": "Foreigners may own up to two homes or plots of up to 4,000 m2 each, with no resale for 5 years. Farmland and Sinai are barred.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "Law No. 15 of 1963 prohibits the ownership of agriculture lands by foreign",
+    "source": "Library of Congress report, 2023 (Law 230 of 1996)"
+  },
+  "GNQ": {
+    "own": "lease",
+    "rule": "Foreigners need presidential authorisation to get land, and what they acquire lasts 99 years, then reverts to the state.",
+    "url": "https://boe.gob.gq/files/ADQUISICI%C3%93N%20DE%20TERRENOS%20POR%20PERSONAS%20F%C3%8DSICAS%20Y%20JUR%C3%8DDICAS%20EXTRANJERAS.pdf",
+    "proof": "adquiridos por extranjeros tendrá una duración de 99 años",
+    "source": "Decree 140/2013, Articles 2 and 3"
+  },
+  "ERI": {
+    "own": "lease",
+    "rule": "All land belongs to the state. Foreigners can get use or lease rights only with the President's special permission.",
+    "url": "https://faolex.fao.org/docs/pdf/eri8227.pdf",
+    "proof": "may only obtain usufruct, lease, or other legally authorized right to land",
+    "source": "Land Proclamation 58/1994, Article 8"
+  },
+  "SWZ": {
+    "own": "lease",
+    "rule": "Foreigners are not allowed to own land but can lease government title deed land.",
+    "url": "https://documents1.worldbank.org/curated/en/099232211112297397/pdf/IDU02a3d04290bc68047320a7100d1480681ce1b.pdf",
+    "proof": "foreigners are not allowed to own land but can lease",
+    "source": "World Bank, Eswatini Country Private Sector Diagnostic"
+  },
+  "ETH": {
+    "own": "lease",
+    "rule": "Land belongs to the state and the peoples of Ethiopia and cannot be sold; private investors get rights to use it for payment.",
+    "url": "https://www.constituteproject.org/constitution/Ethiopia_1994",
+    "proof": "land is a common property of the nations, nationalities and peoples of ethiopia",
+    "source": "Constitution, Article 40"
+  },
+  "GHA": {
+    "own": "lease",
+    "rule": "Non-citizens cannot hold freehold. They can lease land for up to 50 years at a time.",
+    "url": "https://www.constituteproject.org/constitution/Ghana_1996",
+    "proof": "vests in a person who is not a citizen of ghana a freehold interest",
+    "source": "Constitution, Article 266"
+  },
+  "CIV": {
+    "own": "limits",
+    "rule": "Rural land can be owned only by the state, public bodies and Ivorian individuals. The law does not cover urban plots.",
+    "url": "https://www.afor.ci/storage/loi/6560882c0be9e_LOI_98_750_relative_au_domaine_foncier_rural.pdf",
+    "proof": "seuls l'etat, les collectivités publiques et les personnes physiques ivoiriennes",
+    "source": "Law 98-750 on rural land, Article 1",
+    "hosts": {
+      "afor.ci": "Côte d'Ivoire's government rural land agency (AFOR)"
+    }
+  },
+  "KEN": {
+    "own": "lease",
+    "rule": "Non-citizens may hold land only on leasehold, for at most 99 years.",
+    "url": "https://www.constituteproject.org/constitution/Kenya_2010",
+    "proof": "who is not a citizen may hold land on the basis of leasehold",
+    "source": "Constitution, Article 65"
+  },
+  "LSO": {
+    "own": "lease",
+    "rule": "Foreign individuals cannot hold title to land, but may hold rights under a lease such as a sub-lease, with consent where required.",
+    "url": "https://faolex.fao.org/docs/pdf/les119080.pdf",
+    "proof": "holding any right subsidiary to a lease, including a sub-lease or mortgage",
+    "source": "Land Act 2010, section 6"
+  },
+  "LBR": {
+    "own": "lease",
+    "rule": "Only citizens own private land (narrow exceptions for missions and charities). Foreigners may lease for a reasonable length of time.",
+    "url": "https://faolex.fao.org/docs/pdf/lbr148346.pdf",
+    "proof": "foreign citizens may obtain leases for a reasonable length of time",
+    "source": "Land Commission, Land Rights Policy, 2013, section 7.7"
+  },
+  "GNB": {
+    "own": "lease",
+    "rule": "The state owns all the soil, so land cannot be privately owned; state property can be granted by concession.",
+    "url": "https://www.constituteproject.org/constitution/Guinea_Bissau_1996",
+    "proof": "the state has ownership over the soil, the underground",
+    "source": "Constitution, Articles 12 and 13"
+  }
+}

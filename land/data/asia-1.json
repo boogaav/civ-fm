@@ -1,0 +1,249 @@
+{
+  "ARM": {
+    "own": "limits",
+    "rule": "Not farmland. Foreigners may own house-adjacent, garden and house-building plots; other land only as users, unless they hold special residence status.",
+    "url": "https://www.arlis.am/en/acts/221255",
+    "proof": "shall not apply to land parcels adjoining house, gardening lands",
+    "source": "Land Code, Article 4, points 3 and 3.1",
+    "hosts": {
+      "arlis.am": "Armenia's official legal information system, run for the Ministry of Justice"
+    }
+  },
+  "AZE": {
+    "own": "lease",
+    "rule": "Foreigners can receive land only on use or lease rights, not as owners.",
+    "url": "https://migration.gov.az/content/pdf/587c02a5343cb881a3250263601566ed.pdf",
+    "proof": "as well as foreign states can receive lands only on the rights of use",
+    "source": "Land Code, Article 48"
+  },
+  "BHR": {
+    "own": "limits",
+    "rule": "Foreigners can own land and property, but only in areas designated by the Cabinet.",
+    "url": "https://www.slrb.gov.bh/en/faqs",
+    "proof": "non-Bahrainis are permitted to buy and own land and properties",
+    "source": "Survey and Land Registration Bureau FAQ; Decree-Law 2 of 2001"
+  },
+  "BTN": {
+    "own": "no",
+    "rule": "Citizens may not sell or transfer land to a non-citizen, except where a law passed by parliament allows it.",
+    "url": "https://www.constituteproject.org/constitution/Bhutan_2008",
+    "proof": "shall not have the right to sell or transfer land or any immovable property",
+    "source": "Constitution, Article 7(9)"
+  },
+  "BRN": {
+    "own": "lease",
+    "rule": "Non-citizens may hold land only through charges, leases and sub-leases, up to 60 years for homes; inherited freehold must be sold on.",
+    "url": "https://www.land.gov.bn/undang-undang/",
+    "proof": "bukan warganegara hanya boleh memegang kepentingan tanah melalui gadaian, pajakan",
+    "source": "Land Code (Amendment) Order 2025, sections 3A-3F (Land Department summary)"
+  },
+  "KHM": {
+    "own": "lease",
+    "rule": "Only Cambodians may own land. Foreign investors can use it through concessions, perpetual leases or fixed-term leases.",
+    "url": "https://cdc.gov.kh/wp-content/uploads/2022/04/20220114-Law-on-Investment-English-Version-443pm.pdf",
+    "proof": "is granted only to persons of Cambodian nationality",
+    "source": "Law on Investment 2021, CDC summary, right to use land"
+  },
+  "CHN": {
+    "own": "lease",
+    "rule": "Nobody owns land privately. Foreigners can get land use rights, and those working or studying there can buy a home for their own use.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "Individuals cannot privately own land in the People's Republic of China",
+    "source": "Library of Congress, Restrictions on Land Ownership by Foreigners (2023), China"
+  },
+  "GEO": {
+    "own": "limits",
+    "rule": "Not farmland: agricultural land may be owned only by the state, local units and Georgian citizens, with exceptions set by organic law.",
+    "url": "https://www.constituteproject.org/constitution/Georgia_2018",
+    "proof": "agricultural land may be owned only by the State",
+    "source": "Constitution, Article 19(4)"
+  },
+  "HKG": {
+    "own": "lease",
+    "rule": "Nobody owns land outright: it is state property, leased or granted to individuals and companies for use.",
+    "url": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html",
+    "proof": "for their lease or grant to individuals, legal persons or organizations",
+    "source": "Basic Law, Article 7"
+  },
+  "IND": {
+    "own": "no",
+    "rule": "A foreigner of non-Indian origin living abroad cannot buy any immovable property; inheritance is the exception.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "of non-Indian origin resident outside India are not permitted to acquire",
+    "source": "Library of Congress, Restrictions on Land Ownership by Foreigners (2023), India"
+  },
+  "IDN": {
+    "own": "lease",
+    "rule": "No ownership. Resident foreigners can hold a right of use (Hak Pakai), up to 30 years and extendable, for a home above a minimum price.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "are not available to foreign individuals",
+    "source": "Library of Congress, Restrictions on Land Ownership by Foreigners (2023), Indonesia"
+  },
+  "IRN": {
+    "own": "limits",
+    "rule": "Only with permission: legal residents, and some regular visitors, may apply to buy property to live in or work from. Farmland is banned.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "Ownership of agricultural lands, investment properties, and land in sensitive areas",
+    "source": "Library of Congress, Restrictions on Land Ownership by Foreigners (2023), Iran"
+  },
+  "IRQ": {
+    "own": "no",
+    "rule": "Only Iraqis may own immovable property, except where a law makes an exemption.",
+    "url": "https://www.constituteproject.org/constitution/Iraq_2005",
+    "proof": "No others may possess immovable assets, except as exempted by law",
+    "source": "Constitution, Article 23"
+  },
+  "ISR": {
+    "own": "limits",
+    "rule": "State, Development Authority and Jewish National Fund land needs approval for a foreigner; one home on residential land can be approved.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "rights in Israeli lands to a foreigner requires approval",
+    "source": "Library of Congress, Restrictions on Land Ownership by Foreigners (2023), Israel"
+  },
+  "JPN": {
+    "own": "yes",
+    "rule": "No ban on foreign ownership; use of land around key security sites and on remote islands is regulated for everyone.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "no prohibitions on the foreign ownership of property in Japan",
+    "source": "Library of Congress, Restrictions on Land Ownership by Foreigners (2023), Japan"
+  },
+  "KAZ": {
+    "own": "limits",
+    "rule": "Plots for buildings, including homes, can be owned. Farmland cannot be owned by foreigners.",
+    "url": "https://invest.gov.kz/invest-guide/doing-business/purchase-of-land/",
+    "proof": "(non-state) may be land plots for development or built up",
+    "source": "Kazakh Invest guide to the Land Code, obtaining title by foreign persons"
+  },
+  "KWT": {
+    "own": "no",
+    "rule": "Only Kuwaitis may own real estate. Other Arabs may own one property by decree; non-Arab heirs must sell within a year.",
+    "url": "https://www.kna.kw/News/ArchiveDetail/5/22/28854",
+    "proof": "حق تملك العقارات في الكويت مقصور على الكويتيين",
+    "source": "Decree-Law 74 of 1979, Articles 1-4, quoted by the National Assembly",
+    "hosts": {
+      "kna.kw": "National Assembly of Kuwait"
+    }
+  },
+  "KGZ": {
+    "own": "lease",
+    "rule": "No ownership. Foreigners can lease land; a building bought carries use of its plot for up to 50 years, extendable.",
+    "url": "https://invest.gov.kg/en/invest-compass/assets/real-estate",
+    "proof": "Foreign persons are not allowed to be granted or transferred land ownership",
+    "source": "Land Code, as summarised by the government investment portal"
+  },
+  "LAO": {
+    "own": "lease",
+    "rule": "No ownership. Foreigners may lease state land for up to 30 years, extendable case by case, or developed land from citizens for up to 20.",
+    "url": "https://faolex.fao.org/docs/pdf/lao77471.pdf",
+    "proof": "The maximum period shall not exceed thirty years, but may be extended",
+    "source": "Land Law 2019, Articles 64-65 (FAOLEX translation)"
+  },
+  "LBN": {
+    "own": "limits",
+    "rule": "Up to 3,000 m2 in total without a permit; more needs a Council of Ministers decree. Foreigners as a whole are capped at 3% of the country.",
+    "url": "http://investinlebanon.gov.lb/en/InformationCenter/Faq/3",
+    "proof": "the ownership by a foreigner of up to 3000 square meters",
+    "source": "IDAL FAQ on Decree 11614 of 1969 as amended"
+  },
+  "AUS": {
+    "own": "limits",
+    "rule": "Approval is needed. From 1 April 2025 to 30 June 2029 foreigners are generally banned from buying established homes.",
+    "url": "https://foreigninvestment.gov.au/guidance/types-investments/residential-land",
+    "proof": "foreign investors are generally prohibited from purchasing established dwellings",
+    "source": "Foreign Investment in Australia, residential land guidance"
+  },
+  "FJI": {
+    "own": "limits",
+    "rule": "No home land inside town boundaries, except strata units and tourism developments. Outside towns it can be bought or leased.",
+    "url": "https://www.parliament.gov.fj/wp-content/uploads/2017/03/ACT-No-16-Land-Sales-Amendment.pdf",
+    "proof": "shall not be sold, transferred or leased to a non-resident",
+    "source": "Land Sales (Amendment) Act 2014, section 7A"
+  },
+  "KIR": {
+    "own": "lease",
+    "rule": "Non-citizens cannot own land; with approval they can lease it for 25 years, renewable.",
+    "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/annex-9-a-schedules-of-commitments-on-investment.pdf",
+    "proof": "citizens of Kiribati are prohibited from owning or acquiring land",
+    "source": "PACER Plus trade agreement, Annex 9-A, Kiribati"
+  },
+  "MHL": {
+    "own": "lease",
+    "rule": "Land is held under custom; foreign investors must lease it from native-born Marshallese.",
+    "url": "https://doi.gov/sites/doi.gov/files/uploads/RMI-Business-Opportunities-Report-2007.pdf",
+    "proof": "Foreign investors must lease land from native-born Marshallese",
+    "source": "US Department of the Interior, RMI Business Opportunities Report (2007)"
+  },
+  "FSM": {
+    "own": "lease",
+    "rule": "A non-citizen may not acquire title to land or waters; leases are allowed but not for an indefinite term.",
+    "url": "https://www.constituteproject.org/constitution/Micronesia_1990",
+    "proof": "may not acquire title to land or waters in Micronesia",
+    "source": "Constitution, Article XIII, Sections 4-5"
+  },
+  "NRU": {
+    "own": "lease",
+    "rule": "Foreigners cannot own land or acquire an interest in or control over it; leases to businesses established in Nauru need approval.",
+    "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/annex-9-a-schedules-of-commitments-on-investment.pdf",
+    "proof": "citizens of Nauru are prohibited from owning land",
+    "source": "PACER Plus trade agreement, Annex 9-A, Nauru"
+  },
+  "NZL": {
+    "own": "limits",
+    "rule": "Generally only citizens and some residents can buy homes. Investor visa holders may buy or build one worth NZ$5 million or more.",
+    "url": "https://www.immigration.govt.nz/live/setting-up-your-life-in-new-zealand/finding-somewhere-to-live/buying-property-in-new-zealand/",
+    "proof": "you can only buy residential property in New Zealand if you are",
+    "source": "Immigration New Zealand, buying property; Overseas Investment Act"
+  },
+  "PLW": {
+    "own": "lease",
+    "rule": "Only citizens own land; foreigners can lease public land for 100 years and private land for 50, extendable by 49.",
+    "url": "https://www.palaugov.pw/wp-content/uploads/Palau-Development-Plan-2023-2026-UNOFFICIAL.pdf",
+    "proof": "Foreigners can lease public land for 100 years and private land",
+    "source": "Palau Development Plan 2023-2026",
+    "hosts": {
+      "palaugov.pw": "Website of the national government of Palau"
+    }
+  },
+  "PNG": {
+    "own": "lease",
+    "rule": "No freehold for non-citizens. They can hold leases from the state for up to 99 years.",
+    "url": "https://www.ipa.gov.pg/Documentation/PG/Investment-Guide-Booklet.pdf",
+    "proof": "a non-citizen is precluded from owning freehold land in PNG",
+    "source": "Investment Promotion Authority guide; Constitution, Section 56"
+  },
+  "WSM": {
+    "own": "limits",
+    "rule": "Buying freehold land, or leasing it for more than 20 years, needs the Head of State's approval for anyone who is not a resident citizen.",
+    "url": "https://www.regulator.gov.ws/images/2017_CONSOLIDATION_LAWS/A/Alienation-of-Freehold-Land-Act-1972.pdf",
+    "proof": "control the alienation of freehold land to persons who are not resident citizens",
+    "source": "Alienation of Freehold Land Act 1972"
+  },
+  "SLB": {
+    "own": "lease",
+    "rule": "Non-citizens cannot own land; they can lease it from the government and landholding groups.",
+    "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/annex-9-a-schedules-of-commitments-on-investment.pdf",
+    "proof": "citizens of the Solomon Islands are prohibited from owning or acquiring land",
+    "source": "PACER Plus trade agreement, Annex 9-A, Solomon Islands"
+  },
+  "TON": {
+    "own": "lease",
+    "rule": "Non-citizens cannot own land or any interest in it, but land may be leased.",
+    "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/annex-9-a-schedules-of-commitments-on-investment.pdf",
+    "proof": "citizens of Tonga are prohibited from owning or acquiring land",
+    "source": "PACER Plus trade agreement, Annex 9-A, Tonga"
+  },
+  "TUV": {
+    "own": "lease",
+    "rule": "Foreign investors cannot own land; they can lease it for up to 25 years with land court and ministerial approval.",
+    "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/annex-9-a-schedules-of-commitments-on-investment.pdf",
+    "proof": "prohibited from owning land. Land may be leased for a period not exceeding",
+    "source": "PACER Plus trade agreement, Annex 9-A, Tuvalu"
+  },
+  "VUT": {
+    "own": "lease",
+    "rule": "Only indigenous ni-Vanuatu can own land; others can hold it on a lease.",
+    "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/annex-9-a-schedules-of-commitments-on-investment.pdf",
+    "proof": "Only indigenous ni-Vanuatu can own land under customary law provisions",
+    "source": "PACER Plus trade agreement, Annex 9-A, Vanuatu"
+  }
+}

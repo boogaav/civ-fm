@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 
 const read = (p) => fs.readFileSync(new URL("../" + p, import.meta.url), "utf8");
-const TOOLS = ["tools", "passport", "plan", "country", "country/japan", "gov", "civic", "civic/compare", "civic/constitution", "civic/atlas"];
+const TOOLS = ["tools", "passport", "plan", "country", "country/japan", "land", "gov", "civic", "civic/compare", "civic/constitution", "civic/atlas"];
 
 test("every tool page has the shared menu, footer and look", () => {
   for (const p of TOOLS) {
@@ -18,7 +18,7 @@ test("every tool page has the shared menu, footer and look", () => {
 
 test("hand-written tool scripts only look up elements that exist", () => {
   // ids made by the script itself are allowed: they appear as id="…" anywhere in the file
-  for (const p of TOOLS.slice(5)) {
+  for (const p of TOOLS.slice(6)) {
     const html = read(`${p}/index.html`);
     const used = [...html.matchAll(/getElementById\("([\w-]+)"\)|\$\("#([\w-]+)"\)/g)].map((m) => m[1] || m[2]);
     for (const list of html.matchAll(/\[((?:"[\w-]+",? ?)+)\]\.forEach\(\(id\) =>/g)) used.push(...list[1].match(/[\w-]+/g));
