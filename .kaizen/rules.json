@@ -1,0 +1,16 @@
+{
+  "pages": ["/", "/globe/", "/tools/", "/passport/", "/plan/", "/country/argentina/", "/immigration/", "/events/", "/music/festivals/", "/tech/conferences/", "/relief/", "/card/", "/gov/", "/civic/", "/search/"],
+  "max_lines": 400,
+  "tests": ["tests/*"],
+  "protected": [
+    "*/raw_*.json", "*/evidence.json", "*/policy.json", "civic/*", "vendor/*", "search/data/*",
+    "immigration/data/*", "immigration/checked.json", "immigration/check.py", "place/*.json", "links/*.json", "plan/plan.json", "plan/guide.js",
+    "gov/*.json", "gov/*.geojson", "gov/relay/*", "relief/floods.json", "future/regions.json", "future/model.js", "sport/kitesurfing/*.json",
+    "api/taxes.json", "api/v1/taxonomy.json", "api/worker/*", "proxy/*", "db/*",
+    "passport-data.js", "taxes.js", "substances.js", "cities.js", "links.js",
+    "account.js", "calendar/*", "feedback/*", "feedback.mjs", "contact.js", "privacy/*", "track.js", "projects/*",
+    "verify_events.py", "pipeline.sh", "seo_audit.py", "docs/*", "c4991723a93f2fe624b422712207c5d2.txt", "google*.html"
+  ],
+  "generated": ["*/index.html", "index.html", "*/data.json", "*sitemap.xml", "api/v1/*", "events/calendars.json", "llms.txt", "robots.txt"],
+  "hand_written": ["about/index.html", "card/index.html", "design/index.html", "embed/index.html", "globe/index.html", "googlecc6f0b67c37f9278.html", "gov/index.html", "kitesurfing/index.html", "projects/index.html", "relief/index.html", "search/index.html", "sport/kitesurfing/index.html"]
+}
