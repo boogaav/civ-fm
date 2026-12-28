@@ -771,6 +771,48 @@
    "page": "https://civ.fm/arts/fashion/pitti-uomo-111/"
   },
   {
+   "id": "67acf4b8-5169-54ee-8f47-eb00edc24227",
+   "eventId": "fbac6eb5-ae92-5cd9-825a-feb5e0f6e48c",
+   "slug": "mens-handball-world-championship",
+   "name": "IHF Men's Handball World Championship",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "handball",
+    "world championship"
+   ],
+   "start": "2027-01-13",
+   "end": "2027-01-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Cologne",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.98,
+    "latitude": 50.94,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.ihf.info/competitions/men/308/30th-ihf-mens-handball-world-championship-2027-germany/263667",
+   "evidence": [
+    {
+     "url": "https://www.ihf.info/media-center/news/match-schedule-confirmed-2027-ihf-mens-world-championship",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/mens-handball-world-championship/"
+  },
+  {
    "id": "38ae88ef-e1e3-531f-88e2-cc4b048af661",
    "eventId": "fd2b8c36-a84f-53f6-8c7a-787d7ff27f5b",
    "slug": "gangasagar-mela",
@@ -899,6 +941,49 @@
    "page": "https://civ.fm/arts/fashion/milan-fashion-week-mens-fw27/"
   },
   {
+   "id": "f331bc23-16e6-5939-81b1-deb5bb677c39",
+   "eventId": "c4c1590a-1bee-5680-8ef8-5dd4f33751c3",
+   "slug": "winter-world-university-games",
+   "name": "FISU Winter World University Games",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "multi-sport",
+    "winter sports",
+    "student sport"
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Changchun",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 125.32,
+    "latitude": 43.88,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://changchun2027.fisu.net/",
+   "evidence": [
+    {
+     "url": "https://www.fisu.net/2026/10/07/100-days-to-go-until-the-opening-ceremony-of-the-changchun-2027-winter-universiade/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/winter-world-university-games/"
+  },
+  {
    "id": "7b2aa2d8-3c5e-570a-8b51-7e054caefae3",
    "eventId": "5d517426-832d-58c1-87f9-577d431c760e",
    "slug": "dubai-marathon",
@@ -981,6 +1066,48 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/mumbai-marathon/"
+  },
+  {
+   "id": "d3aca908-e07d-549e-833b-e76319635792",
+   "eventId": "b1a790ca-78ac-56e9-862d-697f048cef44",
+   "slug": "australian-open",
+   "name": "Australian Open",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "tennis",
+    "grand slam"
+   ],
+   "start": "2027-01-17",
+   "end": "2027-01-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Melbourne",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 144.98,
+    "latitude": -37.82,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ausopen.com/",
+   "evidence": [
+    {
+     "url": "https://www.wtatennis.com/tournaments/australian-open",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/australian-open/"
   },
   {
    "id": "1d086d9f-aba2-56cf-892a-fadfcbd66a4e",
@@ -2265,6 +2392,49 @@
    "page": "https://civ.fm/food/festivals/madrid-fusion/"
   },
   {
+   "id": "e09f2023-76ea-50d0-8b75-d9b8dc7cfffe",
+   "eventId": "0e802142-9afe-58a3-8806-c100ea90defb",
+   "slug": "alpine-world-ski-championships",
+   "name": "FIS Alpine World Ski Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "alpine skiing",
+    "world championship",
+    "winter sports"
+   ],
+   "start": "2027-02-01",
+   "end": "2027-02-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Crans-Montana",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 7.48,
+    "latitude": 46.31,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.cransmontana2027.ch/en/",
+   "evidence": [
+    {
+     "url": "https://www.cransmontana2027.ch/en/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/alpine-world-ski-championships/"
+  },
+  {
    "id": "e849b067-4c36-574e-8914-f550626d85a2",
    "eventId": "7a414cc2-76ae-5355-8ebe-858c85103109",
    "slug": "consensus-hong-kong",
@@ -3116,6 +3286,49 @@
    "page": "https://civ.fm/celebrations/carnivals/mardi-gras-new-orleans/"
   },
   {
+   "id": "744abea2-15cc-5cb8-8c02-1fedcc1875b3",
+   "eventId": "cc800e20-aedd-564c-8220-640e9420cbc4",
+   "slug": "biathlon-world-championships",
+   "name": "Biathlon World Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "biathlon",
+    "world championship",
+    "winter sports"
+   ],
+   "start": "2027-02-09",
+   "end": "2027-02-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Otepää",
+    "country": "EE",
+    "countryName": "Estonia",
+    "longitude": 26.5,
+    "latitude": 58.06,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.biathlonotepaa.com/",
+   "evidence": [
+    {
+     "url": "https://www.biathlonotepaa.com/en/ajakava",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/biathlon-world-championships/"
+  },
+  {
    "id": "bb494344-3701-5776-8e43-5b35bba0d774",
    "eventId": "312b7c0a-81c1-5bdd-895b-adb0bec6a6ed",
    "slug": "nice-carnival",
@@ -3668,6 +3881,49 @@
     }
    ],
    "page": "https://civ.fm/sport/utmb/tarawera-ultra-trail/"
+  },
+  {
+   "id": "ddd8e00e-bc28-5d83-8271-0d0f6aa18488",
+   "eventId": "6e9975a1-0e1c-5efc-8dbe-049be2386a07",
+   "slug": "super-bowl",
+   "name": "Super Bowl LXI",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "american football",
+    "nfl",
+    "championship final"
+   ],
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Inglewood",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -118.34,
+    "latitude": 33.95,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.nfl.com/super-bowl/",
+   "evidence": [
+    {
+     "url": "https://www.nfl.com/super-bowl/event-info/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/super-bowl/"
   },
   {
    "id": "cb5ba2ed-919d-5c8a-868d-6c766b3317d3",
@@ -4523,6 +4779,49 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/milan-fashion-week-womens-fw27/"
+  },
+  {
+   "id": "dd1b8224-b348-57dd-8d85-7db648d66bf5",
+   "eventId": "e55590d9-6540-5823-8e7f-e09bfc7159c0",
+   "slug": "nordic-world-ski-championships",
+   "name": "FIS Nordic World Ski Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "nordic skiing",
+    "ski jumping",
+    "world championship"
+   ],
+   "start": "2027-02-24",
+   "end": "2027-03-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Falun",
+    "country": "SE",
+    "countryName": "Sweden",
+    "longitude": 15.63,
+    "latitude": 60.61,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://falun2027.com/",
+   "evidence": [
+    {
+     "url": "https://www.fis-ski.com/inside-fis/news/2026-27/crans-montana-falun-montafon-ready-for-2027-world-championships",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/nordic-world-ski-championships/"
   },
   {
    "id": "fec8b042-e400-524b-8acc-6efb75e59cc7",
@@ -9646,6 +9945,48 @@
    "page": "https://civ.fm/sport/utmb/tenerife-bluetrail/"
   },
   {
+   "id": "aeb9464d-0101-5c9d-842d-b2bb0f709aa0",
+   "eventId": "1ed833de-aa5e-595a-803c-9fa529a9402f",
+   "slug": "masters-tournament",
+   "name": "Masters Tournament",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "golf",
+    "major championship"
+   ],
+   "start": "2027-04-08",
+   "end": "2027-04-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Augusta",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -82.02,
+    "latitude": 33.5,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.masters.com/",
+   "evidence": [
+    {
+     "url": "https://www.pgatour.com/tournaments/2027/masters-tournament/R2027014",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/masters-tournament/"
+  },
+  {
    "id": "1a09468b-d2ee-5a44-8f76-b2b06c43809f",
    "eventId": "fefee92b-9b31-5ee9-825a-ce6a1785b0ee",
    "slug": "hiroshima-ultra-trail",
@@ -13828,6 +14169,48 @@
    "page": "https://civ.fm/sport/utmb/trail-alsace/"
   },
   {
+   "id": "2771de4c-1f03-5b3d-84c4-a71dd28817bc",
+   "eventId": "4713ebae-fb2b-5a81-8bc1-665aad02a25d",
+   "slug": "ice-hockey-world-championship",
+   "name": "IIHF Ice Hockey World Championship",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "ice hockey",
+    "world championship"
+   ],
+   "start": "2027-05-13",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Düsseldorf",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 6.78,
+    "latitude": 51.23,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.iihf.com/en/events/2027/wm",
+   "evidence": [
+    {
+     "url": "https://www.penny-del.org/news/detail/heim-wm-spielplan-fuer-wm-2027-in-mannheim-und-duesseldorf-steht",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/ice-hockey-world-championship/"
+  },
+  {
    "id": "5fdbd138-fe59-5b01-8b9f-a70f67d2ccf1",
    "eventId": "66c75d01-4f10-53b7-81ef-460b3e291560",
    "slug": "ultra-trail-australia",
@@ -14806,6 +15189,48 @@
    "page": "https://civ.fm/arts/art-design/melbourne-design-week/"
   },
   {
+   "id": "a269ec27-3beb-5e4e-839b-de9521e27f7f",
+   "eventId": "bf8586a2-082b-506a-893f-7c9d596f0667",
+   "slug": "pga-championship",
+   "name": "PGA Championship",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "golf",
+    "major championship"
+   ],
+   "start": "2027-05-20",
+   "end": "2027-05-23",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Frisco",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -96.82,
+    "latitude": 33.15,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.pgachampionship.com/",
+   "evidence": [
+    {
+     "url": "https://www.pgatour.com/tournaments/2027/pga-championship/R2027033",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/pga-championship/"
+  },
+  {
    "id": "b8af4b50-0f3b-5938-87c0-95dfb4a11bca",
    "eventId": "7ce92ed1-5f8e-5dde-8dec-95123f8093c0",
    "slug": "vesak-borobudur",
@@ -15191,6 +15616,49 @@
    "page": "https://civ.fm/tech/gaming/twitchcon-europe/"
   },
   {
+   "id": "af1fbc6e-edc4-558c-8f7e-e8ff6f6e3bff",
+   "eventId": "859c7881-577d-521c-85d6-3e8c7f2c0a62",
+   "slug": "roland-garros",
+   "name": "Roland-Garros",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "tennis",
+    "grand slam",
+    "clay court"
+   ],
+   "start": "2027-05-23",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Paris",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 2.25,
+    "latitude": 48.85,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rolandgarros.com/en-us/",
+   "evidence": [
+    {
+     "url": "https://www.wtatennis.com/tournaments/roland-garros",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/roland-garros/"
+  },
+  {
    "id": "182990c1-fbe5-5033-86fb-94a7049afef3",
    "eventId": "d78898dc-ec88-56b2-8ae1-ca1a332e4672",
    "slug": "sxsw-london",
@@ -15531,6 +15999,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/lightning-in-a-bottle/"
+  },
+  {
+   "id": "91249fe1-8a4b-5875-8eb3-1aef5dca76a9",
+   "eventId": "bb82a7bd-ca85-5f58-82f9-1ba393c2f839",
+   "slug": "uefa-europa-league-final",
+   "name": "UEFA Europa League Final",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "football",
+    "championship final",
+    "club football"
+   ],
+   "start": "2027-05-26",
+   "end": "2027-05-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Frankfurt",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 8.65,
+    "latitude": 50.07,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.uefa.com/uefaeuropaleague/",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02a6-20d57d095740-e1e0b3de85df-1000--2026-27-europa-league-teams-dates-draws-format-final/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/uefa-europa-league-final/"
   },
   {
    "id": "957fe26b-9142-5591-8812-d7566b949dad",
@@ -17500,6 +18011,49 @@
    "page": "https://civ.fm/sport/sailing/sailgp-new-york/"
   },
   {
+   "id": "ab9628d8-e708-57a7-8ce8-caa389dd4124",
+   "eventId": "5fc2111c-e8c4-5bac-856f-7827f82dbfed",
+   "slug": "uefa-champions-league-final",
+   "name": "UEFA Champions League Final",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "football",
+    "championship final",
+    "club football"
+   ],
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Madrid",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -3.6,
+    "latitude": 40.44,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.uefa.com/uefachampionsleague/",
+   "evidence": [
+    {
+     "url": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/uefa-champions-league-final/"
+  },
+  {
    "id": "e117b280-7544-5fb6-8d26-48702975a985",
    "eventId": "ac8eb864-dbd8-54c5-842b-8087ff0cdb82",
    "slug": "liverpool-biennial",
@@ -19379,6 +19933,48 @@
    "page": "https://civ.fm/tech/conferences/arctic15/"
   },
   {
+   "id": "42afe934-2076-5c2b-8eb0-ca1884132cb0",
+   "eventId": "2f487918-09f3-55f0-8671-aa2b40b458f5",
+   "slug": "european-games",
+   "name": "European Games",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "multi-sport",
+    "continental championship"
+   ],
+   "start": "2027-06-16",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Istanbul",
+    "country": "TR",
+    "countryName": "Türkiye",
+    "longitude": 28.98,
+    "latitude": 41.01,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.2027istanbul.org/en",
+   "evidence": [
+    {
+     "url": "https://www.teamgb.com/article/your-olympic-sport-guide-to-2027/4DRFKr6MDQERBLjT2yHSsK",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/european-games/"
+  },
+  {
    "id": "b0c5ec23-0bca-51a0-8c5e-bc55d4ed67f2",
    "eventId": "649e199a-cfbc-59aa-8ea3-9e5b4308132b",
    "slug": "token2049-new-york",
@@ -19422,6 +20018,49 @@
    "page": "https://civ.fm/tech/conferences/token2049-new-york/"
   },
   {
+   "id": "23290c51-0547-54e3-8e8e-6061aa611186",
+   "eventId": "e737818a-9171-5603-85b0-21e1750666d2",
+   "slug": "concacaf-gold-cup",
+   "name": "Concacaf Gold Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "football",
+    "continental championship",
+    "national teams"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Arlington",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -97.09,
+    "latitude": 32.75,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.concacaf.com/competitions/gold-cup/",
+   "evidence": [
+    {
+     "url": "https://www.concacaf.com/competitions/gold-cup/news/at-t-stadium-awarded-2027-concacaf-gold-cup-final",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/concacaf-gold-cup/"
+  },
+  {
    "id": "353209e4-b006-5c3e-8440-1a2341872a00",
    "eventId": "df6517dd-ce3a-52a9-80ba-deb6fef48709",
    "slug": "zugspitz-ultra-trail",
@@ -19462,6 +20101,48 @@
     }
    ],
    "page": "https://civ.fm/sport/utmb/zugspitz-ultra-trail/"
+  },
+  {
+   "id": "82de2a99-ed49-5b9b-8881-19470c071521",
+   "eventId": "f274a2a2-abb8-5b1d-8d71-336ef59d6aa1",
+   "slug": "us-open-golf",
+   "name": "U.S. Open Golf Championship",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "golf",
+    "major championship"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Pebble Beach",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -121.95,
+    "latitude": 36.57,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.usopen.com/",
+   "evidence": [
+    {
+     "url": "https://www.pgatour.com/tournaments/2027/us-open/R2027026",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/us-open-golf/"
   },
   {
    "id": "845113cf-9b5c-5a70-893d-d82f458ad38a",
@@ -20184,6 +20865,49 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/london-climate-action-week/"
+  },
+  {
+   "id": "8d4fabb0-ffa4-58d1-87f1-ef985e82e97d",
+   "eventId": "300bc6c6-7118-5431-8c49-715eeed8477c",
+   "slug": "africa-cup-of-nations",
+   "name": "Africa Cup of Nations",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "football",
+    "continental championship",
+    "national teams"
+   ],
+   "start": "2027-06-19",
+   "end": "2027-07-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Nairobi",
+    "country": "KE",
+    "countryName": "Kenya",
+    "longitude": 36.82,
+    "latitude": -1.29,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.cafonline.com/",
+   "evidence": [
+    {
+     "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-05-02-caf-confirms-afcon-pamoja-2027-dates/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/africa-cup-of-nations/"
   },
   {
    "id": "9eb1a770-0f42-54c8-8e1d-49bdf53cefa4",
@@ -21213,6 +21937,49 @@
    "page": "https://civ.fm/music/festivals/defqon-1/"
   },
   {
+   "id": "8d70a3c1-838c-5b39-830d-8e8f213bbe26",
+   "eventId": "993d5221-e134-57b5-84ce-ecb599b4fd32",
+   "slug": "fifa-womens-world-cup",
+   "name": "FIFA Women's World Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "football",
+    "world cup",
+    "women's sport"
+   ],
+   "start": "2027-06-24",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Rio de Janeiro",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -43.23,
+    "latitude": -22.91,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027",
+   "evidence": [
+    {
+     "url": "https://www.teamgb.com/article/your-olympic-sport-guide-to-2027/4DRFKr6MDQERBLjT2yHSsK",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/fifa-womens-world-cup/"
+  },
+  {
    "id": "9c341790-e49b-5257-8d92-01ae2cc6aaf5",
    "eventId": "890ff7c7-641b-5b82-8741-80f450fedf06",
    "slug": "electric-forest",
@@ -21766,6 +22533,50 @@
    "page": "https://civ.fm/celebrations/pride/san-francisco-pride/"
   },
   {
+   "id": "e4c34f16-50df-5267-84ef-275778964b6e",
+   "eventId": "f978170f-ab54-5b41-81ee-6e7bf52aadf3",
+   "slug": "world-aquatics-championships",
+   "name": "World Aquatics Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "swimming",
+    "diving",
+    "water polo",
+    "world championship"
+   ],
+   "start": "2027-06-26",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Budapest",
+    "country": "HU",
+    "countryName": "Hungary",
+    "longitude": 19.1,
+    "latitude": 47.5,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.worldaquatics.com/",
+   "evidence": [
+    {
+     "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/world-aquatics-championships/"
+  },
+  {
    "id": "26c2eb94-3e6d-5ac9-83b7-8f2ec88d571f",
    "eventId": "35c299a1-05d6-5554-8c10-128f206afeea",
    "slug": "nyc-pride-march",
@@ -21931,6 +22742,49 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/dandad-festival/"
+  },
+  {
+   "id": "dec1550e-57a0-5311-855a-2114427436e8",
+   "eventId": "a25f79b4-bb89-5490-8cf3-7f9da4733956",
+   "slug": "wimbledon",
+   "name": "Wimbledon",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "tennis",
+    "grand slam",
+    "grass court"
+   ],
+   "start": "2027-06-28",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.21,
+    "latitude": 51.43,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.wimbledon.com/",
+   "evidence": [
+    {
+     "url": "https://www.lta.org.uk/fan-zone/grand-slam/wimbledon-championships/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/wimbledon/"
   },
   {
    "id": "1a2a4ef7-b8c5-5368-8dc9-4bacf46145d4",
@@ -25176,6 +26030,48 @@
    "page": "https://civ.fm/sport/utmb/eiger-ultra-trail/"
   },
   {
+   "id": "14785719-2fe6-5575-8f93-6a8d890bbd4b",
+   "eventId": "254761cc-a7e0-5db8-8cb9-17ee470a2c0c",
+   "slug": "badminton-world-championships",
+   "name": "BWF World Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "badminton",
+    "world championship"
+   ],
+   "start": "2027-07-14",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Mississauga",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -79.64,
+    "latitude": 43.59,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://bwfbadminton.com/",
+   "evidence": [
+    {
+     "url": "https://www.badminton.ca/news/163883/Badminton-Canada-Welcomes-the-World",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/badminton-world-championships/"
+  },
+  {
    "id": "cb34fb55-771e-547b-895c-3c7c9dee8b28",
    "eventId": "df71b421-5804-555f-8477-9ffe2c4d716e",
    "slug": "wearedevelopers-world-congress",
@@ -25261,6 +26157,49 @@
     }
    ],
    "page": "https://civ.fm/arts/film/fantasia-film-festival/"
+  },
+  {
+   "id": "3af963e2-ac07-5e92-89da-526b5f7d51db",
+   "eventId": "bbfd84e3-3d8a-5311-89f7-16bdc6e4cd5c",
+   "slug": "the-open-championship",
+   "name": "The Open Championship",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "golf",
+    "major championship",
+    "links golf"
+   ],
+   "start": "2027-07-15",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "St Andrews",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -2.8,
+    "latitude": 56.34,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.theopen.com/",
+   "evidence": [
+    {
+     "url": "https://www.pgatour.com/tournaments/2027/the-open-championship/R2027100",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/the-open-championship/"
   },
   {
    "id": "3be91ffa-0d3b-5c53-88d5-f7c78eedecaa",
@@ -26243,6 +27182,48 @@
     }
    ],
    "page": "https://civ.fm/sport/traditional/cheyenne-frontier-days/"
+  },
+  {
+   "id": "1e1e5a66-9ced-5af3-8efc-9030d64c8228",
+   "eventId": "6a49b890-f606-5579-8a57-99608758518d",
+   "slug": "pan-american-games",
+   "name": "Pan American Games",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "multi-sport",
+    "continental championship"
+   ],
+   "start": "2027-07-23",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Lima",
+    "country": "PE",
+    "countryName": "Peru",
+    "longitude": -77.03,
+    "latitude": -12.07,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.panamsports.org/lima-2027/",
+   "evidence": [
+    {
+     "url": "https://www.panamsports.org/en/news-sport/official-sports-schedule-for-the-lima-2027-pan-american-games-confirmed/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/pan-american-games/"
   },
   {
    "id": "2b3b52cb-1e14-561b-876b-2c14e881a4fd",
@@ -27651,6 +28632,48 @@
     }
    ],
    "page": "https://civ.fm/celebrations/pride/vancouver-pride/"
+  },
+  {
+   "id": "975a2879-0168-5512-80b0-c65fa8ebae7c",
+   "eventId": "cebdbd64-16c9-59b2-81c4-88fd7fc18be1",
+   "slug": "summer-world-university-games",
+   "name": "FISU Summer World University Games",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "multi-sport",
+    "student sport"
+   ],
+   "start": "2027-08-01",
+   "end": "2027-08-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Sejong",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 127.29,
+    "latitude": 36.48,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.chungcheong2027.com/",
+   "evidence": [
+    {
+     "url": "https://www.fisu.net/2026/03/27/less-than-500-days-to-go-until-the-action-kicks-off-in-korea/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/summer-world-university-games/"
   },
   {
    "id": "3d7812e6-d72f-5900-8a43-4f28db129430",
@@ -29362,6 +30385,49 @@
    "page": "https://civ.fm/music/festivals/pukkelpop/"
   },
   {
+   "id": "c6c68b23-a584-5ec2-83fe-4b9676e6cfd2",
+   "eventId": "7af2c2cf-7edf-5662-8c6b-675e69564860",
+   "slug": "womens-volleyball-world-cup",
+   "name": "FIVB Women's Volleyball World Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "volleyball",
+    "world cup",
+    "women's sport"
+   ],
+   "start": "2027-08-19",
+   "end": "2027-09-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Anaheim",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -117.88,
+    "latitude": 33.81,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.wvwc27.org/",
+   "evidence": [
+    {
+     "url": "https://www.wvwc27.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/womens-volleyball-world-cup/"
+  },
+  {
    "id": "d7c554e2-3ed1-542d-87e9-0ac7dd183518",
    "eventId": "40db5faf-1a79-5caf-8db5-c9e28f15169d",
    "slug": "coinfest-asia",
@@ -29963,6 +31029,49 @@
    "page": "https://civ.fm/tech/conferences/techsauce-global-summit/"
   },
   {
+   "id": "bd2b498a-3379-5b21-8e40-36471d6d5a2c",
+   "eventId": "606cbd32-b9a4-5029-8170-333b18163598",
+   "slug": "netball-world-cup",
+   "name": "Netball World Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "netball",
+    "world cup",
+    "women's sport"
+   ],
+   "start": "2027-08-25",
+   "end": "2027-09-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.07,
+    "latitude": -33.85,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://nwc2027.com/",
+   "evidence": [
+    {
+     "url": "https://nwc2027.com/faqs",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/netball-world-cup/"
+  },
+  {
    "id": "d77bc4b7-4bb9-580d-8e10-6252178d2474",
    "eventId": "af3834f9-9b8f-598a-8af8-3665faf1a81c",
    "slug": "air-guitar-world-championships",
@@ -30478,6 +31587,90 @@
    "page": "https://civ.fm/music/festivals/mysteryland/"
   },
   {
+   "id": "85e1f412-4f11-5ddc-8492-9ed427682bc5",
+   "eventId": "dca6035e-2794-52f3-8547-26e1451f05d8",
+   "slug": "fiba-basketball-world-cup",
+   "name": "FIBA Basketball World Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "basketball",
+    "world cup",
+    "national teams"
+   ],
+   "start": "2027-08-27",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Lusail",
+    "country": "QA",
+    "countryName": "Qatar",
+    "longitude": 51.49,
+    "latitude": 25.42,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027",
+   "evidence": [
+    {
+     "url": "https://www.qatarbasketball.qa/news/two-years-to-go-to-qatar-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/fiba-basketball-world-cup/"
+  },
+  {
+   "id": "a9cc7a21-32e4-558c-8722-1014ddd6100a",
+   "eventId": "499efed4-2fce-50a3-8af2-1dd3766034d9",
+   "slug": "african-games",
+   "name": "African Games",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "multi-sport",
+    "continental championship"
+   ],
+   "start": "2027-08-27",
+   "end": "2027-09-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Cairo",
+    "country": "EG",
+    "countryName": "Egypt",
+    "longitude": 31.24,
+    "latitude": 30.04,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://blueprint.ng/cairo-set-to-host-2027-african-games/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/african-games/"
+  },
+  {
    "id": "af26e7ff-965d-5b6e-8c02-47ef895aced2",
    "eventId": "e04d1c22-b6b2-5b8c-8d22-9ee7fd708402",
    "slug": "ultra-trail-aspen-snowmass",
@@ -30645,6 +31838,49 @@
     }
    ],
    "page": "https://civ.fm/sport/traditional/world-bog-snorkelling-championships/"
+  },
+  {
+   "id": "8383ab44-107e-5d5c-856d-50f52b99e73d",
+   "eventId": "0ebde881-790e-52e8-81a2-6a2c549320cf",
+   "slug": "us-open-tennis",
+   "name": "US Open Tennis Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "tennis",
+    "grand slam",
+    "hard court"
+   ],
+   "start": "2027-08-29",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -73.85,
+    "latitude": 40.75,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.usopen.org/",
+   "evidence": [
+    {
+     "url": "https://www.wtatennis.com/tournaments/us-open",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/us-open-tennis/"
   },
   {
    "id": "a5690072-3f14-582e-8ae3-9babfcac3e67",
@@ -32058,6 +33294,49 @@
    "page": "https://civ.fm/tech/conferences/european-blockchain-convention/"
   },
   {
+   "id": "629d1fbb-a7bf-5ddb-80c4-f2d6e11953a3",
+   "eventId": "dc650d3e-1a36-500a-81e2-9e69366786ae",
+   "slug": "mens-volleyball-world-cup",
+   "name": "FIVB Men's Volleyball World Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "volleyball",
+    "world cup",
+    "national teams"
+   ],
+   "start": "2027-09-09",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Kraków",
+    "country": "PL",
+    "countryName": "Poland",
+    "longitude": 19.99,
+    "latitude": 50.07,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.fivb.com/",
+   "evidence": [
+    {
+     "url": "https://www.fivb.com/2027-fivb-mens-volleyball-world-cup-pools-revealed/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/mens-volleyball-world-cup/"
+  },
+  {
    "id": "6681afff-0cb3-5484-80e4-b739e33d068e",
    "eventId": "afa5a549-f92d-5f42-85f8-612c272d9360",
    "slug": "open-nexus-india",
@@ -32312,6 +33591,49 @@
     }
    ],
    "page": "https://civ.fm/arts/film/toronto-international-film-festival/"
+  },
+  {
+   "id": "1661a798-76c7-5b5d-8994-4a0282b18cf7",
+   "eventId": "332a1f98-d4de-5306-8340-8d85611a1790",
+   "slug": "world-athletics-championships",
+   "name": "World Athletics Championships",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "athletics",
+    "track and field",
+    "world championship"
+   ],
+   "start": "2027-09-10",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Beijing",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 116.39,
+    "latitude": 39.99,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://worldathletics.org/competitions/world-athletics-championships/beijing27",
+   "evidence": [
+    {
+     "url": "https://citiusmag.com/articles/2027-world-athletics-championships-beijing-schedule",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/world-athletics-championships/"
   },
   {
    "id": "32d9d88f-73f4-5ee7-8e39-6c16d2377777",
@@ -33421,6 +34743,48 @@
    "page": "https://civ.fm/music/festivals/riot-fest/"
   },
   {
+   "id": "8ffd2cdc-02be-54a4-8672-d77c315f3ad8",
+   "eventId": "8cfe6121-8467-5c0f-8e3e-0e50f3bba3b8",
+   "slug": "ryder-cup",
+   "name": "Ryder Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "golf",
+    "team competition"
+   ],
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Adare",
+    "country": "IE",
+    "countryName": "Ireland",
+    "longitude": -8.78,
+    "latitude": 52.56,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rydercup.com/",
+   "evidence": [
+    {
+     "url": "https://www.adarevillage.com/2025/05/28/dates-announced-for-the-ryder-cup-at-adare-manor-in-2027/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/ryder-cup/"
+  },
+  {
    "id": "95acb21d-09a6-5710-86b4-fc32a8af92bf",
    "eventId": "20f60ba8-0009-5ddd-80b1-c86b56402108",
    "slug": "san-sebastian-film-festival",
@@ -33842,6 +35206,48 @@
     }
    ],
    "page": "https://civ.fm/sport/traditional/egremont-crab-fair/"
+  },
+  {
+   "id": "eab59781-3327-5c84-83a5-c9a6a8391734",
+   "eventId": "91d8ce86-413f-5017-82d5-5cb4dbd54144",
+   "slug": "southeast-asian-games",
+   "name": "Southeast Asian Games",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "multi-sport",
+    "regional games"
+   ],
+   "start": "2027-09-18",
+   "end": "2027-09-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Kuala Lumpur",
+    "country": "MY",
+    "countryName": "Malaysia",
+    "longitude": 101.69,
+    "latitude": 3.14,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.seagf.com/",
+   "evidence": [
+    {
+     "url": "https://www.seagf.com/games/34-kuala_lumpur_sarawak_penang_and_johor-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/southeast-asian-games/"
   },
   {
    "id": "2ed54efc-a818-5f2a-8d35-e2223f8b74a1",
@@ -35380,6 +36786,92 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/austin-city-limits-music-festival/"
+  },
+  {
+   "id": "fba98ae6-5146-54e1-8a8a-d8baa328c647",
+   "eventId": "149f0585-bca4-54e9-8750-16508189b39d",
+   "slug": "mens-rugby-world-cup",
+   "name": "Men's Rugby World Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "rugby union",
+    "world cup",
+    "national teams"
+   ],
+   "start": "2027-10-01",
+   "end": "2027-11-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Sydney",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 151.06,
+    "latitude": -33.85,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.rugbyworldcup.com/2027/en",
+   "evidence": [
+    {
+     "url": "https://www.rugbyworldcup.com/2027/en",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/mens-rugby-world-cup/"
+  },
+  {
+   "id": "93f32659-bc33-5bd0-83c4-7f203f0699a1",
+   "eventId": "e6d4d34b-e78e-544f-861c-e47f05cf127b",
+   "slug": "mens-cricket-world-cup",
+   "name": "ICC Men's Cricket World Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "cricket",
+    "world cup",
+    "one-day international"
+   ],
+   "start": "2027-10-02",
+   "end": "2027-11-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Johannesburg",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 28.06,
+    "latitude": -26.13,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027",
+   "evidence": [
+    {
+     "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/fixture-schedule-announced-for-icc-men-s-cricket-world-cup-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/mens-cricket-world-cup/"
   },
   {
    "id": "15eb5ccb-5174-5f5c-8642-54c8e461dbd1",
@@ -42800,6 +44292,49 @@
      "dateFound": false
     }
    ]
+  },
+  {
+   "id": "468d35e3-c28a-5c07-8f2b-a5c43e78b07c",
+   "eventId": "a408c954-3a4c-5313-8442-9076f232e555",
+   "slug": "afc-asian-cup",
+   "name": "AFC Asian Cup",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "championships",
+   "format": "championship",
+   "genres": [
+    "football",
+    "continental championship",
+    "national teams"
+   ],
+   "start": "2027-12-23",
+   "end": "2028-01-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Riyadh",
+    "country": "SA",
+    "countryName": "Saudi Arabia",
+    "longitude": 46.68,
+    "latitude": 24.71,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.the-afc.com/en/national/afc_asian_cup.html",
+   "evidence": [
+    {
+     "url": "https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/championships/afc-asian-cup/"
   },
   {
    "id": "8e80b092-356a-5ad6-8527-f7df77147510",

@@ -4,6 +4,7 @@ Disallow: /projects/
 
 Sitemap: https://civ.fm/sitemap.xml
 Sitemap: https://civ.fm/music/festivals/sitemap.xml
+Sitemap: https://civ.fm/sport/championships/sitemap.xml
 Sitemap: https://civ.fm/sport/motorsport/sitemap.xml
 Sitemap: https://civ.fm/sport/endurance/sitemap.xml
 Sitemap: https://civ.fm/sport/utmb/sitemap.xml

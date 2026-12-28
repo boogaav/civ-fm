@@ -6319,6 +6319,258 @@
    "slug": "oman",
    "name": "Oman by UTMB",
    "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "67acf4b8-5169-54ee-8f47-eb00edc24227",
+   "slug": "mens-handball-world-championship",
+   "name": "IHF Men's Handball World Championship",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "f331bc23-16e6-5939-81b1-deb5bb677c39",
+   "slug": "winter-world-university-games",
+   "name": "FISU Winter World University Games",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "d3aca908-e07d-549e-833b-e76319635792",
+   "slug": "australian-open",
+   "name": "Australian Open",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "e09f2023-76ea-50d0-8b75-d9b8dc7cfffe",
+   "slug": "alpine-world-ski-championships",
+   "name": "FIS Alpine World Ski Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "744abea2-15cc-5cb8-8c02-1fedcc1875b3",
+   "slug": "biathlon-world-championships",
+   "name": "Biathlon World Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "ddd8e00e-bc28-5d83-8271-0d0f6aa18488",
+   "slug": "super-bowl",
+   "name": "Super Bowl LXI",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "dd1b8224-b348-57dd-8d85-7db648d66bf5",
+   "slug": "nordic-world-ski-championships",
+   "name": "FIS Nordic World Ski Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "aeb9464d-0101-5c9d-842d-b2bb0f709aa0",
+   "slug": "masters-tournament",
+   "name": "Masters Tournament",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "2771de4c-1f03-5b3d-84c4-a71dd28817bc",
+   "slug": "ice-hockey-world-championship",
+   "name": "IIHF Ice Hockey World Championship",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "a269ec27-3beb-5e4e-839b-de9521e27f7f",
+   "slug": "pga-championship",
+   "name": "PGA Championship",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "af1fbc6e-edc4-558c-8f7e-e8ff6f6e3bff",
+   "slug": "roland-garros",
+   "name": "Roland-Garros",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "91249fe1-8a4b-5875-8eb3-1aef5dca76a9",
+   "slug": "uefa-europa-league-final",
+   "name": "UEFA Europa League Final",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "ab9628d8-e708-57a7-8ce8-caa389dd4124",
+   "slug": "uefa-champions-league-final",
+   "name": "UEFA Champions League Final",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "42afe934-2076-5c2b-8eb0-ca1884132cb0",
+   "slug": "european-games",
+   "name": "European Games",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "23290c51-0547-54e3-8e8e-6061aa611186",
+   "slug": "concacaf-gold-cup",
+   "name": "Concacaf Gold Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "82de2a99-ed49-5b9b-8881-19470c071521",
+   "slug": "us-open-golf",
+   "name": "U.S. Open Golf Championship",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "8d4fabb0-ffa4-58d1-87f1-ef985e82e97d",
+   "slug": "africa-cup-of-nations",
+   "name": "Africa Cup of Nations",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "8d70a3c1-838c-5b39-830d-8e8f213bbe26",
+   "slug": "fifa-womens-world-cup",
+   "name": "FIFA Women's World Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "e4c34f16-50df-5267-84ef-275778964b6e",
+   "slug": "world-aquatics-championships",
+   "name": "World Aquatics Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "dec1550e-57a0-5311-855a-2114427436e8",
+   "slug": "wimbledon",
+   "name": "Wimbledon",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "14785719-2fe6-5575-8f93-6a8d890bbd4b",
+   "slug": "badminton-world-championships",
+   "name": "BWF World Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "3af963e2-ac07-5e92-89da-526b5f7d51db",
+   "slug": "the-open-championship",
+   "name": "The Open Championship",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "1e1e5a66-9ced-5af3-8efc-9030d64c8228",
+   "slug": "pan-american-games",
+   "name": "Pan American Games",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "975a2879-0168-5512-80b0-c65fa8ebae7c",
+   "slug": "summer-world-university-games",
+   "name": "FISU Summer World University Games",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "c6c68b23-a584-5ec2-83fe-4b9676e6cfd2",
+   "slug": "womens-volleyball-world-cup",
+   "name": "FIVB Women's Volleyball World Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "bd2b498a-3379-5b21-8e40-36471d6d5a2c",
+   "slug": "netball-world-cup",
+   "name": "Netball World Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "85e1f412-4f11-5ddc-8492-9ed427682bc5",
+   "slug": "fiba-basketball-world-cup",
+   "name": "FIBA Basketball World Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "a9cc7a21-32e4-558c-8722-1014ddd6100a",
+   "slug": "african-games",
+   "name": "African Games",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "8383ab44-107e-5d5c-856d-50f52b99e73d",
+   "slug": "us-open-tennis",
+   "name": "US Open Tennis Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "629d1fbb-a7bf-5ddb-80c4-f2d6e11953a3",
+   "slug": "mens-volleyball-world-cup",
+   "name": "FIVB Men's Volleyball World Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "1661a798-76c7-5b5d-8994-4a0282b18cf7",
+   "slug": "world-athletics-championships",
+   "name": "World Athletics Championships",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "8ffd2cdc-02be-54a4-8672-d77c315f3ad8",
+   "slug": "ryder-cup",
+   "name": "Ryder Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "eab59781-3327-5c84-83a5-c9a6a8391734",
+   "slug": "southeast-asian-games",
+   "name": "Southeast Asian Games",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "fba98ae6-5146-54e1-8a8a-d8baa328c647",
+   "slug": "mens-rugby-world-cup",
+   "name": "Men's Rugby World Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "93f32659-bc33-5bd0-83c4-7f203f0699a1",
+   "slug": "mens-cricket-world-cup",
+   "name": "ICC Men's Cricket World Cup",
+   "type": "added"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "468d35e3-c28a-5c07-8f2b-a5c43e78b07c",
+   "slug": "afc-asian-cup",
+   "name": "AFC Asian Cup",
+   "type": "added"
   }
  ]
 }
