@@ -1,27 +1,10 @@
 # SEO worker, 2026-12-28
 
-48 pages, 18 new. 96 phrases checked, 0 requests failed.
+48 pages, 0 new. 96 phrases checked, 0 requests failed.
 
 ## New pages
 
-- [festivals 2027 spain](https://civ.fm/2027/festivals-spain/): 14 events
-- [events 2027 amsterdam](https://civ.fm/2027/events-amsterdam/): 12 events
-- [events 2027 hong kong](https://civ.fm/2027/events-hong-kong/): 10 events
-- [events 2027 paris](https://civ.fm/2027/events-paris/): 21 events
-- [events 2027 tokyo](https://civ.fm/2027/events-tokyo/): 21 events
-- [events 2027 dubai](https://civ.fm/2027/events-dubai/): 15 events
-- [pride 2027 europe](https://civ.fm/2027/pride-europe/): 14 events
-- [sporting events 2027 australia](https://civ.fm/2027/sporting-events-australia/): 12 events
-- [festivals 2027 netherlands](https://civ.fm/2027/festivals-netherlands/): 8 events
-- [carnivals 2027 europe](https://civ.fm/2027/carnivals-europe/): 13 events
-- [rock festivals 2027 europe](https://civ.fm/2027/rock-festivals-europe/): 34 events
-- [edm festivals 2027 europe](https://civ.fm/2027/edm-festivals-europe/): 29 events
-- [sporting events 2027 japan](https://civ.fm/2027/sporting-events-japan/): 12 events
-- [crypto conferences 2027](https://civ.fm/2027/crypto-conferences/): 9 events
-- [events 2027 barcelona](https://civ.fm/2027/events-barcelona/): 9 events
-- [tech conferences 2027 usa](https://civ.fm/2027/tech-conferences-usa/): 89 events
-- [sporting events 2027 usa](https://civ.fm/2027/sporting-events-usa/): 36 events
-- [trail running 2027 europe](https://civ.fm/2027/trail-running-europe/): 34 events
+None.
 
 ## Trending now, and on our calendar
 
@@ -149,10 +132,10 @@ Research list. Local ones ("near me") are out of reach for a world calendar.
 - art fairs 2027 europe: 17 events, 1 matching suggestions
 - art fairs 2027 asia: 11 events, 0 matching suggestions
 - carnivals 2027 asia: 12 events, 1 matching suggestions
-- sporting events 2027 asia: 47 events, 0 matching suggestions
-- sporting events 2027 france: 17 events, 1 matching suggestions
-- sporting events 2027 germany: 9 events, 0 matching suggestions
-- sporting events 2027 spain: 12 events, 1 matching suggestions
+- sporting events 2027 asia: 54 events, 0 matching suggestions
+- sporting events 2027 france: 18 events, 1 matching suggestions
+- sporting events 2027 germany: 12 events, 0 matching suggestions
+- sporting events 2027 spain: 13 events, 1 matching suggestions
 - sporting events 2027 italy: 18 events, 1 matching suggestions
 - trail running 2027 asia: 17 events, 1 matching suggestions
 - trail running 2027 usa: 12 events, 0 matching suggestions

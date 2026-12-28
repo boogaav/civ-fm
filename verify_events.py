@@ -27,6 +27,7 @@ def date_on_page(text, d):
     m = "|".join(MONTHS[d.month - 1].split())
     day = rf"0?{d.day}(?:st|nd|rd|th|\.|º)?"
     pats = [rf"\b{day}\b[^a-z0-9]{{0,4}}(?:de |of |– ?\d+ |- ?\d+ |to \d+ |\d+ )?(?:{m})\b",   # 8 July, 8-10 July, 8 de julho
+            rf"\b{day}(?:,| and| &| \d{{1,2}}){{1,5}} (?:{m})\b",                                    # 28, 29 and 30 May
             rf"\b(?:{m})\b[^a-z0-9]{{0,3}}{day}\b",                                            # July 8
             rf"\b{d.year}-{d.month:02d}-{d.day:02d}\b", rf"\b0?{d.day}[./]0?{d.month}[./]{d.year}\b", rf"\b0?{d.month}/0?{d.day}/{d.year}\b"]
     return any(re.search(p, text) for p in pats)

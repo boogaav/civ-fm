@@ -4,6 +4,91 @@
  "scope": "Major events worldwide by category (see /v1/taxonomy). Not a complete local events calendar.",
  "results": [
   {
+   "id": "828229d7-8675-5de0-8f5d-73a9b5a37da7",
+   "eventId": "4d5cd52c-4c84-5b21-8f6b-5e804c7da47f",
+   "slug": "bayeux-tapestry-british-museum",
+   "name": "Bayeux Tapestry at the British Museum",
+   "edition": "2026",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "exhibition",
+    "medieval history",
+    "textile"
+   ],
+   "start": "2026-09-10",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "London",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -0.13,
+    "latitude": 51.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.britishmuseum.org/",
+   "evidence": [
+    {
+     "url": "https://www.theartnewspaper.com/2026/05/21/british-museum-reveals-ticket-prices-for-bayeux-tapestry-exhibition",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/bayeux-tapestry-british-museum/"
+  },
+  {
+   "id": "2e13b8c4-fad7-5f78-8e26-f7a9aab3f4c2",
+   "eventId": "d2508c64-0b3e-5597-83bb-15a13fd5fa81",
+   "slug": "udon-thani-horticultural-expo",
+   "name": "Udon Thani International Horticultural Expo",
+   "edition": "2026",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "expo",
+    "gardens",
+    "horticulture"
+   ],
+   "start": "2026-11-01",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Udon Thani",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 102.79,
+    "latitude": 17.41,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://aiph.org/upcomingexpos/udon-thani-international-horticultural-expo-2026/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/udon-thani-horticultural-expo/"
+  },
+  {
    "id": "14b06098-c45a-5d79-89b0-a0c45e0b836b",
    "eventId": "adb79c0f-0a34-5a21-890e-78fe8d654058",
    "slug": "rhythm-and-vines",
@@ -88,6 +173,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/beyond-the-valley/"
+  },
+  {
+   "id": "940c9655-5189-52d5-8aaf-e4105b015bef",
+   "eventId": "e9ae3196-b799-50f1-8cc0-125a34688a6f",
+   "slug": "xacobeo-holy-year",
+   "name": "Xacobeo Holy Year",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "holy year",
+    "pilgrimage",
+    "camino"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Santiago de Compostela",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -8.54,
+    "latitude": 42.88,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.caminodesantiago.gal/en/xacobeo-2027",
+   "evidence": [
+    {
+     "url": "https://caminoways.com/camino-holy-year",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/xacobeo-holy-year/"
   },
   {
    "id": "1f4d3bd3-09da-5a2e-80c4-12370e1a3a6b",
@@ -1364,6 +1492,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/sharjah-biennial/"
+  },
+  {
+   "id": "1c934599-953f-501c-8318-2ee34435e85d",
+   "eventId": "c6c08005-8e5f-5925-8da5-fb927f0651d0",
+   "slug": "liepaja-european-capital-of-culture",
+   "name": "Liepāja, European Capital of Culture",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "capital of culture",
+    "arts",
+    "city programme"
+   ],
+   "start": "2027-01-22",
+   "end": "2027-12-31",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Liepāja",
+    "country": "LV",
+    "countryName": "Latvia",
+    "longitude": 21.01,
+    "latitude": 56.51,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://liepaja2027.lv/en/",
+   "evidence": [
+    {
+     "url": "https://liepaja2027.lv/en/events/liepaja-2027-opening-weekend/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/liepaja-european-capital-of-culture/"
   },
   {
    "id": "5cf2a383-bf89-5a25-8eb1-f41fe5fed999",
@@ -2989,6 +3160,49 @@
    "page": "https://civ.fm/celebrations/carnivals/quebec-winter-carnival/"
   },
   {
+   "id": "4422c8b5-c32e-56aa-8dab-79a79acf5597",
+   "eventId": "ac520dde-ee50-5ae5-8a6b-505a3ba2df94",
+   "slug": "evora-european-capital-of-culture",
+   "name": "Évora, European Capital of Culture",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "capital of culture",
+    "arts",
+    "city programme"
+   ],
+   "start": "2027-02-06",
+   "end": "2027-12-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Évora",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -7.91,
+    "latitude": 38.57,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://evora2027.com/",
+   "evidence": [
+    {
+     "url": "https://odigital.sapo.pt/evora-2027-programacao-eventos-datas/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/evora-european-capital-of-culture/"
+  },
+  {
    "id": "4bf6b3ef-b65f-55dd-813f-28678381d559",
    "eventId": "694ad585-8a02-552f-8f30-1d62a5cd5ed4",
    "slug": "barranquilla-carnival",
@@ -3071,6 +3285,49 @@
     }
    ],
    "page": "https://civ.fm/celebrations/carnivals/chinese-new-year-hong-kong/"
+  },
+  {
+   "id": "ead6f3d9-3812-5511-86f1-a3c80be7c93a",
+   "eventId": "fe97e786-28c8-53e2-8f05-c6a2b9ecdbf7",
+   "slug": "annular-solar-eclipse-viedma",
+   "name": "Annular Solar Eclipse in Viedma",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "solar eclipse",
+    "astronomy",
+    "ring of fire"
+   ],
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Viedma",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -63,
+    "latitude": -40.81,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://science.nasa.gov/eclipses/future-eclipses/",
+   "evidence": [
+    {
+     "url": "https://space.pointdynamics.com/eclipses/2027-02-06/viedma/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/annular-solar-eclipse-viedma/"
   },
   {
    "id": "fa890276-21d4-5671-8751-a6cd9d54920a",
@@ -4781,6 +5038,49 @@
    "page": "https://civ.fm/arts/fashion/milan-fashion-week-womens-fw27/"
   },
   {
+   "id": "8805cb57-e53b-518c-8d81-636eb3016176",
+   "eventId": "49b318ab-5628-5992-8d80-27f4e393d38a",
+   "slug": "te-matatini",
+   "name": "Te Matatini o Ngā Taniwha",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "kapa haka",
+    "māori culture",
+    "performing arts"
+   ],
+   "start": "2027-02-23",
+   "end": "2027-02-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Ngāruawāhia",
+    "country": "NZ",
+    "countryName": "New Zealand",
+    "longitude": 175.15,
+    "latitude": -37.67,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tematatini.co.nz/",
+   "evidence": [
+    {
+     "url": "https://www.tematatini.co.nz/the-festival/te-matatini-o-nga-taniwha/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/te-matatini/"
+  },
+  {
    "id": "dd1b8224-b348-57dd-8d85-7db648d66bf5",
    "eventId": "e55590d9-6540-5823-8e7f-e09bfc7159c0",
    "slug": "nordic-world-ski-championships",
@@ -6102,6 +6402,92 @@
     }
    ],
    "page": "https://civ.fm/celebrations/pride/cape-town-pride/"
+  },
+  {
+   "id": "a465a12b-8c71-5744-8b56-450a94d22a15",
+   "eventId": "546382af-74d6-58c8-8894-d0853a5c9180",
+   "slug": "gilcrease-museum-reopening",
+   "name": "Gilcrease Museum Reopening",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "museum opening",
+    "art",
+    "american history"
+   ],
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Tulsa",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -95.99,
+    "latitude": 36.15,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://gilcrease.org/",
+   "evidence": [
+    {
+     "url": "https://gilcrease.org/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/gilcrease-museum-reopening/"
+  },
+  {
+   "id": "cfc3ea80-252a-5712-8a46-6234d8152282",
+   "eventId": "a81adeb3-ffc1-51bc-81d0-7489ceb18edb",
+   "slug": "natural-history-museum-denmark-opening",
+   "name": "Natural History Museum of Denmark Opening",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "museum opening",
+    "natural history",
+    "science"
+   ],
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Copenhagen",
+    "country": "DK",
+    "countryName": "Denmark",
+    "longitude": 12.58,
+    "latitude": 55.69,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://snm.dk/en",
+   "evidence": [
+    {
+     "url": "https://snm.dk/en/new-museum",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/natural-history-museum-denmark-opening/"
   },
   {
    "id": "f72fdc40-d8a6-5a84-8edb-88e13bc9df49",
@@ -7771,6 +8157,49 @@
    "page": "https://civ.fm/gatherings/wellness/mindbodyspirit-sydney/"
   },
   {
+   "id": "fa15b580-4193-5699-8b15-5704f8c829b1",
+   "eventId": "dbaee240-26a6-5425-883c-48f17a931227",
+   "slug": "beethoven-spring-bonn",
+   "name": "Beethoven Spring",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "anniversary",
+    "classical music",
+    "beethoven"
+   ],
+   "start": "2027-03-18",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Bonn",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 7.1,
+    "latitude": 50.74,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.beethovenfest.de/en/beethoven-fruehling",
+   "evidence": [
+    {
+     "url": "https://www.beethoven.de/en/news/view/5098763525816320/BTHVN2027%20-%20Beethovens%20200.%20Todestag",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/beethoven-spring-bonn/"
+  },
+  {
    "id": "684e31c4-56c5-5023-89b0-c2b5aaa0a2b0",
    "eventId": "8c6f9c1d-5957-51c0-82b3-4dc92b5f3f1f",
    "slug": "festival-estereo-picnic",
@@ -7855,6 +8284,49 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/lollapalooza-brasil/"
+  },
+  {
+   "id": "df7894fc-ef48-5be9-81fb-1efc62e70d4c",
+   "eventId": "caa7f650-cba4-5904-8925-c81312a91320",
+   "slug": "green-expo-yokohama",
+   "name": "GREEN×EXPO Yokohama",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "expo",
+    "gardens",
+    "horticulture"
+   ],
+   "start": "2027-03-19",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Yokohama",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 139.49,
+    "latitude": 35.48,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://expo2027yokohama.or.jp/en/",
+   "evidence": [
+    {
+     "url": "https://expo2027yokohama.or.jp/en/about/overview/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/green-expo-yokohama/"
   },
   {
    "id": "f28ea196-2d32-5a5a-85f6-e23296e13400",
@@ -8279,6 +8751,48 @@
     }
    ],
    "page": "https://civ.fm/gatherings/alternative/blazing-swan/"
+  },
+  {
+   "id": "70d52593-6333-521e-8bd0-06d2788026fe",
+   "eventId": "40e9439b-3f73-574d-8a86-74922b97e10b",
+   "slug": "kyoto-cherry-blossom-season",
+   "name": "Kyoto Cherry Blossom Season",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "cherry blossom",
+    "nature",
+    "spring"
+   ],
+   "start": "2027-03-24",
+   "end": "2027-04-07",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Kyoto",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 135.77,
+    "latitude": 35.01,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://n-kishou.com/corp/news-contents/sakura/?lang=en",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/kyoto-cherry-blossom-season/"
   },
   {
    "id": "b01a5a80-717f-5cae-8d16-cf01f12b5eb6",
@@ -9174,6 +9688,49 @@
     }
    ],
    "page": "https://civ.fm/sport/sailing/sailgp-san-francisco/"
+  },
+  {
+   "id": "2a6c3396-e4b8-5cc9-886e-5712cffbdc76",
+   "eventId": "e65c863e-9e19-5968-8481-f0fb3d8edfcb",
+   "slug": "national-museum-of-finland-reopening",
+   "name": "National Museum of Finland Reopening",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "museum opening",
+    "history",
+    "architecture"
+   ],
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Helsinki",
+    "country": "FI",
+    "countryName": "Finland",
+    "longitude": 24.93,
+    "latitude": 60.17,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://suomenkansallismuseo.fi/",
+   "evidence": [
+    {
+     "url": "https://blooloop.com/news/national-museum-finland-reopening-date",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/national-museum-of-finland-reopening/"
   },
   {
    "id": "325d3df5-1d63-5cd8-8b84-8b8771c5d38c",
@@ -11818,6 +12375,49 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/yokohama-triennale/"
+  },
+  {
+   "id": "d318207d-50ce-5587-87f2-f545884430eb",
+   "eventId": "a32f8a38-5201-5e04-8467-6547bf6b1cac",
+   "slug": "iga-ruhr-garden-exhibition",
+   "name": "IGA Ruhr, International Garden Exhibition",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "garden exhibition",
+    "gardens",
+    "landscape"
+   ],
+   "start": "2027-04-23",
+   "end": "2027-10-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Dortmund",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 7.47,
+    "latitude": 51.51,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.iga2027.ruhr/",
+   "evidence": [
+    {
+     "url": "https://www.iga2027.ruhr/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/iga-ruhr-garden-exhibition/"
   },
   {
    "id": "f8aea3a2-0e29-56d6-84ea-65cbe1464729",
@@ -14674,6 +15274,49 @@
    "page": "https://civ.fm/sport/endurance/ironman-lanzarote/"
   },
   {
+   "id": "b8da6722-1bd3-5696-85e7-b174c69051a2",
+   "eventId": "a1a128b8-69f3-58a2-8e5a-a6620b544b76",
+   "slug": "expo-belgrade",
+   "name": "Expo Belgrade",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "expo",
+    "sport",
+    "music"
+   ],
+   "start": "2027-05-15",
+   "end": "2027-08-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Belgrade",
+    "country": "RS",
+    "countryName": "Serbia",
+    "longitude": 20.45,
+    "latitude": 44.79,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://expobelgrade2027.org/en",
+   "evidence": [
+    {
+     "url": "https://expobelgrade2027.org/en/about",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/expo-belgrade/"
+  },
+  {
    "id": "2fe813e2-49fd-5c9d-8a42-2e16f60fdacf",
    "eventId": "1d6431b5-3883-5469-84d7-7fcc7cad447e",
    "slug": "dutch-blockchain-week",
@@ -16601,6 +17244,49 @@
    "page": "https://civ.fm/music/festivals/jakarta-international-java-jazz-festival/"
   },
   {
+   "id": "f2d6e4c4-d8e9-521d-8149-78526b615d64",
+   "eventId": "08ad36fb-3d73-58ca-824c-ed3f07bc0fdd",
+   "slug": "william-the-conqueror-millennium-falaise",
+   "name": "Grand Millennium Weekend, Falaise",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "anniversary",
+    "medieval history",
+    "normans"
+   ],
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Falaise",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": -0.2,
+    "latitude": 48.89,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://en.normandie-tourisme.fr/",
+   "evidence": [
+    {
+     "url": "https://en.normandie-tourisme.fr/museums-and-heritage-sites/william-the-conquerors-castle/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/william-the-conqueror-millennium-falaise/"
+  },
+  {
    "id": "2ee121a2-03b5-52e5-8ec8-0dccf65dd020",
    "eventId": "6af79d42-ced8-52e3-8e89-8eb360e2977d",
    "slug": "field-day",
@@ -17537,6 +18223,92 @@
     }
    ],
    "page": "https://civ.fm/tech/gaming/summer-game-fest/"
+  },
+  {
+   "id": "0ff90c4d-3ccd-5044-841c-4b51e0aa1485",
+   "eventId": "6d274a64-fac0-53bc-8737-b68bb19c547a",
+   "slug": "pergamonmuseum-reopening",
+   "name": "Pergamonmuseum Partial Reopening",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "museum opening",
+    "antiquities",
+    "islamic art"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Berlin",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 13.4,
+    "latitude": 52.52,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.smb.museum/en/museums-institutions/pergamonmuseum/home/",
+   "evidence": [
+    {
+     "url": "https://about.visitberlin.de/en/press/press-releases/berlin-highlights-2027-pergamonmuseum-major-art-exhibitions-and-new-places",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/pergamonmuseum-reopening/"
+  },
+  {
+   "id": "13fe0ad7-f395-5736-8f52-00bf6ba3f2c6",
+   "eventId": "c60a24e1-83da-560f-88a1-9507d9185503",
+   "slug": "the-whale-andenes-opening",
+   "name": "The Whale Opening",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "museum opening",
+    "whales",
+    "architecture"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Andenes",
+    "country": "NO",
+    "countryName": "Norway",
+    "longitude": 16.12,
+    "latitude": 69.32,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://thewhale.com/",
+   "evidence": [
+    {
+     "url": "https://thewhale.com/press/whale-open-4-june-2027",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/the-whale-andenes-opening/"
   },
   {
    "id": "43e503e3-e5a7-57a0-8144-b337e8311cb2",
@@ -21467,6 +22239,48 @@
    "page": "https://civ.fm/arts/fashion/paris-fashion-week-menswear-ss28/"
   },
   {
+   "id": "f236bd1f-2c7a-5384-8b6f-8f5b60956ed2",
+   "eventId": "3927af18-b00f-5896-8663-6b2ed6e101ce",
+   "slug": "jakarta-500th-anniversary",
+   "name": "Jakarta 500th Anniversary",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "anniversary",
+    "city festival",
+    "culture"
+   ],
+   "start": "2027-06-22",
+   "end": "2027-06-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Jakarta",
+    "country": "ID",
+    "countryName": "Indonesia",
+    "longitude": 106.83,
+    "latitude": -6.18,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://www.thejakartapost.com/indonesia/2026/12/08/jakarta-prepares-yearlong-festivities-for-500th-anniversary",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/jakarta-500th-anniversary/"
+  },
+  {
    "id": "fe5b3c36-7068-516c-8e2f-1b8c13742028",
    "eventId": "6cf02e1d-9d70-50fd-8be9-86542b5146e5",
    "slug": "automatica",
@@ -22278,6 +23092,49 @@
    "page": "https://civ.fm/sport/motorsport/motogp-netherlands-assen/"
   },
   {
+   "id": "c1a30590-6428-5ddb-82fb-e9e3576baa2a",
+   "eventId": "05642153-2e6a-5e90-8f7c-58606f9328f7",
+   "slug": "landshuter-hochzeit",
+   "name": "Landshut Wedding 1475",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "medieval pageant",
+    "procession",
+    "historical reenactment"
+   ],
+   "start": "2027-06-25",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Landshut",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 12.15,
+    "latitude": 48.54,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.landshuter-hochzeit.de/",
+   "evidence": [
+    {
+     "url": "https://erleben.landshut.de/news/landshuter-hochzeit-2027_plakat-und-programmvorstellung-termine/",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/landshuter-hochzeit/"
+  },
+  {
    "id": "fc1a235e-da63-5048-8084-2eb8674be5b4",
    "eventId": "42f9b992-f436-5842-8ef1-1e072c543aa4",
    "slug": "d23-asia",
@@ -22319,6 +23176,48 @@
     }
    ],
    "page": "https://civ.fm/tech/gaming/d23-asia/"
+  },
+  {
+   "id": "64a0df2c-88fd-515b-8efb-66aa3ca3ede5",
+   "eventId": "6699fdb8-3513-5e3d-831c-14c80b803a64",
+   "slug": "godavari-pushkaralu",
+   "name": "Godavari Pushkaralu",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "pilgrimage",
+    "hindu festival",
+    "river bathing"
+   ],
+   "start": "2027-06-26",
+   "end": "2027-07-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Rajahmundry",
+    "country": "IN",
+    "countryName": "India",
+    "longitude": 81.8,
+    "latitude": 17,
+    "precision": "approximate"
+   },
+   "evidence": [
+    {
+     "url": "https://telanganatoday.com/godavari-pushkarams-to-begin-on-june-26-2027-in-andhra-pradesh",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/godavari-pushkaralu/"
   },
   {
    "id": "81db46eb-c92e-5988-8b4e-3ac4db91cc94",
@@ -24066,6 +24965,49 @@
     }
    ],
    "page": "https://civ.fm/celebrations/pride/pride-in-london/"
+  },
+  {
+   "id": "648004ee-9fde-5304-878b-a52628d85021",
+   "eventId": "0bbaf2c6-7547-536b-8f8f-306f31b0257b",
+   "slug": "festa-dos-tabuleiros",
+   "name": "Festa dos Tabuleiros",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "procession",
+    "religious festival",
+    "tradition"
+   ],
+   "start": "2027-07-03",
+   "end": "2027-07-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Tomar",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -8.41,
+    "latitude": 39.6,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.tabuleiros.com.pt/",
+   "evidence": [
+    {
+     "url": "https://www.tabuleiros.com.pt/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/festa-dos-tabuleiros/"
   },
   {
    "id": "6afce28b-f60b-52ac-8248-1c738d585b80",
@@ -26757,6 +27699,49 @@
    "page": "https://civ.fm/music/festivals/lollapalooza-berlin/"
   },
   {
+   "id": "ba9b7d6c-27ab-57a9-85ca-f51d89ce5b79",
+   "eventId": "2282bff3-94ea-58d3-85fa-21f66991ab0d",
+   "slug": "echigo-tsumari-art-triennale",
+   "name": "Echigo-Tsumari Art Triennale",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "art triennale",
+    "land art",
+    "countryside"
+   ],
+   "start": "2027-07-17",
+   "end": "2027-11-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Tokamachi",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 138.76,
+    "latitude": 37.13,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.echigo-tsumari.jp/en/",
+   "evidence": [
+    {
+     "url": "https://www.echigo-tsumari.jp/en/news/20260725/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/echigo-tsumari-art-triennale/"
+  },
+  {
    "id": "9adfcd9e-c89b-5aba-8fda-c3716f5c5a33",
    "eventId": "38d0f47a-57a5-5e07-8d42-e92c7fce0fa7",
    "slug": "boom-festival",
@@ -28290,6 +29275,49 @@
    "page": "https://civ.fm/music/festivals/newport-jazz-festival/"
   },
   {
+   "id": "fd431cfd-50b6-5832-8ce6-6d310c0484b8",
+   "eventId": "ec4c16a6-15dd-5af2-8571-da08fa1e5171",
+   "slug": "world-scout-jamboree",
+   "name": "World Scout Jamboree",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "scouting",
+    "youth",
+    "camp"
+   ],
+   "start": "2027-07-30",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Gdańsk",
+    "country": "PL",
+    "countryName": "Poland",
+    "longitude": 18.86,
+    "latitude": 54.33,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.jamboree2027.org/",
+   "evidence": [
+    {
+     "url": "https://www.jamboree2027.org/jamboree101/",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/world-scout-jamboree/"
+  },
+  {
    "id": "022f12fa-7a66-5a7a-88b8-4af7295d0bd4",
    "eventId": "7257beb2-84d7-5027-8008-57c306accc9f",
    "slug": "brighton-pride",
@@ -28676,6 +29704,49 @@
    "page": "https://civ.fm/sport/championships/summer-world-university-games/"
   },
   {
+   "id": "0e3e9961-b5b4-5159-8955-bdd1c709779f",
+   "eventId": "b7b409ad-fafc-5cc5-8b3e-924f2dceef49",
+   "slug": "total-solar-eclipse-tarifa",
+   "name": "Total Solar Eclipse in Tarifa",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "solar eclipse",
+    "astronomy",
+    "totality"
+   ],
+   "start": "2027-08-02",
+   "end": "2027-08-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Tarifa",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -5.61,
+    "latitude": 36.01,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://science.nasa.gov/eclipses/future-eclipses/",
+   "evidence": [
+    {
+     "url": "https://www.astronomiavisioncertificada.com/blog/hora-exacta-eclipse-solar-ciudades-espana",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/total-solar-eclipse-tarifa/"
+  },
+  {
    "id": "3d7812e6-d72f-5900-8a43-4f28db129430",
    "eventId": "8b511634-5e6a-502d-895a-be3b9a4e75f4",
    "slug": "aomori-nebuta-matsuri",
@@ -28845,6 +29916,49 @@
    "page": "https://civ.fm/celebrations/carnivals/crop-over-grand-kadooment/"
   },
   {
+   "id": "bbc397de-9bbf-5d31-89f6-34b4157433fa",
+   "eventId": "7f6ab0a8-b2a5-5e8c-85e6-790fe02bc68a",
+   "slug": "total-solar-eclipse-sfax",
+   "name": "Total Solar Eclipse in Sfax",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "solar eclipse",
+    "astronomy",
+    "totality"
+   ],
+   "start": "2027-08-02",
+   "end": "2027-08-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Sfax",
+    "country": "TN",
+    "countryName": "Tunisia",
+    "longitude": 10.76,
+    "latitude": 34.74,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://science.nasa.gov/eclipses/future-eclipses/",
+   "evidence": [
+    {
+     "url": "https://www.cyclecalcs.com/eclipses/2027-08-02/sfax.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/total-solar-eclipse-sfax/"
+  },
+  {
    "id": "dbcefc06-2c2b-55c6-8fa9-5dba5555c55a",
    "eventId": "f0e676cb-1d91-5132-8154-deaf8cb3ed83",
    "slug": "copenhagen-fashion-week-ss28",
@@ -28886,6 +30000,49 @@
     }
    ],
    "page": "https://civ.fm/arts/fashion/copenhagen-fashion-week-ss28/"
+  },
+  {
+   "id": "e93ce740-4337-5068-827c-7a584956ab39",
+   "eventId": "41cbaa8e-3de0-5744-84a0-aef2e6277ad2",
+   "slug": "total-solar-eclipse-luxor",
+   "name": "Total Solar Eclipse in Luxor",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "solar eclipse",
+    "astronomy",
+    "totality"
+   ],
+   "start": "2027-08-02",
+   "end": "2027-08-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Luxor",
+    "country": "EG",
+    "countryName": "Egypt",
+    "longitude": 32.64,
+    "latitude": 25.69,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://science.nasa.gov/eclipses/future-eclipses/",
+   "evidence": [
+    {
+     "url": "https://themoontracker.com/eclipse-2027/egypt.html",
+     "kind": "press",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/total-solar-eclipse-luxor/"
   },
   {
    "id": "ea671110-b7b8-5cf5-8626-8c14b65dd9ae",
@@ -29486,6 +30643,49 @@
     }
    ],
    "page": "https://civ.fm/gatherings/wellness/kandy-esala-perahera/"
+  },
+  {
+   "id": "caed7b3a-1895-5977-85ea-bfc9d3ad290d",
+   "eventId": "d62d016b-4a41-5e95-8172-fe795ad1b2f1",
+   "slug": "elvis-week-graceland",
+   "name": "Elvis Week, 50th Anniversary",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "anniversary",
+    "elvis presley",
+    "fan gathering"
+   ],
+   "start": "2027-08-07",
+   "end": "2027-08-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Memphis",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -90.03,
+    "latitude": 35.05,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.graceland.com/upcoming-events",
+   "evidence": [
+    {
+     "url": "https://www.graceland.com/upcoming-events",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/elvis-week-graceland/"
   },
   {
    "id": "f2f24bb8-c930-5a7d-8133-281c93e67610",
@@ -30255,6 +31455,49 @@
     }
    ],
    "page": "https://civ.fm/tech/gaming/comiket-summer/"
+  },
+  {
+   "id": "ca079487-b8b7-5163-80a5-f4f950660237",
+   "eventId": "964ccd8e-d3b8-5e42-8bfd-720f0326ca23",
+   "slug": "kirchschlag-passion-play",
+   "name": "Kirchschlag Passion Play",
+   "edition": "2027",
+   "category": "gatherings",
+   "subcategory": "moments",
+   "format": "event",
+   "genres": [
+    "passion play",
+    "theatre",
+    "tradition"
+   ],
+   "start": "2027-08-15",
+   "end": "2027-10-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Kirchschlag in der Buckligen Welt",
+    "country": "AT",
+    "countryName": "Austria",
+    "longitude": 16.28,
+    "latitude": 47.5,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://www.wieneralpen.at/buckligewelt/passionsspiele",
+   "evidence": [
+    {
+     "url": "https://www.wieneralpen.at/buckligewelt/passionsspiele",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/gatherings/moments/kirchschlag-passion-play/"
   },
   {
    "id": "303a24a1-6440-51c1-8c0f-8275f571def1",

@@ -129,6 +129,8 @@ crumbs = lambda *a: '<nav class="crumbs" aria-label="Breadcrumb">' + "".join(f'<
 ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>"
 status_pill = lambda r: ('<span class="tag bad">Cancelled</span>' if r.get("status") == "cancelled" else '<span class="tag">Dates confirmed</span>' if conf(r) else '<span class="tag est">Dates estimated</span>')
 
+# an exhibition open from last autumn to this summer is searched under this year
+named = lambda r: CFG["year"] if "year" in CFG and r["_s"].year < CFG["year"] <= r["_e"].year and days(r) > 60 else r["_s"].year
 def race_table(r):
     races = r.get("races") or []
     if not races: return ""
@@ -140,7 +142,8 @@ def race_table(r):
 
 # ---------- one page per {N} ----------
 def page(r):
-    y, c = r["_s"].year, W.get(r.get("iso3"), {})
+    y, c = named(r), W.get(r.get("iso3"), {})
+    sky = any("eclipse" in g for g in r.get("genres") or [])   # nobody announces an eclipse
     cname = r["country"]
     near = sorted((x for x in live if x is not r), key=lambda x: km(r, x))[:5]
     clash = [x for x in live if x is not r and x["_s"] <= r["_e"] and x["_e"] >= r["_s"]][:8]
@@ -157,7 +160,7 @@ def page(r):
               + (f" and holds about {r['capacity']:,} people a day" if r.get("capacity") else "") + ".")
     faq = [(f"When is {r['name']} {y}?", f"{r['name']} {y} is on {when}." + ("" if conf(r) else f" The organiser has not announced the dates yet; this estimate follows the {N}'s usual calendar slot.")),
            (f"Where is {r['name']} held?", f"{r['name']} is held in {r['city']}, {cname}, at latitude {r['lat']:.3f}, longitude {r['lng']:.3f}."),
-           (f"Are the {r['name']} {y} dates confirmed?", "Yes, the organiser has announced them." if conf(r) else "Not yet. They are estimated from previous editions and will be updated when the organiser announces them.")]
+           (f"Are the {r['name']} {y} dates confirmed?", "Yes. The date of an eclipse is calculated by astronomers years ahead and does not change." if sky else "Yes, the organiser has announced them." if conf(r) else "Not yet. They are estimated from previous editions and will be updated when the organiser announces them.")]
     if r.get("capacity"): faq.append((f"How big is {r['name']}?", f"About {r['capacity']:,} people a day" + (f", which makes it number {rank} of the {len(bigger)} {NS} in this guide with a known capacity." if rank else ".")))
     if clash: faq.append((f"Which {NS} are on at the same time as {r['name']}?", ", ".join(f"{x['name']} ({x['city']}, {span(x)})" for x in clash[:5]) + "."))
     races, kms = r.get("races") or [], [x["km"] for x in r.get("races") or [] if x["km"]]
@@ -196,7 +199,7 @@ def page(r):
 {fact('People a day' if r.get('capacity') else 'First held' if r.get('founded') else 'Length', f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or f"{days(r)} day{'s' if days(r) != 1 else ''}")}
 {fact('Starts in', '—' if cancelled else (f'{until} days' if until > 0 else 'On now'), f'as of {TODAY.isoformat()}')}
 </div>
-{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">Official site and tickets ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
+{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">{"NASA eclipse page" if sky else "Official site and tickets"} ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
 {'' if conf(r) or cancelled else '<div class="note">The organiser has not announced these dates. They are our estimate from past editions. If you add this event, your calendar updates when the date is confirmed.</div>'}
 {race_table(r)}
 <h2>Key facts</h2>
@@ -248,7 +251,7 @@ rows_html = "".join(
 cards = "".join(
     f'<article class="card pick" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}">'
     f'<div class="top"><span class="eyebrow"><i class="dot" style="--c:{colour(r)}"></i>{esc((r.get("genres") or [N])[0])}</span>{"" if conf(r) else "<span class=\'tag est\'>Date estimated</span>"}</div>'
-    f'<h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {r["_s"].year}</a></h3><div class="small muted">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
+    f'<h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {named(r)}</a></h3><div class="small muted">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
     f'<div class="small" style="font-weight:500;margin-top:4px">{span(r)}</div><div class="cap faint">{esc(" · ".join((r.get("genres") or [])[1:]))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div></article>'
     for r in live)
 n_conf, countries = sum(conf(r) for r in live), len({r.get("iso3") for r in live})
@@ -258,7 +261,7 @@ desc = f"{len(live)} {'UTMB World Series races' if CFG.get('featured') else 'maj
 hub_ld = [ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t, "item": SITE + h}
     for i, (t, h) in enumerate([("CIV FM", "/"), ("Events", "/events/"), (CATEGORY["name"], CATEGORY["path"]), (CFG["name"], P + "/")])]}),
   ld({"@context": "https://schema.org", "@type": "ItemList", "name": title, "numberOfItems": len(live),
-              "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{r['name']} {r['_s'].year}", "url": f"{SITE}{P}/{r['slug']}/"} for i, r in enumerate(live)]})]
+              "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{r['name']} {named(r)}", "url": f"{SITE}{P}/{r['slug']}/"} for i, r in enumerate(live)]})]
 big = max((r for r in live if r.get("capacity")), key=lambda r: r["capacity"], default=None)
 biggest = f'''<details name="faq"><summary><h3>What is the biggest {TL1} in this list?</h3></summary><p>By daily capacity, {big["name"]} in {big["city"]}, {big["country"]}, with about {big["capacity"]:,} people a day.</p></details>
 ''' if big else ""

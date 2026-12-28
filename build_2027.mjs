@@ -13,7 +13,10 @@ export function build2027({doc, crumbs, esc, EV, SITE, LIVE, CAL, fmt, maplibre,
   const facts = Object.fromEntries(LIVE.flatMap(c => c.subcategories.filter(s => s.kind === "events").flatMap(s => read(s.data.slice(1)).map(r => [`${c.id}/${s.id}/${r.slug}`, r])))), fact = e => facts[`${e.category}/${e.subcategory}/${e.slug}`] || {};
   const href = e => e.page.replace(SITE, ""), month = e => e.start < YEAR ? 1 : +e.start.slice(5, 7), when = e => `${fmt(e.start, e.end)} ${e.end.slice(0, 4)}`;
   const count = (list, f) => Object.entries(list.reduce((m, e) => (m[f(e)] = (m[f(e)] || 0) + 1, m), {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  const names = (list, n) => list.slice(0, n).map(e => e.name).join(", ");
+  const names = (list, n) => list.slice(0, n).map(e => e.name.replace(", ", " as ")).join(", ");
+  // the ones to name first in a sentence; everything else follows by date
+  const FIRST = ["total-solar-eclipse-luxor", "fifa-womens-world-cup", "expo-belgrade", "mens-rugby-world-cup", "liepaja-european-capital-of-culture", "utmb-mont-blanc", "green-expo-yokohama", "mens-cricket-world-cup"];
+  const lead1st = list => [...FIRST.flatMap(s => list.filter(e => e.slug === s)), ...list.filter(e => !FIRST.includes(e.slug))];
   const est = e => e.certainty === "confirmed" ? "" : '<span class="tag est">Date estimated</span>';
   const attrs = e => `data-id="${e.id}" data-m="${month(e)}" data-k="${e.category}/${e.subcategory}" data-c="${e.place.country}" data-ok="${e.certainty === "confirmed" ? 1 : ""}" data-end="${e.end}"`;
   const row = e => `<div class="li" ${attrs(e)}><time datetime="${e.start}">${fmt(e.start, e.end)}</time><div><div class="t"><i class="dot" style="--c:var(--${e.category})"></i><a href="${href(e)}">${esc(e.name)}</a>${est(e)}</div><div class="p">${esc(e.place.name)}, ${esc(e.place.countryName)}</div></div><a class="btn alt" href="${href(e)}" aria-label="Open ${esc(e.name)}">Open</a></div>`;
@@ -75,8 +78,8 @@ ${top}<section class="sec soft stack" id="find"><h2>Find yours</h2>${filters(row
   const all = `<div class="wrap">${chosen.map(pill).join("")}${KINDS.filter(k => k.hub).map(hubPill).join("")}</div>`;
   const rare = year.filter(is("gatherings/moments", "sport/championships"));
   page("things-to-do", {title: `Things to do in ${YEAR}: ${picks.length} events worth a trip`, h1: `Things to do in ${YEAR}`, crumb: "Things to do", rows: picks, item: pickCard, box: "cards",
-    lead: `${picks.length} things worth a trip in ${YEAR}, month by month, in ${new Set(picks.map(e => e.place.country)).size} countries: ${names(picks.filter(is("gatherings/moments")).concat(picks), 4)} and more. Filter by month or country, or let the globe surprise you.`,
-    faq: [[`What are the best things to do in ${YEAR}?`, `Some that will not come back soon: ${names(rare.length ? rare : picks, 6)}.`],
+    lead: `${picks.length} things worth a trip in ${YEAR}, month by month, in ${new Set(picks.map(e => e.place.country)).size} countries: ${names(lead1st(picks), 4)} and more. Filter by month or country, or let the globe surprise you.`,
+    faq: [[`What are the best things to do in ${YEAR}?`, `Some that will not come back soon: ${names(lead1st(rare.length ? rare : picks), 6)}.`],
       ...MONTHS.map((m, i) => [`What is there to do in ${m} ${YEAR}?`, picks.filter(e => month(e) === i + 1).map(e => `${e.name} (${e.place.name}, ${fmt(e.start, e.end)})`).join("; ") + "."]).filter(x => x[1].length > 1),
       ["How was this list made?", "By a rule, not by payment: rare events and world championships first, then the biggest carnival, music festival and local tradition of each month. Nobody can pay to be on it."]],
     more: `<div class="wrap"><a class="pill" href="/${YEAR}/">Everything in ${YEAR}</a></div>${monthsMore}${all}`});
@@ -84,9 +87,9 @@ ${top}<section class="sec soft stack" id="find"><h2>Find yours</h2>${filters(row
   // ---------- the year ----------
   const hot = demand.trending.map(t => year.find(e => e.id === t.id)).filter(Boolean), big = rare.length ? rare : picks;
   page("", {title: `World events ${YEAR}: what is happening, month by month`, h1: `What is happening in ${YEAR}`, crumb: YEAR, rows: big,
-    lead: `${big.length} world events that make ${YEAR} different, on one globe: ${names(big.filter(is("gatherings/moments")).concat(big), 3)} and more. Behind them are ${year.length} festivals, races and conferences in ${new Set(year.map(e => e.place.country)).size} countries.`,
+    lead: `The ${big.length} biggest and rarest events of ${YEAR} on one globe: ${names(lead1st(big), 4)} and more. Behind them are ${year.length} festivals, races and conferences in ${new Set(year.map(e => e.place.country)).size} countries.`,
     top: `<section class="sec line stack"><div class="between"><h2>Pick what you love</h2></div>${hot.length ? `<div class="wrap"><span class="eyebrow">Trending in search, ${demand.checked}</span>${hot.map(e => `<a class="pill" href="${href(e)}">${esc(e.name)}</a>`).join("")}</div>` : ""}<div class="wrap"><a class="pill on" href="/${YEAR}/things-to-do/">Things to do in ${YEAR}</a><a class="pill on" href="/sport/utmb/">UTMB World Series ${YEAR}</a></div>${all}</section>\n`,
-    faq: [[`What is happening in the world in ${YEAR}?`, `Among the big ones: ${big.slice(0, 8).map(e => `${e.name} (${e.place.countryName}, ${fmt(e.start, e.end)})`).join("; ")}.`],
+    faq: [[`What is happening in the world in ${YEAR}?`, `Among the big ones: ${lead1st(big).slice(0, 8).map(e => `${e.name} (${e.place.countryName}, ${fmt(e.start, e.end)})`).join("; ")}.`],
       [`Which month of ${YEAR} has the most events?`, count(year, e => MONTHS[month(e) - 1]).slice(0, 3).map(([m, n]) => `${m} (${n})`).join(", ") + " starting that month."],
       [`Which countries host the most events in ${YEAR}?`, count(year, e => e.place.countryName).slice(0, 6).map(([c, n]) => `${c} (${n})`).join(", ") + "."]],
     more: `<h3>By month</h3>${monthsMore}`});
