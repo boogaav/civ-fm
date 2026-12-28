@@ -43,3 +43,9 @@ test("UTMB: every race has a page, moved races forward, unannounced dates are ma
     if (r.movedFrom) assert.ok(html(`${r.movedFrom}/${r.slug}/`).includes(`url=https://civ.fm/sport/utmb/${r.slug}/`));
   }
 });
+
+test("a run across New Year names both years", async () => {
+  await import("../week.js"); const {fmt} = globalThis.civWeek;
+  assert.equal(fmt("2026-09-10", "2027-07-11") + " 2027", "10 Sep 2026 – 11 Jul 2027");
+  assert.equal(fmt("2027-07-08", "2027-07-10"), "8–10 Jul");
+});

@@ -9,7 +9,7 @@
   const day = (s, n = 0) => { const d = new Date(s + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d; };
   const monday = s => iso(day(s, -((day(s).getUTCDay() + 6) % 7)));
   const fmt = (s, e) => { const a = day(s), b = day(e || s), A = `${a.getUTCDate()} ${MON[a.getUTCMonth()]}`, B = `${b.getUTCDate()} ${MON[b.getUTCMonth()]}`;
-    return s === (e || s) ? A : a.getUTCMonth() === b.getUTCMonth() ? `${a.getUTCDate()}–${B}` : `${A} – ${B}`; };
+    return s === (e || s) ? A : a.getUTCFullYear() !== b.getUTCFullYear() ? `${A} ${a.getUTCFullYear()} – ${B}` : a.getUTCMonth() === b.getUTCMonth() ? `${a.getUTCDate()}–${B}` : `${A} – ${B}`; };
   const isoWeek = w0 => { const t = day(w0, 3), y = Date.UTC(t.getUTCFullYear(), 0, 4); return 1 + Math.round(((t - y) / 864e5 - 3 + ((new Date(y).getUTCDay() + 6) % 7)) / 7); };
   const href = e => e.page.replace(SITE, "");
   const cv = c => `style="--c:var(--${c})"`;
