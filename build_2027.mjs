@@ -71,7 +71,7 @@ ${top}<section class="sec soft stack" id="find"><h2>Find yours</h2>${filters(row
   const take = (list, n) => list.filter(e => !used.has(e.id)).slice(0, n).map(e => (used.add(e.id), e));
   const picks = MONTHS.flatMap((_, i) => {
     const m = year.filter(e => month(e) === i + 1), sure = m.filter(e => e.certainty === "confirmed");
-    return [...take(m.filter(is("gatherings/moments")), 4), ...take(sure.filter(is("sport/championships")), 2), ...take(sure.filter(is("celebrations/carnivals")), 1), ...take(m.filter(e => fact(e).topic === "finals"), 1),
+    return [...take(lead1st(m.filter(is("gatherings/moments"))), 4), ...take(lead1st(sure.filter(is("sport/championships"))), 2), ...take(sure.filter(is("celebrations/carnivals")), 1), ...take(m.filter(e => fact(e).topic === "finals"), 1),
       ...take(sure.filter(is("music/festivals")).sort((a, b) => size(b) - size(a)), 1), ...take(sure.filter(is("sport/traditional", "food/festivals", "gatherings/alternative")), 1)].sort((a, b) => a.start.localeCompare(b.start));
   });
   const monthsMore = `<div class="wrap">${CAL.months.map(p => `<a class="pill" href="${p}">${p.split("/")[3].replace(/^./, x => x.toUpperCase())}</a>`).join("")}</div>`;
