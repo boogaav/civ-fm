@@ -90,6 +90,7 @@ All of it is moving. The last layer asks where a place is heading this century. 
 - [Sport › Kitesurfing](https://civ.fm/sport/kitesurfing/): Kite spots worldwide with their windy months, water type and level. Data at https://civ.fm/sport/kitesurfing/data.json
 - [Sport › Motorsport](https://civ.fm/sport/motorsport/): Formula 1, MotoGP, endurance classics and rallies on one calendar. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/sport/motorsport/data.json
 - [Sport › Marathons and endurance](https://civ.fm/sport/endurance/): City marathons, ultras, triathlons and ski marathons to train for. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/sport/endurance/data.json
+- [Sport › UTMB World Series](https://civ.fm/sport/utmb/): Every UTMB World Series trail race of 2027 on one map: dates, distances and Running Stones. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/sport/utmb/data.json
 - [Sport › Sailing](https://civ.fm/sport/sailing/): Regattas, sailing weeks and boat shows. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/sport/sailing/data.json
 - [Sport › Traditional and unusual](https://civ.fm/sport/traditional/): Highland games, cheese rolling, sumo and other contests you will not see elsewhere. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/sport/traditional/data.json
 - [Celebrations › Carnivals](https://civ.fm/celebrations/carnivals/): Carnivals, religious and seasonal celebrations worth travelling for, on a globe and a timeline. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/celebrations/carnivals/data.json
@@ -114,6 +115,9 @@ All of it is moving. The last layer asks where a place is heading this century. 
 
 ## Calendars
 
+- [What is happening in 2027](https://civ.fm/2027/): the rare events and world championships of the year, and an index of every 2027 list
+- [Things to do in 2027](https://civ.fm/2027/things-to-do/): a short list per month with dates and places
+- [UTMB World Series 2027](https://civ.fm/sport/utmb/): every race with dates, distances, climb and Running Stones
 - [Events by month](https://civ.fm/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at https://civ.fm/events/2027/{month}/
 - [Events by country](https://civ.fm/events/in/japan/): every listed event in a country, at https://civ.fm/events/in/{country}/
 - [All categories](https://civ.fm/events/): the index of every category, month and country page

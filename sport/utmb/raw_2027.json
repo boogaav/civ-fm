@@ -1,0 +1,4511 @@
+[
+ {
+  "name": "Vietnam Highlands Trail by UTMB",
+  "slug": "vietnam-highlands-trail",
+  "city": "Da Lat",
+  "country": "Vietnam",
+  "iso3": "VNM",
+  "lat": 11.939,
+  "lng": 108.444,
+  "start": "2027-01-07",
+  "end": "2027-01-10",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://vietnamhighlands.utmb.world",
+  "source": "https://vietnamhighlands.utmb.world",
+  "note": "Races from 10.9 to 101 km.",
+  "races": [
+   {
+    "name": "100K LANGBIANG",
+    "date": "2027-01-09",
+    "km": 101,
+    "climb": 5700,
+    "stones": 3
+   },
+   {
+    "name": "50K ELEPHANT",
+    "date": "2027-01-09",
+    "km": 54.3,
+    "climb": 3100,
+    "stones": 2
+   },
+   {
+    "name": "20K PINHATT",
+    "date": "2027-01-09",
+    "km": 22.2,
+    "climb": 1200,
+    "stones": 1
+   },
+   {
+    "name": "10K TUYENLAM",
+    "date": "2027-01-09",
+    "km": 10.9,
+    "climb": 550,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Arc of Attrition by UTMB",
+  "slug": "arc-of-attrition",
+  "city": "Perranporth",
+  "country": "United Kingdom",
+  "iso3": "GBR",
+  "lat": 50.328,
+  "lng": -5.184,
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://arcofattrition.utmb.world",
+  "source": "https://arcofattrition.utmb.world",
+  "note": "Races from 24.4 to 174.4 km.",
+  "races": [
+   {
+    "name": "Arc 100M",
+    "date": "2027-01-22",
+    "km": 174.4,
+    "climb": 5534,
+    "stones": 4
+   },
+   {
+    "name": "Arc 100K",
+    "date": "2027-01-23",
+    "km": 83.8,
+    "climb": 2738,
+    "stones": 3
+   },
+   {
+    "name": "Arc 50K",
+    "date": "2027-01-24",
+    "km": 47.3,
+    "climb": 1370,
+    "stones": 2
+   },
+   {
+    "name": "Arc 20K",
+    "date": "2027-01-24",
+    "km": 24.4,
+    "climb": 826,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Tarawera Ultra-Trail by UTMB",
+  "slug": "tarawera-ultra-trail",
+  "city": "Rotorua",
+  "country": "New Zealand",
+  "iso3": "NZL",
+  "lat": -38.132,
+  "lng": 176.253,
+  "start": "2027-02-13",
+  "end": "2027-02-14",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://tarawera.utmb.world",
+  "source": "https://tarawera.utmb.world",
+  "note": "Races from 14 to 163 km.",
+  "races": [
+   {
+    "name": "TMiler",
+    "date": "2027-02-13",
+    "km": 163,
+    "climb": 3800,
+    "stones": 4
+   },
+   {
+    "name": "T102",
+    "date": "2027-02-13",
+    "km": 102,
+    "climb": 2300,
+    "stones": 3
+   },
+   {
+    "name": "T50",
+    "date": "2027-02-13",
+    "km": 52,
+    "climb": 1150,
+    "stones": 2
+   },
+   {
+    "name": "T21",
+    "date": "2027-02-13",
+    "km": 23,
+    "climb": 400,
+    "stones": 1
+   },
+   {
+    "name": "T14",
+    "date": "2027-02-14",
+    "km": 14,
+    "climb": 161,
+    "stones": null
+   }
+  ],
+  "movedFrom": "sport/endurance"
+ },
+ {
+  "name": "Puerto Vallarta by UTMB",
+  "slug": "puerto-vallarta",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "iso3": "MEX",
+  "lat": 20.622,
+  "lng": -105.226,
+  "start": "2027-03-04",
+  "end": "2027-03-06",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://puerto-vallarta.utmb.world",
+  "source": "https://puerto-vallarta.utmb.world",
+  "note": "Races from 5 to 81 km.",
+  "races": [
+   {
+    "name": "Hikuri 81K",
+    "date": "2027-03-05",
+    "km": 81,
+    "climb": 3900,
+    "stones": 3
+   },
+   {
+    "name": "Nakawé 53K",
+    "date": "2027-03-05",
+    "km": 53,
+    "climb": 2500,
+    "stones": 2
+   },
+   {
+    "name": "Haramara 37K",
+    "date": "2027-03-06",
+    "km": 37,
+    "climb": 1600,
+    "stones": 2
+   },
+   {
+    "name": "Ereno 20K",
+    "date": "2027-03-06",
+    "km": 20,
+    "climb": 1050,
+    "stones": 1
+   },
+   {
+    "name": "Pata Salada 5K",
+    "date": "2027-03-06",
+    "km": 5,
+    "climb": 200,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Xtrail by UTMB",
+  "slug": "xtrail",
+  "city": "Kenting",
+  "country": "Taiwan",
+  "iso3": "TWN",
+  "lat": 21.958,
+  "lng": 120.786,
+  "start": "2027-03-05",
+  "end": "2027-03-07",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://xtrail.utmb.world",
+  "source": "https://xtrail.utmb.world",
+  "note": "Races from 2 to 98 km.",
+  "races": [
+   {
+    "name": "Xtrail 100K",
+    "date": "2027-03-06",
+    "km": 98,
+    "climb": 3291,
+    "stones": 3
+   },
+   {
+    "name": "Xtrail 50K",
+    "date": "2027-03-06",
+    "km": 50,
+    "climb": 1496,
+    "stones": 2
+   },
+   {
+    "name": "Xtrail 25K",
+    "date": "2027-03-07",
+    "km": 26,
+    "climb": 589,
+    "stones": 1
+   },
+   {
+    "name": "Xtrail 10K",
+    "date": "2027-03-07",
+    "km": 11,
+    "climb": 201,
+    "stones": null
+   },
+   {
+    "name": "Xtrail Kids Family Run",
+    "date": "2027-03-07",
+    "km": 2,
+    "climb": 10,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Ultra-Trail Xiamen by UTMB",
+  "slug": "ultra-trail-xiamen",
+  "city": "Xiamen",
+  "country": "China",
+  "iso3": "CHN",
+  "lat": 24.741,
+  "lng": 118.155,
+  "start": "2027-03-13",
+  "end": "2027-03-14",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://xiamen.utmb.world",
+  "source": "https://xiamen.utmb.world",
+  "note": "Races from 10.3 to 96.4 km. The 2027 dates are not announced; the 2026 edition was in March.",
+  "races": [
+   {
+    "name": "LXM 100K",
+    "date": null,
+    "km": 96.4,
+    "climb": 5154,
+    "stones": 3
+   },
+   {
+    "name": "MXM 50K",
+    "date": null,
+    "km": 53,
+    "climb": 2460,
+    "stones": 2
+   },
+   {
+    "name": "SXM 20K",
+    "date": null,
+    "km": 28.9,
+    "climb": 1519,
+    "stones": 1
+   },
+   {
+    "name": "EXM 10K",
+    "date": null,
+    "km": 10.3,
+    "climb": 263,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Chianti Ultra Trail by UTMB",
+  "slug": "chianti-ultra-trail",
+  "city": "Radda in Chianti",
+  "country": "Italy",
+  "iso3": "ITA",
+  "lat": 43.487,
+  "lng": 11.375,
+  "start": "2027-03-18",
+  "end": "2027-03-21",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://chianti.utmb.world",
+  "source": "https://chianti.utmb.world",
+  "note": "Races from 10 to 123 km.",
+  "races": [
+   {
+    "name": "Ultra Trail Chianti Castles",
+    "date": "2027-03-20",
+    "km": 123,
+    "climb": 5200,
+    "stones": 4
+   },
+   {
+    "name": "Chianti Ultra Trail",
+    "date": "2027-03-20",
+    "km": 73,
+    "climb": 3000,
+    "stones": 3
+   },
+   {
+    "name": "Chianti Marathon Trail",
+    "date": "2027-03-19",
+    "km": 46,
+    "climb": 1650,
+    "stones": 2
+   },
+   {
+    "name": "Chianti Half Trail",
+    "date": "2027-03-21",
+    "km": 20,
+    "climb": 920,
+    "stones": 1
+   },
+   {
+    "name": "Chianti Wine Run",
+    "date": "2027-03-21",
+    "km": 10,
+    "climb": 400,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Jujuy Fuerza Sagrada by UTMB",
+  "slug": "jujuy-fuerza-sagrada",
+  "city": "Jujuy",
+  "country": "Argentina",
+  "iso3": "ARG",
+  "lat": -23.746,
+  "lng": -65.498,
+  "start": "2027-03-31",
+  "end": "2027-04-04",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://jujuy.utmb.world",
+  "source": "https://jujuy.utmb.world",
+  "note": "Races from 4.5 to 87.2 km.",
+  "races": [
+   {
+    "name": "INTI 88K",
+    "date": "2027-04-03",
+    "km": 87.2,
+    "climb": 5101,
+    "stones": 3
+   },
+   {
+    "name": "KUNTUR 50K",
+    "date": "2027-04-03",
+    "km": 50.3,
+    "climb": 2754,
+    "stones": 2
+   },
+   {
+    "name": "HUAYRA 35K",
+    "date": "2027-04-02",
+    "km": 34,
+    "climb": 1826,
+    "stones": null
+   },
+   {
+    "name": "AMARU 21K",
+    "date": "2027-04-02",
+    "km": 21.3,
+    "climb": 884,
+    "stones": 1
+   },
+   {
+    "name": "RUMI 12K",
+    "date": "2027-04-04",
+    "km": 11.9,
+    "climb": 723,
+    "stones": null
+   },
+   {
+    "name": "PUKARA 5K",
+    "date": "2027-04-04",
+    "km": 4.5,
+    "climb": 175,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Istria 100 by UTMB",
+  "slug": "istria-100",
+  "city": "Umag",
+  "country": "Croatia",
+  "iso3": "HRV",
+  "lat": 45.432,
+  "lng": 13.523,
+  "start": "2027-04-01",
+  "end": "2027-04-04",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://istria.utmb.world",
+  "source": "https://istria.utmb.world",
+  "note": "Races from 21.5 to 168 km.",
+  "races": [
+   {
+    "name": "168K",
+    "date": "2027-04-02",
+    "km": 168,
+    "climb": 6800,
+    "stones": 4
+   },
+   {
+    "name": "110K",
+    "date": "2027-04-03",
+    "km": 111,
+    "climb": 4200,
+    "stones": 3
+   },
+   {
+    "name": "69K",
+    "date": "2027-04-03",
+    "km": 69.6,
+    "climb": 2400,
+    "stones": 2
+   },
+   {
+    "name": "42K",
+    "date": "2027-04-03",
+    "km": 42,
+    "climb": 1000,
+    "stones": 2
+   },
+   {
+    "name": "21K",
+    "date": "2027-04-04",
+    "km": 21.5,
+    "climb": 157,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Desert RATS Trail Running Festival by UTMB",
+  "slug": "desert-rats-trail-running-festival",
+  "city": "Fruita",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 39.211,
+  "lng": -108.871,
+  "start": "2027-04-08",
+  "end": "2027-04-11",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://desertrats.utmb.world",
+  "source": "https://desertrats.utmb.world",
+  "note": "Races from 9 to 100 km.",
+  "races": [
+   {
+    "name": "100K",
+    "date": "2027-04-10",
+    "km": 100,
+    "climb": 2050,
+    "stones": 3
+   },
+   {
+    "name": "50K",
+    "date": "2027-04-10",
+    "km": 48,
+    "climb": 1050,
+    "stones": 2
+   },
+   {
+    "name": "21K",
+    "date": "2027-04-11",
+    "km": 21,
+    "climb": 700,
+    "stones": 1
+   },
+   {
+    "name": "10K",
+    "date": "2027-04-11",
+    "km": 9,
+    "climb": 200,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Tenerife Bluetrail by UTMB",
+  "slug": "tenerife-bluetrail",
+  "city": "Puerto de la Cruz",
+  "country": "Spain",
+  "iso3": "ESP",
+  "lat": 28.416,
+  "lng": -16.555,
+  "start": "2027-04-08",
+  "end": "2027-04-10",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://tenerife.utmb.world",
+  "source": "https://tenerife.utmb.world",
+  "note": "Races from 6.5 to 110 km.",
+  "races": [
+   {
+    "name": "TENERIFE BLUETRAIL 110k",
+    "date": "2027-04-09",
+    "km": 110,
+    "climb": 6250,
+    "stones": 4
+   },
+   {
+    "name": "TENERIFE BLUETRAIL 82k",
+    "date": "2027-04-10",
+    "km": 82,
+    "climb": 3300,
+    "stones": 3
+   },
+   {
+    "name": "TENERIFE BLUETRAIL 68k",
+    "date": "2027-04-09",
+    "km": 68,
+    "climb": 3600,
+    "stones": 3
+   },
+   {
+    "name": "TENERIFE BLUETRAIL 47k",
+    "date": "2027-04-10",
+    "km": 47,
+    "climb": 2600,
+    "stones": 2
+   },
+   {
+    "name": "TENERIFE BLUETRAIL 47k RELAY",
+    "date": "2027-04-10",
+    "km": 47,
+    "climb": 2600,
+    "stones": 1
+   },
+   {
+    "name": "TENERIFE BLUETRAIL 24k",
+    "date": "2027-04-10",
+    "km": 24,
+    "climb": 1300,
+    "stones": 1
+   },
+   {
+    "name": "VERTICAL NIGHT CHALLENGE",
+    "date": "2027-04-08",
+    "km": 6.5,
+    "climb": 850,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Hiroshima Ultra-Trail by UTMB",
+  "slug": "hiroshima-ultra-trail",
+  "city": "Hiroshima",
+  "country": "Japan",
+  "iso3": "JPN",
+  "lat": 34.401,
+  "lng": 132.456,
+  "start": "2027-04-09",
+  "end": "2027-04-11",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://hiroshima.utmb.world",
+  "source": "https://hiroshima.utmb.world",
+  "note": "",
+  "races": [
+   {
+    "name": "HIROSHIMA 100K",
+    "date": "2027-04-10",
+    "km": null,
+    "climb": null,
+    "stones": 3
+   },
+   {
+    "name": "HIROSHIMA 50K",
+    "date": "2027-04-10",
+    "km": null,
+    "climb": null,
+    "stones": 2
+   },
+   {
+    "name": "HIROSHIMA 25K",
+    "date": "2027-04-11",
+    "km": null,
+    "climb": null,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Ultra-Trail Mogan by UTMB",
+  "slug": "ultra-trail-mogan",
+  "city": "Deqing",
+  "country": "China",
+  "iso3": "CHN",
+  "lat": 30.602,
+  "lng": 119.898,
+  "start": "2027-04-16",
+  "end": "2027-04-18",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://mogan.utmb.world",
+  "source": "https://mogan.utmb.world",
+  "note": "Races from 10 to 96 km.",
+  "races": [
+   {
+    "name": "DMG",
+    "date": "2027-04-16",
+    "km": 96,
+    "climb": 5000,
+    "stones": 3
+   },
+   {
+    "name": "CMG",
+    "date": "2027-04-17",
+    "km": 67,
+    "climb": 3400,
+    "stones": 3
+   },
+   {
+    "name": "MMG",
+    "date": "2027-04-16",
+    "km": 52,
+    "climb": 2900,
+    "stones": 2
+   },
+   {
+    "name": "NMG",
+    "date": "2027-04-17",
+    "km": 36,
+    "climb": 1900,
+    "stones": 2
+   },
+   {
+    "name": "EMG",
+    "date": "2027-04-18",
+    "km": 23,
+    "climb": 1200,
+    "stones": 1
+   },
+   {
+    "name": "10K",
+    "date": "2027-04-18",
+    "km": 10,
+    "climb": 300,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Canyons Endurance Runs by UTMB",
+  "slug": "canyons-endurance-runs",
+  "city": "Auburn",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 38.9,
+  "lng": -121.069,
+  "start": "2027-04-22",
+  "end": "2027-04-25",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "major",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://canyons.utmb.world",
+  "source": "https://canyons.utmb.world",
+  "note": "One of the UTMB World Series Majors. Races from 25 to 161 km.",
+  "races": [
+   {
+    "name": "100M",
+    "date": "2027-04-23",
+    "km": 161,
+    "climb": 5550,
+    "stones": 8
+   },
+   {
+    "name": "100K",
+    "date": "2027-04-24",
+    "km": 100,
+    "climb": 3750,
+    "stones": 6
+   },
+   {
+    "name": "50K",
+    "date": "2027-04-24",
+    "km": 50,
+    "climb": 1700,
+    "stones": 4
+   },
+   {
+    "name": "25K",
+    "date": "2027-04-23",
+    "km": 25,
+    "climb": 850,
+    "stones": 2
+   }
+  ]
+ },
+ {
+  "name": "Pieniny by UTMB",
+  "slug": "pieniny",
+  "city": "Szczawnica",
+  "country": "Poland",
+  "iso3": "POL",
+  "lat": 49.429,
+  "lng": 20.488,
+  "start": "2027-04-22",
+  "end": "2027-04-25",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://pieniny.utmb.world",
+  "source": "https://pieniny.utmb.world",
+  "note": "Races from 1 to 137 km.",
+  "races": [
+   {
+    "name": "Spiski Wędrowiec",
+    "date": "2027-04-22",
+    "km": 137,
+    "climb": 6115,
+    "stones": 4
+   },
+   {
+    "name": "Niepokorny Mnich",
+    "date": "2027-04-23",
+    "km": 96,
+    "climb": 4980,
+    "stones": 3
+   },
+   {
+    "name": "Dziki Groń",
+    "date": "2027-04-23",
+    "km": 65,
+    "climb": 3260,
+    "stones": 2
+   },
+   {
+    "name": "Wielka Prehyba",
+    "date": "2027-04-24",
+    "km": 44,
+    "climb": 2130,
+    "stones": 2
+   },
+   {
+    "name": "Żwawe Wierchy",
+    "date": "2027-04-23",
+    "km": 33,
+    "climb": 1600,
+    "stones": 1
+   },
+   {
+    "name": "Chyża Durbaszka",
+    "date": "2027-04-24",
+    "km": 23,
+    "climb": 1050,
+    "stones": 1
+   },
+   {
+    "name": "Hardy Rolling",
+    "date": "2027-04-24",
+    "km": 13,
+    "climb": 610,
+    "stones": null
+   },
+   {
+    "name": "Lubań Vertical",
+    "date": "2027-04-23",
+    "km": 6.8,
+    "climb": 880,
+    "stones": null
+   },
+   {
+    "name": "Mini Pieniny by UTMB",
+    "date": "2027-04-25",
+    "km": 1,
+    "climb": null,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Grand Raid Ventoux by UTMB",
+  "slug": "grand-raid-ventoux",
+  "city": "Malaucène",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 44.172,
+  "lng": 5.134,
+  "start": "2027-04-23",
+  "end": "2027-04-25",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://ventoux.utmb.world",
+  "source": "https://ventoux.utmb.world",
+  "note": "Races from 26 to 125 km.",
+  "races": [
+   {
+    "name": "Ultra Géant de Provence - UGP",
+    "date": "2027-04-23",
+    "km": 125,
+    "climb": 5700,
+    "stones": 4
+   },
+   {
+    "name": "Grande Epopée Ventoux - GEV",
+    "date": "2027-04-24",
+    "km": 87,
+    "climb": 4200,
+    "stones": 3
+   },
+   {
+    "name": "Mistral Marathon Trail - MMT",
+    "date": "2027-04-25",
+    "km": 51,
+    "climb": 2500,
+    "stones": 2
+   },
+   {
+    "name": "Trail des Coteaux - TDC",
+    "date": "2027-04-24",
+    "km": 26,
+    "climb": 1100,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Amazean Jungle Thailand by UTMB",
+  "slug": "amazean-jungle-thailand",
+  "city": "Betong",
+  "country": "Thailand",
+  "iso3": "THA",
+  "lat": 5.767,
+  "lng": 101.071,
+  "start": "2027-04-29",
+  "end": "2027-05-02",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://amazean.utmb.world",
+  "source": "https://amazean.utmb.world",
+  "note": "Races from 4 to 115 km.",
+  "races": [
+   {
+    "name": "BETONG 100M",
+    "date": "2027-04-30",
+    "km": 115,
+    "climb": 5600,
+    "stones": 4
+   },
+   {
+    "name": "TUNNEL 100K",
+    "date": "2027-05-01",
+    "km": 91,
+    "climb": 4400,
+    "stones": 3
+   },
+   {
+    "name": "JUNGLE 50K",
+    "date": "2027-05-01",
+    "km": 56,
+    "climb": 2600,
+    "stones": 2
+   },
+   {
+    "name": "MIST 20K",
+    "date": "2027-05-02",
+    "km": 26,
+    "climb": 1000,
+    "stones": 1
+   },
+   {
+    "name": "FLOWER 20K",
+    "date": "2027-05-02",
+    "km": 17,
+    "climb": 500,
+    "stones": 1
+   },
+   {
+    "name": "SAT NIGHT RUN",
+    "date": "2027-05-01",
+    "km": 4,
+    "climb": 70,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Oh Meu Deus by UTMB",
+  "slug": "oh-meu-deus",
+  "city": "Seia",
+  "country": "Portugal",
+  "iso3": "PRT",
+  "lat": 40.421,
+  "lng": -7.705,
+  "start": "2027-04-30",
+  "end": "2027-05-02",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://ohmeudeus.utmb.world",
+  "source": "https://ohmeudeus.utmb.world",
+  "note": "Races from 22 to 158 km.",
+  "races": [
+   {
+    "name": "Oh Meu Deus 100M",
+    "date": "2027-04-30",
+    "km": 158,
+    "climb": 6700,
+    "stones": 4
+   },
+   {
+    "name": "Oh Meu Deus 100K",
+    "date": "2027-05-01",
+    "km": 103,
+    "climb": 4400,
+    "stones": 3
+   },
+   {
+    "name": "Oh Meu Deus 50K",
+    "date": "2027-04-30",
+    "km": 52,
+    "climb": 3000,
+    "stones": 2
+   },
+   {
+    "name": "Oh Meu Deus 20K",
+    "date": "2027-05-02",
+    "km": 22,
+    "climb": 1000,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Trail Alsace by UTMB",
+  "slug": "trail-alsace",
+  "city": "Obernai",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 48.461,
+  "lng": 7.501,
+  "start": "2027-05-13",
+  "end": "2027-05-16",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://alsace.utmb.world",
+  "source": "https://alsace.utmb.world",
+  "note": "Races from 10.5 to 158 km.",
+  "races": [
+   {
+    "name": "Ultra-Trail des Chevaliers",
+    "date": "2027-05-14",
+    "km": 158,
+    "climb": 5100,
+    "stones": 4
+   },
+   {
+    "name": "Ultra-Trail des Païens",
+    "date": "2027-05-14",
+    "km": 108,
+    "climb": 3900,
+    "stones": 3
+   },
+   {
+    "name": "Trail des Celtes",
+    "date": "2027-05-16",
+    "km": 47,
+    "climb": 1600,
+    "stones": 2
+   },
+   {
+    "name": "Trail des Pèlerins",
+    "date": "2027-05-15",
+    "km": 29,
+    "climb": 800,
+    "stones": 1
+   },
+   {
+    "name": "Ronde des Pages",
+    "date": "2027-05-15",
+    "km": 18,
+    "climb": 250,
+    "stones": 1
+   },
+   {
+    "name": "Trail des Ecuyers",
+    "date": "2027-05-15",
+    "km": 10.5,
+    "climb": 400,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Ultra-Trail Australia by UTMB",
+  "slug": "ultra-trail-australia",
+  "city": "Katoomba",
+  "country": "Australia",
+  "iso3": "AUS",
+  "lat": -33.729,
+  "lng": 150.3,
+  "start": "2027-05-13",
+  "end": "2027-05-16",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "major",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://uta.utmb.world",
+  "source": "https://uta.utmb.world",
+  "note": "One of the UTMB World Series Majors. Races from 1 to 161.1 km.",
+  "races": [
+   {
+    "name": "UTAMiler",
+    "date": "2027-05-14",
+    "km": 161.1,
+    "climb": 7200,
+    "stones": 8
+   },
+   {
+    "name": "UTA100",
+    "date": "2027-05-15",
+    "km": 101,
+    "climb": 4400,
+    "stones": 6
+   },
+   {
+    "name": "UTA50",
+    "date": "2027-05-15",
+    "km": 51,
+    "climb": 2400,
+    "stones": 4
+   },
+   {
+    "name": "UTA22",
+    "date": "2027-05-14",
+    "km": 22,
+    "climb": 1200,
+    "stones": 2
+   },
+   {
+    "name": "UTA11",
+    "date": "2027-05-13",
+    "km": 11.4,
+    "climb": 731,
+    "stones": null
+   },
+   {
+    "name": "UTA Kids",
+    "date": "2027-05-16",
+    "km": 1,
+    "climb": 25,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Eryri by UTMB",
+  "slug": "eryri",
+  "city": "Llanberis",
+  "country": "United Kingdom",
+  "iso3": "GBR",
+  "lat": 53.122,
+  "lng": -4.115,
+  "start": "2027-05-14",
+  "end": "2027-05-16",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://eryri.utmb.world",
+  "source": "https://eryri.utmb.world",
+  "note": "Races from 25 to 163 km.",
+  "races": [
+   {
+    "name": "Eryri 100M",
+    "date": "2027-05-14",
+    "km": 163,
+    "climb": 9200,
+    "stones": 4
+   },
+   {
+    "name": "Eryri 100K",
+    "date": "2027-05-15",
+    "km": 108,
+    "climb": 5800,
+    "stones": 3
+   },
+   {
+    "name": "Eryri 80K",
+    "date": "2027-05-14",
+    "km": 78,
+    "climb": 2500,
+    "stones": 3
+   },
+   {
+    "name": "Eryri 50K",
+    "date": "2027-05-15",
+    "km": 56,
+    "climb": 3400,
+    "stones": 2
+   },
+   {
+    "name": "Eryri 25K",
+    "date": "2027-05-16",
+    "km": 25,
+    "climb": 1300,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Rothrock by UTMB",
+  "slug": "rothrock",
+  "city": "State College",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 40.793,
+  "lng": -77.86,
+  "start": "2027-05-14",
+  "end": "2027-05-16",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://rothrock.utmb.world",
+  "source": "https://rothrock.utmb.world",
+  "note": "Races from 26.9 to 53.3 km.",
+  "races": [
+   {
+    "name": "50K",
+    "date": "2027-05-15",
+    "km": 53.3,
+    "climb": 1550,
+    "stones": 2
+   },
+   {
+    "name": "25K",
+    "date": "2027-05-16",
+    "km": 26.9,
+    "climb": 1188,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Mountain Ultra Trail by UTMB",
+  "slug": "mountain-ultra-trail",
+  "city": "George",
+  "country": "South Africa",
+  "iso3": "ZAF",
+  "lat": -33.942,
+  "lng": 22.424,
+  "start": "2027-05-27",
+  "end": "2027-05-30",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://mut.utmb.world",
+  "source": "https://mut.utmb.world",
+  "note": "Races from 11.9 to 168 km.",
+  "races": [
+   {
+    "name": "MUT Miler by UTMB",
+    "date": "2027-05-28",
+    "km": 168,
+    "climb": 8014,
+    "stones": 4
+   },
+   {
+    "name": "MUT 100 by UTMB",
+    "date": "2027-05-29",
+    "km": 100,
+    "climb": 4717,
+    "stones": 3
+   },
+   {
+    "name": "MUT 60 by UTMB",
+    "date": "2027-05-29",
+    "km": 58,
+    "climb": 3005,
+    "stones": 2
+   },
+   {
+    "name": "MUT Marathon by UTMB",
+    "date": "2027-05-29",
+    "km": 43,
+    "climb": 2312,
+    "stones": 2
+   },
+   {
+    "name": "MUT Challenge by UTMB",
+    "date": "2027-05-30",
+    "km": 25,
+    "climb": 1043,
+    "stones": 1
+   },
+   {
+    "name": "MUT Lite by UTMB",
+    "date": "2027-05-30",
+    "km": 11.9,
+    "climb": 312,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Ultra Trail Chattanooga by UTMB",
+  "slug": "ultra-trail-chattanooga",
+  "city": "Chattanooga",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 35.047,
+  "lng": -85.263,
+  "start": "2027-06-04",
+  "end": "2027-06-06",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://chattanooga.utmb.world",
+  "source": "https://chattanooga.utmb.world",
+  "note": "Races from 12.8 to 100 km.",
+  "races": [
+   {
+    "name": "100K",
+    "date": "2027-06-05",
+    "km": 100,
+    "climb": 7995,
+    "stones": 3
+   },
+   {
+    "name": "50K",
+    "date": "2027-06-05",
+    "km": 31.4,
+    "climb": 3818,
+    "stones": 2
+   },
+   {
+    "name": "20K",
+    "date": "2027-06-06",
+    "km": 12.8,
+    "climb": 1348,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "mozart 100 by UTMB",
+  "slug": "mozart-100",
+  "city": "Fuschl am See",
+  "country": "Austria",
+  "iso3": "AUT",
+  "lat": 47.794,
+  "lng": 13.299,
+  "start": "2027-06-05",
+  "end": "2027-06-05",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://mozart.utmb.world",
+  "source": "https://mozart.utmb.world",
+  "note": "Races from 12 to 119 km.",
+  "races": [
+   {
+    "name": "mozart 100",
+    "date": "2027-06-05",
+    "km": 119,
+    "climb": 6000,
+    "stones": 4
+   },
+   {
+    "name": "mozart Ultra",
+    "date": "2027-06-05",
+    "km": 84,
+    "climb": 4400,
+    "stones": 3
+   },
+   {
+    "name": "mozart Ultra Relay",
+    "date": "2027-06-05",
+    "km": 84,
+    "climb": 4400,
+    "stones": null
+   },
+   {
+    "name": "mozart Marathon",
+    "date": "2027-06-05",
+    "km": 44,
+    "climb": 1600,
+    "stones": 2
+   },
+   {
+    "name": "mozart Half Marathon",
+    "date": "2027-06-05",
+    "km": 28,
+    "climb": 1100,
+    "stones": 1
+   },
+   {
+    "name": "mozart Lake Trail",
+    "date": "2027-06-05",
+    "km": 12,
+    "climb": 200,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Trail 100 Andorra by UTMB",
+  "slug": "trail-100-andorra",
+  "city": "Ordino",
+  "country": "Andorra",
+  "iso3": "AND",
+  "lat": 42.556,
+  "lng": 1.533,
+  "start": "2027-06-10",
+  "end": "2027-06-13",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://andorra.utmb.world",
+  "source": "https://andorra.utmb.world",
+  "note": "Races from 10 to 105 km.",
+  "races": [
+   {
+    "name": "Ultra 105K",
+    "date": "2027-06-12",
+    "km": 105,
+    "climb": 6800,
+    "stones": 4
+   },
+   {
+    "name": "Trail 80K",
+    "date": "2027-06-11",
+    "km": 79,
+    "climb": 3900,
+    "stones": 3
+   },
+   {
+    "name": "Trail 50K",
+    "date": "2027-06-12",
+    "km": 50,
+    "climb": 3400,
+    "stones": 2
+   },
+   {
+    "name": "Trail 21K",
+    "date": "2027-06-13",
+    "km": 24.9,
+    "climb": 1350,
+    "stones": 1
+   },
+   {
+    "name": "Trail 10Km",
+    "date": "2027-06-13",
+    "km": 10,
+    "climb": 500,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Trail of the Kings - Lake Toba by UTMB",
+  "slug": "trail-of-the-kings-lake-toba",
+  "city": "Samosir",
+  "country": "Indonesia",
+  "iso3": "IDN",
+  "lat": 2.786,
+  "lng": 98.616,
+  "start": "2027-06-11",
+  "end": "2027-06-13",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://laketoba.utmb.world",
+  "source": "https://laketoba.utmb.world",
+  "note": "",
+  "races": [
+   {
+    "name": "Caldera Crown 100K",
+    "date": "2027-06-12",
+    "km": null,
+    "climb": null,
+    "stones": 3
+   },
+   {
+    "name": "Ultimate Expedition 60K",
+    "date": "2027-06-12",
+    "km": null,
+    "climb": null,
+    "stones": 2
+   },
+   {
+    "name": "King's Ascent 25K",
+    "date": "2027-06-12",
+    "km": null,
+    "climb": null,
+    "stones": 1
+   },
+   {
+    "name": "Legacy Dash 17K",
+    "date": "2027-06-12",
+    "km": null,
+    "climb": null,
+    "stones": 1
+   },
+   {
+    "name": "Kids",
+    "date": "2027-06-13",
+    "km": null,
+    "climb": null,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Kagaspa Trail Endurance 100 by UTMB",
+  "slug": "kagaspa-trail-endurance-100",
+  "city": "Yamanaka Onsen",
+  "country": "Japan",
+  "iso3": "JPN",
+  "lat": 36.247,
+  "lng": 136.373,
+  "start": "2027-06-17",
+  "end": "2027-06-20",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://kagaspa.utmb.world",
+  "source": "https://kagaspa.utmb.world",
+  "note": "",
+  "races": [
+   {
+    "name": "KAGASPA 100K",
+    "date": "2027-06-19",
+    "km": null,
+    "climb": null,
+    "stones": 3
+   },
+   {
+    "name": "KAGASPA 50K",
+    "date": "2027-06-20",
+    "km": null,
+    "climb": null,
+    "stones": 2
+   },
+   {
+    "name": "KAGASPA 20K",
+    "date": "2027-06-19",
+    "km": null,
+    "climb": null,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Zugspitz Ultra Trail by UTMB",
+  "slug": "zugspitz-ultra-trail",
+  "city": "Garmisch-Partenkirchen",
+  "country": "Germany",
+  "iso3": "DEU",
+  "lat": 47.495,
+  "lng": 11.092,
+  "start": "2027-06-17",
+  "end": "2027-06-20",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://zugspitz.utmb.world",
+  "source": "https://zugspitz.utmb.world",
+  "note": "Races from 16 to 167 km.",
+  "races": [
+   {
+    "name": "ZUT100",
+    "date": "2027-06-17",
+    "km": 167,
+    "climb": 8205,
+    "stones": 4
+   },
+   {
+    "name": "Ultratrail",
+    "date": "2027-06-18",
+    "km": 107,
+    "climb": 5280,
+    "stones": 3
+   },
+   {
+    "name": "Ehrwald Trail",
+    "date": "2027-06-18",
+    "km": 86,
+    "climb": 4295,
+    "stones": 3
+   },
+   {
+    "name": "Leutasch Trail",
+    "date": "2027-06-19",
+    "km": 68.5,
+    "climb": 3100,
+    "stones": 2
+   },
+   {
+    "name": "Mittenwald Trail",
+    "date": "2027-06-19",
+    "km": 44,
+    "climb": 2110,
+    "stones": 2
+   },
+   {
+    "name": "Garmisch-Partenkirchen Trail",
+    "date": "2027-06-18",
+    "km": 29,
+    "climb": 1565,
+    "stones": 1
+   },
+   {
+    "name": "Grainau Trail",
+    "date": "2027-06-19",
+    "km": 16,
+    "climb": 760,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Trail du Saint Jacques by UTMB",
+  "slug": "trail-du-saint-jacques",
+  "city": "Le Puy-en-Velay",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 45.046,
+  "lng": 3.884,
+  "start": "2027-06-18",
+  "end": "2027-06-20",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://saint-jacques.utmb.world",
+  "source": "https://saint-jacques.utmb.world",
+  "note": "Races from 12 to 140 km.",
+  "races": [
+   {
+    "name": "Ultra du Saint Jacques - 100M",
+    "date": "2027-06-18",
+    "km": 140,
+    "climb": 6000,
+    "stones": 4
+   },
+   {
+    "name": "Grand Trail du Saint Jacques - 100K",
+    "date": "2027-06-19",
+    "km": 88,
+    "climb": 3600,
+    "stones": 3
+   },
+   {
+    "name": "Monistrail - 50K",
+    "date": "2027-06-20",
+    "km": 55,
+    "climb": 2100,
+    "stones": 2
+   },
+   {
+    "name": "Les Chibottes - 20K",
+    "date": "2027-06-20",
+    "km": 28,
+    "climb": 750,
+    "stones": 1
+   },
+   {
+    "name": "Rando 28km",
+    "date": "2027-06-20",
+    "km": 28,
+    "climb": 750,
+    "stones": null
+   },
+   {
+    "name": "Le 12 du Dolaizon",
+    "date": "2027-06-19",
+    "km": 12,
+    "climb": 200,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Lavaredo Ultra Trail by UTMB",
+  "slug": "lavaredo-ultra-trail",
+  "city": "Cortina d'Ampezzo",
+  "country": "Italy",
+  "iso3": "ITA",
+  "lat": 46.537,
+  "lng": 12.139,
+  "start": "2027-06-23",
+  "end": "2027-06-27",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://lavaredo.utmb.world",
+  "source": "https://lavaredo.utmb.world",
+  "note": "Races from 10 to 120 km.",
+  "races": [
+   {
+    "name": "Lavaredo 120K",
+    "date": "2027-06-25",
+    "km": 120,
+    "climb": 5800,
+    "stones": 4
+   },
+   {
+    "name": "Lavaredo 80K",
+    "date": "2027-06-26",
+    "km": 80,
+    "climb": 4600,
+    "stones": 3
+   },
+   {
+    "name": "Lavaredo 50K",
+    "date": "2027-06-25",
+    "km": 50,
+    "climb": 2600,
+    "stones": 2
+   },
+   {
+    "name": "Lavaredo 20K",
+    "date": "2027-06-24",
+    "km": 20,
+    "climb": 1000,
+    "stones": 1
+   },
+   {
+    "name": "Lavaredo 10K",
+    "date": "2027-06-23",
+    "km": 10,
+    "climb": 300,
+    "stones": null
+   }
+  ],
+  "movedFrom": "sport/endurance"
+ },
+ {
+  "name": "Torrencial Chile by UTMB",
+  "slug": "torrencial-chile",
+  "city": "Valdivia",
+  "country": "Chile",
+  "iso3": "CHL",
+  "lat": -39.805,
+  "lng": -73.258,
+  "start": "2027-06-24",
+  "end": "2027-06-27",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://torrencial.utmb.world",
+  "source": "https://torrencial.utmb.world",
+  "note": "Races from 6.5 to 101 km.",
+  "races": [
+   {
+    "name": "PILOLCURA 100K",
+    "date": "2027-06-24",
+    "km": 101,
+    "climb": 4100,
+    "stones": 3
+   },
+   {
+    "name": "ONCOL 65K",
+    "date": "2027-06-25",
+    "km": 65,
+    "climb": 2600,
+    "stones": 2
+   },
+   {
+    "name": "LLANCAHUE 45K",
+    "date": "2027-06-27",
+    "km": 45,
+    "climb": 1600,
+    "stones": 2
+   },
+   {
+    "name": "COLLICO 20K",
+    "date": "2027-06-27",
+    "km": 20,
+    "climb": 800,
+    "stones": 1
+   },
+   {
+    "name": "CAU CAU 12K NOCTURNO",
+    "date": "2027-06-26",
+    "km": 12,
+    "climb": 400,
+    "stones": null
+   },
+   {
+    "name": "ISLA TEJA 6K",
+    "date": "2027-06-26",
+    "km": 6.5,
+    "climb": 200,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Ultra Trail Whistler by UTMB",
+  "slug": "ultra-trail-whistler",
+  "city": "Whistler",
+  "country": "Canada",
+  "iso3": "CAN",
+  "lat": 50.094,
+  "lng": -122.989,
+  "start": "2027-06-25",
+  "end": "2027-06-27",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://whistler.utmb.world",
+  "source": "https://whistler.utmb.world",
+  "note": "Races from 12 to 100 km.",
+  "races": [
+   {
+    "name": "100K",
+    "date": "2027-06-26",
+    "km": 100,
+    "climb": 5100,
+    "stones": 3
+   },
+   {
+    "name": "50K",
+    "date": "2027-06-26",
+    "km": 50,
+    "climb": 2942,
+    "stones": 2
+   },
+   {
+    "name": "25K",
+    "date": "2027-06-27",
+    "km": 16.2,
+    "climb": 1500,
+    "stones": 1
+   },
+   {
+    "name": "10K",
+    "date": "2027-06-27",
+    "km": 12,
+    "climb": 550,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Stubai Ultra Trail by UTMB",
+  "slug": "stubai-ultra-trail",
+  "city": "Neustift im Stubaital",
+  "country": "Austria",
+  "iso3": "AUT",
+  "lat": 47.111,
+  "lng": 11.308,
+  "start": "2027-07-02",
+  "end": "2027-07-03",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://stubai.utmb.world",
+  "source": "https://stubai.utmb.world",
+  "note": "Races from 14 to 100 km.",
+  "races": [
+   {
+    "name": "Stubai 100",
+    "date": "2027-07-02",
+    "km": 100,
+    "climb": 5800,
+    "stones": 3
+   },
+   {
+    "name": "Stubai Ultra",
+    "date": "2027-07-03",
+    "km": 57,
+    "climb": 4200,
+    "stones": 2
+   },
+   {
+    "name": "Stubai Classic",
+    "date": "2027-07-03",
+    "km": 31,
+    "climb": 2300,
+    "stones": 2
+   },
+   {
+    "name": "Stubai Express",
+    "date": "2027-07-03",
+    "km": 23,
+    "climb": 1240,
+    "stones": 1
+   },
+   {
+    "name": "Stubai Sunnenseit´n Trail",
+    "date": "2027-07-02",
+    "km": 14,
+    "climb": 700,
+    "stones": 1
+   },
+   {
+    "name": "Stubai Kids Trail",
+    "date": "2027-07-03",
+    "km": null,
+    "climb": null,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Restonica Trail by UTMB",
+  "slug": "restonica-trail",
+  "city": "Corte",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 42.307,
+  "lng": 9.15,
+  "start": "2027-07-06",
+  "end": "2027-07-10",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://restonica.utmb.world",
+  "source": "https://restonica.utmb.world",
+  "note": "Races from 17 to 110 km.",
+  "races": [
+   {
+    "name": "UTC100M",
+    "date": "2027-07-08",
+    "km": 110,
+    "climb": 7200,
+    "stones": 4
+   },
+   {
+    "name": "RT100K",
+    "date": "2027-07-10",
+    "km": 69,
+    "climb": 3950,
+    "stones": 3
+   },
+   {
+    "name": "PM50K",
+    "date": "2027-07-07",
+    "km": 52,
+    "climb": 2900,
+    "stones": 2
+   },
+   {
+    "name": "TT50K",
+    "date": "2027-07-10",
+    "km": 33,
+    "climb": 2400,
+    "stones": 2
+   },
+   {
+    "name": "GT20K",
+    "date": "2027-07-09",
+    "km": 17,
+    "climb": 650,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Val D'Aran by UTMB",
+  "slug": "val-d-aran",
+  "city": "Vielha",
+  "country": "Spain",
+  "iso3": "ESP",
+  "lat": 42.7,
+  "lng": 0.796,
+  "start": "2027-07-07",
+  "end": "2027-07-11",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "major",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://valdaran.utmb.world",
+  "source": "https://valdaran.utmb.world",
+  "note": "One of the UTMB World Series Majors. Races from 10 to 163 km.",
+  "races": [
+   {
+    "name": "Torn dera Val d'Aran - VDA",
+    "date": "2027-07-09",
+    "km": 163,
+    "climb": 10000,
+    "stones": 8
+   },
+   {
+    "name": "Camins d'Hèr - CDH",
+    "date": "2027-07-09",
+    "km": 110,
+    "climb": 6400,
+    "stones": 6
+   },
+   {
+    "name": "Termières dera Libertat - TDL",
+    "date": "2027-07-07",
+    "km": 75,
+    "climb": 5100,
+    "stones": 6
+   },
+   {
+    "name": "Peades d'Aigua - PDA",
+    "date": "2027-07-08",
+    "km": 55,
+    "climb": 3300,
+    "stones": 4
+   },
+   {
+    "name": "Experiència d'Aran - EXP",
+    "date": "2027-07-11",
+    "km": 32,
+    "climb": 2100,
+    "stones": 4
+   },
+   {
+    "name": "SKY 18K PROMESAS",
+    "date": "2027-07-10",
+    "km": 18,
+    "climb": 900,
+    "stones": 2
+   },
+   {
+    "name": "SKY - Baqueira Beret",
+    "date": "2027-07-10",
+    "km": 18,
+    "climb": 900,
+    "stones": 2
+   },
+   {
+    "name": "VIELHA 10K",
+    "date": "2027-07-07",
+    "km": 10,
+    "climb": 500,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Trail Verbier St Bernard by UTMB",
+  "slug": "trail-verbier-st-bernard",
+  "city": "Verbier",
+  "country": "Switzerland",
+  "iso3": "CHE",
+  "lat": 46.096,
+  "lng": 7.229,
+  "start": "2027-07-09",
+  "end": "2027-07-11",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://verbier.utmb.world",
+  "source": "https://verbier.utmb.world",
+  "note": "Races from 28 to 140 km.",
+  "races": [
+   {
+    "name": "X-Alpine",
+    "date": "2027-07-09",
+    "km": 140,
+    "climb": 9300,
+    "stones": 4
+   },
+   {
+    "name": "X-Traversee",
+    "date": "2027-07-10",
+    "km": 77,
+    "climb": 5300,
+    "stones": 3
+   },
+   {
+    "name": "Verbier Marathon",
+    "date": "2027-07-09",
+    "km": 47,
+    "climb": 2900,
+    "stones": 2
+   },
+   {
+    "name": "Verbier Marathon X-Treme",
+    "date": "2027-07-09",
+    "km": 43,
+    "climb": 3000,
+    "stones": 2
+   },
+   {
+    "name": "Verbier X-Plore",
+    "date": "2027-07-11",
+    "km": 28,
+    "climb": 1700,
+    "stones": 1
+   },
+   {
+    "name": "X-Orient",
+    "date": "2027-07-11",
+    "km": null,
+    "climb": null,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Paznaun Ischgl Ultra Trail by UTMB",
+  "slug": "paznaun-ischgl-ultra-trail",
+  "city": "Ischgl",
+  "country": "Austria",
+  "iso3": "AUT",
+  "lat": 47.012,
+  "lng": 10.291,
+  "start": "2027-07-09",
+  "end": "2027-07-10",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://piut.utmb.world",
+  "source": "https://piut.utmb.world",
+  "note": "Races from 10 to 100 km.",
+  "races": [
+   {
+    "name": "PIUT 100",
+    "date": "2027-07-09",
+    "km": 100,
+    "climb": 6300,
+    "stones": 3
+   },
+   {
+    "name": "PIUT 85",
+    "date": "2027-07-09",
+    "km": 85,
+    "climb": 5200,
+    "stones": 3
+   },
+   {
+    "name": "PIUT 50",
+    "date": "2027-07-10",
+    "km": 50,
+    "climb": 3100,
+    "stones": 2
+   },
+   {
+    "name": "PIUT 30",
+    "date": "2027-07-10",
+    "km": 30,
+    "climb": 1540,
+    "stones": 1
+   },
+   {
+    "name": "PIUT 20",
+    "date": "2027-07-10",
+    "km": 20,
+    "climb": 1300,
+    "stones": 1
+   },
+   {
+    "name": "PIUT TEN",
+    "date": "2027-07-10",
+    "km": 10,
+    "climb": 94,
+    "stones": null
+   },
+   {
+    "name": "PIUT Kids",
+    "date": "2027-07-09",
+    "km": null,
+    "climb": null,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Eiger Ultra Trail by UTMB",
+  "slug": "eiger-ultra-trail",
+  "city": "Grindelwald",
+  "country": "Switzerland",
+  "iso3": "CHE",
+  "lat": 46.624,
+  "lng": 8.034,
+  "start": "2027-07-14",
+  "end": "2027-07-18",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://eiger.utmb.world",
+  "source": "https://eiger.utmb.world",
+  "note": "Races from 15 to 261 km.",
+  "races": [
+   {
+    "name": "E250 - UNESCO Trail",
+    "date": "2027-07-14",
+    "km": 261,
+    "climb": 18000,
+    "stones": null
+   },
+   {
+    "name": "E101 - Ultra Trail",
+    "date": "2027-07-17",
+    "km": 101,
+    "climb": 6700,
+    "stones": 3
+   },
+   {
+    "name": "E51 - Panorama Trail",
+    "date": "2027-07-17",
+    "km": 51,
+    "climb": 3100,
+    "stones": 2
+   },
+   {
+    "name": "E35 - North Face Trail",
+    "date": "2027-07-17",
+    "km": 35,
+    "climb": 2500,
+    "stones": 2
+   },
+   {
+    "name": "E16 - Pleasure Trail",
+    "date": "2027-07-17",
+    "km": 16,
+    "climb": 950,
+    "stones": 1
+   },
+   {
+    "name": "Trail Surprise",
+    "date": "2027-07-16",
+    "km": 15,
+    "climb": 800,
+    "stones": 1
+   },
+   {
+    "name": "Kids Race",
+    "date": "2027-07-16",
+    "km": null,
+    "climb": null,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Monte Rosa Walserwaeg by UTMB",
+  "slug": "monte-rosa-walserwaeg",
+  "city": "Gressoney-Saint-Jean",
+  "country": "Italy",
+  "iso3": "ITA",
+  "lat": 45.777,
+  "lng": 7.824,
+  "start": "2027-07-15",
+  "end": "2027-07-18",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://mrww.utmb.world",
+  "source": "https://mrww.utmb.world",
+  "note": "Races from 4 to 120 km.",
+  "races": [
+   {
+    "name": "Les sentiers des Valdôtains",
+    "date": "2027-07-16",
+    "km": 120,
+    "climb": 8200,
+    "stones": 4
+   },
+   {
+    "name": "Monte Rosa Trail",
+    "date": "2027-07-16",
+    "km": 82,
+    "climb": 6300,
+    "stones": 3
+   },
+   {
+    "name": "Walserwaeg Trail",
+    "date": "2027-07-17",
+    "km": 43,
+    "climb": 3100,
+    "stones": 2
+   },
+   {
+    "name": "Gressoney Lys Trail",
+    "date": "2027-07-16",
+    "km": 35,
+    "climb": 1800,
+    "stones": 2
+   },
+   {
+    "name": "Regina Margherita Trail",
+    "date": "2027-07-18",
+    "km": 15,
+    "climb": 650,
+    "stones": 1
+   },
+   {
+    "name": "Junior Walser Trail",
+    "date": "2027-07-18",
+    "km": 9,
+    "climb": 600,
+    "stones": null
+   },
+   {
+    "name": "Becca Pink",
+    "date": "2027-07-16",
+    "km": 4,
+    "climb": null,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Speedgoat Mountain Races by UTMB",
+  "slug": "speedgoat-mountain-races",
+  "city": "Sandy",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 40.578,
+  "lng": -111.666,
+  "start": "2027-07-22",
+  "end": "2027-07-24",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://speedgoat.utmb.world",
+  "source": "https://speedgoat.utmb.world",
+  "note": "Races from 3.54 to 50 km.",
+  "races": [
+   {
+    "name": "50K",
+    "date": "2027-07-24",
+    "km": 50,
+    "climb": 3450,
+    "stones": 2
+   },
+   {
+    "name": "30K",
+    "date": "2027-07-23",
+    "km": 31,
+    "climb": 2000,
+    "stones": 2
+   },
+   {
+    "name": "10K",
+    "date": "2027-07-23",
+    "km": 10,
+    "climb": 500,
+    "stones": null
+   },
+   {
+    "name": "The Summit",
+    "date": "2027-07-24",
+    "km": 3.54,
+    "climb": 3023,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Bucovina Ultra Rocks by UTMB",
+  "slug": "bucovina-ultra-rocks",
+  "city": "Câmpulung Moldovenesc",
+  "country": "Romania",
+  "iso3": "ROU",
+  "lat": 47.529,
+  "lng": 25.559,
+  "start": "2027-07-23",
+  "end": "2027-07-25",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://bucovina.utmb.world",
+  "source": "https://bucovina.utmb.world",
+  "note": "Races from 5 to 114 km.",
+  "races": [
+   {
+    "name": "ULTRA ROCKS",
+    "date": "2027-07-23",
+    "km": 114,
+    "climb": 7000,
+    "stones": 4
+   },
+   {
+    "name": "FOUR SUMMITS",
+    "date": "2027-07-24",
+    "km": 72,
+    "climb": 4600,
+    "stones": 3
+   },
+   {
+    "name": "LADY'S ROCKS",
+    "date": "2027-07-24",
+    "km": 48,
+    "climb": 3200,
+    "stones": 2
+   },
+   {
+    "name": "ROCKY",
+    "date": "2027-07-24",
+    "km": 33,
+    "climb": 2000,
+    "stones": 2
+   },
+   {
+    "name": "RADICAL",
+    "date": "2027-07-25",
+    "km": 20,
+    "climb": 1100,
+    "stones": 1
+   },
+   {
+    "name": "RUMBLE ROCK",
+    "date": "2027-07-25",
+    "km": 16.5,
+    "climb": 700,
+    "stones": 1
+   },
+   {
+    "name": "RUNC CHALLENGE",
+    "date": "2027-07-23",
+    "km": 5,
+    "climb": 550,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Quito Trail Ecuador by UTMB",
+  "slug": "quito-trail-ecuador",
+  "city": "Quito",
+  "country": "Ecuador",
+  "iso3": "ECU",
+  "lat": -0.221,
+  "lng": -78.515,
+  "start": "2027-07-30",
+  "end": "2027-08-01",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://quito.utmb.world",
+  "source": "https://quito.utmb.world",
+  "note": "Races from 6.5 to 76 km.",
+  "races": [
+   {
+    "name": "80K Oso",
+    "date": "2027-07-31",
+    "km": 76,
+    "climb": 4400,
+    "stones": 3
+   },
+   {
+    "name": "50K Nutria",
+    "date": "2027-07-31",
+    "km": 53,
+    "climb": 2800,
+    "stones": 2
+   },
+   {
+    "name": "30K Tucán",
+    "date": "2027-07-31",
+    "km": 31,
+    "climb": 1600,
+    "stones": 1
+   },
+   {
+    "name": "20K Quinde",
+    "date": "2027-08-01",
+    "km": 20,
+    "climb": 1000,
+    "stones": 1
+   },
+   {
+    "name": "12K Humboldt",
+    "date": "2027-08-01",
+    "km": 13,
+    "climb": 850,
+    "stones": 1
+   },
+   {
+    "name": "6K Rana",
+    "date": "2027-08-01",
+    "km": 6.5,
+    "climb": 300,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "KAT100 by UTMB",
+  "slug": "kat100",
+  "city": "Fieberbrunn",
+  "country": "Austria",
+  "iso3": "AUT",
+  "lat": 47.476,
+  "lng": 12.544,
+  "start": "2027-08-05",
+  "end": "2027-08-07",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://kat.utmb.world",
+  "source": "https://kat.utmb.world",
+  "note": "Races from 8 to 169 km.",
+  "races": [
+   {
+    "name": "100 Miles",
+    "date": "2027-08-05",
+    "km": 169,
+    "climb": 9000,
+    "stones": 4
+   },
+   {
+    "name": "Endurance Trail",
+    "date": "2027-08-06",
+    "km": 75,
+    "climb": 4100,
+    "stones": 3
+   },
+   {
+    "name": "Marathon Trail",
+    "date": "2027-08-07",
+    "km": 52,
+    "climb": 3100,
+    "stones": 2
+   },
+   {
+    "name": "Speed Trail",
+    "date": "2027-08-07",
+    "km": 24,
+    "climb": 1650,
+    "stones": 1
+   },
+   {
+    "name": "Easy Trail",
+    "date": "2027-08-07",
+    "km": 8,
+    "climb": 250,
+    "stones": null
+   },
+   {
+    "name": "Kids Trail",
+    "date": "2027-08-06",
+    "km": null,
+    "climb": null,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Gauja Trail by UTMB",
+  "slug": "gauja-trail",
+  "city": "Cēsis",
+  "country": "Latvia",
+  "iso3": "LVA",
+  "lat": 57.312,
+  "lng": 25.271,
+  "start": "2027-08-06",
+  "end": "2027-08-08",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://gauja.utmb.world",
+  "source": "https://gauja.utmb.world",
+  "note": "Races from 1.6 to 91 km.",
+  "races": [
+   {
+    "name": "Gauja Trail 100 K",
+    "date": "2027-08-07",
+    "km": 91,
+    "climb": 2200,
+    "stones": 3
+   },
+   {
+    "name": "Gauja Trail 50 K",
+    "date": "2027-08-08",
+    "km": 53,
+    "climb": 1200,
+    "stones": 2
+   },
+   {
+    "name": "Gauja Trail 20 K",
+    "date": "2027-08-07",
+    "km": 21,
+    "climb": 500,
+    "stones": 1
+   },
+   {
+    "name": "Gauja Trail 10 K",
+    "date": "2027-08-08",
+    "km": 13.5,
+    "climb": 300,
+    "stones": null
+   },
+   {
+    "name": "Sigulda Three Castles Trail Run",
+    "date": "2027-08-06",
+    "km": 12,
+    "climb": 300,
+    "stones": null
+   },
+   {
+    "name": "Gauja Trail Kids",
+    "date": "2027-08-07",
+    "km": 1.6,
+    "climb": 30,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Boréalys Mont-Tremblant by UTMB",
+  "slug": "borealys-mont-tremblant",
+  "city": "Mont-Tremblant",
+  "country": "Canada",
+  "iso3": "CAN",
+  "lat": 46.213,
+  "lng": -74.585,
+  "start": "2027-08-12",
+  "end": "2027-08-15",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://borealys.utmb.world",
+  "source": "https://borealys.utmb.world",
+  "note": "Races from 5.8 to 128 km.",
+  "races": [
+   {
+    "name": "Chasse-galerie",
+    "date": "2027-08-12",
+    "km": 128,
+    "climb": 5195,
+    "stones": 4
+   },
+   {
+    "name": "Odyssée",
+    "date": "2027-08-14",
+    "km": 81,
+    "climb": 4020,
+    "stones": 3
+   },
+   {
+    "name": "Relais 80K",
+    "date": "2027-08-14",
+    "km": 81,
+    "climb": 4020,
+    "stones": null
+   },
+   {
+    "name": "Tremblante",
+    "date": "2027-08-15",
+    "km": 46.4,
+    "climb": 2400,
+    "stones": 2
+   },
+   {
+    "name": "Diable",
+    "date": "2027-08-14",
+    "km": 26.6,
+    "climb": 1645,
+    "stones": 1
+   },
+   {
+    "name": "Chutes-Croches",
+    "date": "2027-08-15",
+    "km": 14.5,
+    "climb": 896,
+    "stones": 1
+   },
+   {
+    "name": "P'tite 5K",
+    "date": "2027-08-14",
+    "km": 5.8,
+    "climb": 379,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "UTMB Mont-Blanc",
+  "slug": "utmb-mont-blanc",
+  "city": "Chamonix",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 45.924,
+  "lng": 6.869,
+  "start": "2027-08-22",
+  "end": "2027-08-28",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "finals",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://montblanc.utmb.world",
+  "source": "https://montblanc.utmb.world",
+  "note": "Home of the UTMB World Series Finals.",
+  "races": [
+   {
+    "name": "UTMB",
+    "date": "2027-08-25",
+    "km": null,
+    "climb": null,
+    "stones": null
+   },
+   {
+    "name": "CCC",
+    "date": "2027-08-25",
+    "km": null,
+    "climb": null,
+    "stones": null
+   },
+   {
+    "name": "OCC",
+    "date": "2027-08-28",
+    "km": null,
+    "climb": null,
+    "stones": null
+   },
+   {
+    "name": "TDS",
+    "date": null,
+    "km": null,
+    "climb": null,
+    "stones": 4
+   },
+   {
+    "name": "ETC",
+    "date": null,
+    "km": null,
+    "climb": null,
+    "stones": 1
+   },
+   {
+    "name": "PTL",
+    "date": "2027-08-22",
+    "km": null,
+    "climb": null,
+    "stones": null
+   },
+   {
+    "name": "MCC",
+    "date": null,
+    "km": null,
+    "climb": null,
+    "stones": 2
+   },
+   {
+    "name": "YCC",
+    "date": null,
+    "km": null,
+    "climb": null,
+    "stones": 1
+   }
+  ],
+  "movedFrom": "sport/endurance"
+ },
+ {
+  "name": "Ultra Trail Aspen Snowmass by UTMB",
+  "slug": "ultra-trail-aspen-snowmass",
+  "city": "Snowmass",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 39.213,
+  "lng": -106.938,
+  "start": "2027-08-27",
+  "end": "2027-08-29",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://aspensnowmass.utmb.world",
+  "source": "https://aspensnowmass.utmb.world",
+  "note": "Races from 10.3 to 77 km.",
+  "races": [
+   {
+    "name": "80K",
+    "date": "2027-08-28",
+    "km": 77,
+    "climb": 3573,
+    "stones": 3
+   },
+   {
+    "name": "50K",
+    "date": "2027-08-28",
+    "km": 49.7,
+    "climb": 2965,
+    "stones": 2
+   },
+   {
+    "name": "20K",
+    "date": "2027-08-29",
+    "km": 23.2,
+    "climb": 942,
+    "stones": 1
+   },
+   {
+    "name": "10K",
+    "date": "2027-08-29",
+    "km": 10.3,
+    "climb": 117,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Malaysia Ultra-Trail by UTMB",
+  "slug": "malaysia-ultra-trail",
+  "city": "Taiping",
+  "country": "Malaysia",
+  "iso3": "MYS",
+  "lat": 4.852,
+  "lng": 100.742,
+  "start": "2027-09-04",
+  "end": "2027-09-05",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://malaysia.utmb.world",
+  "source": "https://malaysia.utmb.world",
+  "note": "",
+  "races": [
+   {
+    "name": "MYULTRA100",
+    "date": "2027-09-04",
+    "km": null,
+    "climb": null,
+    "stones": 3
+   },
+   {
+    "name": "MYULTRA50",
+    "date": "2027-09-04",
+    "km": null,
+    "climb": null,
+    "stones": 2
+   },
+   {
+    "name": "MYULTRA25",
+    "date": "2027-09-04",
+    "km": null,
+    "climb": null,
+    "stones": 1
+   },
+   {
+    "name": "MYULTRA13",
+    "date": "2027-09-04",
+    "km": null,
+    "climb": null,
+    "stones": null
+   },
+   {
+    "name": "MYULTRAKIDS",
+    "date": "2027-09-03",
+    "km": null,
+    "climb": null,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Wildstrubel by UTMB",
+  "slug": "wildstrubel",
+  "city": "Crans-Montana",
+  "country": "Switzerland",
+  "iso3": "CHE",
+  "lat": 46.312,
+  "lng": 7.48,
+  "start": "2027-09-09",
+  "end": "2027-09-12",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "major",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://wildstrubel.utmb.world",
+  "source": "https://wildstrubel.utmb.world",
+  "note": "One of the UTMB World Series Majors. Races from 10 to 113 km.",
+  "races": [
+   {
+    "name": "Wild 110 Crans-Montana",
+    "date": "2027-09-10",
+    "km": 113,
+    "climb": 6600,
+    "stones": 8
+   },
+   {
+    "name": "Wild 70 Kandersteg",
+    "date": "2027-09-10",
+    "km": 72,
+    "climb": 4600,
+    "stones": 6
+   },
+   {
+    "name": "Wild 55 Adelboden",
+    "date": "2027-09-11",
+    "km": 55,
+    "climb": 3300,
+    "stones": 4
+   },
+   {
+    "name": "Wild Glacier Marathon Lenk",
+    "date": "2027-09-10",
+    "km": 41,
+    "climb": 2500,
+    "stones": 4
+   },
+   {
+    "name": "Wild 25 Leukerbad",
+    "date": "2027-09-12",
+    "km": 26,
+    "climb": 1200,
+    "stones": 2
+   },
+   {
+    "name": "Wild 10 Crans-Montana",
+    "date": "2027-09-11",
+    "km": 10,
+    "climb": 500,
+    "stones": null
+   },
+   {
+    "name": "Wild NextGen Crans-Montana",
+    "date": "2027-09-11",
+    "km": 10,
+    "climb": 500,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Kaçkar by UTMB",
+  "slug": "kackar",
+  "city": "Ayder",
+  "country": "Türkiye",
+  "iso3": "TUR",
+  "lat": 40.952,
+  "lng": 41.113,
+  "start": "2027-09-10",
+  "end": "2027-09-12",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://kackar.utmb.world",
+  "source": "https://kackar.utmb.world",
+  "note": "Races from 4 to 82 km.",
+  "races": [
+   {
+    "name": "KAÇKAR 100K",
+    "date": "2027-09-11",
+    "km": 82,
+    "climb": 5600,
+    "stones": 3
+   },
+   {
+    "name": "KAÇKAR 50K",
+    "date": "2027-09-11",
+    "km": 44,
+    "climb": 3000,
+    "stones": 2
+   },
+   {
+    "name": "KAÇKAR 20K",
+    "date": "2027-09-11",
+    "km": 20,
+    "climb": 1400,
+    "stones": 1
+   },
+   {
+    "name": "AYDER 4K",
+    "date": "2027-09-11",
+    "km": 4,
+    "climb": 230,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Ultra-Trail Great Wall by UTMB",
+  "slug": "ultra-trail-great-wall",
+  "city": "Dajingmen",
+  "country": "China",
+  "iso3": "CHN",
+  "lat": 40.845,
+  "lng": 114.886,
+  "start": "2027-09-10",
+  "end": "2027-09-12",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://dajingmen.utmb.world",
+  "source": "https://dajingmen.utmb.world",
+  "note": "Races from 31 to 100 km. The 2027 dates are not announced; the 2026 edition was in September.",
+  "races": [
+   {
+    "name": "DGW100",
+    "date": null,
+    "km": 100,
+    "climb": 3800,
+    "stones": null
+   },
+   {
+    "name": "CGW70",
+    "date": null,
+    "km": 68,
+    "climb": 2600,
+    "stones": 2
+   },
+   {
+    "name": "MGW50",
+    "date": null,
+    "km": 52,
+    "climb": 2100,
+    "stones": null
+   },
+   {
+    "name": "NGW30",
+    "date": null,
+    "km": 31,
+    "climb": 1460,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Julian Alps Trail Run by UTMB",
+  "slug": "julian-alps-trail-run",
+  "city": "Kranjska Gora",
+  "country": "Slovenia",
+  "iso3": "SVN",
+  "lat": 46.485,
+  "lng": 13.785,
+  "start": "2027-09-16",
+  "end": "2027-09-19",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://julianalps.utmb.world",
+  "source": "https://julianalps.utmb.world",
+  "note": "Races from 11 to 120 km.",
+  "races": [
+   {
+    "name": "I FEEL SLOVENIA 120 KM",
+    "date": "2027-09-17",
+    "km": 120,
+    "climb": 5700,
+    "stones": 4
+   },
+   {
+    "name": "BLED 80 KM",
+    "date": "2027-09-18",
+    "km": 80,
+    "climb": 3866,
+    "stones": 3
+   },
+   {
+    "name": "JAT 65 KM",
+    "date": "2027-09-19",
+    "km": 69,
+    "climb": 3600,
+    "stones": 3
+   },
+   {
+    "name": "KARAVANKE 50 KM",
+    "date": "2027-09-17",
+    "km": 55,
+    "climb": 2828,
+    "stones": 2
+   },
+   {
+    "name": "KRANJSKA GORA 25 KM",
+    "date": "2027-09-19",
+    "km": 25,
+    "climb": 1090,
+    "stones": 1
+   },
+   {
+    "name": "INTERSPORT 15 KM",
+    "date": "2027-09-19",
+    "km": 17,
+    "climb": 583,
+    "stones": 1
+   },
+   {
+    "name": "VITRANC 10 KM",
+    "date": "2027-09-19",
+    "km": 11,
+    "climb": 329,
+    "stones": null
+   },
+   {
+    "name": "NG 10 KM",
+    "date": "2027-09-19",
+    "km": 11,
+    "climb": 329,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Snowbasin by UTMB",
+  "slug": "snowbasin",
+  "city": "Ogden",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 41.212,
+  "lng": -111.853,
+  "start": "2027-09-16",
+  "end": "2027-09-18",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://snowbasin.utmb.world",
+  "source": "https://snowbasin.utmb.world",
+  "note": "Races from 29 to 100 km.",
+  "races": [
+   {
+    "name": "100K",
+    "date": "2027-09-18",
+    "km": 100,
+    "climb": 9162,
+    "stones": 3
+   },
+   {
+    "name": "50K",
+    "date": "2027-09-18",
+    "km": 50,
+    "climb": 4323,
+    "stones": 2
+   },
+   {
+    "name": "28K",
+    "date": "2027-09-17",
+    "km": 29,
+    "climb": 2524,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Skyline Scotland by UTMB",
+  "slug": "skyline-scotland",
+  "city": "Fort William",
+  "country": "United Kingdom",
+  "iso3": "GBR",
+  "lat": 56.822,
+  "lng": -5.095,
+  "start": "2027-09-17",
+  "end": "2027-09-19",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://skylinescotland.utmb.world",
+  "source": "https://skylinescotland.utmb.world",
+  "note": "Races from 6 to 103 km.",
+  "races": [
+   {
+    "name": "Grand Tour of The Ben 100K",
+    "date": "2027-09-18",
+    "km": 103,
+    "climb": 3925,
+    "stones": 3
+   },
+   {
+    "name": "Tour of the Ben 50K",
+    "date": "2027-09-18",
+    "km": 69,
+    "climb": 2350,
+    "stones": 2
+   },
+   {
+    "name": "Ben Nevis Skyline",
+    "date": "2027-09-18",
+    "km": 38,
+    "climb": 2100,
+    "stones": 2
+   },
+   {
+    "name": "Aonach Mòr Anarchy",
+    "date": "2027-09-19",
+    "km": 21,
+    "climb": 917,
+    "stones": 1
+   },
+   {
+    "name": "Nevis Avalanche",
+    "date": "2027-09-17",
+    "km": 7,
+    "climb": null,
+    "stones": null
+   },
+   {
+    "name": "Nevis Ascent",
+    "date": "2027-09-19",
+    "km": 6,
+    "climb": 600,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Paraty Brazil by UTMB",
+  "slug": "paraty-brazil",
+  "city": "Paraty",
+  "country": "Brazil",
+  "iso3": "BRA",
+  "lat": -23.218,
+  "lng": -44.713,
+  "start": "2027-09-23",
+  "end": "2027-09-26",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://paraty.utmb.world",
+  "source": "https://paraty.utmb.world",
+  "note": "Races from 7 to 101 km.",
+  "races": [
+   {
+    "name": "PTR 100",
+    "date": "2027-09-24",
+    "km": 101,
+    "climb": 4850,
+    "stones": 3
+   },
+   {
+    "name": "PTR 55",
+    "date": "2027-09-25",
+    "km": 53,
+    "climb": 3200,
+    "stones": 2
+   },
+   {
+    "name": "PTR 34",
+    "date": "2027-09-25",
+    "km": 34,
+    "climb": 1100,
+    "stones": 1
+   },
+   {
+    "name": "PTR 25",
+    "date": "2027-09-25",
+    "km": 25,
+    "climb": 750,
+    "stones": 1
+   },
+   {
+    "name": "PTR 17",
+    "date": "2027-09-25",
+    "km": 17,
+    "climb": 550,
+    "stones": 1
+   },
+   {
+    "name": "RUN 7",
+    "date": "2027-09-26",
+    "km": 7,
+    "climb": 50,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Grindstone Trail Running Festival",
+  "slug": "grindstone-trail-running-festival",
+  "city": "Mount Solon",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 38.359,
+  "lng": -79.083,
+  "start": "2027-09-23",
+  "end": "2027-09-26",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://grindstone.utmb.world",
+  "source": "https://grindstone.utmb.world",
+  "note": "Races from 21 to 167.4 km.",
+  "races": [
+   {
+    "name": "100M",
+    "date": "2027-09-24",
+    "km": 167.4,
+    "climb": 6400,
+    "stones": 4
+   },
+   {
+    "name": "100K",
+    "date": "2027-09-25",
+    "km": 100,
+    "climb": 3350,
+    "stones": 3
+   },
+   {
+    "name": "50K",
+    "date": "2027-09-25",
+    "km": 50,
+    "climb": 1550,
+    "stones": 2
+   },
+   {
+    "name": "21K",
+    "date": "2027-09-25",
+    "km": 21,
+    "climb": 500,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Nice Côte d'Azur by UTMB",
+  "slug": "nice-cote-d-azur",
+  "city": "Nice",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 43.695,
+  "lng": 7.271,
+  "start": "2027-09-23",
+  "end": "2027-09-26",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://nice.utmb.world",
+  "source": "https://nice.utmb.world",
+  "note": "Races from 23 to 168 km. The 2027 dates are not announced; the 2026 edition was in September.",
+  "races": [
+   {
+    "name": "Ultra Trail Métropole Nice Côte d’Azur - 100M",
+    "date": null,
+    "km": 168,
+    "climb": 8900,
+    "stones": 4
+   },
+   {
+    "name": "Roubion - Nice - 100K",
+    "date": null,
+    "km": 113,
+    "climb": 5400,
+    "stones": 3
+   },
+   {
+    "name": "Eze - Nice - 50K",
+    "date": null,
+    "km": 50,
+    "climb": 2000,
+    "stones": 2
+   },
+   {
+    "name": "Levens - Nice - 50K",
+    "date": null,
+    "km": 39,
+    "climb": 1388,
+    "stones": 2
+   },
+   {
+    "name": "Saint-Jean-Cap-Ferrat - Nice - 20K",
+    "date": null,
+    "km": 23,
+    "climb": 680,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Chihuahua by UTMB",
+  "slug": "chihuahua",
+  "city": "Chihuahua",
+  "country": "Mexico",
+  "iso3": "MEX",
+  "lat": 27.517,
+  "lng": -107.827,
+  "start": "2027-09-24",
+  "end": "2027-09-26",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://chihuahua.utmb.world",
+  "source": "https://chihuahua.utmb.world",
+  "note": "Races from 9 to 94 km.",
+  "races": [
+   {
+    "name": "Weriga 93K",
+    "date": null,
+    "km": 94,
+    "climb": 4700,
+    "stones": 3
+   },
+   {
+    "name": "Akáa 58K",
+    "date": null,
+    "km": 58,
+    "climb": 2500,
+    "stones": 2
+   },
+   {
+    "name": "Komakali 39K",
+    "date": null,
+    "km": 39,
+    "climb": 1700,
+    "stones": 2
+   },
+   {
+    "name": "Napurega 21K",
+    "date": null,
+    "km": 21,
+    "climb": 700,
+    "stones": 1
+   },
+   {
+    "name": "Norawa 9K",
+    "date": null,
+    "km": 9,
+    "climb": 200,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "TransJeju by UTMB",
+  "slug": "transjeju",
+  "city": "Seogwipo",
+  "country": "South Korea",
+  "iso3": "KOR",
+  "lat": 33.5,
+  "lng": 126.503,
+  "start": "2027-10-01",
+  "end": "2027-10-03",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://transjeju.utmb.world",
+  "source": "https://transjeju.utmb.world",
+  "note": "Races from 20 to 148 km. The 2027 dates are not announced; the 2026 edition was in October.",
+  "races": [
+   {
+    "name": "Jeju100M",
+    "date": null,
+    "km": 148,
+    "climb": 5000,
+    "stones": 4
+   },
+   {
+    "name": "Jeju100K",
+    "date": null,
+    "km": 104,
+    "climb": 4000,
+    "stones": 3
+   },
+   {
+    "name": "Jeju60K",
+    "date": null,
+    "km": 60,
+    "climb": 1400,
+    "stones": 2
+   },
+   {
+    "name": "Jeju20K",
+    "date": null,
+    "km": 20,
+    "climb": 508,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Kodiak Ultra Marathons by UTMB",
+  "slug": "kodiak-ultra-marathons",
+  "city": "Big Bear Lake",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 34.244,
+  "lng": -116.544,
+  "start": "2027-10-07",
+  "end": "2027-10-10",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "major",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://kodiak.utmb.world",
+  "source": "https://kodiak.utmb.world",
+  "note": "One of the UTMB World Series Majors. Races from 5.9 to 101.1 km.",
+  "races": [
+   {
+    "name": "100K",
+    "date": "2027-10-09",
+    "km": 101.1,
+    "climb": 3143,
+    "stones": 6
+   },
+   {
+    "name": "100M",
+    "date": "2027-10-08",
+    "km": 100.1,
+    "climb": 16000,
+    "stones": 8
+   },
+   {
+    "name": "50K",
+    "date": "2027-10-09",
+    "km": 49,
+    "climb": 1364,
+    "stones": 4
+   },
+   {
+    "name": "21K",
+    "date": "2027-10-10",
+    "km": 13.5,
+    "climb": 2226,
+    "stones": 2
+   },
+   {
+    "name": "10K",
+    "date": "2027-10-10",
+    "km": 5.9,
+    "climb": 342,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Baie du Mont-Saint-Michel by UTMB",
+  "slug": "baie-du-mont-saint-michel",
+  "city": "Granville",
+  "country": "France",
+  "iso3": "FRA",
+  "lat": 48.838,
+  "lng": -1.597,
+  "start": "2027-10-14",
+  "end": "2027-10-17",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://montsaintmichel.utmb.world",
+  "source": "https://montsaintmichel.utmb.world",
+  "note": "Races from 25 to 153 km.",
+  "races": [
+   {
+    "name": "L'Ultra-Trail Baie du Mont-Saint-Michel - 100M",
+    "date": "2027-10-15",
+    "km": 153,
+    "climb": 2200,
+    "stones": 4
+   },
+   {
+    "name": "L'Ultra-Trail des Grandes Marées - 100K",
+    "date": "2027-10-15",
+    "km": 111,
+    "climb": 1250,
+    "stones": 3
+   },
+   {
+    "name": "Le Trail des Miquelots - 50K",
+    "date": "2027-10-17",
+    "km": 50,
+    "climb": 370,
+    "stones": 2
+   },
+   {
+    "name": "La Trace des Bulots – 20K",
+    "date": "2027-10-16",
+    "km": 25,
+    "climb": 250,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Ultra-Trail Mount Yun by UTMB",
+  "slug": "ultra-trail-mount-yun",
+  "city": "Mount Yun",
+  "country": "China",
+  "iso3": "CHN",
+  "lat": 35.743,
+  "lng": 111.031,
+  "start": "2027-10-15",
+  "end": "2027-10-17",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://mount-yun.utmb.world",
+  "source": "https://mount-yun.utmb.world",
+  "note": "Races from 22 to 166 km. The 2027 dates are not announced; the 2026 edition was in October.",
+  "races": [
+   {
+    "name": "UMY 100M",
+    "date": null,
+    "km": 166,
+    "climb": 7400,
+    "stones": 4
+   },
+   {
+    "name": "DMY 100K",
+    "date": null,
+    "km": 97,
+    "climb": 4300,
+    "stones": 3
+   },
+   {
+    "name": "MMY 50K",
+    "date": null,
+    "km": 48,
+    "climb": 2400,
+    "stones": 2
+   },
+   {
+    "name": "EMY 20K",
+    "date": null,
+    "km": 22,
+    "climb": 1400,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Puglia by UTMB",
+  "slug": "puglia",
+  "city": "Castellaneta Marina",
+  "country": "Italy",
+  "iso3": "ITA",
+  "lat": 40.463,
+  "lng": 16.937,
+  "start": "2027-10-22",
+  "end": "2027-10-24",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://puglia.utmb.world",
+  "source": "https://puglia.utmb.world",
+  "note": "Races from 10 to 145 km. The 2027 dates are not announced; the 2026 edition was in October.",
+  "races": [
+   {
+    "name": "I Sassi di Matera",
+    "date": null,
+    "km": 145,
+    "climb": 3500,
+    "stones": 4
+   },
+   {
+    "name": "Le Maioliche di Laterza",
+    "date": null,
+    "km": 85,
+    "climb": 2000,
+    "stones": 3
+   },
+   {
+    "name": "Castellaneta Underground Trail",
+    "date": null,
+    "km": 50,
+    "climb": 1000,
+    "stones": 2
+   },
+   {
+    "name": "Ginosa Rivolta Trail",
+    "date": null,
+    "km": 35,
+    "climb": 350,
+    "stones": 1
+   },
+   {
+    "name": "Costa Verde Trail",
+    "date": null,
+    "km": 10,
+    "climb": 50,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Mallorca by UTMB",
+  "slug": "mallorca",
+  "city": "Sóller",
+  "country": "Spain",
+  "iso3": "ESP",
+  "lat": 39.766,
+  "lng": 2.714,
+  "start": "2027-10-29",
+  "end": "2027-10-31",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://mallorca.utmb.world",
+  "source": "https://mallorca.utmb.world",
+  "note": "Races from 7 to 138 km. The 2027 dates are not announced; the 2026 edition was in October.",
+  "races": [
+   {
+    "name": "Serra de Tramuntana (SDT)",
+    "date": null,
+    "km": 138,
+    "climb": 5350,
+    "stones": 4
+   },
+   {
+    "name": "Camins de pedra en sec (CPS)",
+    "date": null,
+    "km": 104,
+    "climb": 3740,
+    "stones": 3
+   },
+   {
+    "name": "Els Tres Mils (ETM)",
+    "date": null,
+    "km": 56,
+    "climb": 2450,
+    "stones": 2
+   },
+   {
+    "name": "Camins de s'Arxiduc (CDA)",
+    "date": null,
+    "km": 26,
+    "climb": 1000,
+    "stones": 1
+   },
+   {
+    "name": "MEMORIAL GUIEM SEC",
+    "date": null,
+    "km": 7,
+    "climb": 150,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Kullamannen by UTMB",
+  "slug": "kullamannen",
+  "city": "Mölle",
+  "country": "Sweden",
+  "iso3": "SWE",
+  "lat": 56.283,
+  "lng": 12.495,
+  "start": "2027-11-05",
+  "end": "2027-11-06",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://kullamannen.utmb.world",
+  "source": "https://kullamannen.utmb.world",
+  "note": "Races from 22 to 168 km.",
+  "races": [
+   {
+    "name": "Ultra 100 Miles",
+    "date": "2027-11-05",
+    "km": 168,
+    "climb": 2020,
+    "stones": 4
+   },
+   {
+    "name": "Sprint Ultra 100 km",
+    "date": "2027-11-05",
+    "km": 108,
+    "climb": 749,
+    "stones": 3
+   },
+   {
+    "name": "Seventh Seal",
+    "date": "2027-11-06",
+    "km": 53,
+    "climb": 727,
+    "stones": 2
+   },
+   {
+    "name": "North Shore",
+    "date": "2027-11-06",
+    "km": 22,
+    "climb": 96,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Ultra-Trail Shudao by UTMB",
+  "slug": "ultra-trail-shudao",
+  "city": "Guangyuan",
+  "country": "China",
+  "iso3": "CHN",
+  "lat": 32.355,
+  "lng": 105.682,
+  "start": "2027-11-05",
+  "end": "2027-11-07",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://shudao.utmb.world",
+  "source": "https://shudao.utmb.world",
+  "note": "Races from 22 to 92 km. The 2027 dates are not announced; the 2026 edition was in November.",
+  "races": [
+   {
+    "name": "DSD 100K",
+    "date": null,
+    "km": 92,
+    "climb": 3500,
+    "stones": 3
+   },
+   {
+    "name": "CSD 70K",
+    "date": null,
+    "km": 71,
+    "climb": 3100,
+    "stones": 3
+   },
+   {
+    "name": "MSD 50K",
+    "date": null,
+    "km": 42,
+    "climb": 2000,
+    "stones": 2
+   },
+   {
+    "name": "ESD 20K",
+    "date": null,
+    "km": 22,
+    "climb": 900,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Translantau by UTMB",
+  "slug": "translantau",
+  "city": "Lantau Island",
+  "country": "Hong Kong",
+  "iso3": "HKG",
+  "lat": 22.267,
+  "lng": 113.998,
+  "start": "2027-11-12",
+  "end": "2027-11-14",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://translantau.utmb.world",
+  "source": "https://translantau.utmb.world",
+  "note": "Races from 15 to 104 km. The 2027 dates are not announced; the 2026 edition was in November.",
+  "races": [
+   {
+    "name": "TransLantau100",
+    "date": null,
+    "km": 104,
+    "climb": 4500,
+    "stones": 3
+   },
+   {
+    "name": "TransLantau50",
+    "date": null,
+    "km": 45,
+    "climb": 2500,
+    "stones": 2
+   },
+   {
+    "name": "TransLantau25",
+    "date": null,
+    "km": 27,
+    "climb": 1100,
+    "stones": 1
+   },
+   {
+    "name": "TransLantau15",
+    "date": null,
+    "km": 15,
+    "climb": 500,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Pacific Trails California by UTMB",
+  "slug": "pacific-trails-california",
+  "city": "Santa Ynez Valley",
+  "country": "United States",
+  "iso3": "USA",
+  "lat": 34.544,
+  "lng": -119.805,
+  "start": "2027-11-12",
+  "end": "2027-11-14",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://pacifictrails.utmb.world",
+  "source": "https://pacifictrails.utmb.world",
+  "note": "Races from 25 to 51 km. The 2027 dates are not announced; the 2026 edition was in November.",
+  "races": [
+   {
+    "name": "50K ALT",
+    "date": null,
+    "km": 51,
+    "climb": 1280,
+    "stones": null
+   },
+   {
+    "name": "25K",
+    "date": null,
+    "km": 25,
+    "climb": 650,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Patagonia Bariloche by UTMB",
+  "slug": "patagonia-bariloche",
+  "city": "Bariloche",
+  "country": "Argentina",
+  "iso3": "ARG",
+  "lat": -41.134,
+  "lng": -71.31,
+  "start": "2027-11-17",
+  "end": "2027-11-22",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://bariloche.utmb.world",
+  "source": "https://bariloche.utmb.world",
+  "note": "Races from 12.7 to 131 km.",
+  "races": [
+   {
+    "name": "TRONADOR",
+    "date": "2027-11-20",
+    "km": 131,
+    "climb": 6580,
+    "stones": 4
+   },
+   {
+    "name": "FREY",
+    "date": "2027-11-21",
+    "km": 91,
+    "climb": 4900,
+    "stones": 3
+   },
+   {
+    "name": "PONTONEROS",
+    "date": "2027-11-19",
+    "km": 57,
+    "climb": 3000,
+    "stones": 2
+   },
+   {
+    "name": "NAHUEL HUAPI",
+    "date": "2027-11-20",
+    "km": 36,
+    "climb": 1500,
+    "stones": 2
+   },
+   {
+    "name": "CERRO LINDO",
+    "date": "2027-11-21",
+    "km": 22,
+    "climb": 985,
+    "stones": 1
+   },
+   {
+    "name": "OTTO",
+    "date": "2027-11-20",
+    "km": 12.7,
+    "climb": 500,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Ultra-Trail Kosciuszko by UTMB",
+  "slug": "ultra-trail-kosciuszko",
+  "city": "Thredbo",
+  "country": "Australia",
+  "iso3": "AUS",
+  "lat": -36.499,
+  "lng": 148.311,
+  "start": "2027-11-25",
+  "end": "2027-11-27",
+  "date_status": "confirmed",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://kosciuszko.utmb.world",
+  "source": "https://kosciuszko.utmb.world",
+  "note": "Races from 33 to 160.5 km.",
+  "races": [
+   {
+    "name": "KosciMiler",
+    "date": "2027-11-26",
+    "km": 160.5,
+    "climb": 4731,
+    "stones": 4
+   },
+   {
+    "name": "Kosci100",
+    "date": "2027-11-26",
+    "km": 105.6,
+    "climb": 2973,
+    "stones": 3
+   },
+   {
+    "name": "Kosci50",
+    "date": "2027-11-25",
+    "km": 50.3,
+    "climb": 1355,
+    "stones": 2
+   },
+   {
+    "name": "Kosci30",
+    "date": "2027-11-25",
+    "km": 33,
+    "climb": 596,
+    "stones": 1
+   }
+  ]
+ },
+ {
+  "name": "Chiang Mai Thailand by UTMB",
+  "slug": "chiang-mai-thailand",
+  "city": "Chiang Mai",
+  "country": "Thailand",
+  "iso3": "THA",
+  "lat": 18.536,
+  "lng": 98.522,
+  "start": "2027-11-26",
+  "end": "2027-12-05",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "major",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://chiangmai.utmb.world",
+  "source": "https://chiangmai.utmb.world",
+  "note": "One of the UTMB World Series Majors. Races from 3 to 167 km. The 2027 dates are not announced; the 2026 edition was in November.",
+  "races": [
+   {
+    "name": "CHIANG DAO 160",
+    "date": null,
+    "km": 167,
+    "climb": 9970,
+    "stones": 8
+   },
+   {
+    "name": "ELEPHANT 100",
+    "date": null,
+    "km": 94,
+    "climb": 5320,
+    "stones": 6
+   },
+   {
+    "name": "HMONG 50-DAY",
+    "date": null,
+    "km": 60,
+    "climb": 3100,
+    "stones": 4
+   },
+   {
+    "name": "HMONG 50-NIGHT",
+    "date": null,
+    "km": 60,
+    "climb": 3100,
+    "stones": 4
+   },
+   {
+    "name": "PAGODA 50-DAY",
+    "date": null,
+    "km": 57,
+    "climb": 3600,
+    "stones": 4
+   },
+   {
+    "name": "PAGODA 50-NIGHT",
+    "date": null,
+    "km": 57,
+    "climb": 3600,
+    "stones": 4
+   },
+   {
+    "name": "SUTHEP 20-NIGHT",
+    "date": null,
+    "km": 28,
+    "climb": 1200,
+    "stones": 2
+   },
+   {
+    "name": "SUTHEP 20-DAY",
+    "date": null,
+    "km": 28,
+    "climb": 1200,
+    "stones": 2
+   },
+   {
+    "name": "INTHANON 20",
+    "date": null,
+    "km": 20,
+    "climb": 800,
+    "stones": 2
+   },
+   {
+    "name": "CHEDI 20",
+    "date": null,
+    "km": 17,
+    "climb": 700,
+    "stones": 2
+   },
+   {
+    "name": "WARM UP RUN - PAO PARK",
+    "date": null,
+    "km": 3,
+    "climb": 100,
+    "stones": null
+   }
+  ]
+ },
+ {
+  "name": "Oman by UTMB",
+  "slug": "oman",
+  "city": "Al Hamra",
+  "country": "Oman",
+  "iso3": "OMN",
+  "lat": 22.925,
+  "lng": 57.667,
+  "start": "2027-12-09",
+  "end": "2027-12-11",
+  "date_status": "estimated",
+  "status": "scheduled",
+  "topic": "event",
+  "genres": [
+   "trail running",
+   "ultramarathon"
+  ],
+  "capacity": null,
+  "founded": null,
+  "website": "https://oman.utmb.world",
+  "source": "https://oman.utmb.world",
+  "note": "Races from 21.5 to 154 km. The 2027 dates are not announced; the 2026 edition was in December.",
+  "races": [
+   {
+    "name": "HAJAR ULTRA",
+    "date": null,
+    "km": 154,
+    "climb": 8000,
+    "stones": 4
+   },
+   {
+    "name": "JABAL CLASSIC",
+    "date": null,
+    "km": 103,
+    "climb": 5000,
+    "stones": 3
+   },
+   {
+    "name": "SKYWARD CANYON",
+    "date": null,
+    "km": 50,
+    "climb": 2400,
+    "stones": 2
+   },
+   {
+    "name": "OLD CAPITAL TRAIL",
+    "date": null,
+    "km": 32,
+    "climb": 1400,
+    "stones": 1
+   },
+   {
+    "name": "SCENIC ASCENT",
+    "date": null,
+    "km": 21.5,
+    "climb": 550,
+    "stones": 1
+   }
+  ]
+ }
+]

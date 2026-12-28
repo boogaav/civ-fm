@@ -80,7 +80,7 @@ for i, m in enumerate(MONTHS, 1):
     if not rows: continue
     M, top = m.title(), collections.Counter(o["place"]["countryName"] for o in rows).most_common(3)
     conf = sum(o["certainty"] == "confirmed" for o in rows)
-    page(f"/events/2027/{m}/", f"Events in {M} 2027: festivals, sport and more worldwide", f"What is on around the world in {M} 2027",
+    page(f"/events/2027/{m}/", f"Things to do in {M} 2027: events around the world", f"Things to do in {M} 2027, around the world",
          f"{len(rows)} major events take place in {M} 2027 across {len({o['place']['countryName'] for o in rows})} countries, including {names(rows, 4)}. {conf} have confirmed dates.", rows,
          [(f"What are the biggest events in {M} 2027?", f"Among the {len(rows)} listed: {names(rows, 6)}."),
           (f"Which countries have the most events in {M} 2027?", ", ".join(f"{c} ({n})" for c, n in top) + "."),

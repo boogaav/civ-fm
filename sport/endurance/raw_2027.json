@@ -450,29 +450,6 @@
     "note": "Half marathon on Saturday 3 April, ultra marathon on Sunday 4 April; each field grows to 21,000."
   },
   {
-    "name": "UTMB Mont-Blanc",
-    "slug": "utmb-mont-blanc",
-    "city": "Chamonix",
-    "country": "France",
-    "iso3": "FRA",
-    "lat": 45.92,
-    "lng": 6.87,
-    "start": "2027-08-22",
-    "end": "2027-08-28",
-    "date_status": "confirmed",
-    "status": "scheduled",
-    "genres": [
-      "trail running",
-      "ultramarathon",
-      "mountain"
-    ],
-    "capacity": null,
-    "founded": null,
-    "website": "https://montblanc.utmb.world/",
-    "source": "https://utmb.world/news/Schedule-Mont-Blanc",
-    "note": "Race week is 22-28 August; in 2027 the UTMB and CCC start on Wednesday 25 August instead of the usual Friday."
-  },
-  {
     "name": "Western States 100-Mile Endurance Run",
     "slug": "western-states-100",
     "city": "Olympic Valley",
@@ -540,51 +517,6 @@
     "website": "https://marathondessables.com/en/",
     "source": "https://marathondessables.com/en/event/mds-legendary-2027",
     "note": "About 250 km over 6 stages in the Sahara Desert; the programme runs 2-12 April including travel days."
-  },
-  {
-    "name": "Lavaredo Ultra Trail by UTMB",
-    "slug": "lavaredo-ultra-trail",
-    "city": "Cortina d'Ampezzo",
-    "country": "Italy",
-    "iso3": "ITA",
-    "lat": 46.54,
-    "lng": 12.14,
-    "start": "2027-06-23",
-    "end": "2027-06-27",
-    "date_status": "confirmed",
-    "status": "scheduled",
-    "genres": [
-      "trail running",
-      "ultramarathon",
-      "mountain"
-    ],
-    "capacity": null,
-    "founded": null,
-    "website": "https://lavaredo.utmb.world/",
-    "source": "https://lavaredo.utmb.world/",
-    "note": "Five days of trail races in the Dolomites around Cortina d'Ampezzo."
-  },
-  {
-    "name": "Tarawera Ultra-Trail by UTMB",
-    "slug": "tarawera-ultra-trail",
-    "city": "Rotorua",
-    "country": "New Zealand",
-    "iso3": "NZL",
-    "lat": -38.14,
-    "lng": 176.25,
-    "start": "2027-02-13",
-    "end": "2027-02-14",
-    "date_status": "confirmed",
-    "status": "scheduled",
-    "genres": [
-      "trail running",
-      "ultramarathon"
-    ],
-    "capacity": null,
-    "founded": null,
-    "website": "https://tarawera.utmb.world/",
-    "source": "https://tarawera.utmb.world/runners/entry-info",
-    "note": "Event hub is the Village Green on Lakefront Drive, Rotorua."
   },
   {
     "name": "Ironman World Championship",

@@ -6,6 +6,7 @@ Sitemap: https://civ.fm/sitemap.xml
 Sitemap: https://civ.fm/music/festivals/sitemap.xml
 Sitemap: https://civ.fm/sport/motorsport/sitemap.xml
 Sitemap: https://civ.fm/sport/endurance/sitemap.xml
+Sitemap: https://civ.fm/sport/utmb/sitemap.xml
 Sitemap: https://civ.fm/sport/sailing/sitemap.xml
 Sitemap: https://civ.fm/sport/traditional/sitemap.xml
 Sitemap: https://civ.fm/celebrations/carnivals/sitemap.xml

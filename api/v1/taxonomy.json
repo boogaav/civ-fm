@@ -41,6 +41,21 @@
      "about": "Kite spots worldwide with their windy months, water type and level."
     },
     {
+     "id": "championships",
+     "name": "World championships",
+     "kind": "events",
+     "path": "/sport/championships/",
+     "data": "/sport/championships/data.json",
+     "about": "World Cups, world championships, Grand Slams and finals: where the big titles are decided.",
+     "noun": "championship",
+     "plural": "championships",
+     "title": "World championships and cups",
+     "emoji": "🏆",
+     "color": "#b8860b",
+     "schema": "SportsEvent",
+     "year": 2027
+    },
+    {
      "id": "motorsport",
      "name": "Motorsport",
      "kind": "events",
@@ -69,6 +84,41 @@
      "color": "#2f6fdf",
      "schema": "SportsEvent",
      "year": 2027
+    },
+    {
+     "id": "utmb",
+     "name": "UTMB World Series",
+     "kind": "events",
+     "path": "/sport/utmb/",
+     "data": "/sport/utmb/data.json",
+     "about": "Every UTMB World Series trail race of 2027 on one map: dates, distances and Running Stones.",
+     "noun": "race",
+     "plural": "races",
+     "title": "UTMB World Series",
+     "h1": "UTMB World Series 2027: every race on one map",
+     "emoji": "⛰️",
+     "color": "#0f62d6",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "featured": true,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "finals",
+       "name": "Finals",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "major",
+       "name": "Majors",
+       "color": "#d98200"
+      },
+      {
+       "id": "event",
+       "name": "World Series events",
+       "color": "#0f62d6"
+      }
+     ]
     },
     {
      "id": "sailing",
@@ -328,6 +378,21 @@
    "path": "/gatherings/",
    "about": "Pilgrimages, retreats and temporary cities.",
    "subcategories": [
+    {
+     "id": "moments",
+     "name": "Rare moments",
+     "kind": "events",
+     "path": "/gatherings/moments/",
+     "data": "/gatherings/moments/data.json",
+     "about": "What makes 2027 different: an eclipse, world expos, capitals of culture and festivals that move people across borders.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Rare moments and world events",
+     "emoji": "✨",
+     "color": "#2aa5b8",
+     "schema": "Event",
+     "year": 2027
+    },
     {
      "id": "wellness",
      "name": "Wellness and spiritual",

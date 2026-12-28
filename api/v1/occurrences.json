@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-28",
  "scope": "Major events worldwide by category (see /v1/taxonomy). Not a complete local events calendar.",
  "results": [
   {
@@ -299,6 +299,48 @@
     }
    ],
    "page": "https://civ.fm/gatherings/wellness/genna-lalibela/"
+  },
+  {
+   "id": "dba173f8-ed01-5a15-8766-7dd3f010753b",
+   "eventId": "149999c6-0ce2-513b-8353-2d4b82470895",
+   "slug": "vietnam-highlands-trail",
+   "name": "Vietnam Highlands Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-01-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Da Lat",
+    "country": "VN",
+    "countryName": "Vietnam",
+    "longitude": 108.444,
+    "latitude": 11.939,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://vietnamhighlands.utmb.world",
+   "evidence": [
+    {
+     "url": "https://vietnamhighlands.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/vietnam-highlands-trail/"
   },
   {
    "id": "8941562f-90ae-5348-8655-5b18728bcac5",
@@ -1195,6 +1237,48 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/sharjah-biennial/"
+  },
+  {
+   "id": "5cf2a383-bf89-5a25-8eb1-f41fe5fed999",
+   "eventId": "6bac41f0-bf96-5c70-8043-67ab3bd9602d",
+   "slug": "arc-of-attrition",
+   "name": "Arc of Attrition by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Perranporth",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -5.184,
+    "latitude": 50.328,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://arcofattrition.utmb.world",
+   "evidence": [
+    {
+     "url": "https://arcofattrition.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/arc-of-attrition/"
   },
   {
    "id": "6d8d979a-a0bb-5ab9-81f9-295d81d40d52",
@@ -3550,7 +3634,7 @@
    "name": "Tarawera Ultra-Trail by UTMB",
    "edition": "2027",
    "category": "sport",
-   "subcategory": "endurance",
+   "subcategory": "utmb",
    "format": "race",
    "genres": [
     "trail running",
@@ -3561,29 +3645,29 @@
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": "2026-12-22",
+   "verified": "2026-12-28",
    "place": {
     "name": "Rotorua",
     "country": "NZ",
     "countryName": "New Zealand",
-    "longitude": 176.25,
-    "latitude": -38.14,
+    "longitude": 176.253,
+    "latitude": -38.132,
     "precision": "approximate"
    },
-   "officialUrl": "https://tarawera.utmb.world/",
+   "officialUrl": "https://tarawera.utmb.world",
    "evidence": [
     {
-     "url": "https://tarawera.utmb.world/runners/entry-info",
+     "url": "https://tarawera.utmb.world",
      "kind": "official",
      "supports": [
       "dates"
      ],
-     "checked": "2026-12-22",
+     "checked": "2026-12-28",
      "reachable": true,
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/sport/endurance/tarawera-ultra-trail/"
+   "page": "https://civ.fm/sport/utmb/tarawera-ultra-trail/"
   },
   {
    "id": "cb5ba2ed-919d-5c8a-868d-6c766b3317d3",
@@ -5296,6 +5380,48 @@
    "page": "https://civ.fm/sport/traditional/golden-shears/"
   },
   {
+   "id": "503306dd-fd69-56f7-800e-cd41d23896c6",
+   "eventId": "3cb65d58-c1f0-5c5f-89b2-b4b99bcbda0a",
+   "slug": "puerto-vallarta",
+   "name": "Puerto Vallarta by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-03-04",
+   "end": "2027-03-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Puerto Vallarta",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -105.226,
+    "latitude": 20.622,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://puerto-vallarta.utmb.world",
+   "evidence": [
+    {
+     "url": "https://puerto-vallarta.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/puerto-vallarta/"
+  },
+  {
    "id": "6ccc79df-7989-5978-8d69-917864b9dcb8",
    "eventId": "ca7d517b-1608-57ba-8d2f-5bd01e475c7b",
    "slug": "st-maarten-heineken-regatta",
@@ -5380,6 +5506,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/womadelaide/"
+  },
+  {
+   "id": "3153e250-4065-596d-86f9-9126eadf1353",
+   "eventId": "ddcb175a-56d2-5f77-87f2-0fd25f9079ff",
+   "slug": "xtrail",
+   "name": "Xtrail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Kenting",
+    "country": "TW",
+    "countryName": "Taiwan",
+    "longitude": 120.786,
+    "latitude": 21.958,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://xtrail.utmb.world",
+   "evidence": [
+    {
+     "url": "https://xtrail.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/xtrail/"
   },
   {
    "id": "5c089569-8c89-5f77-81b3-04a698a9bc7f",
@@ -6235,6 +6403,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/vive-latino/"
+  },
+  {
+   "id": "11e7d17a-3f19-50b9-8601-c6232d6bf9d6",
+   "eventId": "1d5806e2-0251-5623-8eff-f421296aebc7",
+   "slug": "ultra-trail-xiamen",
+   "name": "Ultra-Trail Xiamen by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Xiamen",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 118.155,
+    "latitude": 24.741,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://xiamen.utmb.world",
+   "evidence": [
+    {
+     "url": "https://xiamen.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-xiamen/"
   },
   {
    "id": "126b53fa-c8e5-5e05-8667-61ac798113be",
@@ -7175,6 +7385,48 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/adtech-new-delhi/"
+  },
+  {
+   "id": "a9991c44-6951-5b9f-8be3-0cabb74c64af",
+   "eventId": "9d6419b6-3500-5a96-8b6c-7941bfa7b18f",
+   "slug": "chianti-ultra-trail",
+   "name": "Chianti Ultra Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-03-18",
+   "end": "2027-03-21",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Radda in Chianti",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 11.375,
+    "latitude": 43.487,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://chianti.utmb.world",
+   "evidence": [
+    {
+     "url": "https://chianti.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/chianti-ultra-trail/"
   },
   {
    "id": "cb6dfb68-c139-51ac-8b00-94aa421d7062",
@@ -8240,6 +8492,48 @@
    "page": "https://civ.fm/tech/conferences/digital-asset-summit-new-york/"
   },
   {
+   "id": "296eafb3-67d7-58dd-8530-c55b2b39dffc",
+   "eventId": "cb996d02-a2dd-53f2-8189-ee76426d3bb4",
+   "slug": "jujuy-fuerza-sagrada",
+   "name": "Jujuy Fuerza Sagrada by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-03-31",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Jujuy",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -65.498,
+    "latitude": -23.746,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://jujuy.utmb.world",
+   "evidence": [
+    {
+     "url": "https://jujuy.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/jujuy-fuerza-sagrada/"
+  },
+  {
    "id": "4cec4cb1-b105-532f-8946-84f442ddc472",
    "eventId": "28462203-90d6-56d4-8e90-63612fd6d7f8",
    "slug": "ocean-race-itajai",
@@ -8367,6 +8661,48 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/social-media-marketing-world/"
+  },
+  {
+   "id": "9b930d83-09bb-5c16-8e05-08c1296d69c8",
+   "eventId": "0cd1394d-12a6-514d-8e92-9d086b6f165d",
+   "slug": "istria-100",
+   "name": "Istria 100 by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-01",
+   "end": "2027-04-04",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Umag",
+    "country": "HR",
+    "countryName": "Croatia",
+    "longitude": 13.523,
+    "latitude": 45.432,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://istria.utmb.world",
+   "evidence": [
+    {
+     "url": "https://istria.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/istria-100/"
   },
   {
    "id": "29f7c256-eea9-53ca-8d3e-9b83f602a1b3",
@@ -9224,6 +9560,132 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/devoxx-france/"
+  },
+  {
+   "id": "0b348117-eeb2-5939-8218-c68af9cf42fa",
+   "eventId": "d7a422c8-d30d-530e-86b1-1de1df21b838",
+   "slug": "desert-rats-trail-running-festival",
+   "name": "Desert RATS Trail Running Festival by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-08",
+   "end": "2027-04-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Fruita",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -108.871,
+    "latitude": 39.211,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://desertrats.utmb.world",
+   "evidence": [
+    {
+     "url": "https://desertrats.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/desert-rats-trail-running-festival/"
+  },
+  {
+   "id": "8a1e8c59-fd7d-5c86-8a16-375ccd84f9e8",
+   "eventId": "1b6033f9-85d5-5a0f-8d52-74526f8b099d",
+   "slug": "tenerife-bluetrail",
+   "name": "Tenerife Bluetrail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-08",
+   "end": "2027-04-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Puerto de la Cruz",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": -16.555,
+    "latitude": 28.416,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://tenerife.utmb.world",
+   "evidence": [
+    {
+     "url": "https://tenerife.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/tenerife-bluetrail/"
+  },
+  {
+   "id": "1a09468b-d2ee-5a44-8f76-b2b06c43809f",
+   "eventId": "fefee92b-9b31-5ee9-825a-ce6a1785b0ee",
+   "slug": "hiroshima-ultra-trail",
+   "name": "Hiroshima Ultra-Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Hiroshima",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 132.456,
+    "latitude": 34.401,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://hiroshima.utmb.world",
+   "evidence": [
+    {
+     "url": "https://hiroshima.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/hiroshima-ultra-trail/"
   },
   {
    "id": "304ca27b-e226-52e8-8a0b-7d95869b45a2",
@@ -10207,6 +10669,48 @@
    "page": "https://civ.fm/sport/motorsport/f1-china-grand-prix/"
   },
   {
+   "id": "7249ffc2-deb0-5b61-8374-ebb777b3c215",
+   "eventId": "1400a50f-c2cb-5488-8bc0-6f36bcd5a613",
+   "slug": "ultra-trail-mogan",
+   "name": "Ultra-Trail Mogan by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Deqing",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 119.898,
+    "latitude": 30.602,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mogan.utmb.world",
+   "evidence": [
+    {
+     "url": "https://mogan.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-mogan/"
+  },
+  {
    "id": "2de9a948-930f-5e98-8024-91bd44c99d02",
    "eventId": "df3acbd8-9c4a-5e3f-8b6e-e753e8176b33",
    "slug": "hong-kong-web3-festival",
@@ -10636,6 +11140,48 @@
    "page": "https://civ.fm/tech/gaming/gamescom-latam/"
   },
   {
+   "id": "49985271-d554-5135-8a9a-e49995dbc4c2",
+   "eventId": "ea3b4ceb-3c19-557f-87cd-a26a644e46a9",
+   "slug": "pieniny",
+   "name": "Pieniny by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-22",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Szczawnica",
+    "country": "PL",
+    "countryName": "Poland",
+    "longitude": 20.488,
+    "latitude": 49.429,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://pieniny.utmb.world",
+   "evidence": [
+    {
+     "url": "https://pieniny.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/pieniny/"
+  },
+  {
    "id": "5b62044f-4503-5a88-8d8b-fd1d539a1d17",
    "eventId": "7659cacb-3e82-5a20-8d70-716344e6db68",
    "slug": "pax-east",
@@ -10720,6 +11266,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/new-orleans-jazz-heritage-festival/"
+  },
+  {
+   "id": "a3546b96-5cd9-5d67-896f-1cb4f6522374",
+   "eventId": "255fe1c1-2afd-557d-8251-c0e923578221",
+   "slug": "canyons-endurance-runs",
+   "name": "Canyons Endurance Runs by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-22",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Auburn",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -121.069,
+    "latitude": 38.9,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://canyons.utmb.world",
+   "evidence": [
+    {
+     "url": "https://canyons.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/canyons-endurance-runs/"
   },
   {
    "id": "c755dfe9-87d5-5138-866d-2c5bf5134f17",
@@ -10889,6 +11477,48 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/yokohama-triennale/"
+  },
+  {
+   "id": "f8aea3a2-0e29-56d6-84ea-65cbe1464729",
+   "eventId": "f7140311-5aa2-533f-8cec-8743f14dec38",
+   "slug": "grand-raid-ventoux",
+   "name": "Grand Raid Ventoux by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-23",
+   "end": "2027-04-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Malaucène",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 5.134,
+    "latitude": 44.172,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ventoux.utmb.world",
+   "evidence": [
+    {
+     "url": "https://ventoux.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/grand-raid-ventoux/"
   },
   {
    "id": "85b5b59b-7771-5c6c-887d-cc5f0c8319a1",
@@ -11320,6 +11950,48 @@
    "page": "https://civ.fm/gatherings/wellness/sedona-yoga-festival/"
   },
   {
+   "id": "7ceaaa58-3e6e-59fe-89a4-8a22ec46fa4c",
+   "eventId": "11b970e1-2fbd-5653-8cf6-8e838ad91dbe",
+   "slug": "amazean-jungle-thailand",
+   "name": "Amazean Jungle Thailand by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-29",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Betong",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 101.071,
+    "latitude": 5.767,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://amazean.utmb.world",
+   "evidence": [
+    {
+     "url": "https://amazean.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/amazean-jungle-thailand/"
+  },
+  {
    "id": "24e0ecea-6d68-5705-890c-6ed0d2087d30",
    "eventId": "2311057a-fee3-5419-88e8-7fec6f54f69e",
    "slug": "tasting-australia",
@@ -11361,6 +12033,48 @@
     }
    ],
    "page": "https://civ.fm/food/festivals/tasting-australia/"
+  },
+  {
+   "id": "bbbec28c-9360-5caa-8800-ceab9264e86c",
+   "eventId": "599f76e6-b173-5e8f-8045-ddbf1795be62",
+   "slug": "oh-meu-deus",
+   "name": "Oh Meu Deus by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Seia",
+    "country": "PT",
+    "countryName": "Portugal",
+    "longitude": -7.705,
+    "latitude": 40.421,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://ohmeudeus.utmb.world",
+   "evidence": [
+    {
+     "url": "https://ohmeudeus.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/oh-meu-deus/"
   },
   {
    "id": "f3b5b337-7530-5b48-8b80-581ee71a5e09",
@@ -13072,6 +13786,90 @@
    "page": "https://civ.fm/music/festivals/sonic-temple/"
   },
   {
+   "id": "201ad05e-61ee-564c-828b-6b0e5dd3f51e",
+   "eventId": "881eb5dd-8440-5889-854b-2040dce9cabd",
+   "slug": "trail-alsace",
+   "name": "Trail Alsace by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-05-13",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Obernai",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 7.501,
+    "latitude": 48.461,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://alsace.utmb.world",
+   "evidence": [
+    {
+     "url": "https://alsace.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/trail-alsace/"
+  },
+  {
+   "id": "5fdbd138-fe59-5b01-8b9f-a70f67d2ccf1",
+   "eventId": "66c75d01-4f10-53b7-81ef-460b3e291560",
+   "slug": "ultra-trail-australia",
+   "name": "Ultra-Trail Australia by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-05-13",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Katoomba",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 150.3,
+    "latitude": -33.729,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://uta.utmb.world",
+   "evidence": [
+    {
+     "url": "https://uta.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-australia/"
+  },
+  {
    "id": "29f1945d-2ca6-5f17-8c3c-ee46467ab5c8",
    "eventId": "67b24521-03c3-558e-86eb-86cdaa782e55",
    "slug": "motogp-france",
@@ -13154,6 +13952,90 @@
     }
    ],
    "page": "https://civ.fm/gatherings/wellness/hajj/"
+  },
+  {
+   "id": "7bc7d1ee-568b-56dc-8e0d-c1b58caa932f",
+   "eventId": "a565a118-df7e-5b3d-8f80-55a61e244df2",
+   "slug": "rothrock",
+   "name": "Rothrock by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "State College",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -77.86,
+    "latitude": 40.793,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://rothrock.utmb.world",
+   "evidence": [
+    {
+     "url": "https://rothrock.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/rothrock/"
+  },
+  {
+   "id": "b04e12c4-8d9f-5336-8925-b55102a6a7bc",
+   "eventId": "6aa21a0c-9548-53bf-82ba-bfd4426564b0",
+   "slug": "eryri",
+   "name": "Eryri by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Llanberis",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -4.115,
+    "latitude": 53.122,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://eryri.utmb.world",
+   "evidence": [
+    {
+     "url": "https://eryri.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/eryri/"
   },
   {
    "id": "be4bb663-2adc-5c61-8609-a6d6bea42660",
@@ -14865,6 +15747,48 @@
    "page": "https://civ.fm/sport/endurance/rio-marathon/"
   },
   {
+   "id": "e4ee1fe5-e8e1-5230-87ce-c34ab59d420e",
+   "eventId": "b0933ec1-76df-5be6-8d3a-cfc107914707",
+   "slug": "mountain-ultra-trail",
+   "name": "Mountain Ultra Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-05-27",
+   "end": "2027-05-30",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "George",
+    "country": "ZA",
+    "countryName": "South Africa",
+    "longitude": 22.424,
+    "latitude": -33.942,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mut.utmb.world",
+   "evidence": [
+    {
+     "url": "https://mut.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/mountain-ultra-trail/"
+  },
+  {
    "id": "eb5a84b1-7600-56de-8186-2269a2749999",
    "eventId": "9c1c2288-299f-53ce-8977-a7139478f772",
    "slug": "nurburgring-24-hours",
@@ -16448,6 +17372,48 @@
    "page": "https://civ.fm/music/festivals/rock-im-park/"
   },
   {
+   "id": "fb08258e-28ec-56a6-83ac-9d637dba3253",
+   "eventId": "3c4870a0-c121-51f0-8d5e-9d10b561d5c7",
+   "slug": "ultra-trail-chattanooga",
+   "name": "Ultra Trail Chattanooga by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Chattanooga",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -85.263,
+    "latitude": 35.047,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://chattanooga.utmb.world",
+   "evidence": [
+    {
+     "url": "https://chattanooga.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-chattanooga/"
+  },
+  {
    "id": "17b0920a-2696-509c-8f62-984b03f591bb",
    "eventId": "c2e51e8a-f7fe-5735-8a9b-b3f620071db9",
    "slug": "tokyo-pride",
@@ -16575,6 +17541,48 @@
     }
    ],
    "page": "https://civ.fm/arts/art-design/liverpool-biennial/"
+  },
+  {
+   "id": "fa9bd5dd-8d91-5a3e-892f-0f395bec2ef2",
+   "eventId": "2d63bd6c-5e4e-5bd1-8f71-9bfdb8efd3cb",
+   "slug": "mozart-100",
+   "name": "mozart 100 by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Fuschl am See",
+    "country": "AT",
+    "countryName": "Austria",
+    "longitude": 13.299,
+    "latitude": 47.794,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mozart.utmb.world",
+   "evidence": [
+    {
+     "url": "https://mozart.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/mozart-100/"
   },
   {
    "id": "10a33c68-568e-50f1-8ba5-af94708962a8",
@@ -17177,6 +18185,48 @@
    "page": "https://civ.fm/sport/motorsport/24-hours-of-le-mans/"
   },
   {
+   "id": "3dbe4175-01a1-59fa-8405-76be9855ac94",
+   "eventId": "5f566025-951b-541e-8673-c9c8d0c682d1",
+   "slug": "trail-100-andorra",
+   "name": "Trail 100 Andorra by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-06-10",
+   "end": "2027-06-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Ordino",
+    "country": "AD",
+    "countryName": "Andorra",
+    "longitude": 1.533,
+    "latitude": 42.556,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://andorra.utmb.world",
+   "evidence": [
+    {
+     "url": "https://andorra.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/trail-100-andorra/"
+  },
+  {
    "id": "5c24ad7c-579f-59b2-87e3-855623bbadca",
    "eventId": "adf4f849-e358-57c2-8ea2-5756240477b0",
    "slug": "nova-rock",
@@ -17514,6 +18564,48 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/pixel-pioneers-bristol/"
+  },
+  {
+   "id": "83e549d1-59ca-5cb8-87c9-1f7ebd26c47e",
+   "eventId": "2910d684-dc89-5388-8753-0e51c682499e",
+   "slug": "trail-of-the-kings-lake-toba",
+   "name": "Trail of the Kings - Lake Toba by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-06-11",
+   "end": "2027-06-13",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Samosir",
+    "country": "ID",
+    "countryName": "Indonesia",
+    "longitude": 98.616,
+    "latitude": 2.786,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://laketoba.utmb.world",
+   "evidence": [
+    {
+     "url": "https://laketoba.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/trail-of-the-kings-lake-toba/"
   },
   {
    "id": "f66cceb1-c29e-5224-8a4b-f67c39c48c1d",
@@ -18330,6 +19422,48 @@
    "page": "https://civ.fm/tech/conferences/token2049-new-york/"
   },
   {
+   "id": "353209e4-b006-5c3e-8440-1a2341872a00",
+   "eventId": "df6517dd-ce3a-52a9-80ba-deb6fef48709",
+   "slug": "zugspitz-ultra-trail",
+   "name": "Zugspitz Ultra Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Garmisch-Partenkirchen",
+    "country": "DE",
+    "countryName": "Germany",
+    "longitude": 11.092,
+    "latitude": 47.495,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://zugspitz.utmb.world",
+   "evidence": [
+    {
+     "url": "https://zugspitz.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/zugspitz-ultra-trail/"
+  },
+  {
    "id": "845113cf-9b5c-5a70-893d-d82f458ad38a",
    "eventId": "b0cd727b-62aa-5f7b-8a7d-1d2a427b3813",
    "slug": "hellfest",
@@ -18499,6 +19633,48 @@
    "page": "https://civ.fm/music/festivals/graspop-metal-meeting/"
   },
   {
+   "id": "cd0c6c21-5272-59fd-80c6-f1436fe9fdd7",
+   "eventId": "d65b25a5-854e-5d59-819f-83957ed534f3",
+   "slug": "kagaspa-trail-endurance-100",
+   "name": "Kagaspa Trail Endurance 100 by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Yamanaka Onsen",
+    "country": "JP",
+    "countryName": "Japan",
+    "longitude": 136.373,
+    "latitude": 36.247,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://kagaspa.utmb.world",
+   "evidence": [
+    {
+     "url": "https://kagaspa.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/kagaspa-trail-endurance-100/"
+  },
+  {
    "id": "ddf0c163-db67-528b-87e3-54634d53db0b",
    "eventId": "7c9767d4-7819-518f-8d97-fae30690a5ce",
    "slug": "art-basel",
@@ -18583,6 +19759,48 @@
     }
    ],
    "page": "https://civ.fm/sport/sailing/armada-rouen/"
+  },
+  {
+   "id": "2bd745b4-8f82-50a7-80dc-44a34bf74693",
+   "eventId": "54c4186d-1a9b-5fe5-8c5d-e6cb8d16ed1b",
+   "slug": "trail-du-saint-jacques",
+   "name": "Trail du Saint Jacques by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Le Puy-en-Velay",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 3.884,
+    "latitude": 45.046,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://saint-jacques.utmb.world",
+   "evidence": [
+    {
+     "url": "https://saint-jacques.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/trail-du-saint-jacques/"
   },
   {
    "id": "51037bdc-87ad-55e3-8523-54464aaceaff",
@@ -19574,41 +20792,40 @@
    "name": "Lavaredo Ultra Trail by UTMB",
    "edition": "2027",
    "category": "sport",
-   "subcategory": "endurance",
+   "subcategory": "utmb",
    "format": "race",
    "genres": [
     "trail running",
-    "ultramarathon",
-    "mountain"
+    "ultramarathon"
    ],
    "start": "2027-06-23",
    "end": "2027-06-27",
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": "2026-12-22",
+   "verified": "2026-12-28",
    "place": {
     "name": "Cortina d'Ampezzo",
     "country": "IT",
     "countryName": "Italy",
-    "longitude": 12.14,
-    "latitude": 46.54,
+    "longitude": 12.139,
+    "latitude": 46.537,
     "precision": "approximate"
    },
-   "officialUrl": "https://lavaredo.utmb.world/",
+   "officialUrl": "https://lavaredo.utmb.world",
    "evidence": [
     {
-     "url": "https://lavaredo.utmb.world/",
+     "url": "https://lavaredo.utmb.world",
      "kind": "official",
      "supports": [
       "dates"
      ],
-     "checked": "2026-12-22",
+     "checked": "2026-12-28",
      "reachable": true,
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/sport/endurance/lavaredo-ultra-trail/"
+   "page": "https://civ.fm/sport/utmb/lavaredo-ultra-trail/"
   },
   {
    "id": "302b2019-071e-5ae1-8fcd-39492fd422c8",
@@ -19738,6 +20955,48 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/mwc-shanghai/"
+  },
+  {
+   "id": "00e6c597-c089-5494-8563-610de823a27d",
+   "eventId": "c7bd1e3d-dac1-5ae7-8f18-718f7968448f",
+   "slug": "torrencial-chile",
+   "name": "Torrencial Chile by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-06-24",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Valdivia",
+    "country": "CL",
+    "countryName": "Chile",
+    "longitude": -73.258,
+    "latitude": -39.805,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://torrencial.utmb.world",
+   "evidence": [
+    {
+     "url": "https://torrencial.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/torrencial-chile/"
   },
   {
    "id": "12d34538-9c91-5a11-8c49-dc0df9cb051c",
@@ -20165,6 +21424,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/montreal-international-jazz-festival/"
+  },
+  {
+   "id": "a56c7f69-cbe4-54f4-8007-b59248c7ceab",
+   "eventId": "e730cd00-80c2-5e35-84e7-3dd08f4f1669",
+   "slug": "ultra-trail-whistler",
+   "name": "Ultra Trail Whistler by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Whistler",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -122.989,
+    "latitude": 50.094,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://whistler.utmb.world",
+   "evidence": [
+    {
+     "url": "https://whistler.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-whistler/"
   },
   {
    "id": "b7b0c7f8-38e3-57d5-8984-ae8b34d22e40",
@@ -21316,6 +22617,48 @@
    "page": "https://civ.fm/music/festivals/essence-festival-of-culture/"
   },
   {
+   "id": "00c9bc7d-370c-57e6-8761-29430afd217e",
+   "eventId": "12b549e5-56e8-54f3-824b-fcb0bb6026cd",
+   "slug": "stubai-ultra-trail",
+   "name": "Stubai Ultra Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-02",
+   "end": "2027-07-03",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Neustift im Stubaital",
+    "country": "AT",
+    "countryName": "Austria",
+    "longitude": 11.308,
+    "latitude": 47.111,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://stubai.utmb.world",
+   "evidence": [
+    {
+     "url": "https://stubai.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/stubai-ultra-trail/"
+  },
+  {
    "id": "159b6fea-a242-5950-829a-84160ad103e6",
    "eventId": "6afb0872-ad45-523a-83f4-fb6cbf6603b5",
    "slug": "f1-british-grand-prix",
@@ -22125,6 +23468,48 @@
    "page": "https://civ.fm/tech/conferences/fintech-meetup-europe/"
   },
   {
+   "id": "27128034-1fa2-5f6f-85f7-27dadeb1cb4b",
+   "eventId": "9bf396db-b358-5e72-8609-ecbaaf433ff4",
+   "slug": "restonica-trail",
+   "name": "Restonica Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-06",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Corte",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 9.15,
+    "latitude": 42.307,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://restonica.utmb.world",
+   "evidence": [
+    {
+     "url": "https://restonica.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/restonica-trail/"
+  },
+  {
    "id": "3000b12f-1348-563a-818e-d98fe89e7731",
    "eventId": "1b3cc5c6-3385-5a4f-8994-c08fa8d7a88e",
    "slug": "signal-week-paris",
@@ -22552,6 +23937,48 @@
     }
    ],
    "page": "https://civ.fm/food/festivals/taste-of-chicago/"
+  },
+  {
+   "id": "b242d2fd-3901-5ee4-87fb-769267b469a5",
+   "eventId": "014435ae-5eda-5881-8ff3-41cad473346f",
+   "slug": "val-d-aran",
+   "name": "Val D'Aran by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-07",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Vielha",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": 0.796,
+    "latitude": 42.7,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://valdaran.utmb.world",
+   "evidence": [
+    {
+     "url": "https://valdaran.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/val-d-aran/"
   },
   {
    "id": "d83d1490-5eab-5ca6-85e5-27750637035c",
@@ -23024,6 +24451,48 @@
    "page": "https://civ.fm/music/festivals/festival-dete-de-quebec/"
   },
   {
+   "id": "078a9c0a-379d-5814-873f-49465688435b",
+   "eventId": "3b53bd66-e047-5cff-857e-f57ebb13eaa2",
+   "slug": "trail-verbier-st-bernard",
+   "name": "Trail Verbier St Bernard by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Verbier",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 7.229,
+    "latitude": 46.096,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://verbier.utmb.world",
+   "evidence": [
+    {
+     "url": "https://verbier.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/trail-verbier-st-bernard/"
+  },
+  {
    "id": "3d16817e-555d-51ac-853f-5b748e1ae50b",
    "eventId": "dda385bf-5ff0-54f0-86dc-9bb3f4db83f7",
    "slug": "hardrock-100",
@@ -23064,6 +24533,48 @@
     }
    ],
    "page": "https://civ.fm/sport/endurance/hardrock-100/"
+  },
+  {
+   "id": "43f61117-3392-5ee0-83bb-b86d8040da10",
+   "eventId": "f2a9f4f0-c9cf-5ce8-8d3a-2a7f47efe172",
+   "slug": "paznaun-ischgl-ultra-trail",
+   "name": "Paznaun Ischgl Ultra Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-09",
+   "end": "2027-07-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Ischgl",
+    "country": "AT",
+    "countryName": "Austria",
+    "longitude": 10.291,
+    "latitude": 47.012,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://piut.utmb.world",
+   "evidence": [
+    {
+     "url": "https://piut.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/paznaun-ischgl-ultra-trail/"
   },
   {
    "id": "5f890ea2-e869-59ef-8bb5-d9e39d6e7ed9",
@@ -23623,6 +25134,48 @@
    "page": "https://civ.fm/sport/sailing/admirals-cup/"
   },
   {
+   "id": "06c72d0f-3d28-5493-88a3-2c3440c95a6e",
+   "eventId": "c5956029-adcf-5df2-89bf-e9a39d874ed3",
+   "slug": "eiger-ultra-trail",
+   "name": "Eiger Ultra Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-14",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Grindelwald",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 8.034,
+    "latitude": 46.624,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://eiger.utmb.world",
+   "evidence": [
+    {
+     "url": "https://eiger.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/eiger-ultra-trail/"
+  },
+  {
    "id": "cb34fb55-771e-547b-895c-3c7c9dee8b28",
    "eventId": "df71b421-5804-555f-8477-9ffe2c4d716e",
    "slug": "wearedevelopers-world-congress",
@@ -23751,6 +25304,48 @@
     }
    ],
    "page": "https://civ.fm/sport/motorsport/goodwood-festival-of-speed/"
+  },
+  {
+   "id": "51477e06-0f47-5fc9-8300-fdc8de042de7",
+   "eventId": "048e710e-15c5-520e-8316-eb39764f1eb5",
+   "slug": "monte-rosa-walserwaeg",
+   "name": "Monte Rosa Walserwaeg by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-15",
+   "end": "2027-07-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Gressoney-Saint-Jean",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 7.824,
+    "latitude": 45.777,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mrww.utmb.world",
+   "evidence": [
+    {
+     "url": "https://mrww.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/monte-rosa-walserwaeg/"
   },
   {
    "id": "514be74f-0cdb-5fe0-8c4a-5fc561ce4e75",
@@ -24480,6 +26075,48 @@
    "page": "https://civ.fm/gatherings/wellness/grand-magal-touba/"
   },
   {
+   "id": "bb94bc13-f23f-5cf1-84f7-40ccddcf4fa5",
+   "eventId": "e4f40e1d-3adb-55d0-81b1-7c67cba34cbf",
+   "slug": "speedgoat-mountain-races",
+   "name": "Speedgoat Mountain Races by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-22",
+   "end": "2027-07-24",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Sandy",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -111.666,
+    "latitude": 40.578,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://speedgoat.utmb.world",
+   "evidence": [
+    {
+     "url": "https://speedgoat.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/speedgoat-mountain-races/"
+  },
+  {
    "id": "c02dba31-d6ce-5bc3-8e04-80c7f5139e51",
    "eventId": "ed288826-4475-521f-8720-4997c6251ea5",
    "slug": "lumberjack-world-championships",
@@ -24735,6 +26372,48 @@
     }
    ],
    "page": "https://civ.fm/sport/motorsport/f1-belgium-grand-prix/"
+  },
+  {
+   "id": "efcf9e51-3b5f-51e2-87a7-244b3e80b275",
+   "eventId": "8d9515a1-63e9-5b4f-8e1a-9b4dd812638e",
+   "slug": "bucovina-ultra-rocks",
+   "name": "Bucovina Ultra Rocks by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Câmpulung Moldovenesc",
+    "country": "RO",
+    "countryName": "Romania",
+    "longitude": 25.559,
+    "latitude": 47.529,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://bucovina.utmb.world",
+   "evidence": [
+    {
+     "url": "https://bucovina.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/bucovina-ultra-rocks/"
   },
   {
    "id": "fa8f6b88-2ecc-5b62-8ec3-ea4750d5c9d0",
@@ -25332,6 +27011,48 @@
     }
    ],
    "page": "https://civ.fm/sport/sailing/tall-ships-races-sines/"
+  },
+  {
+   "id": "2a56e3ab-d2f5-54ac-88ce-f01188f59aba",
+   "eventId": "2d383757-f14e-5cc9-84d7-1eac2805234a",
+   "slug": "quito-trail-ecuador",
+   "name": "Quito Trail Ecuador by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Quito",
+    "country": "EC",
+    "countryName": "Ecuador",
+    "longitude": -78.515,
+    "latitude": -0.221,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://quito.utmb.world",
+   "evidence": [
+    {
+     "url": "https://quito.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/quito-trail-ecuador/"
   },
   {
    "id": "328971ea-dbe9-55b4-894e-6315ce6fce23",
@@ -26488,6 +28209,48 @@
    "page": "https://civ.fm/sport/sailing/hanse-sail-rostock/"
   },
   {
+   "id": "5d586e77-1cad-5a44-88d8-af3acb283a77",
+   "eventId": "5a300969-374f-5c70-8b32-c178e0f5e6f1",
+   "slug": "kat100",
+   "name": "KAT100 by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-08-05",
+   "end": "2027-08-07",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Fieberbrunn",
+    "country": "AT",
+    "countryName": "Austria",
+    "longitude": 12.544,
+    "latitude": 47.476,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://kat.utmb.world",
+   "evidence": [
+    {
+     "url": "https://kat.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/kat100/"
+  },
+  {
    "id": "aa4760af-af01-53fd-860e-ab80a4021b66",
    "eventId": "c272f787-141c-57d5-8503-badd373ff1c9",
    "slug": "def-con",
@@ -26572,6 +28335,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/untold/"
+  },
+  {
+   "id": "8d553b39-a392-5302-8d61-d2803f093ec8",
+   "eventId": "4f7f6303-e2e5-5ef9-8c37-d32fc5c6fc32",
+   "slug": "gauja-trail",
+   "name": "Gauja Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-08-06",
+   "end": "2027-08-08",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Cēsis",
+    "country": "LV",
+    "countryName": "Latvia",
+    "longitude": 25.271,
+    "latitude": 57.312,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://gauja.utmb.world",
+   "evidence": [
+    {
+     "url": "https://gauja.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/gauja-trail/"
   },
   {
    "id": "e7455d17-2a81-5bb7-8957-d8c246da931e",
@@ -27086,6 +28891,48 @@
     }
    ],
    "page": "https://civ.fm/celebrations/carnivals/awa-odori/"
+  },
+  {
+   "id": "797d2641-b926-58b0-8a40-667aa8adfeb3",
+   "eventId": "cf061256-74af-503d-87ce-99824b001b9a",
+   "slug": "borealys-mont-tremblant",
+   "name": "Boréalys Mont-Tremblant by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-08-12",
+   "end": "2027-08-15",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Mont-Tremblant",
+    "country": "CA",
+    "countryName": "Canada",
+    "longitude": -74.585,
+    "latitude": 46.213,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://borealys.utmb.world",
+   "evidence": [
+    {
+     "url": "https://borealys.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/borealys-mont-tremblant/"
   },
   {
    "id": "57446d9d-5d37-5eb9-8811-80368dad2acb",
@@ -27822,41 +29669,40 @@
    "name": "UTMB Mont-Blanc",
    "edition": "2027",
    "category": "sport",
-   "subcategory": "endurance",
+   "subcategory": "utmb",
    "format": "race",
    "genres": [
     "trail running",
-    "ultramarathon",
-    "mountain"
+    "ultramarathon"
    ],
    "start": "2027-08-22",
    "end": "2027-08-28",
    "datePrecision": "day",
    "certainty": "confirmed",
    "status": "scheduled",
-   "verified": "2026-12-22",
+   "verified": "2026-12-28",
    "place": {
     "name": "Chamonix",
     "country": "FR",
     "countryName": "France",
-    "longitude": 6.87,
-    "latitude": 45.92,
+    "longitude": 6.869,
+    "latitude": 45.924,
     "precision": "approximate"
    },
-   "officialUrl": "https://montblanc.utmb.world/",
+   "officialUrl": "https://montblanc.utmb.world",
    "evidence": [
     {
-     "url": "https://utmb.world/news/Schedule-Mont-Blanc",
-     "kind": "press",
+     "url": "https://montblanc.utmb.world",
+     "kind": "official",
      "supports": [
       "dates"
      ],
-     "checked": "2026-12-22",
+     "checked": "2026-12-28",
      "reachable": true,
      "dateFound": true
     }
    ],
-   "page": "https://civ.fm/sport/endurance/utmb-mont-blanc/"
+   "page": "https://civ.fm/sport/utmb/utmb-mont-blanc/"
   },
   {
    "id": "2f880bd9-250f-5939-8489-5a3967f01968",
@@ -28630,6 +30476,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/mysteryland/"
+  },
+  {
+   "id": "af26e7ff-965d-5b6e-8c02-47ef895aced2",
+   "eventId": "e04d1c22-b6b2-5b8c-8d22-9ee7fd708402",
+   "slug": "ultra-trail-aspen-snowmass",
+   "name": "Ultra Trail Aspen Snowmass by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-08-27",
+   "end": "2027-08-29",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Snowmass",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -106.938,
+    "latitude": 39.213,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://aspensnowmass.utmb.world",
+   "evidence": [
+    {
+     "url": "https://aspensnowmass.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-aspen-snowmass/"
   },
   {
    "id": "5e608861-59a0-5ede-807e-2c3d490e73d5",
@@ -29441,6 +31329,48 @@
     }
    ],
    "page": "https://civ.fm/sport/traditional/birdsville-races/"
+  },
+  {
+   "id": "2321fc82-3ed7-53ea-8fdc-c47b6d964571",
+   "eventId": "d5f67104-56fc-5fa3-80ba-47a650ac664b",
+   "slug": "malaysia-ultra-trail",
+   "name": "Malaysia Ultra-Trail by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-04",
+   "end": "2027-09-05",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Taiping",
+    "country": "MY",
+    "countryName": "Malaysia",
+    "longitude": 100.742,
+    "latitude": 4.852,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://malaysia.utmb.world",
+   "evidence": [
+    {
+     "url": "https://malaysia.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/malaysia-ultra-trail/"
   },
   {
    "id": "68eb09e6-1cad-515c-8f91-6060c7c45b94",
@@ -30256,6 +32186,48 @@
    "page": "https://civ.fm/arts/fashion/new-york-fashion-week-ss28/"
   },
   {
+   "id": "9b3ca382-8c84-506d-8613-8fb0c1d05690",
+   "eventId": "f2c144e1-4a70-5efb-81ec-fb4a88ffc996",
+   "slug": "wildstrubel",
+   "name": "Wildstrubel by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-09",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Crans-Montana",
+    "country": "CH",
+    "countryName": "Switzerland",
+    "longitude": 7.48,
+    "latitude": 46.312,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://wildstrubel.utmb.world",
+   "evidence": [
+    {
+     "url": "https://wildstrubel.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/wildstrubel/"
+  },
+  {
    "id": "f0161d7b-b344-5d42-8afd-925ba92ff43b",
    "eventId": "ef6f882f-2217-5c87-88b9-5161c71691d1",
    "slug": "brightonseo-san-diego",
@@ -30511,6 +32483,90 @@
     }
    ],
    "page": "https://civ.fm/food/festivals/sapporo-autumn-fest/"
+  },
+  {
+   "id": "a829c1ac-cd94-504f-80db-ce4b566000b0",
+   "eventId": "e34ee526-3e25-5a3a-8561-3c17e67ea5bb",
+   "slug": "kackar",
+   "name": "Kaçkar by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Ayder",
+    "country": "TR",
+    "countryName": "Türkiye",
+    "longitude": 41.113,
+    "latitude": 40.952,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://kackar.utmb.world",
+   "evidence": [
+    {
+     "url": "https://kackar.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/kackar/"
+  },
+  {
+   "id": "f733675d-39ce-5dc0-8ea7-ea0a8d794d24",
+   "eventId": "b803b0b0-5f8a-57c2-86e6-37cd744560e9",
+   "slug": "ultra-trail-great-wall",
+   "name": "Ultra-Trail Great Wall by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Dajingmen",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 114.886,
+    "latitude": 40.845,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://dajingmen.utmb.world",
+   "evidence": [
+    {
+     "url": "https://dajingmen.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-great-wall/"
   },
   {
    "id": "364d6582-726d-5f0f-89b9-d62ae885294f",
@@ -31068,6 +33124,48 @@
    "page": "https://civ.fm/tech/conferences/cypher/"
   },
   {
+   "id": "29bd3846-54a0-5620-8045-12cf673c5669",
+   "eventId": "972897b5-56ba-5033-896b-3f7f9835a959",
+   "slug": "julian-alps-trail-run",
+   "name": "Julian Alps Trail Run by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-16",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Kranjska Gora",
+    "country": "SI",
+    "countryName": "Slovenia",
+    "longitude": 13.785,
+    "latitude": 46.485,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://julianalps.utmb.world",
+   "evidence": [
+    {
+     "url": "https://julianalps.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/julian-alps-trail-run/"
+  },
+  {
    "id": "3a9d8070-bed9-503d-8492-d6cf92aba9a7",
    "eventId": "779ad151-5025-5436-8af3-5f3f778224bc",
    "slug": "london-fashion-week-ss28",
@@ -31238,6 +33336,48 @@
    "page": "https://civ.fm/music/festivals/louder-than-life/"
   },
   {
+   "id": "ed40b6a9-7bdc-5fa1-8e1c-d28dd7cf2921",
+   "eventId": "91833f22-bf4b-5eeb-867e-25b017f9fb4e",
+   "slug": "snowbasin",
+   "name": "Snowbasin by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-16",
+   "end": "2027-09-18",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Ogden",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -111.853,
+    "latitude": 41.212,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://snowbasin.utmb.world",
+   "evidence": [
+    {
+     "url": "https://snowbasin.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/snowbasin/"
+  },
+  {
    "id": "8cec49a3-8389-517f-836f-2c72ca188b17",
    "eventId": "461da4c1-4dcb-578d-8e10-7308b363fe43",
    "slug": "riot-fest",
@@ -31364,6 +33504,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/shaky-knees/"
+  },
+  {
+   "id": "e06711d0-4ed7-5021-835c-bddb7c55cf6a",
+   "eventId": "f862731d-e31c-5979-86d0-f8341257355a",
+   "slug": "skyline-scotland",
+   "name": "Skyline Scotland by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Fort William",
+    "country": "GB",
+    "countryName": "United Kingdom",
+    "longitude": -5.095,
+    "latitude": 56.822,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://skylinescotland.utmb.world",
+   "evidence": [
+    {
+     "url": "https://skylinescotland.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/skyline-scotland/"
   },
   {
    "id": "06e92e57-93ce-5220-89f3-3b78a4c80d3c",
@@ -32047,6 +34229,90 @@
    "page": "https://civ.fm/tech/conferences/dmexco/"
   },
   {
+   "id": "3d0d1ef9-0591-5e67-8ab1-3b604c3e100e",
+   "eventId": "1ba3d977-04f5-5562-8812-81d9ea9686f0",
+   "slug": "nice-cote-d-azur",
+   "name": "Nice Côte d'Azur by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-23",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Nice",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": 7.271,
+    "latitude": 43.695,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://nice.utmb.world",
+   "evidence": [
+    {
+     "url": "https://nice.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/nice-cote-d-azur/"
+  },
+  {
+   "id": "5f1ee2cc-72bd-589d-81f8-c66f6645f8a1",
+   "eventId": "ab20670d-87e0-5c04-8bf6-6670eacd6646",
+   "slug": "paraty-brazil",
+   "name": "Paraty Brazil by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-23",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Paraty",
+    "country": "BR",
+    "countryName": "Brazil",
+    "longitude": -44.713,
+    "latitude": -23.218,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://paraty.utmb.world",
+   "evidence": [
+    {
+     "url": "https://paraty.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/paraty-brazil/"
+  },
+  {
    "id": "8d4cd667-7824-5b9f-8341-fd1e4db69dbc",
    "eventId": "dafdf16e-680d-506b-8c8e-47120c6d947a",
    "slug": "zurich-film-festival",
@@ -32088,6 +34354,48 @@
     }
    ],
    "page": "https://civ.fm/arts/film/zurich-film-festival/"
+  },
+  {
+   "id": "99d4b4b3-354f-5091-84ee-651add226aef",
+   "eventId": "e8ff20bf-8079-5b87-8de7-788c242c389e",
+   "slug": "grindstone-trail-running-festival",
+   "name": "Grindstone Trail Running Festival",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-23",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Mount Solon",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -79.083,
+    "latitude": 38.359,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://grindstone.utmb.world",
+   "evidence": [
+    {
+     "url": "https://grindstone.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/grindstone-trail-running-festival/"
   },
   {
    "id": "b2dd590c-c5de-5f3f-80cb-af17f6361b1b",
@@ -32173,6 +34481,48 @@
     }
    ],
    "page": "https://civ.fm/food/festivals/galway-international-oyster-seafood-festival/"
+  },
+  {
+   "id": "35a8f08c-7175-5e1c-825a-9c777138b4e3",
+   "eventId": "0ca043c7-61e0-5d8b-8bf5-fa74838436a5",
+   "slug": "chihuahua",
+   "name": "Chihuahua by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-09-24",
+   "end": "2027-09-26",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Chihuahua",
+    "country": "MX",
+    "countryName": "Mexico",
+    "longitude": -107.827,
+    "latitude": 27.517,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://chihuahua.utmb.world",
+   "evidence": [
+    {
+     "url": "https://chihuahua.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/chihuahua/"
   },
   {
    "id": "614f54d1-c65b-5f19-8fdb-0ec0b4cb809a",
@@ -32904,6 +35254,48 @@
    "page": "https://civ.fm/music/festivals/aftershock/"
   },
   {
+   "id": "55347fc2-5ce5-5677-85a2-4fc1375d08bd",
+   "eventId": "310f4478-2a4c-53c3-86b4-b3222135a4bd",
+   "slug": "transjeju",
+   "name": "TransJeju by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-10-01",
+   "end": "2027-10-03",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Seogwipo",
+    "country": "KR",
+    "countryName": "South Korea",
+    "longitude": 126.503,
+    "latitude": 33.5,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://transjeju.utmb.world",
+   "evidence": [
+    {
+     "url": "https://transjeju.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/transjeju/"
+  },
+  {
    "id": "6886b3ec-6ea7-54e2-8294-a6b7d96b6ad0",
    "eventId": "32a1d92a-fc69-531e-8d81-f227345b9f20",
    "slug": "f1-turkish-grand-prix",
@@ -33589,6 +35981,48 @@
     }
    ],
    "page": "https://civ.fm/sport/motorsport/bathurst-1000/"
+  },
+  {
+   "id": "37de8807-3416-5eec-86ee-2bbfe32d47f6",
+   "eventId": "b54335b5-d17a-5bfc-8867-21afed1fdaa4",
+   "slug": "kodiak-ultra-marathons",
+   "name": "Kodiak Ultra Marathons by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-10-07",
+   "end": "2027-10-10",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Big Bear Lake",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -116.544,
+    "latitude": 34.244,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://kodiak.utmb.world",
+   "evidence": [
+    {
+     "url": "https://kodiak.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/kodiak-ultra-marathons/"
   },
   {
    "id": "7130d66b-6f37-59d9-8fc3-56d984fcc45b",
@@ -34703,6 +37137,48 @@
    "page": "https://civ.fm/arts/art-design/frieze-london/"
   },
   {
+   "id": "149aa0b4-760d-5e62-8f36-1eb44cb983da",
+   "eventId": "31204617-c3a6-5b87-8515-1c802a54fb28",
+   "slug": "baie-du-mont-saint-michel",
+   "name": "Baie du Mont-Saint-Michel by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-10-14",
+   "end": "2027-10-17",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Granville",
+    "country": "FR",
+    "countryName": "France",
+    "longitude": -1.597,
+    "latitude": 48.838,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://montsaintmichel.utmb.world",
+   "evidence": [
+    {
+     "url": "https://montsaintmichel.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/baie-du-mont-saint-michel/"
+  },
+  {
    "id": "549526f4-f924-5728-854c-a3297442d134",
    "eventId": "51bfa8fe-1182-5c42-8a1d-50121d13bdad",
    "slug": "ethglobal-lisbon",
@@ -34787,6 +37263,48 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/africa-blockchain-festival/"
+  },
+  {
+   "id": "54556bb8-c0b9-568f-8f8f-c21868a75430",
+   "eventId": "0c89f28a-ae36-5815-8b2a-be512541724f",
+   "slug": "ultra-trail-mount-yun",
+   "name": "Ultra-Trail Mount Yun by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-10-15",
+   "end": "2027-10-17",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Mount Yun",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 111.031,
+    "latitude": 35.743,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mount-yun.utmb.world",
+   "evidence": [
+    {
+     "url": "https://mount-yun.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-mount-yun/"
   },
   {
    "id": "9875578b-208a-50e5-8b3a-8bcbb834c5f5",
@@ -35431,6 +37949,48 @@
     }
    ],
    "page": "https://civ.fm/tech/gaming/mcm-london-comic-con-october/"
+  },
+  {
+   "id": "23c36773-92d5-5d4b-8891-b349aba617c0",
+   "eventId": "21eb63d7-9bc0-5795-8fdd-f49fba93e009",
+   "slug": "puglia",
+   "name": "Puglia by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-10-22",
+   "end": "2027-10-24",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Castellaneta Marina",
+    "country": "IT",
+    "countryName": "Italy",
+    "longitude": 16.937,
+    "latitude": 40.463,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://puglia.utmb.world",
+   "evidence": [
+    {
+     "url": "https://puglia.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/puglia/"
   },
   {
    "id": "2c8ca55e-4b0f-5332-8b15-5918da10128f",
@@ -36331,6 +38891,48 @@
    "page": "https://civ.fm/tech/conferences/labitconf/"
   },
   {
+   "id": "a6c50d40-423b-595b-80da-7d5daf6fd67c",
+   "eventId": "1598d791-d26d-5d65-8538-037c9b4e9907",
+   "slug": "mallorca",
+   "name": "Mallorca by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-10-29",
+   "end": "2027-10-31",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Sóller",
+    "country": "ES",
+    "countryName": "Spain",
+    "longitude": 2.714,
+    "latitude": 39.766,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://mallorca.utmb.world",
+   "evidence": [
+    {
+     "url": "https://mallorca.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/mallorca/"
+  },
+  {
    "id": "a7071133-1470-553d-8666-90bf4e1a54aa",
    "eventId": "34cf4f6a-3bda-5b7f-8cb0-705b1568e124",
    "slug": "desert-x",
@@ -37100,6 +39702,48 @@
    "page": "https://civ.fm/sport/motorsport/f1-brazil-grand-prix/"
   },
   {
+   "id": "b5ef429c-af50-54d2-8dfe-35cd9df3c5b1",
+   "eventId": "04f5353d-cee0-56e0-8848-233a0eace47e",
+   "slug": "ultra-trail-shudao",
+   "name": "Ultra-Trail Shudao by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-11-05",
+   "end": "2027-11-07",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Guangyuan",
+    "country": "CN",
+    "countryName": "China",
+    "longitude": 105.682,
+    "latitude": 32.355,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://shudao.utmb.world",
+   "evidence": [
+    {
+     "url": "https://shudao.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-shudao/"
+  },
+  {
    "id": "bc3ac308-d33d-5fb7-8551-1d21ad3c68b0",
    "eventId": "afdaa88e-75a6-59e5-84d4-3c7fbed7a8cd",
    "slug": "edc-orlando",
@@ -37139,6 +39783,48 @@
     }
    ],
    "page": "https://civ.fm/music/festivals/edc-orlando/"
+  },
+  {
+   "id": "fdbf21fb-9d4d-566d-8ff5-775a68eceabc",
+   "eventId": "05b13740-2394-5eaf-860f-8c31c3fbe2f4",
+   "slug": "kullamannen",
+   "name": "Kullamannen by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-11-05",
+   "end": "2027-11-06",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Mölle",
+    "country": "SE",
+    "countryName": "Sweden",
+    "longitude": 12.495,
+    "latitude": 56.283,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://kullamannen.utmb.world",
+   "evidence": [
+    {
+     "url": "https://kullamannen.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/kullamannen/"
   },
   {
    "id": "bdb62d95-e662-5fd8-8cbd-07306ee87255",
@@ -37739,6 +40425,90 @@
    "page": "https://civ.fm/sport/motorsport/motogp-australia-adelaide/"
   },
   {
+   "id": "58292619-a13a-567f-8fca-c90e04383f9f",
+   "eventId": "daea302a-4707-5c30-8ac2-28748431b47c",
+   "slug": "pacific-trails-california",
+   "name": "Pacific Trails California by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-11-12",
+   "end": "2027-11-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Santa Ynez Valley",
+    "country": "US",
+    "countryName": "United States",
+    "longitude": -119.805,
+    "latitude": 34.544,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://pacifictrails.utmb.world",
+   "evidence": [
+    {
+     "url": "https://pacifictrails.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/pacific-trails-california/"
+  },
+  {
+   "id": "cae96b2b-5545-5279-8caf-e594d4c19ca6",
+   "eventId": "548551c2-1ecb-574b-8b1c-7823bad577ea",
+   "slug": "translantau",
+   "name": "Translantau by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-11-12",
+   "end": "2027-11-14",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Lantau Island",
+    "country": "HK",
+    "countryName": "Hong Kong",
+    "longitude": 113.998,
+    "latitude": 22.267,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://translantau.utmb.world",
+   "evidence": [
+    {
+     "url": "https://translantau.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/translantau/"
+  },
+  {
    "id": "e6318bed-b605-53a7-8c06-cb6a1be1b1d4",
    "eventId": "298755a1-c541-5c16-81c6-539ee692ce26",
    "slug": "eurochocolate",
@@ -38165,6 +40935,48 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/microsoft-ignite/"
+  },
+  {
+   "id": "6a5f5653-8e23-57b2-8b2d-fe8d9be3fec3",
+   "eventId": "ae3d0545-c934-54cf-87aa-c2b0ae3e14e3",
+   "slug": "patagonia-bariloche",
+   "name": "Patagonia Bariloche by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-11-17",
+   "end": "2027-11-22",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Bariloche",
+    "country": "AR",
+    "countryName": "Argentina",
+    "longitude": -71.31,
+    "latitude": -41.134,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://bariloche.utmb.world",
+   "evidence": [
+    {
+     "url": "https://bariloche.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/patagonia-bariloche/"
   },
   {
    "id": "7fe02ee3-f4e9-550f-8c14-90a1f12c9043",
@@ -38634,6 +41446,90 @@
     }
    ],
    "page": "https://civ.fm/tech/gaming/cs-major-shanghai/"
+  },
+  {
+   "id": "31b132ff-8ea6-53c2-89a8-e41758941c37",
+   "eventId": "d75fb413-83e4-5bd3-820b-f62eb67d182e",
+   "slug": "ultra-trail-kosciuszko",
+   "name": "Ultra-Trail Kosciuszko by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-11-25",
+   "end": "2027-11-27",
+   "datePrecision": "day",
+   "certainty": "confirmed",
+   "status": "scheduled",
+   "verified": "2026-12-28",
+   "place": {
+    "name": "Thredbo",
+    "country": "AU",
+    "countryName": "Australia",
+    "longitude": 148.311,
+    "latitude": -36.499,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://kosciuszko.utmb.world",
+   "evidence": [
+    {
+     "url": "https://kosciuszko.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": true
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/ultra-trail-kosciuszko/"
+  },
+  {
+   "id": "370d933c-930a-5aca-8476-4fa67398311a",
+   "eventId": "83995c91-8aaa-58b2-871d-707952ac72eb",
+   "slug": "chiang-mai-thailand",
+   "name": "Chiang Mai Thailand by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-11-26",
+   "end": "2027-12-05",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Chiang Mai",
+    "country": "TH",
+    "countryName": "Thailand",
+    "longitude": 98.522,
+    "latitude": 18.536,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://chiangmai.utmb.world",
+   "evidence": [
+    {
+     "url": "https://chiangmai.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/chiang-mai-thailand/"
   },
   {
    "id": "9cf723dc-85c8-5dd2-853f-50525324a927",
@@ -39489,6 +42385,48 @@
     }
    ],
    "page": "https://civ.fm/tech/conferences/affiliate-world-asia/"
+  },
+  {
+   "id": "3e67bcd2-cd40-5ac2-8f87-20dd93888756",
+   "eventId": "1aa7a424-06b4-59b0-829b-1a3a00111975",
+   "slug": "oman",
+   "name": "Oman by UTMB",
+   "edition": "2027",
+   "category": "sport",
+   "subcategory": "utmb",
+   "format": "race",
+   "genres": [
+    "trail running",
+    "ultramarathon"
+   ],
+   "start": "2027-12-09",
+   "end": "2027-12-11",
+   "datePrecision": "day",
+   "certainty": "estimated",
+   "status": "scheduled",
+   "verified": null,
+   "place": {
+    "name": "Al Hamra",
+    "country": "OM",
+    "countryName": "Oman",
+    "longitude": 57.667,
+    "latitude": 22.925,
+    "precision": "approximate"
+   },
+   "officialUrl": "https://oman.utmb.world",
+   "evidence": [
+    {
+     "url": "https://oman.utmb.world",
+     "kind": "official",
+     "supports": [
+      "dates"
+     ],
+     "checked": "2026-12-28",
+     "reachable": true,
+     "dateFound": false
+    }
+   ],
+   "page": "https://civ.fm/sport/utmb/oman/"
   },
   {
    "id": "d6c22ffa-55cc-5aa0-895a-c21e6c82b74d",
