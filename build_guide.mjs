@@ -296,7 +296,7 @@ doc("/", { title: "Events around the world this week: map and calendar · CIV FM
   // links made for the globe before it moved (?ch=state&c=UKR) still open it
   head: `<script>if (/[?&](ch|sub|c|locality)=/.test(location.search)) location.replace("/globe/" + location.search + location.hash);</script>\n${MAPLIBRE}\n`,
   body: `<section class="sec split"><div class="stack" id="w-hero" style="--g:28px">${wk.hero}</div>
-<div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p></div></section>
+<div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p>${FEATURED.map((x) => `<div style="text-align:center;margin-top:12px"><button class="chip" data-hot="${x.id}" aria-pressed="false"><i class="dot" style="--c:${x.color}"></i>${esc(x.title)} ${x.year} <b>${x.rows.length}</b></button></div>`).join("")}</div></section>
 <div id="w-rest">${wk.rest}</div>
 ${banner}
 ${CAL.months.length ? `<section class="sec line stack"><div class="between"><h2>Plan ahead</h2><a class="small" style="font-weight:500" href="/events/">All events →</a></div><div class="wrap"><a class="pill on" href="/2027/">What is happening in 2027</a><a class="pill on" href="/2027/things-to-do/">Things to do in 2027</a>${CAL.months.map((p) => `<a class="pill" href="${p}">${p.split("/")[3][0].toUpperCase() + p.split("/")[3].slice(1)} 2027</a>`).join("")}</div></section>` : ""}
@@ -307,7 +307,9 @@ ${CAL.months.length ? `<section class="sec line stack"><div class="between"><h2>
   tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script><script src="/account.js"></script>
 <script>{ const TAX = ${JSON.stringify(TAXMIN)}, CAL = ${JSON.stringify(CAL)}, today = new Date().toLocaleDateString("en-CA"), S = { off: 0, day: today, cat: "" }, m = civMap("map"); let ev = [];
 const draw = () => { const w = civWeek.render(ev, TAX, CAL, S, today); document.getElementById("w-hero").innerHTML = w.hero; document.getElementById("w-rest").innerHTML = w.rest; m.set(w.shown); window.civBind && civBind(document.getElementById("w-rest")); };
-document.addEventListener("click", e => { const t = e.target.closest("[data-day],[data-cat],[data-off]"); if (!t) return; const d = t.dataset;
+const hot = document.querySelector("[data-hot]"), light = on => { hot?.setAttribute("aria-pressed", on); if (on) m.set(ev.filter(e => e.subcategory === hot.dataset.hot && e.end >= today)); };
+hot?.addEventListener("click", () => hot.getAttribute("aria-pressed") === "true" ? (light(false), draw()) : light(true));
+document.addEventListener("click", e => { const t = e.target.closest("[data-day],[data-cat],[data-off]"); if (!t) return; light(false); const d = t.dataset;
   if ("day" in d) S.day = S.day === d.day ? "" : d.day; if ("cat" in d) S.cat = d.cat; if ("off" in d) { S.off = +d.off ? S.off + +d.off : 0; S.day = S.off ? "" : today; } draw(); });
 fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => { ev = o.results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start)); draw(); }); }</script>\n` });
 
