@@ -1,0 +1,22 @@
+{
+ "name": "Spartan, DEKA and Tough Mudder",
+ "qa": [
+  {
+   "q": "When and where are the Spartan World Championships {year}?",
+   "topic": "finals"
+  },
+  {
+   "q": "Where are the Tough Mudder events in {year}?",
+   "topic": "mudder"
+  },
+  {
+   "q": "What is a Spartan Trifecta?",
+   "a": "Finishing a Sprint, a Super and a Beast in the same calendar year. At a Trifecta Weekend all three distances are held at one venue, so you can earn it in two or three days."
+  },
+  {
+   "q": "What is DEKA?",
+   "a": "The indoor fitness race from the company behind Spartan: ten workout zones. In DEKA FIT you run 500 metres before each zone."
+  }
+ ],
+ "source": "Source: the <a href=\"https://www.spartan.com/en/race/find-race\" rel=\"noopener nofollow\">official Spartan race finder</a> and its national sites. CIV FM is not affiliated with Spartan or Tough Mudder. Also see <a href=\"/sport/hyrox/\">HYROX</a>."
+}

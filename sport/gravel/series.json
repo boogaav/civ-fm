@@ -1,0 +1,14 @@
+{
+ "name": "Gravel and bikepacking",
+ "qa": [
+  {
+   "q": "When and where are the UCI Gravel World Championships {year}?",
+   "topic": "finals"
+  },
+  {
+   "q": "How do you qualify for the UCI Gravel World Championships?",
+   "a": "Race a UCI Gravel World Series event and finish in the top 25% of your age group."
+  }
+ ],
+ "source": "Source: the <a href=\"https://ucigravelworldseries.com/en/calendar/\" rel=\"noopener nofollow\">official UCI Gravel World Series calendar</a>, the <a href=\"https://bikepacking.com/\" rel=\"noopener nofollow\">bikepacking.com</a> calendar and each event's own site. CIV FM is not affiliated with the UCI. Also see <a href=\"/sport/gran-fondo/\">gran fondos</a>."
+}

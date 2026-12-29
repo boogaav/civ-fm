@@ -1,0 +1,669 @@
+{
+ "checked": "2026-12-29",
+ "method": "automated fetch, date string match",
+ "records": {
+  "bosphorus-cross-continental-swim": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "busselton-jetty-swim": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "cole-classic": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "great-north-swim": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "ice-swimming-world-championship": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "kingdom-swim": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "maui-channel-swim": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "memphremagog-winter-festival": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "midmar-mile": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "oceanman-algarve": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-almaty": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-ayia-napa": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-azerbaijan": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-bali": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-bohol": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-cattolica": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-cordoba": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-costa-azahar": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-dubai": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-el-gouna": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-gijon": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-kota-kinabalu": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-krabi": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-kyiv": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-lago-dorta": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-lima": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-maafushi": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-malta": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-martinique": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-penghu": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "oceanman-vouliagmeni": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "otillo-aland": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-austin": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-cannes": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-casco-bay": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-colorado": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-engadin": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-gothenburg": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-mallorca": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-orcas-island": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-rugen": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-stockholm": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-uto": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "otillo-world-championship": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "port-to-pub": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "rottnest-channel-swim": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 403,
+    "date_found": false
+   }
+  },
+  "sharkfest-alcatraz": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "sharkfest-golden-gate": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "sharkfest-san-diego": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "swim-around-key-west": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "swim-serpentine": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "swim-the-suck": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "the-amphibian-swimrun": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "traversata-dello-stretto": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "uk-cold-water-swimming-championships": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 401,
+    "date_found": false
+   }
+  },
+  "ultraoceanman-tabarca": {
+   "source": {
+    "status": "read in a browser",
+    "date_found": true,
+    "seen": "2026-12-29"
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "vansbrosimningen": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "waikiki-roughwater-swim": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "winter-swimming-european-championship-gdynia": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "winter-swimming-world-cup-france": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "winter-swimming-world-cup-lithuania": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "winter-swimming-world-cup-morocco": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "winter-swimming-world-cup-sweden": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "zurich-lake-crossing": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  }
+ }
+}

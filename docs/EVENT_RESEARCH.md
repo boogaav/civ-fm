@@ -61,6 +61,8 @@ continents. Fewer, well-sourced records beat a long list.
   the same date twice. A series (a racing season, a tour) is one record per
   round, each with its own slug, city and dates.
 - `genres`: two to four lowercase tags describing the kind of event.
+- `seen` (optional): the day you read the date on a page that shows it only
+  with JavaScript, for example "2026-12-29". The check then counts it as found.
 - `note`: at most 200 characters. No sales language.
 
 ## Before finishing

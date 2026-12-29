@@ -156,6 +156,7 @@ ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- 
 - [What is happening in 2027](${SITE}/2027/): the rare events and world championships of the year, and an index of every 2027 list
 - [Things to do in 2027](${SITE}/2027/things-to-do/): a short list per month with dates and places
 - [UTMB World Series 2027](${SITE}/sport/utmb/): every race with dates, distances, climb and Running Stones
+- Race series 2027, every race on one map: ${["hyrox", "obstacle", "triathlon", "gran-fondo", "gravel"].flatMap((id) => LIVE.flatMap((c) => c.subcategories).filter((x) => x.id === id)).map((x) => `[${x.name}](${SITE}${x.path})`).join(", ")}
 - [Events by month](${SITE}/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at ${SITE}/events/2027/{month}/
 - [Events by country](${SITE}/events/in/japan/): every listed event in a country, at ${SITE}/events/in/{country}/
 - [All categories](${SITE}/events/): the index of every category, month and country page
@@ -219,7 +220,7 @@ doc("/events/", { title: "World events calendar by category · CIV FM", on: "/ev
 <p class="lead">${EV.length} events in ${Object.keys(byCountry).length} countries. Pick a kind of event, a month or a country. Each opens on a globe with a timeline, and every date links to its source.</p>
 <input class="search" style="width:100%;max-width:560px;height:54px;border-radius:18px;font-size:16px;padding:0 20px;background:var(--bg);box-shadow:var(--lift)" type="search" id="q" placeholder="Find an event, a city or a country" aria-label="Find an event" aria-controls="hits">
 <div class="list" id="hits" style="max-width:860px" aria-live="polite" hidden></div>
-<div class="wrap"><a class="pill on" href="/2027/">What is happening in 2027</a><a class="pill on" href="/2027/things-to-do/">Things to do in 2027</a>${FEATURED.map((x) => `<a class="pill" href="${x.path}">${esc(x.title)} ${x.year} <b>${x.rows.length}</b></a>`).join("")}</div></section>
+<div class="wrap"><a class="pill on" href="/2027/">What is happening in 2027</a><a class="pill on" href="/2027/things-to-do/">Things to do in 2027</a>${LIVE.flatMap((c) => c.subcategories).filter((x) => fs.existsSync(new URL("." + x.path + "series.json", import.meta.url))).map((x) => `<a class="pill" href="${x.path}">${esc(x.name)} ${x.year} <b>${rowsOf(x).length}</b></a>`).join("")}</div></section>
 ${banner}
 <section class="sec soft stack"><div class="between"><h2>By kind</h2></div><div class="cols">${LIVE.map((c) => `<div class="card" style="gap:12px;padding:24px"><div class="rowx"><i class="dot" style="--c:var(--${c.id});width:12px;height:12px"></i><h3><a href="${c.path}">${c.name}</a></h3></div><p class="small muted">${esc(c.about)}</p>
 <div class="list">${c.subcategories.map((x) => `<a class="li" style="grid-template-columns:1fr auto;min-height:48px;padding:10px 0" href="${x.path}"><span style="font-weight:500">${esc(x.name)}</span><span class="small muted">${x.kind === "events" ? rowsOf(x).length + " " + x.plural : "by season"} ›</span></a>`).join("")}</div></div>`).join("")}</div></section>

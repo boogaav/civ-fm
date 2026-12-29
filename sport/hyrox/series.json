@@ -1,0 +1,22 @@
+{
+ "name": "HYROX",
+ "qa": [
+  {
+   "q": "When and where are the HYROX World Championships {year}?",
+   "topic": "finals"
+  },
+  {
+   "q": "What is a HYROX race?",
+   "a": "An indoor fitness race with the same format everywhere: eight runs of 1 km, each followed by a workout station such as the sled push, rowing or wall balls. You can enter alone, as a pair or as a relay of four."
+  },
+  {
+   "q": "Can anyone enter HYROX?",
+   "a": "Yes, the city races are open to everyone. Only the World Championships need a qualifying result."
+  },
+  {
+   "q": "Why do the races stop in June?",
+   "a": "The HYROX season runs from summer to summer and ends with the World Championships. Races for the second half of the year appear here once the next season is announced."
+  }
+ ],
+ "source": "Source: the <a href=\"https://hyrox.com/find-my-race/\" rel=\"noopener nofollow\">official HYROX race calendar</a>. CIV FM is not affiliated with HYROX. Also see <a href=\"/sport/obstacle/\">Spartan, DEKA and Tough Mudder</a>."
+}

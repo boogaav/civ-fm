@@ -29,7 +29,9 @@ def date_on_page(text, d):
     pats = [rf"\b{day}\b[^a-z0-9]{{0,4}}(?:de |of |– ?\d+ |- ?\d+ |to \d+ |\d+ )?(?:{m})\b",   # 8 July, 8-10 July, 8 de julho
             rf"\b{day}(?:,| and| &| \d{{1,2}}){{1,5}} (?:{m})\b",                                    # 28, 29 and 30 May
             rf"\b(?:{m})\b[^a-z0-9]{{0,3}}{day}\b",                                            # July 8
-            rf"\b{d.year}-{d.month:02d}-{d.day:02d}\b", rf"\b0?{d.day}[./]0?{d.month}[./]{d.year}\b", rf"\b0?{d.month}/0?{d.day}/{d.year}\b"]
+            rf"\b{d.year}-{d.month:02d}-{d.day:02d}\b", rf"\b0?{d.day}[./]0?{d.month}[./]{d.year}\b", rf"\b0?{d.month}/0?{d.day}/{d.year}\b",
+            rf"\b0?{d.day}\. ?0?{d.month}\.? ?(?:-|–|bis|to|und|&) ?\d{{1,2}}\. ?\d{{1,2}}\. ?{d.year}\b",       # 12.06. – 27.06.2027
+            rf"\b0?{d.day}\.? ?(?:-|–|bis|to|und|&) ?\d{{1,2}}([./]) ?0?{d.month}\1 ?{d.year}\b"]               # 05.-07.02.2027, 13 – 16/01/2027
     return any(re.search(p, text) for p in pats)
 
 def check(url, d):
@@ -49,7 +51,8 @@ def main(HERE):
     rows = [r for f in sorted(glob.glob(os.path.join(HERE, "raw_*.json"))) for r in json.load(open(f))]
     def one(r):
         d = dt.date.fromisoformat(r["start"])
-        return r["slug"], {"source": check(r.get("source"), d), "official": check(r.get("website"), d)}
+        source = {"status": "read in a browser", "date_found": True, "seen": r["seen"]} if r.get("seen") else check(r.get("source"), d)   # "seen": the day someone read the date on a page that needs JavaScript
+        return r["slug"], {"source": source, "official": check(r.get("website"), d)}
     with cf.ThreadPoolExecutor(12) as ex:
         records = dict(sorted(ex.map(one, rows)))
     out = {"checked": dt.date.today().isoformat(), "method": "automated fetch, date string match", "records": records}
@@ -62,6 +65,8 @@ def main(HERE):
 _d = dt.date(2027, 7, 8)
 assert date_on_page("nos alive regressa de 8 a 10 de julho de 2027", _d) or date_on_page("8 de julho 2027", _d)
 assert date_on_page("july 8-10, 2027", _d) and date_on_page("8–10 july 2027", _d) and date_on_page("08.07.2027", _d)
+assert date_on_page("08.07. – 11.07.2027", _d) and date_on_page("08.-10.07.2027", _d) and date_on_page("8 – 10/07/2027", _d)
+assert not date_on_page("08.07. – 11.07.2026 2027", _d) and not date_on_page("18.-20.07.2027", _d)
 assert not date_on_page("july 18, 2027", _d) and not date_on_page("8 july 2026", _d)
 
 if __name__ == "__main__":

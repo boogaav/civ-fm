@@ -10,7 +10,7 @@ const data = JSON.parse(readFileSync("api/v1/occurrences.json", "utf8"));
 const html = readFileSync("embed/events/index.html", "utf8");
 const TODAY = "2027-06-01";
 // moved to their own section in December 2026; people have saved them under the old id
-const MOVED = {"utmb-mont-blanc": "sport/endurance", "lavaredo-ultra-trail": "sport/endurance", "tarawera-ultra-trail": "sport/endurance"};
+const MOVED = Object.fromEntries("utmb-mont-blanc lavaredo-ultra-trail tarawera-ultra-trail vasaloppet birkebeinerrennet engadin-skimarathon marcialonga american-birkebeiner cape-town-cycle-tour ironman-world-championship ironman-70-3-world-championship challenge-roth ironman-frankfurt ironman-new-zealand ironman-lanzarote ironman-france-nice".split(" ").map(s => [s, "sport/endurance"]));
 const find = (query, today = TODAY, source = data) => searchOccurrences(source, new URLSearchParams(query), today);
 
 // synthetic rows only: no real organizer is used to exercise failure paths

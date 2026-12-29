@@ -40,7 +40,7 @@ export function build2027({doc, crumbs, esc, EV, SITE, LIVE, CAL, fmt, maplibre,
 <div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p></div></section>
 ${top}<section class="sec soft stack" id="find"><h2>Find yours</h2>${filters(rows)}<div class="stack" id="rows" style="--g:40px">${byMonth(rows, item, box)}</div><p class="muted" id="none" hidden>Nothing matches. Try another month or country.</p></section>
 <section class="sec stack"><h2>Questions</h2><div class="faq">${faq.map(([q, a]) => `<details name="faq"><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join("")}</div></section>
-<section class="sec line stack"><h2>More of ${YEAR}</h2>${more}<p class="cap muted">Every event page links to the source of its dates. "Date estimated" means the organiser has not announced it and we project it from past editions.</p></section>`,
+<section class="sec line stack"><h2>More of ${YEAR}</h2>${more}<p class="cap muted">Every event page links to the source of its dates. "Date estimated" means we did not find it on an official page: it comes from a listing or from past editions.</p></section>`,
       tail: `${maplibreJs}<script src="/week.js"></script><script src="/map.js"></script><script src="/account.js" defer></script><script src="/seo/page.js"></script>\n`});
   };
 
@@ -62,7 +62,7 @@ ${top}<section class="sec soft stack" id="find"><h2>Find yours</h2>${filters(row
         ...(one ? [[`Which places host the most?`, count(rows, e => e.place.name).slice(0, 5).map(([p, k]) => `${p} (${k})`).join(", ") + "."]] : [[`Which countries have the most ${noun}?`, countries.slice(0, 5).map(([p, k]) => `${p} (${k})`).join(", ") + "."]]),
         ...(kinds.length > 1 ? [[`What kinds are included?`, kinds.map(([k, x]) => `${k} (${x})`).join(", ") + "."]] : []),
         [`Which one lasts the longest?`, `${long.name} in ${long.place.name}, ${long.place.countryName}: ${when(long)}.`],
-        [`Are the ${YEAR} dates confirmed?`, `${conf} of ${n} are announced by the organiser. The other ${n - conf} are estimates from past editions, and marked.`]],
+        [`Are the ${YEAR} dates confirmed?`, `${conf} of ${n} were found on an official page. The other ${n - conf} come from a listing or from past editions, and are marked.`]],
       more: `<div class="wrap">${base}${chosen.filter(x => x !== c && (x.kind === c.kind || x.place === c.place)).map(pill).join("")}${c.kind.hub ? hubPill(c.kind) : ""}</div>`});
   }
 
