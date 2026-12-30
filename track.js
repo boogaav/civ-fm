@@ -2,7 +2,7 @@
    file) counts page views per anonymous visitor id. This file adds what the
    SDK does not know: which button was clicked on which page, and a few
    events the globe raises itself (point set, channel tuned, station played,
-   card shared). Nothing personal is sent: no names, no location beyond the
+   card shared), how long a page was in use and how far it was read. Nothing personal is sent: no names, no location beyond the
    country of a point the visitor chose to click, no IP on our side. */
 (function () {
   // Google Analytics 4 + Microsoft Clarity, for every page that loads this
@@ -50,6 +50,26 @@
     if (el.closest(".rlist")) props.kind = "station";
     t("click:" + l, props);
   }, true);
+
+  // how long the page was really in use and how far it was read: running totals,
+  // sent to our own counter each time the tab is hidden (the report keeps the last)
+  const pv = Math.random().toString(36).slice(2, 10), page = location.pathname;
+  let secs = 0, used = Date.now(), deep = 0;
+  const seen = () => { deep = Math.max(deep, scrollY + innerHeight); };
+  for (const e of ["scroll", "pointermove", "pointerdown", "keydown", "touchstart"])
+    addEventListener(e, () => { used = Date.now(); seen(); }, { passive: true, capture: true });
+  setInterval(() => { if (document.visibilityState === "visible" && Date.now() - used < 30000) secs++; }, 1000);
+  document.addEventListener("visibilitychange", () => {   // on document: runs before the SDK flushes on window
+    if (document.visibilityState !== "hidden") return;
+    seen();
+    const full = document.documentElement.scrollHeight, props = { pv, page, s: secs };
+    if (full > innerHeight * 1.2) {   // a page that does not scroll has no depth
+      props.d = Math.min(100, Math.round(100 * deep / full));
+      const at = [...document.querySelectorAll("h1, h2")].filter((h) => h.offsetParent && h.getBoundingClientRect().top + scrollY < deep).pop();
+      if (at) props.at = at.textContent.replace(/\s+/g, " ").trim().slice(0, 48);
+    }
+    try { window.booga && window.booga.track("leave", props); } catch (e) {}
+  });
 
   // selects: the chosen value, not just the click
   document.addEventListener("change", (ev) => {
