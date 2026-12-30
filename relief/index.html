@@ -311,9 +311,13 @@ const BORDER_PAINT = {
 let satStylePromise = null;
 function getSatelliteStyle() {
   return (satStylePromise ??= (async () => {
-    let cartoSource = null;
+    // Copy the border layer's own source, source-layer and filter: Carto has
+    // renamed these before, and a hard-coded copy silently drew nothing.
+    let cartoSource = null, border = null;
     try {
-      cartoSource = (await (await fetch(THEMES.dark.style)).json()).sources.carto;
+      const dark = await (await fetch(THEMES.dark.style)).json();
+      border = dark.layers.find((l) => l.id === "boundary_country_inner");
+      cartoSource = border && dark.sources[border.source];
     } catch (e) { /* imagery still works, borders just unavailable */ }
     return {
       version: 8,
@@ -333,8 +337,8 @@ function getSatelliteStyle() {
           id: "boundary_country_inner",
           type: "line",
           source: "carto",
-          "source-layer": "boundary",
-          filter: ["all", ["==", "admin_level", 2], ["==", "maritime", 0]],
+          "source-layer": border["source-layer"],
+          ...(border.filter ? { filter: border.filter } : {}),
           layout: { visibility: "none" },
           paint: { "line-color": "#ffd60a", "line-width": 3 },
         }] : []),
