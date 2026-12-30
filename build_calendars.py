@@ -52,7 +52,7 @@ def page(path, title, h1, answer, rows, faq, more, crumb):
 <section class="sec stack"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">CIV FM</a><span>/</span><a href="/events/">Events</a><span>/</span><span aria-current="page">{esc(crumb)}</span></nav>
 <h1>{esc(h1)}</h1>
 <p class="lead">{esc(answer)}</p>
-<p class="cap muted">Dates checked {data["retrieved"]}. Each event page links to the source of its dates. Dates marked "not confirmed" are projected from past editions.</p></section>
+<p class="cap muted">Dates checked {data["retrieved"]}. Each event page links to the source of its dates. Dates marked "not confirmed" were not found on an official page: they come from a listing or from past editions.</p></section>
 <section class="sec line stack" style="--g:40px">{body}</section>
 <section class="sec soft stack"><h2>Questions</h2>
 <div class="faq">{"".join(f"<details name='faq'><summary><h3>{esc(q)}</h3></summary><p>{esc(a)}</p></details>" for q, a in faq)}</div></section>
@@ -80,12 +80,12 @@ for i, m in enumerate(MONTHS, 1):
     if not rows: continue
     M, top = m.title(), collections.Counter(o["place"]["countryName"] for o in rows).most_common(3)
     conf = sum(o["certainty"] == "confirmed" for o in rows)
-    page(f"/events/2027/{m}/", f"Events in {M} 2027: festivals, sport and more worldwide", f"What is on around the world in {M} 2027",
+    page(f"/events/2027/{m}/", f"Things to do in {M} 2027: events around the world", f"Things to do in {M} 2027, around the world",
          f"{len(rows)} major events take place in {M} 2027 across {len({o['place']['countryName'] for o in rows})} countries, including {names(rows, 4)}. {conf} have confirmed dates.", rows,
          [(f"What are the biggest events in {M} 2027?", f"Among the {len(rows)} listed: {names(rows, 6)}."),
           (f"Which countries have the most events in {M} 2027?", ", ".join(f"{c} ({n})" for c, n in top) + "."),
           (f"What kinds of events are on in {M} 2027?", kinds(rows) + "."),
-          (f"Are the {M} 2027 dates confirmed?", f"{conf} of {len(rows)} are confirmed by a source we checked on {data['retrieved']}. The rest are estimated from past editions and marked.")],
+          (f"Are the {M} 2027 dates confirmed?", f"{conf} of {len(rows)} are confirmed by a source we checked on {data['retrieved']}. The rest were not found on an official page and are marked.")],
          month_links + country_links, f"{M} 2027")
 for c in big:
     rows = sorted((o for o in ev if o["place"]["countryName"] == c), key=lambda o: o["start"])

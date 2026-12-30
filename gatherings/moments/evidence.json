@@ -1,0 +1,296 @@
+{
+ "checked": "2026-12-28",
+ "method": "automated fetch, date string match",
+ "records": {
+  "annular-solar-eclipse-viedma": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "bayeux-tapestry-british-museum": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 403,
+    "date_found": false
+   }
+  },
+  "beethoven-spring-bonn": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "echigo-tsumari-art-triennale": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "elvis-week-graceland": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "evora-european-capital-of-culture": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 403,
+    "date_found": false
+   }
+  },
+  "expo-belgrade": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "festa-dos-tabuleiros": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "gilcrease-museum-reopening": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "godavari-pushkaralu": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "green-expo-yokohama": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "iga-ruhr-garden-exhibition": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "jakarta-500th-anniversary": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "kirchschlag-passion-play": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "kyoto-cherry-blossom-season": {
+   "source": {
+    "status": 200,
+    "date_found": false
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "landshuter-hochzeit": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "liepaja-european-capital-of-culture": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "national-museum-of-finland-reopening": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "natural-history-museum-denmark-opening": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "pergamonmuseum-reopening": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "te-matatini": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "the-whale-andenes-opening": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "total-solar-eclipse-luxor": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "total-solar-eclipse-sfax": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "total-solar-eclipse-tarifa": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "udon-thani-horticultural-expo": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": "no-url",
+    "date_found": false
+   }
+  },
+  "william-the-conqueror-millennium-falaise": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  },
+  "world-scout-jamboree": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": true
+   }
+  },
+  "xacobeo-holy-year": {
+   "source": {
+    "status": 200,
+    "date_found": true
+   },
+   "official": {
+    "status": 200,
+    "date_found": false
+   }
+  }
+ }
+}

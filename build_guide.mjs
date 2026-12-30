@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import {policy} from "./discover/index-policy.mjs";
 import {buildTools} from "./build_tools.mjs";
+import {build2027} from "./build_2027.mjs";
 
 const src = fs.readFileSync("explain.js", "utf8");
 const EXPLAIN = new Function(src.slice(0, src.indexOf("\n};", src.indexOf("const EXPLAIN")) + 3) + ";return EXPLAIN")();
@@ -152,6 +153,10 @@ ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- 
 
 ## Calendars
 
+- [What is happening in 2027](${SITE}/2027/): the rare events and world championships of the year, and an index of every 2027 list
+- [Things to do in 2027](${SITE}/2027/things-to-do/): a short list per month with dates and places
+- [UTMB World Series 2027](${SITE}/sport/utmb/): every race with dates, distances, climb and Running Stones
+- Race series 2027, every race on one map: ${["hyrox", "obstacle", "triathlon", "gran-fondo", "gravel"].flatMap((id) => LIVE.flatMap((c) => c.subcategories).filter((x) => x.id === id)).map((x) => `[${x.name}](${SITE}${x.path})`).join(", ")}
 - [Events by month](${SITE}/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at ${SITE}/events/2027/{month}/
 - [Events by country](${SITE}/events/in/japan/): every listed event in a country, at ${SITE}/events/in/{country}/
 - [All categories](${SITE}/events/): the index of every category, month and country page
@@ -196,6 +201,14 @@ ${all.length ? `<section class="sec stack"><div class="between"><h2>Next up</h2>
 <script>{ const m = civMap("map"), today = new Date().toLocaleDateString("en-CA"); fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => m.set(o.results.filter(e => e.category === ${JSON.stringify(c.id)} && e.status === "scheduled" && e.page && e.end >= today))); }</script>\n` });
 }
 
+/* ---------- /2027/: the year, things to do, and the phrases the SEO worker found ---------- */
+const YEAR_PAGES = build2027({ doc, crumbs, esc, EV, SITE, LIVE, CAL, fmt, maplibre: MAPLIBRE, maplibreJs: MAPLIBRE_JS });
+// the highlighted series (taxonomy "featured"): a banner here and on the home page, ringed dots on the maps
+const FEATURED = LIVE.flatMap((c) => c.subcategories.filter((x) => x.featured).map((x) => ({ ...x, cat: c.id, rows: rowsOf(x) })));
+const banner = FEATURED.map((x) => `<section class="sec stack" id="${x.id}"><div class="between"><div class="stack" style="--g:4px"><div class="eyebrow"><i class="dot" style="--c:${x.color}"></i>People are searching for this</div><h2>${esc(x.title)} ${x.year}</h2></div><a class="btn" href="${x.path}">All ${x.rows.length} ${x.plural} on one map</a></div>
+<p class="lead">${x.rows.length} trail ${x.plural} in ${new Set(x.rows.map((e) => e.country)).size} countries, with dates, distances and Running Stones.</p>
+<div class="grid">${x.rows.filter((e) => e.confirmed && e.topic !== "event").slice(0, 4).map((e) => `<article class="card"><div class="top"><span class="eyebrow"><i class="dot" style="--c:${e.color}"></i>${e.topic === "finals" ? "Finals" : "Major"}</span></div><h3><a href="${x.path}${e.slug}/">${esc(e.name)}</a></h3><div class="small muted">${esc(e.city)}, ${esc(e.country)}</div><div class="small" style="font-weight:500">${esc(e.when)}</div></article>`).join("")}</div></section>`).join("\n");
+
 /* ---------- /events/: search, every kind, months and countries ---------- */
 const byMonth = {}, byCountry = {};
 for (const e of EV) { byMonth[e.start.slice(0, 7)] = (byMonth[e.start.slice(0, 7)] || 0) + 1; byCountry[e.place.countryName] = (byCountry[e.place.countryName] || 0) + 1; }
@@ -206,7 +219,9 @@ doc("/events/", { title: "World events calendar by category · CIV FM", on: "/ev
   body: `<section class="sec stack">${crumbs(["CIV FM", "/"], ["Events"])}<h1>What is happening on Earth</h1>
 <p class="lead">${EV.length} events in ${Object.keys(byCountry).length} countries. Pick a kind of event, a month or a country. Each opens on a globe with a timeline, and every date links to its source.</p>
 <input class="search" style="width:100%;max-width:560px;height:54px;border-radius:18px;font-size:16px;padding:0 20px;background:var(--bg);box-shadow:var(--lift)" type="search" id="q" placeholder="Find an event, a city or a country" aria-label="Find an event" aria-controls="hits">
-<div class="list" id="hits" style="max-width:860px" aria-live="polite" hidden></div></section>
+<div class="list" id="hits" style="max-width:860px" aria-live="polite" hidden></div>
+<div class="wrap"><a class="pill on" href="/2027/">What is happening in 2027</a><a class="pill on" href="/2027/things-to-do/">Things to do in 2027</a>${LIVE.flatMap((c) => c.subcategories).filter((x) => fs.existsSync(new URL("." + x.path + "series.json", import.meta.url))).map((x) => `<a class="pill" href="${x.path}">${esc(x.name)} ${x.year} <b>${rowsOf(x).length}</b></a>`).join("")}</div></section>
+${banner}
 <section class="sec soft stack"><div class="between"><h2>By kind</h2></div><div class="cols">${LIVE.map((c) => `<div class="card" style="gap:12px;padding:24px"><div class="rowx"><i class="dot" style="--c:var(--${c.id});width:12px;height:12px"></i><h3><a href="${c.path}">${c.name}</a></h3></div><p class="small muted">${esc(c.about)}</p>
 <div class="list">${c.subcategories.map((x) => `<a class="li" style="grid-template-columns:1fr auto;min-height:48px;padding:10px 0" href="${x.path}"><span style="font-weight:500">${esc(x.name)}</span><span class="small muted">${x.kind === "events" ? rowsOf(x).length + " " + x.plural : "by season"} ›</span></a>`).join("")}</div></div>`).join("")}</div></section>
 ${CAL.months.length ? `<section class="sec stack"><div class="between"><h2>By month</h2></div><div class="bars">${CAL.months.map((p) => { const i = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"].indexOf(p.split("/")[3]), n = byMonth["2027-" + String(i + 1).padStart(2, "0")] || 0;
@@ -282,9 +297,10 @@ doc("/", { title: "Events around the world this week: map and calendar · CIV FM
   // links made for the globe before it moved (?ch=state&c=UKR) still open it
   head: `<script>if (/[?&](ch|sub|c|locality)=/.test(location.search)) location.replace("/globe/" + location.search + location.hash);</script>\n${MAPLIBRE}\n`,
   body: `<section class="sec split"><div class="stack" id="w-hero" style="--g:28px">${wk.hero}</div>
-<div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p></div></section>
+<div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p>${FEATURED.map((x) => `<div style="text-align:center;margin-top:12px"><button class="chip" data-hot="${x.id}" aria-pressed="false"><i class="dot" style="--c:${x.color}"></i>${esc(x.title)} ${x.year} <b>${x.rows.length}</b></button></div>`).join("")}</div></section>
 <div id="w-rest">${wk.rest}</div>
-${CAL.months.length ? `<section class="sec line stack"><div class="between"><h2>Plan ahead</h2><a class="small" style="font-weight:500" href="/events/">All events →</a></div><div class="wrap">${CAL.months.map((p) => `<a class="pill" href="${p}">${p.split("/")[3][0].toUpperCase() + p.split("/")[3].slice(1)} 2027</a>`).join("")}</div></section>` : ""}
+${banner}
+${CAL.months.length ? `<section class="sec line stack"><div class="between"><h2>Plan ahead</h2><a class="small" style="font-weight:500" href="/events/">All events →</a></div><div class="wrap"><a class="pill on" href="/2027/">What is happening in 2027</a><a class="pill on" href="/2027/things-to-do/">Things to do in 2027</a>${CAL.months.map((p) => `<a class="pill" href="${p}">${p.split("/")[3][0].toUpperCase() + p.split("/")[3].slice(1)} 2027</a>`).join("")}</div></section>` : ""}
 <section class="sec soft stack"><div class="between"><h2>Explore by what you love</h2></div><div class="grid" style="--n:${LIVE.length};--g:12px">${LIVE.map((c) => `<a class="tile" href="${c.path}"><i class="dot" style="--c:var(--${c.id});width:12px;height:12px"></i><h3>${c.name}</h3><span class="cap muted">${c.subcategories.map((s) => esc(s.name)).join(" · ")}</span><span class="go">Open →</span></a>`).join("")}</div></section>
 <section class="sec stack"><div class="between"><h2>How the human world works</h2><a class="small" style="font-weight:500" href="/world/">World data →</a></div>
 <p class="lead">Beyond the calendar, CIV FM explains every country in seven layers, each with its sources: ${LAYERS.map(([, name, , kind]) => `${name} (${kind.toLowerCase()})`).join(", ")}.</p>
@@ -292,13 +308,15 @@ ${CAL.months.length ? `<section class="sec line stack"><div class="between"><h2>
   tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script><script src="/account.js"></script>
 <script>{ const TAX = ${JSON.stringify(TAXMIN)}, CAL = ${JSON.stringify(CAL)}, today = new Date().toLocaleDateString("en-CA"), S = { off: 0, day: today, cat: "" }, m = civMap("map"); let ev = [];
 const draw = () => { const w = civWeek.render(ev, TAX, CAL, S, today); document.getElementById("w-hero").innerHTML = w.hero; document.getElementById("w-rest").innerHTML = w.rest; m.set(w.shown); window.civBind && civBind(document.getElementById("w-rest")); };
-document.addEventListener("click", e => { const t = e.target.closest("[data-day],[data-cat],[data-off]"); if (!t) return; const d = t.dataset;
+const hot = document.querySelector("[data-hot]"), light = on => { hot?.setAttribute("aria-pressed", on); if (on) m.set(ev.filter(e => e.subcategory === hot.dataset.hot && e.end >= today)); };
+hot?.addEventListener("click", () => hot.getAttribute("aria-pressed") === "true" ? (light(false), draw()) : light(true));
+document.addEventListener("click", e => { const t = e.target.closest("[data-day],[data-cat],[data-off]"); if (!t) return; light(false); const d = t.dataset;
   if ("day" in d) S.day = S.day === d.day ? "" : d.day; if ("cat" in d) S.cat = d.cat; if ("off" in d) { S.off = +d.off ? S.off + +d.off : 0; S.day = S.off ? "" : today; } draw(); });
 fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => { ev = o.results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start)); draw(); }); }</script>\n` });
 
 /* ---------- sitemap.xml + robots.txt ---------- */
-const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "passport/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/", ...COUNTRY_PAGES];
-const dated = new Set(["", "events/", ...LIVE.map((c) => c.path.slice(1))]); // pages rebuilt from the event data
+const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "passport/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/", ...COUNTRY_PAGES, ...YEAR_PAGES];
+const dated = new Set(["", "events/", ...LIVE.map((c) => c.path.slice(1)), ...YEAR_PAGES]); // pages rebuilt from the event data
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${policy.sitemap(pages).map((p) => `  <url><loc>${SITE}/${p}</loc>${dated.has(p) ? `<lastmod>${TODAY}</lastmod>` : ""}</url>`).join("\n")}

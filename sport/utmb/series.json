@@ -1,0 +1,23 @@
+{
+ "name": "UTMB World Series",
+ "with": ", with distances and Running Stones,",
+ "qa": [
+  {
+   "q": "When and where are the UTMB World Series Finals {year}?",
+   "topic": "finals"
+  },
+  {
+   "q": "Which races are the UTMB World Series Majors in {year}?",
+   "topic": "major"
+  },
+  {
+   "q": "What are Running Stones and how do you get them?",
+   "a": "Running Stones are entries in the lottery for UTMB Mont-Blanc. You earn them only by finishing a UTMB World Series Event or Major. To enter the lottery you need at least one from the past two years, and each extra stone improves your odds."
+  },
+  {
+   "q": "Is Western States 100 part of the UTMB World Series?",
+   "a": "It is listed on the official UTMB World Series calendar, but it is not a \"by UTMB\" race. It has its own page in our endurance section."
+  }
+ ],
+ "source": "Source: the <a href=\"https://utmb.world/utmb-world-series-events\" rel=\"noopener nofollow\">official UTMB World Series calendar</a> and each event's own site. CIV FM is not affiliated with UTMB. Also see <a href=\"/sport/endurance/western-states-100/\">Western States 100</a> and <a href=\"/sport/endurance/\">marathons and endurance races</a>."
+}

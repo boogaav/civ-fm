@@ -1,0 +1,4709 @@
+{
+"'s-Hertogenbosch|NLD": [
+51.7,
+5.317
+],
+"Aachen|DEU": [
+50.776,
+6.084
+],
+"Aberdeen|GBR": [
+57.15,
+-2.1
+],
+"Abu Dhabi|ARE": [
+24.451,
+54.397
+],
+"Accra|GHA": [
+5.556,
+-0.197
+],
+"Adelaide|AUS": [
+-34.928,
+138.6
+],
+"Agadir|MAR": [
+30.421,
+-9.583
+],
+"Ahmedabad|IND": [
+23.022,
+72.58
+],
+"Aix en Provence|FRA": [
+43.528,
+5.446
+],
+"Al Mirfa|ARE": [
+24.083,
+53.483
+],
+"Albion Park Rail|AUS": [
+-34.565,
+150.793
+],
+"Albuquerque|USA": [
+35.084,
+-106.65
+],
+"Alcalá de Henares|ESP": [
+40.482,
+-3.364
+],
+"Alcester|GBR": [
+52.215,
+-1.87
+],
+"Alcoy|ESP": [
+38.698,
+-0.474
+],
+"Alcúdia|ESP": [
+39.851,
+3.121
+],
+"Alghero|ITA": [
+40.56,
+8.315
+],
+"Alicante|ESP": [
+38.345,
+-0.483
+],
+"Almaty|KAZ": [
+43.24,
+76.915
+],
+"Almegíjar|ESP": [
+36.903,
+-3.301
+],
+"Almere|NLD": [
+52.376,
+5.226
+],
+"Alpe d'Huez|FRA": [
+45.09,
+6.07
+],
+"Alsóörs|HUN": [
+46.994,
+17.974
+],
+"Alta|NOR": [
+69.967,
+23.273
+],
+"Altea|ESP": [
+38.6,
+-0.049
+],
+"Amelia Island|USA": [
+30.608,
+-81.46
+],
+"Amsterdam|NLD": [
+52.367,
+4.883
+],
+"Anaheim|USA": [
+33.836,
+-117.89
+],
+"Andradas|BRA": [
+-22.068,
+-46.569
+],
+"Angoulême|FRA": [
+45.649,
+0.159
+],
+"Antalya|TUR": [
+36.908,
+30.696
+],
+"Antigua Guatemala|GTM": [
+14.557,
+-90.733
+],
+"Antwerp|BEL": [
+51.221,
+4.4
+],
+"Appomattox|USA": [
+37.359,
+-78.826
+],
+"Aracaju|BRA": [
+-10.917,
+-37.05
+],
+"Arco|ITA": [
+45.917,
+10.883
+],
+"Arnhem|NLD": [
+51.983,
+5.917
+],
+"Arosa|CHE": [
+46.783,
+9.683
+],
+"Arrington|USA": [
+39.463,
+-95.536
+],
+"Arteaga|MEX": [
+18.322,
+-102.37
+],
+"Asahikawa|JPN": [
+43.763,
+142.359
+],
+"Ascona|CHE": [
+46.15,
+8.767
+],
+"Ascot|GBR": [
+51.408,
+-0.671
+],
+"Ashcott|GBR": [
+51.13,
+-2.807
+],
+"Asheville|USA": [
+35.596,
+-82.552
+],
+"Aspen|USA": [
+39.192,
+-106.824
+],
+"Astana|KAZ": [
+51.133,
+71.433
+],
+"Athens|GRC": [
+37.984,
+23.728
+],
+"Atlanta|USA": [
+33.754,
+-84.39
+],
+"Attica|USA": [
+40.29,
+-87.247
+],
+"Auckland|NZL": [
+-36.849,
+174.765
+],
+"Augst|CHE": [
+47.534,
+7.721
+],
+"Augusta|USA": [
+35.286,
+-91.361
+],
+"Aurillac|FRA": [
+44.925,
+2.44
+],
+"Austin|USA": [
+30.3,
+-97.733
+],
+"Avaldsnes|NOR": [
+59.356,
+5.278
+],
+"Avignon|FRA": [
+43.949,
+4.808
+],
+"Avondale|USA": [
+33.434,
+-112.35
+],
+"Avoriaz|FRA": [
+46.196,
+6.768
+],
+"Ayia Napa|CYP": [
+34.99,
+34.001
+],
+"Baarlo|NLD": [
+51.328,
+6.094
+],
+"Bad Kissingen|DEU": [
+50.2,
+10.067
+],
+"Bad Mitterndorf|AUT": [
+47.555,
+13.933
+],
+"Baddeck|CAN": [
+46.1,
+-60.754
+],
+"Badminton|GBR": [
+51.543,
+-2.285
+],
+"Baku|AZE": [
+40.367,
+49.835
+],
+"Bali|IDN": [
+-8.5,
+115.0
+],
+"Ballarat|AUS": [
+-37.561,
+143.847
+],
+"Ballinasloe|IRL": [
+53.328,
+-8.219
+],
+"Ballito|ZAF": [
+-29.543,
+31.221
+],
+"Ballyliffin|IRL": [
+55.267,
+-7.357
+],
+"Baltimore|USA": [
+39.286,
+-76.615
+],
+"Banff|CAN": [
+51.178,
+-115.572
+],
+"Bangkok|THA": [
+13.75,
+100.517
+],
+"Banská Bystrica|SVK": [
+48.735,
+19.145
+],
+"Bantry|IRL": [
+51.68,
+-9.453
+],
+"Baqueira Beret|ESP": [
+42.699,
+0.947
+],
+"Barcelona|ESP": [
+41.383,
+2.177
+],
+"Bardstown|USA": [
+37.815,
+-85.463
+],
+"Bardufoss|NOR": [
+69.064,
+18.512
+],
+"Bari|ITA": [
+41.125,
+16.867
+],
+"Barneveld|NLD": [
+52.133,
+5.583
+],
+"Barranquilla|COL": [
+10.983,
+-74.802
+],
+"Barre|USA": [
+44.186,
+-72.482
+],
+"Basel|CHE": [
+47.558,
+7.588
+],
+"Batam|IDN": [
+1.13,
+104.053
+],
+"Bath|GBR": [
+51.381,
+-2.36
+],
+"Baton Rouge|USA": [
+30.448,
+-91.179
+],
+"Batumi|GEO": [
+41.646,
+41.642
+],
+"Beaupré|CAN": [
+47.05,
+-70.9
+],
+"Bedřichov|CZE": [
+50.791,
+15.143
+],
+"Beelitz|DEU": [
+52.233,
+12.967
+],
+"Beijing|CHN": [
+39.904,
+116.408
+],
+"Belek|TUR": [
+36.862,
+31.058
+],
+"Belfast|GBR": [
+54.597,
+-5.93
+],
+"Belgium to Edinburgh|BEL": null,
+"Belgrade|SRB": [
+44.818,
+20.457
+],
+"Bells Beach|AUS": [
+-38.367,
+144.285
+],
+"Belluno|ITA": [
+46.141,
+12.216
+],
+"Belmont|USA": [
+37.518,
+-122.292
+],
+"Bengaluru|IND": [
+12.979,
+77.591
+],
+"Benidorm|ESP": [
+38.534,
+-0.131
+],
+"Berck-sur-Mer|FRA": [
+50.408,
+1.593
+],
+"Bergen|NOR": [
+60.392,
+5.323
+],
+"Berlin|DEU": [
+52.517,
+13.383
+],
+"Bern|CHE": [
+46.948,
+7.447
+],
+"Besançon|FRA": [
+47.242,
+6.021
+],
+"Bessans|FRA": [
+45.32,
+6.994
+],
+"Bethel|USA": [
+41.371,
+-73.414
+],
+"Biarritz|FRA": [
+43.481,
+-1.557
+],
+"Biel|CHE": [
+46.455,
+8.219
+],
+"Big Bear Lake|USA": [
+34.247,
+-116.979
+],
+"Bigfork|USA": [
+48.065,
+-114.082
+],
+"Bilbao|ESP": [
+43.263,
+-2.935
+],
+"Binz|DEU": [
+54.4,
+13.61
+],
+"Biograd na Moru|HRV": [
+43.933,
+15.433
+],
+"Birmingham|GBR": [
+52.48,
+-1.903
+],
+"Bishkek|KGZ": [
+42.867,
+74.567
+],
+"Bishop|USA": [
+27.585,
+-97.799
+],
+"Blackpool|GBR": [
+53.817,
+-3.05
+],
+"Blanchardstown,|IRL": null,
+"Blanchardstown|IRL": [
+53.387,
+-6.38
+],
+"Bled|SVN": [
+46.368,
+14.115
+],
+"Blenheim|NZL": [
+-41.517,
+173.95
+],
+"Boca Raton|USA": [
+26.369,
+-80.1
+],
+"Bodenmais|DEU": [
+49.067,
+13.1
+],
+"Bogotá|COL": [
+4.61,
+-74.082
+],
+"Boise|USA": [
+43.614,
+-116.238
+],
+"Bologna|ITA": [
+44.494,
+11.343
+],
+"Bolquère|FRA": null,
+"Bolton|GBR": [
+53.578,
+-2.43
+],
+"Borkum|DEU": [
+53.588,
+6.67
+],
+"Boscombe Down|GBR": [
+51.152,
+-1.748
+],
+"Bosiljevo|HRV": [
+45.4,
+15.3
+],
+"Boston|USA": [
+42.36,
+-71.058
+],
+"Boulder|USA": [
+40.007,
+-105.267
+],
+"Bournemouth|GBR": [
+50.72,
+-1.88
+],
+"Bowmore|GBR": [
+55.757,
+-6.286
+],
+"Bradford|GBR": [
+53.792,
+-1.754
+],
+"Bragança|PRT": [
+41.807,
+-6.759
+],
+"Braga|PRT": [
+41.533,
+-8.417
+],
+"Braine-l'Alleud|BEL": [
+50.681,
+4.372
+],
+"Bramsche|DEU": [
+52.411,
+7.975
+],
+"Brasília|BRA": [
+-15.794,
+-47.883
+],
+"Bratislava|SVK": [
+48.152,
+17.109
+],
+"Brașov|ROU": [
+45.652,
+25.611
+],
+"Breckenridge|USA": [
+32.757,
+-98.906
+],
+"Bremen|DEU": [
+53.076,
+8.807
+],
+"Brescia|ITA": [
+45.539,
+10.22
+],
+"Bridgetown|BRB": [
+13.098,
+-59.617
+],
+"Brienz|CHE": [
+46.75,
+8.033
+],
+"Brighton|GBR": [
+50.821,
+-0.138
+],
+"Brighton|USA": [
+42.35,
+-71.16
+],
+"Brimfield|USA": [
+42.123,
+-72.201
+],
+"Brisbane|AUS": [
+-27.468,
+153.028
+],
+"Bristol|GBR": [
+51.454,
+-2.598
+],
+"Brno|CZE": [
+49.195,
+16.608
+],
+"Brooklyn|USA": [
+40.651,
+-73.95
+],
+"Brussels|BEL": [
+50.847,
+4.352
+],
+"Bucharest|ROU": [
+44.413,
+26.098
+],
+"Budapest|HUN": [
+47.498,
+19.041
+],
+"Buenos Aires|ARG": [
+-37.0,
+-60.0
+],
+"Burbank|USA": [
+34.18,
+-118.328
+],
+"Burgas|BGR": [
+42.503,
+27.47
+],
+"Burnet|USA": [
+30.759,
+-98.226
+],
+"Busselton|AUS": [
+-33.648,
+115.346
+],
+"Byron Bay|AUS": [
+-28.648,
+153.618
+],
+"Cairns|AUS": [
+-16.926,
+145.775
+],
+"Cairo|EGY": [
+30.044,
+31.236
+],
+"Calabogie|CAN": [
+45.305,
+-76.717
+],
+"Calella|ESP": [
+41.617,
+2.664
+],
+"Calgary|CAN": [
+51.047,
+-114.062
+],
+"California|USA": [
+37.0,
+-120.0
+],
+"Camboriú|BRA": [
+-27.025,
+-48.654
+],
+"Cambridge|GBR": [
+52.208,
+0.122
+],
+"Cambridge|USA": [
+42.375,
+-71.106
+],
+"Campbeltown|GBR": [
+55.423,
+-5.606
+],
+"Campeche|MEX": [
+19.0,
+-90.4
+],
+"Canberra|AUS": [
+-35.293,
+149.127
+],
+"Cancun|MEX": [
+21.067,
+-86.917
+],
+"Canet-en-Roussillon|FRA": [
+42.706,
+3.007
+],
+"Cannes|FRA": [
+43.553,
+7.021
+],
+"Cap Estate|LCA": [
+14.099,
+-60.943
+],
+"Cape Canaveral|USA": [
+28.456,
+-80.528
+],
+"Cape Town|ZAF": [
+-33.925,
+18.424
+],
+"Capira|PAN": [
+8.833,
+-80.0
+],
+"Carcans|FRA": [
+45.079,
+-1.044
+],
+"Carcassonne|FRA": [
+43.216,
+2.351
+],
+"Cardiff|GBR": [
+51.482,
+-3.179
+],
+"Carlow|IRL": [
+52.667,
+-6.833
+],
+"Cartagena|COL": [
+10.424,
+-75.525
+],
+"Cascais|PRT": [
+38.697,
+-9.421
+],
+"Castellón de la Plana|ESP": [
+39.986,
+-0.037
+],
+"Cat Spring|USA": [
+29.846,
+-96.326
+],
+"Cattolica|ITA": [
+43.958,
+12.739
+],
+"Cavite|PHL": [
+14.267,
+120.867
+],
+"Cebu City|PHL": [
+10.293,
+123.902
+],
+"Cedar City|USA": [
+37.682,
+-113.074
+],
+"Cedar Rapids|USA": [
+41.983,
+-91.669
+],
+"Central California - TBD|USA": null,
+"Central California|USA": [
+37.166,
+-119.449
+],
+"Cervia|ITA": [
+44.25,
+12.367
+],
+"Cesenatico|ITA": [
+44.201,
+12.401
+],
+"Chalon-sur-Saône|FRA": [
+46.781,
+4.854
+],
+"Chamonix|FRA": [
+45.922,
+6.869
+],
+"Champagny-en-Vanoise|FRA": [
+45.454,
+6.692
+],
+"Changchun|CHN": [
+43.88,
+125.323
+],
+"Changshu|CHN": [
+31.647,
+120.734
+],
+"Charlotte Amalie|VIR": [
+18.35,
+-64.95
+],
+"Chattanooga|USA": [
+35.046,
+-85.3
+],
+"Cheltenham|GBR": [
+51.897,
+-2.078
+],
+"Chengdu|CHN": [
+30.66,
+104.063
+],
+"Chennai|IND": [
+13.082,
+80.275
+],
+"Cheongsong|KOR": [
+36.433,
+129.06
+],
+"Chiba|JPN": [
+35.604,
+140.123
+],
+"Chicago|USA": [
+41.882,
+-87.628
+],
+"Chichester|GBR": [
+50.837,
+-0.779
+],
+"Chichibu|JPN": [
+35.96,
+138.933
+],
+"Chongming|CHN": [
+31.628,
+121.39
+],
+"Christchurch|NZL": [
+-43.531,
+172.636
+],
+"Château-d'Oex|CHE": [
+46.467,
+7.117
+],
+"Châtel|FRA": [
+46.267,
+6.841
+],
+"Clarington|CAN": [
+43.935,
+-78.608
+],
+"Cochrane|CAN": [
+51.189,
+-114.467
+],
+"Coeur d'Alene|USA": [
+47.693,
+-116.78
+],
+"Cogne|ITA": [
+45.609,
+7.356
+],
+"College Corner|USA": [
+39.568,
+-84.812
+],
+"Collingwood|CAN": [
+44.5,
+-80.217
+],
+"Cologne|DEU": [
+50.942,
+6.958
+],
+"Colombo|LKA": [
+6.927,
+79.861
+],
+"Colorado Springs|USA": [
+38.863,
+-104.792
+],
+"Columbus|USA": [
+39.962,
+-83.001
+],
+"Combloux|FRA": [
+45.896,
+6.641
+],
+"Commezzadura|ITA": [
+46.317,
+10.833
+],
+"Como|ITA": [
+45.81,
+9.086
+],
+"Compatsch|ITA": [
+46.542,
+11.617
+],
+"Concord|USA": [
+35.404,
+-80.601
+],
+"Coniston|GBR": [
+54.368,
+-3.073
+],
+"Conyers|USA": [
+33.666,
+-84.007
+],
+"Coonabarabran|AUS": [
+-31.265,
+149.268
+],
+"Cooriemungle|AUS": [
+-38.541,
+143.079
+],
+"Copenhagen|DNK": [
+55.676,
+12.569
+],
+"Corfu|GRC": [
+39.6,
+19.87
+],
+"Cork|IRL": [
+51.9,
+-8.473
+],
+"Cosby|GBR": [
+52.552,
+-1.193
+],
+"Costa Mesa|USA": [
+33.67,
+-117.91
+],
+"Costa Navarino|GRC": null,
+"Coudersport|USA": [
+41.774,
+-78.019
+],
+"Cozumel|MEX": [
+20.417,
+-86.917
+],
+"Cupar|GBR": [
+56.319,
+-3.012
+],
+"Curitiba|BRA": [
+-25.43,
+-49.272
+],
+"Czechia|CZE": [
+50.0,
+15.0
+],
+"Córdoba|ARG": [
+-31.417,
+-64.183
+],
+"Da Nang|VNM": [
+16.069,
+108.21
+],
+"Daisen|JPN": [
+39.453,
+140.475
+],
+"Dakhla|MAR": [
+23.717,
+-15.95
+],
+"Dallas|USA": [
+32.779,
+-96.809
+],
+"Dana Point|USA": [
+33.467,
+-117.698
+],
+"Dauphin|CAN": [
+51.151,
+-100.052
+],
+"Davao City|PHL": [
+7.066,
+125.609
+],
+"Davos|CHE": [
+46.809,
+9.84
+],
+"Daytona Beach|USA": [
+29.211,
+-81.023
+],
+"Denpasar|IDN": [
+-8.672,
+115.234
+],
+"Denver|USA": [
+39.739,
+-104.985
+],
+"Derby|AUS": [
+-41.15,
+147.8
+],
+"Derby|GBR": [
+52.922,
+-1.477
+],
+"Desaru|MYS": [
+1.54,
+104.268
+],
+"Detling|GBR": [
+51.296,
+0.571
+],
+"Detroit|USA": [
+42.332,
+-83.047
+],
+"Deventer|NLD": [
+52.25,
+6.167
+],
+"Devine|USA": [
+29.144,
+-98.906
+],
+"Disentis|CHE": [
+46.7,
+8.85
+],
+"Dobbiaco|ITA": [
+46.735,
+12.224
+],
+"Doha|QAT": [
+25.286,
+51.529
+],
+"Dorchester|GBR": [
+50.711,
+-2.44
+],
+"Dornoch|GBR": [
+57.88,
+-4.03
+],
+"Dortmund|DEU": [
+51.514,
+7.465
+],
+"Douglas|USA": [
+31.345,
+-109.541
+],
+"Dronninglund|DNK": [
+57.16,
+10.289
+],
+"Dubai|ARE": [
+25.264,
+55.312
+],
+"Dublin|IRL": [
+53.35,
+-6.26
+],
+"Dufftown|GBR": [
+57.443,
+-3.127
+],
+"Duisburg|DEU": [
+51.432,
+6.761
+],
+"Duluth|USA": [
+46.784,
+-92.105
+],
+"Durban|ZAF": [
+-29.858,
+31.025
+],
+"Durrës|ALB": [
+41.313,
+19.446
+],
+"Düsseldorf|DEU": [
+51.226,
+6.777
+],
+"EKU-Platz|DEU": null,
+"East Lansing|USA": [
+42.735,
+-84.481
+],
+"Eastbourne|GBR": [
+50.766,
+0.286
+],
+"Easton|USA": [
+40.688,
+-75.216
+],
+"Eastsound|USA": [
+48.697,
+-122.904
+],
+"Edinburgh|GBR": [
+55.953,
+-3.189
+],
+"Edmonton|CAN": [
+53.533,
+-113.5
+],
+"Eidfjord|NOR": [
+60.497,
+7.141
+],
+"Eilat|ISR": [
+29.55,
+34.95
+],
+"Eindhoven|NLD": [
+51.434,
+5.484
+],
+"El Gouna|EGY": [
+27.385,
+33.679
+],
+"Elk Grove|USA": [
+38.438,
+-121.382
+],
+"Elsinore|DNK": [
+56.036,
+12.611
+],
+"Elvas|PRT": [
+38.88,
+-7.163
+],
+"Ely|USA": [
+39.253,
+-114.877
+],
+"Embrun|FRA": [
+44.565,
+6.495
+],
+"Empuriabrava|ESP": [
+42.25,
+3.117
+],
+"Encamp|AND": [
+42.536,
+1.583
+],
+"Encarnación|PRY": [
+-27.333,
+-55.867
+],
+"Erkner|DEU": [
+52.43,
+13.751
+],
+"Essen|DEU": [
+51.451,
+7.013
+],
+"Esztergom|HUN": [
+47.786,
+18.74
+],
+"Europe to Kazakhstan|GBR": null,
+"Faak am See|AUT": [
+46.568,
+13.91
+],
+"Fairbanks|USA": [
+64.844,
+-147.723
+],
+"Fairburn|USA": [
+33.562,
+-84.581
+],
+"Falls Creek|AUS": [
+-36.983,
+147.267
+],
+"Faro|PRT": [
+37.016,
+-7.935
+],
+"Fayetteville|USA": [
+35.067,
+-78.918
+],
+"Federal Way|USA": [
+47.315,
+-122.34
+],
+"Ferrara|ITA": [
+44.839,
+11.617
+],
+"Fethiye|TUR": [
+38.625,
+38.136
+],
+"Fieberbrunn|AUT": [
+47.466,
+12.55
+],
+"Flagstaff|USA": [
+35.199,
+-111.631
+],
+"Florianopolis|BRA": [
+-27.593,
+-48.553
+],
+"Florianópolis|BRA": [
+-27.593,
+-48.553
+],
+"Folkestone|GBR": [
+51.079,
+1.179
+],
+"Forbes|AUS": [
+-33.367,
+148.0
+],
+"Forest Row|GBR": [
+51.098,
+0.033
+],
+"Fort Davis|USA": [
+30.578,
+-103.892
+],
+"Fort Erie|CAN": [
+42.893,
+-78.924
+],
+"Fort Lauderdale|USA": [
+26.136,
+-80.142
+],
+"Fort-de-France|FRA": [
+14.6,
+-61.067
+],
+"Fortaleza|BRA": [
+-3.728,
+-38.528
+],
+"Fountain Hills|USA": [
+33.605,
+-111.729
+],
+"Frankenmuth|USA": [
+43.332,
+-83.738
+],
+"Frankfurt|DEU": [
+50.111,
+8.682
+],
+"Franschhoek|ZAF": [
+-33.917,
+19.133
+],
+"Frauenfeld|CHE": [
+47.556,
+8.896
+],
+"Freiburg im Breisgau|DEU": [
+47.995,
+7.85
+],
+"Freiburg|DEU": [
+47.995,
+7.85
+],
+"Fremantle|AUS": [
+-32.054,
+115.748
+],
+"Fribourg|CHE": [
+46.8,
+7.15
+],
+"Friedrichshafen|DEU": [
+47.654,
+9.479
+],
+"Froidchapelle|BEL": [
+50.15,
+4.328
+],
+"Fréjus|FRA": [
+43.433,
+6.736
+],
+"Fukuoka|JPN": [
+33.59,
+130.402
+],
+"Fukushima|JPN": [
+37.761,
+140.475
+],
+"Funchal|PRT": [
+32.65,
+-16.917
+],
+"Furnace Creek|USA": [
+36.458,
+-116.871
+],
+"Gaia Terra ecovillage|ITA": null,
+"Gainesville|USA": [
+34.304,
+-83.834
+],
+"Galle|LKA": [
+6.033,
+80.216
+],
+"Galveston Island|USA": [
+29.222,
+-94.909
+],
+"Galveston|USA": [
+40.578,
+-86.191
+],
+"Gan HaShlosha|ISR": [
+32.504,
+35.447
+],
+"Gatehouse of Fleet|GBR": [
+54.883,
+-4.183
+],
+"Gatineau|CAN": [
+45.483,
+-75.65
+],
+"Gdańsk|POL": [
+54.348,
+18.654
+],
+"Gdynia|POL": [
+54.517,
+18.54
+],
+"Geelong|AUS": [
+-38.15,
+144.35
+],
+"Geldern|DEU": [
+51.52,
+6.332
+],
+"General Luna|PHL": [
+13.688,
+122.171
+],
+"Geneva|CHE": [
+46.2,
+6.15
+],
+"Geneva|USA": [
+40.771,
+-80.321
+],
+"Gennetines|FRA": [
+46.636,
+3.409
+],
+"Gersfeld|DEU": [
+50.45,
+9.917
+],
+"Gettysburg|USA": [
+39.828,
+-77.232
+],
+"Gijón|ESP": [
+43.529,
+-5.677
+],
+"Girona|ESP": [
+41.983,
+2.817
+],
+"Glasgow|GBR": [
+55.861,
+-4.25
+],
+"Glen Innes|AUS": [
+-29.737,
+151.736
+],
+"Gleneagles|GBR": [
+56.244,
+-3.709
+],
+"Glücksburg|DEU": [
+54.834,
+9.55
+],
+"Goa|IND": [
+15.402,
+74.043
+],
+"Goirle|NLD": [
+51.52,
+5.067
+],
+"Gold Coast|AUS": [
+-28.017,
+153.4
+],
+"Gondomar|PRT": [
+41.15,
+-8.533
+],
+"Goseong|KOR": [
+38.381,
+128.47
+],
+"Gosford|AUS": [
+-33.423,
+151.341
+],
+"Gothenburg|SWE": [
+57.708,
+11.967
+],
+"Granada|NIC": [
+11.93,
+-85.954
+],
+"Granbury|USA": [
+32.442,
+-97.781
+],
+"Grand Canyon Village|USA": [
+36.053,
+-112.139
+],
+"Grantham|GBR": [
+52.918,
+-0.638
+],
+"Graz|AUT": [
+47.071,
+15.439
+],
+"Great Falls|USA": [
+47.504,
+-111.286
+],
+"Greece|GRC": [
+38.5,
+23.0
+],
+"Greenville|USA": [
+34.844,
+-82.386
+],
+"Grindelwald|CHE": [
+46.626,
+8.033
+],
+"Groenlo|NLD": [
+52.05,
+6.617
+],
+"Gruissan|FRA": [
+43.107,
+3.088
+],
+"Grunwald|POL": [
+53.486,
+20.092
+],
+"Gröbming|AUT": [
+47.446,
+13.901
+],
+"Gsies|ITA": [
+46.812,
+12.229
+],
+"Guadalajara|ESP": [
+40.633,
+-3.167
+],
+"Guadalajara|MEX": [
+20.676,
+-103.342
+],
+"Gudauri|GEO": [
+42.476,
+44.479
+],
+"Guimarães|PRT": [
+41.445,
+-8.291
+],
+"Gunsan|KOR": [
+35.979,
+126.711
+],
+"Gyöngyös|HUN": [
+47.783,
+19.933
+],
+"Haikou|CHN": [
+20.02,
+110.32
+],
+"Haines City|USA": [
+28.112,
+-81.629
+],
+"Haleiwa|USA": [
+21.59,
+-158.114
+],
+"Halmstad|SWE": [
+56.674,
+12.857
+],
+"Hamburg|DEU": [
+53.55,
+10.0
+],
+"Hamilton|NZL": [
+-37.783,
+175.283
+],
+"Hamm|DEU": [
+51.681,
+7.819
+],
+"Hangzhou|CHN": [
+30.25,
+120.168
+],
+"Hannover|DEU": [
+52.374,
+9.739
+],
+"Hanoi|VNM": [
+21.024,
+105.841
+],
+"Harrogate|GBR": [
+53.992,
+-1.538
+],
+"Haskovo|BGR": [
+41.935,
+25.556
+],
+"Hay-on-Wye|GBR": [
+52.076,
+-3.131
+],
+"Hayward|USA": [
+37.669,
+-122.081
+],
+"Hechtel-Eksel|BEL": [
+51.141,
+5.376
+],
+"Heerlen|NLD": [
+50.883,
+5.983
+],
+"Heidelberg|DEU": [
+49.409,
+8.695
+],
+"Helsinki|FIN": [
+60.171,
+24.938
+],
+"Henderson|USA": [
+36.032,
+-114.981
+],
+"Hengqin|CHN": [
+22.12,
+113.51
+],
+"Henley-on-Thames|GBR": [
+51.536,
+-0.903
+],
+"Hermannsburg|DEU": [
+52.832,
+10.09
+],
+"Herning|DNK": [
+56.136,
+8.977
+],
+"Herräng|SWE": [
+60.137,
+18.629
+],
+"Hervey Bay|AUS": [
+-25.285,
+152.873
+],
+"Herzberg|DEU": [
+51.683,
+13.233
+],
+"Hickstead|GBR": [
+50.968,
+-0.195
+],
+"Himalaya|IND": [
+29.0,
+84.0
+],
+"Hirosaki|JPN": [
+40.603,
+140.464
+],
+"Hlinsko|CZE": [
+49.762,
+15.908
+],
+"Hohenems|AUT": [
+47.367,
+9.667
+],
+"Hoi An|VNM": [
+15.878,
+108.333
+],
+"Hokuto|JPN": [
+35.776,
+138.424
+],
+"Hong Kong|HKG": [
+22.278,
+114.159
+],
+"Honolulu|USA": [
+21.305,
+-157.857
+],
+"Hoorn|NLD": [
+52.653,
+5.073
+],
+"Horsens|DNK": [
+55.862,
+9.852
+],
+"Houston|USA": [
+29.763,
+-95.383
+],
+"Howick|ZAF": [
+-29.486,
+30.231
+],
+"Hradec Králové|CZE": [
+50.209,
+15.832
+],
+"Huaraz|PER": [
+-9.533,
+-77.533
+],
+"Hugo|USA": [
+34.009,
+-95.515
+],
+"Hull|GBR": [
+53.744,
+-0.333
+],
+"Huntingdon|GBR": [
+52.336,
+-0.172
+],
+"Huntington Beach|USA": [
+33.693,
+-118.0
+],
+"Huntsville|CAN": [
+45.333,
+-79.217
+],
+"Huntsville|USA": [
+34.714,
+-86.586
+],
+"Hurricane|USA": [
+37.174,
+-113.326
+],
+"Hvar|HRV": [
+43.171,
+16.442
+],
+"Hyderabad|IND": [
+17.362,
+78.475
+],
+"Három Kincs Völgye|HUN": null,
+"Hội An|VNM": [
+15.878,
+108.333
+],
+"Ibiza|ESP": [
+38.909,
+1.433
+],
+"Igualada|ESP": [
+41.581,
+1.621
+],
+"Ilha do Guajiru|BRA": [
+-2.886,
+-39.898
+],
+"Incheon|KOR": [
+37.464,
+126.649
+],
+"Inis Oírr|IRL": [
+53.058,
+-9.527
+],
+"Innsbruck|AUT": [
+47.268,
+11.393
+],
+"Interlaken|CHE": [
+46.687,
+7.865
+],
+"Ipswich|AUS": [
+-27.617,
+152.767
+],
+"Ischgl|AUT": [
+47.013,
+10.288
+],
+"Istanbul|TUR": [
+41.01,
+28.96
+],
+"Itaúnas|BRA": [
+-18.535,
+-39.732
+],
+"Jablines|FRA": [
+48.918,
+2.763
+],
+"Jacksonville|USA": [
+30.317,
+-81.65
+],
+"Jaipur|IND": [
+26.915,
+75.82
+],
+"Jasper|CAN": [
+52.873,
+-118.082
+],
+"Jeddah|SAU": [
+21.529,
+39.161
+],
+"Jelgava|LVA": [
+56.652,
+23.724
+],
+"Jerez de la Frontera|ESP": [
+36.7,
+-6.117
+],
+"Jesolo|ITA": [
+45.533,
+12.645
+],
+"Johannesburg|ZAF": [
+-26.204,
+28.042
+],
+"Jokkmokk|SWE": [
+66.617,
+19.833
+],
+"Jones Beach|USA": [
+40.594,
+-73.503
+],
+"Jämijärvi|FIN": [
+61.817,
+22.692
+],
+"Jönköping|SWE": [
+57.783,
+14.167
+],
+"Kadina|AUS": [
+-33.962,
+137.715
+],
+"Kailua-Kona|USA": [
+19.65,
+-155.994
+],
+"Kalmar|SWE": [
+56.664,
+16.366
+],
+"Kaltenberg|DEU": [
+48.127,
+10.995
+],
+"Kami|JPN": [
+35.632,
+134.629
+],
+"Kanchanaburi|THA": [
+14.69,
+99.024
+],
+"Kangerlussuaq|GRL": [
+67.009,
+-50.689
+],
+"Kansas City|USA": [
+39.05,
+-94.583
+],
+"Kaohsiung|TWN": [
+22.615,
+120.297
+],
+"Kaprun|AUT": [
+47.273,
+12.759
+],
+"Karlsruhe|DEU": [
+49.017,
+8.4
+],
+"Kathmandu|NPL": [
+27.71,
+85.32
+],
+"Katowice|POL": [
+50.25,
+19.0
+],
+"Kaustinen|FIN": [
+63.549,
+23.69
+],
+"Kendal|GBR": [
+54.326,
+-2.745
+],
+"Kenting|TWN": [
+21.98,
+120.797
+],
+"Keqiao|CHN": [
+30.075,
+120.488
+],
+"Keswick|GBR": [
+54.601,
+-3.138
+],
+"Ketchum|USA": [
+43.667,
+-114.367
+],
+"Key West|USA": [
+24.56,
+-81.784
+],
+"Killarney|IRL": [
+52.059,
+-9.507
+],
+"Killington|USA": [
+43.665,
+-72.793
+],
+"Kingston|CAN": [
+44.231,
+-76.481
+],
+"Kingston|JAM": [
+17.971,
+-76.793
+],
+"Kinnitty|IRL": [
+53.1,
+-7.717
+],
+"Kiruna|SWE": [
+67.849,
+20.303
+],
+"Klagenfurt|AUT": [
+46.617,
+14.3
+],
+"Knokke-Heist|BEL": [
+51.341,
+3.287
+],
+"Kobe|JPN": [
+34.69,
+135.195
+],
+"Koblenz|DEU": [
+50.36,
+7.598
+],
+"Kochi|IND": [
+9.967,
+76.283
+],
+"Kohala Coast|USA": null,
+"Kolkata|IND": [
+22.567,
+88.37
+],
+"Komárno|SVK": [
+47.763,
+18.128
+],
+"Konayev|KAZ": [
+43.883,
+77.083
+],
+"Kontiolahti|FIN": [
+62.767,
+29.85
+],
+"Koper|SVN": [
+45.548,
+13.731
+],
+"Kota Kinabalu|MYS": [
+5.975,
+116.073
+],
+"Kozhikode|IND": [
+11.25,
+75.77
+],
+"Krabi|THA": [
+8.058,
+98.917
+],
+"Kraichgau|DEU": [
+49.117,
+8.717
+],
+"Kraków|POL": [
+50.061,
+19.937
+],
+"Kranevo|BGR": [
+43.342,
+28.054
+],
+"Kremnica|SVK": [
+48.704,
+18.918
+],
+"Kuala Lumpur|MYS": [
+3.148,
+101.695
+],
+"Kufstein|AUT": [
+47.583,
+12.167
+],
+"Kulmbach|DEU": [
+50.108,
+11.456
+],
+"Kuwait City|KWT": [
+29.375,
+47.98
+],
+"Kvilda|CZE": [
+49.019,
+13.58
+],
+"Kyiv|UKR": [
+50.45,
+30.524
+],
+"Kyoto|JPN": [
+35.012,
+135.768
+],
+"Kõrvemaa|EST": [
+59.2,
+25.533
+],
+"La Bresse|FRA": [
+48.006,
+6.876
+],
+"La Féclaz|FRA": [
+45.645,
+5.983
+],
+"La Libertad|SLV": [
+13.674,
+-89.289
+],
+"La Massana|AND": [
+42.544,
+1.516
+],
+"La Mure|FRA": [
+44.903,
+5.787
+],
+"La Nucia|ESP": [
+38.617,
+-0.123
+],
+"La Nucía|ESP": [
+38.617,
+-0.123
+],
+"La Quinta|USA": [
+33.675,
+-116.297
+],
+"La Thuile|ITA": [
+45.716,
+6.95
+],
+"La Ventana|MEX": [
+17.155,
+-92.374
+],
+"Laax|CHE": [
+46.8,
+9.25
+],
+"Lacanau|FRA": [
+44.979,
+-1.079
+],
+"Laconia|USA": [
+43.528,
+-71.47
+],
+"Lago Ranco|CHL": [
+-42.781,
+-72.646
+],
+"Lahaina|USA": [
+20.886,
+-156.675
+],
+"Lahti|FIN": [
+60.98,
+25.655
+],
+"Lake Elsinore|USA": [
+33.681,
+-117.345
+],
+"Lake Geneva|USA": [
+42.593,
+-88.434
+],
+"Lake George|USA": [
+43.426,
+-73.712
+],
+"Lake Havasu City|USA": [
+34.49,
+-114.309
+],
+"Lake Louise|CAN": [
+51.425,
+-116.181
+],
+"Lake Placid|USA": [
+44.286,
+-73.985
+],
+"Lakeland|USA": [
+28.041,
+-81.959
+],
+"Lalitpur|NPL": [
+27.683,
+85.333
+],
+"Lancaster|USA": [
+34.687,
+-118.154
+],
+"Land's End|GBR": [
+50.068,
+-5.715
+],
+"Lander|USA": [
+42.833,
+-108.733
+],
+"Landesbergen|DEU": [
+52.567,
+9.133
+],
+"Langfang|CHN": [
+39.52,
+116.701
+],
+"Langkawi|MYS": [
+6.35,
+99.8
+],
+"Lanzarote|ESP": [
+29.035,
+-13.635
+],
+"Laoag|PHL": [
+18.198,
+120.594
+],
+"Lapu-Lapu City|PHL": [
+10.313,
+123.949
+],
+"Las Palmas de Gran Canaria|ESP": [
+28.127,
+-15.431
+],
+"Las Vegas|USA": [
+36.167,
+-115.149
+],
+"Launceston|AUS": [
+-41.438,
+147.139
+],
+"Lausanne|CHE": [
+46.533,
+6.633
+],
+"Lawrenceburg|USA": [
+39.096,
+-84.858
+],
+"Le Barcarès|FRA": [
+42.788,
+3.036
+],
+"Le Bourget|FRA": [
+48.934,
+2.424
+],
+"Le Mans|FRA": [
+48.004,
+0.197
+],
+"Lebanon|USA": [
+43.642,
+-72.252
+],
+"Ledbury|GBR": [
+52.034,
+-2.424
+],
+"Leeds|GBR": [
+53.797,
+-1.544
+],
+"Leicester|GBR": [
+52.636,
+-1.133
+],
+"Leipzig|DEU": [
+51.341,
+12.375
+],
+"Leiria|PRT": [
+39.743,
+-8.807
+],
+"Leisnig|DEU": [
+51.16,
+12.927
+],
+"Lenzerheide|CHE": [
+46.729,
+9.557
+],
+"Leogang|AUT": [
+47.417,
+12.75
+],
+"Leonberg|DEU": [
+48.801,
+9.013
+],
+"Leon|MEX": [
+21.12,
+-101.681
+],
+"Lerwick|GBR": [
+60.154,
+-1.149
+],
+"Les Angles|FRA": [
+42.578,
+2.074
+],
+"Les Arcs|FRA": [
+43.463,
+6.479
+],
+"Les Gets|FRA": [
+46.16,
+6.67
+],
+"Les Rousses|FRA": [
+46.486,
+6.062
+],
+"Les Sables d'Olonne|FRA": [
+46.496,
+-1.785
+],
+"Leucate|FRA": [
+42.909,
+3.029
+],
+"Leutasch|AUT": [
+47.367,
+11.15
+],
+"Leuven|BEL": [
+50.877,
+4.704
+],
+"Lexington|USA": [
+38.05,
+-84.459
+],
+"Liberec|CZE": [
+50.767,
+15.05
+],
+"Lido di Jesolo|ITA": [
+45.502,
+12.633
+],
+"Liepāja|LVA": [
+56.508,
+21.011
+],
+"Lillehammer|NOR": [
+61.115,
+10.467
+],
+"Lille|FRA": [
+50.632,
+3.058
+],
+"Limassol|CYP": [
+34.675,
+33.044
+],
+"Lima|PER": [
+-12.06,
+-77.037
+],
+"Limburg an der Lahn|DEU": [
+50.383,
+8.067
+],
+"Limerick|IRL": [
+52.665,
+-8.624
+],
+"Linz|AUT": [
+48.306,
+14.286
+],
+"Lisbon|PRT": [
+38.708,
+-9.139
+],
+"Lisse|NLD": [
+52.26,
+4.561
+],
+"Listowel|IRL": [
+52.447,
+-9.486
+],
+"Liverpool|GBR": [
+53.407,
+-2.992
+],
+"Livigno|ITA": [
+46.538,
+10.136
+],
+"Ljubljana|SVN": [
+46.051,
+14.506
+],
+"Llangollen|GBR": [
+52.97,
+-3.17
+],
+"Lochranza|GBR": [
+55.705,
+-5.295
+],
+"Loen|NOR": [
+61.871,
+6.851
+],
+"Lofsdalen|SWE": [
+62.115,
+13.275
+],
+"London|GBR": [
+51.507,
+-0.128
+],
+"Lorient|FRA": [
+47.746,
+-3.366
+],
+"Lorne|AUS": [
+-38.533,
+143.967
+],
+"Los Angeles|USA": [
+34.052,
+-118.244
+],
+"Los Cabos|MEX": [
+23.267,
+-109.767
+],
+"Loudenvielle|FRA": [
+42.796,
+0.411
+],
+"Louisville|USA": [
+38.256,
+-85.751
+],
+"Loupiac|FRA": [
+44.628,
+-0.298
+],
+"Lowlands|TTO": [
+11.149,
+-60.781
+],
+"Lublin|POL": [
+51.25,
+22.567
+],
+"Lucca|ITA": [
+43.85,
+10.517
+],
+"Lucena del Cid|ESP": [
+40.137,
+-0.281
+],
+"Ludvika|SWE": [
+60.12,
+15.171
+],
+"Lugo|ESP": [
+43.012,
+-7.557
+],
+"Luqa|MLT": [
+35.86,
+14.489
+],
+"Luxembourg City|LUX": [
+49.611,
+6.13
+],
+"Lynchburg|USA": [
+37.404,
+-79.17
+],
+"Lyon|FRA": [
+45.767,
+4.835
+],
+"Långasjö|SWE": [
+56.579,
+15.448
+],
+"Maafushi|MDV": [
+1.792,
+73.334
+],
+"Maastricht|NLD": [
+50.867,
+5.683
+],
+"Macungie|USA": [
+40.514,
+-75.552
+],
+"Madison|USA": [
+43.075,
+-89.384
+],
+"Madrid|ESP": [
+40.417,
+-3.703
+],
+"Magong|TWN": [
+23.565,
+119.586
+],
+"Malbork|POL": [
+54.028,
+19.044
+],
+"Mallorca|ESP": [
+39.617,
+2.983
+],
+"Malmö|SWE": [
+55.583,
+13.0
+],
+"Maloja|CHE": [
+46.401,
+9.696
+],
+"Malvern|GBR": [
+52.108,
+-2.325
+],
+"Mammoth Lakes|USA": [
+37.649,
+-118.972
+],
+"Manali|IND": [
+32.245,
+77.188
+],
+"Manama|BHR": [
+26.217,
+50.583
+],
+"Manchester|GBR": [
+53.479,
+-2.245
+],
+"Manila|PHL": [
+14.596,
+120.977
+],
+"Manitou Springs|USA": [
+38.857,
+-104.91
+],
+"Mannheim|DEU": [
+49.488,
+8.466
+],
+"Manta|ECU": [
+-0.95,
+-80.716
+],
+"Mantorp|SWE": [
+58.354,
+15.285
+],
+"Mantua|ITA": [
+45.156,
+10.791
+],
+"Marathon|GRC": [
+38.153,
+23.962
+],
+"Marbella|ESP": [
+36.511,
+-4.883
+],
+"Margaret River|AUS": [
+-33.955,
+115.075
+],
+"Mariehamn|FIN": [
+60.099,
+19.944
+],
+"Market Bosworth|GBR": [
+52.624,
+-1.402
+],
+"Marquette|USA": [
+43.039,
+-87.933
+],
+"Marrakech|MAR": [
+31.629,
+-7.981
+],
+"Marseille|FRA": [
+43.297,
+5.376
+],
+"Martin|SVK": [
+49.064,
+18.921
+],
+"Massanutten|USA": [
+38.393,
+-78.77
+],
+"Matsuyama|JPN": [
+33.839,
+132.766
+],
+"Maxville|CAN": [
+45.289,
+-74.855
+],
+"Mayrhofen|AUT": [
+47.167,
+11.867
+],
+"Mazara del Vallo|ITA": [
+37.652,
+12.588
+],
+"Mechelen|BEL": [
+51.028,
+4.48
+],
+"Medellin|COL": [
+6.25,
+-75.568
+],
+"Medellín|COL": [
+6.25,
+-75.568
+],
+"Melbourne|AUS": [
+-37.814,
+144.963
+],
+"Mellieħa|MLT": [
+35.95,
+14.367
+],
+"Memphis|USA": [
+35.146,
+-90.052
+],
+"Merano|ITA": [
+46.67,
+11.159
+],
+"Merida|MEX": [
+20.97,
+-89.62
+],
+"Mersin|TUR": [
+36.679,
+33.805
+],
+"Messina|ITA": [
+38.194,
+15.554
+],
+"Meteora|GRC": [
+39.712,
+21.627
+],
+"Metzokei Dragot|ISR": null,
+"Mexico City|MEX": [
+19.354,
+-99.136
+],
+"Miami Beach|USA": [
+25.814,
+-80.132
+],
+"Miami|USA": [
+25.774,
+-80.194
+],
+"Miaoli|TWN": [
+24.57,
+120.82
+],
+"Midway|USA": [
+28.207,
+-177.35
+],
+"Milan|ITA": [
+45.467,
+9.19
+],
+"Mill Spring|USA": [
+37.063,
+-90.681
+],
+"Millau|FRA": [
+44.098,
+3.078
+],
+"Milwaukee|USA": [
+43.05,
+-87.95
+],
+"Minamisōma|JPN": [
+37.642,
+140.957
+],
+"Minneapolis|USA": [
+44.982,
+-93.269
+],
+"Misano Adriatico|ITA": [
+43.967,
+12.7
+],
+"Miyakojima|JPN": [
+24.79,
+125.295
+],
+"Moab|USA": [
+38.572,
+-109.55
+],
+"Moena|ITA": [
+46.377,
+11.659
+],
+"Mogán|ESP": [
+27.867,
+-15.717
+],
+"Molkom|SWE": [
+59.602,
+13.724
+],
+"Mondorf-les-Bains|LUX": [
+49.507,
+6.281
+],
+"Mongolia|MNG": [
+46.0,
+105.0
+],
+"Mons|BEL": [
+50.455,
+3.953
+],
+"Mont-Tremblant|CAN": [
+46.117,
+-74.6
+],
+"Monte Carlo|MCO": [
+43.739,
+7.425
+],
+"Monte Vista|USA": [
+37.577,
+-106.146
+],
+"Monterey|USA": [
+42.179,
+-73.213
+],
+"Monterrey|MEX": [
+25.684,
+-100.318
+],
+"Montpellier|FRA": [
+43.611,
+3.877
+],
+"Montreal|CAN": [
+45.503,
+-73.587
+],
+"Montréal|CAN": [
+45.503,
+-73.587
+],
+"Mooloolaba|AUS": [
+-26.682,
+153.118
+],
+"Mora|SWE": [
+61.017,
+14.533
+],
+"Mora|USA": [
+46.85,
+-121.75
+],
+"Morocco|MAR": [
+32.0,
+-6.0
+],
+"Morzine|FRA": [
+46.18,
+6.709
+],
+"Mossel Bay|ZAF": [
+-34.183,
+22.133
+],
+"Mount Vernon|USA": [
+38.708,
+-77.086
+],
+"Muncie|USA": [
+40.193,
+-85.388
+],
+"Munich|DEU": [
+48.138,
+11.575
+],
+"Muscat|OMN": [
+23.614,
+58.592
+],
+"Mykonos|GRC": [
+37.446,
+25.329
+],
+"Myrtle Beach|USA": [
+33.71,
+-78.884
+],
+"Málaga|ESP": [
+36.717,
+-4.417
+],
+"Mörbisch am See|AUT": [
+47.753,
+16.668
+],
+"Nagasaki|JPN": [
+32.75,
+129.88
+],
+"Nagoya|JPN": [
+35.181,
+136.906
+],
+"Nairobi|KEN": [
+-1.286,
+36.817
+],
+"Naivasha|KEN": [
+-0.717,
+36.433
+],
+"Namur|BEL": [
+50.464,
+4.862
+],
+"Nannup|AUS": [
+-33.982,
+115.765
+],
+"Nantes|FRA": [
+47.217,
+-1.554
+],
+"Nantucket|USA": [
+41.277,
+-70.091
+],
+"Napier|NZL": [
+-39.49,
+176.918
+],
+"Naples|ITA": [
+40.836,
+14.249
+],
+"Naples|USA": [
+26.153,
+-81.799
+],
+"Napoli|ITA": [
+40.836,
+14.249
+],
+"Nashville|USA": [
+36.162,
+-86.774
+],
+"Near Lisbon|PRT": null,
+"Nelson|NZL": [
+-41.293,
+173.238
+],
+"Neustift im Stubaital|AUT": [
+47.11,
+11.306
+],
+"New Delhi|IND": [
+28.614,
+77.209
+],
+"New Hampton|USA": [
+43.06,
+-92.315
+],
+"New Orleans|USA": [
+29.976,
+-90.078
+],
+"New York|USA": [
+43.0,
+-75.0
+],
+"Newark-on-Trent|GBR": [
+53.077,
+-0.81
+],
+"Newberry|USA": [
+34.278,
+-81.617
+],
+"Newcastle|AUS": [
+-32.917,
+151.75
+],
+"Newport|USA": [
+39.089,
+-84.49
+],
+"Nice|FRA": [
+43.702,
+7.268
+],
+"Niedereschach|DEU": [
+48.132,
+8.527
+],
+"Nijmegen|NLD": [
+51.847,
+5.862
+],
+"Noida|IND": [
+28.57,
+77.32
+],
+"Noosa Heads|AUS": [
+-26.398,
+153.093
+],
+"Noosa|AUS": [
+-26.389,
+153.035
+],
+"Nové Město na Moravě|CZE": [
+49.561,
+16.074
+],
+"Nuevo Nayarit|MEX": [
+20.702,
+-105.29
+],
+"Nuremberg|DEU": [
+49.454,
+11.078
+],
+"Námestovo|SVK": [
+49.41,
+19.48
+],
+"Nürburg|DEU": [
+50.342,
+6.952
+],
+"Oak Harbor|USA": [
+48.295,
+-122.659
+],
+"Oakham|GBR": [
+52.67,
+-0.733
+],
+"Oberammergau|DEU": [
+47.597,
+11.064
+],
+"Obergesteln|CHE": [
+46.5,
+8.317
+],
+"Obertilliach|AUT": [
+46.709,
+12.616
+],
+"Obidos|PRT": [
+39.362,
+-9.157
+],
+"Ocean City|USA": [
+39.265,
+-74.594
+],
+"Oceanside|USA": [
+33.212,
+-117.326
+],
+"Oeiras|PRT": [
+38.697,
+-9.302
+],
+"Ojós|ESP": [
+38.147,
+-1.343
+],
+"Oliveri|ITA": [
+38.123,
+15.061
+],
+"Omaha|USA": [
+41.259,
+-95.938
+],
+"Ontario|USA": [
+44.027,
+-116.969
+],
+"Oradea|ROU": [
+47.072,
+21.921
+],
+"Orem|USA": [
+40.299,
+-111.696
+],
+"Orlando|USA": [
+28.534,
+-81.387
+],
+"Orosei|ITA": [
+40.38,
+9.694
+],
+"Orta San Giulio|ITA": [
+45.8,
+8.4
+],
+"Orte|ITA": [
+42.46,
+12.386
+],
+"Osaka|JPN": [
+34.694,
+135.502
+],
+"Oshkosh|USA": [
+44.024,
+-88.561
+],
+"Oslo|NOR": [
+59.913,
+10.739
+],
+"Osnabrück|DEU": [
+52.279,
+8.043
+],
+"Ostend|BEL": [
+51.226,
+2.919
+],
+"Ostrava|CZE": [
+49.836,
+18.293
+],
+"Otepää-Elva|EST": null,
+"Otepää|EST": [
+58.057,
+26.498
+],
+"Othello|USA": [
+46.824,
+-119.167
+],
+"Ottawa|CAN": [
+45.425,
+-75.695
+],
+"Ouirgane|MAR": [
+31.176,
+-8.079
+],
+"Ouray|USA": [
+38.023,
+-107.672
+],
+"Ourique|PRT": [
+37.65,
+-8.225
+],
+"Oxford|GBR": [
+51.755,
+-1.255
+],
+"Oxford|USA": [
+39.508,
+-84.747
+],
+"Pala|USA": [
+42.117,
+-88.041
+],
+"Palm Beach|USA": [
+26.706,
+-80.036
+],
+"Palm Springs|USA": [
+33.824,
+-116.53
+],
+"Palma de Mallorca|ESP": [
+39.567,
+2.65
+],
+"Palmerton|USA": [
+40.803,
+-75.612
+],
+"Panama City Beach|USA": [
+30.177,
+-85.806
+],
+"Panama City|PAN": [
+8.971,
+-79.535
+],
+"Panglao|PHL": [
+9.579,
+123.745
+],
+"Paphos|CYP": [
+34.776,
+32.427
+],
+"Paraparaumu|NZL": [
+-40.914,
+175.006
+],
+"Paraíso|CRI": [
+9.833,
+-83.867
+],
+"Paris|FRA": [
+48.857,
+2.352
+],
+"Parma|ITA": [
+44.801,
+10.328
+],
+"Pasadena|USA": [
+34.148,
+-118.144
+],
+"Pasturo|ITA": null,
+"Pattaya|THA": [
+12.95,
+100.893
+],
+"Pauillac|FRA": [
+45.2,
+-0.749
+],
+"Pauls|ESP": [
+40.924,
+0.4
+],
+"Payette|USA": [
+44.075,
+-116.93
+],
+"Pebble Beach|USA": [
+36.566,
+-121.947
+],
+"Peguera|ESP": [
+39.539,
+2.451
+],
+"Pelt|BEL": [
+51.217,
+5.417
+],
+"Pembrokeshire|GBR": [
+51.845,
+-4.842
+],
+"Penghu|TWN": [
+23.583,
+119.583
+],
+"Peniche|PRT": [
+39.363,
+-9.389
+],
+"Penrith|AUS": [
+-33.736,
+150.684
+],
+"Perris|USA": [
+33.782,
+-117.229
+],
+"Perth|AUS": [
+-31.956,
+115.86
+],
+"Peru|PER": [
+-9.4,
+-76.0
+],
+"Peso da Régua|PRT": [
+41.163,
+-7.789
+],
+"Philadelphia|USA": [
+39.953,
+-75.164
+],
+"Phoenix|USA": [
+33.448,
+-112.074
+],
+"Phu Quoc|VNM": [
+10.229,
+103.957
+],
+"Pitlochry|GBR": [
+56.703,
+-3.733
+],
+"Pittsburgh|USA": [
+40.442,
+-80.0
+],
+"Pittsfield|USA": [
+42.45,
+-73.25
+],
+"Planica|SVN": [
+46.477,
+13.722
+],
+"Playa del Carmen|MEX": [
+20.583,
+-87.433
+],
+"Podington|GBR": [
+52.254,
+-0.623
+],
+"Pokhara|NPL": [
+28.21,
+83.985
+],
+"Pontresina|CHE": [
+46.491,
+9.896
+],
+"Poreč|HRV": [
+45.227,
+13.595
+],
+"Port Aransas|USA": [
+27.811,
+-97.072
+],
+"Port Elizabeth|ZAF": [
+-33.958,
+25.6
+],
+"Port Macquarie|AUS": [
+-31.432,
+152.918
+],
+"Portarlington|AUS": [
+-38.117,
+144.65
+],
+"Portland|USA": [
+45.515,
+-122.679
+],
+"Porto|PRT": [
+41.15,
+-8.611
+],
+"Portsmouth|GBR": [
+50.806,
+-1.087
+],
+"Portugal to Senegal|PRT": null,
+"Potsdam|DEU": [
+52.401,
+13.059
+],
+"Poços de Caldas|BRA": [
+-21.788,
+-46.561
+],
+"Prague|CZE": [
+50.087,
+14.421
+],
+"Praia do Rosa|BRA": [
+-28.13,
+-48.637
+],
+"Preá|BRA": null,
+"Pucón|CHL": [
+-39.267,
+-71.967
+],
+"Puerto Chacabuco|CHL": [
+-45.462,
+-72.814
+],
+"Puerto Varas|CHL": [
+-41.318,
+-72.983
+],
+"Pula|ITA": [
+39.009,
+9.001
+],
+"Punta Umbría|ESP": [
+37.178,
+-6.957
+],
+"Punta del Este|URY": [
+-34.956,
+-54.938
+],
+"Pāhoa|USA": [
+19.501,
+-154.953
+],
+"Quebec City|CAN": [
+46.816,
+-71.224
+],
+"Queensferry|GBR": [
+55.987,
+-3.4
+],
+"Queensland|AUS": [
+-20.0,
+143.0
+],
+"Queenstown|NZL": [
+-45.031,
+168.662
+],
+"Quepos|CRI": [
+9.457,
+-84.139
+],
+"Querétaro|MEX": [
+20.591,
+-100.391
+],
+"Québec City|CAN": [
+46.816,
+-71.224
+],
+"Raglan|NZL": [
+-37.8,
+174.871
+],
+"Ramsau am Dachstein|AUT": [
+47.421,
+13.655
+],
+"Ranka|LVA": [
+57.212,
+26.186
+],
+"Rapperswil-Jona|CHE": [
+47.229,
+8.832
+],
+"Red Deer|CAN": [
+52.268,
+-113.811
+],
+"Redding|USA": [
+41.304,
+-73.393
+],
+"Redmond|USA": [
+47.669,
+-122.124
+],
+"Reggio Emilia|ITA": [
+44.7,
+10.633
+],
+"Reims|FRA": [
+49.265,
+4.029
+],
+"Remich|LUX": [
+49.544,
+6.367
+],
+"Rena|NOR": null,
+"Reno|USA": [
+39.526,
+-119.812
+],
+"Reykjavík|ISL": [
+64.147,
+-21.935
+],
+"Richland|USA": [
+46.28,
+-119.275
+],
+"Richmond|CAN": [
+45.666,
+-72.147
+],
+"Riesa|DEU": [
+51.308,
+13.294
+],
+"Riga|LVA": [
+56.947,
+24.107
+],
+"Rimini|ITA": [
+44.059,
+12.568
+],
+"Rio de Janeiro|BRA": [
+-22.911,
+-43.206
+],
+"Rionegro|COL": [
+7.264,
+-73.149
+],
+"Riva del Garda|ITA": [
+45.883,
+10.85
+],
+"Riyadh|SAU": [
+23.0,
+45.5
+],
+"Roatán|HND": [
+16.383,
+-86.418
+],
+"Rockford|USA": [
+43.053,
+-92.949
+],
+"Roden|NLD": [
+53.138,
+6.433
+],
+"Rodeo|ARG": [
+-30.216,
+-69.139
+],
+"Rome|ITA": [
+41.893,
+12.483
+],
+"Rosemont|USA": [
+41.991,
+-87.874
+],
+"Roth|DEU": [
+50.766,
+7.706
+],
+"Rotorua|NZL": [
+-38.138,
+176.251
+],
+"Rotterdam|NLD": [
+51.92,
+4.48
+],
+"Round Top|USA": [
+30.065,
+-96.697
+],
+"Rovinj|HRV": [
+45.083,
+13.633
+],
+"Rudolstadt|DEU": [
+50.717,
+11.328
+],
+"Ruidoso|USA": [
+33.341,
+-105.666
+],
+"Russell|NZL": [
+-35.304,
+174.122
+],
+"Ruthin|GBR": [
+53.114,
+-3.311
+],
+"Ružomberok|SVK": [
+49.079,
+19.308
+],
+"Røros|NOR": [
+62.574,
+11.383
+],
+"Saalbach|AUT": [
+47.391,
+12.636
+],
+"Saarbrücken|DEU": [
+49.233,
+7.0
+],
+"Saas-Fee|CHE": [
+46.11,
+7.929
+],
+"Sacramento|USA": [
+38.581,
+-121.494
+],
+"Sagsai|MNG": [
+48.894,
+89.636
+],
+"Saint Helier|JEY": [
+49.186,
+-2.11
+],
+"Saint Paul|USA": [
+44.944,
+-93.094
+],
+"Saint-Hilaire-du-Touvet|FRA": [
+45.309,
+5.887
+],
+"Saint-Malo|FRA": [
+48.649,
+-2.026
+],
+"Saint-Mathieu-du-Parc|CAN": [
+46.567,
+-72.917
+],
+"Saint-Raphaël|FRA": [
+43.425,
+6.768
+],
+"Sainte-Croix|CHE": [
+46.824,
+6.489
+],
+"Sainte-Enimie|FRA": [
+44.366,
+3.411
+],
+"Sainte-Marie-aux-Mines|FRA": [
+48.247,
+7.184
+],
+"Sainte-Mère-Église|FRA": [
+49.409,
+-1.318
+],
+"Salalah|OMN": [
+17.02,
+54.09
+],
+"Salem|USA": [
+44.94,
+-123.039
+],
+"Salinas|USA": [
+36.678,
+-121.656
+],
+"Salou|ESP": [
+41.08,
+1.132
+],
+"Salzburg|AUT": [
+47.8,
+13.045
+],
+"Sal|CPV": null,
+"Samarkand|UZB": [
+39.655,
+66.976
+],
+"San Agustín del Guadalix|ESP": [
+40.679,
+-3.617
+],
+"San Candido|ITA": [
+46.733,
+12.279
+],
+"San Clemente|USA": [
+33.438,
+-117.62
+],
+"San Diego|USA": [
+32.715,
+-117.162
+],
+"San Fernando|ESP": [
+40.424,
+-3.535
+],
+"San Fernando|TTO": [
+10.283,
+-61.467
+],
+"San Francisco|USA": [
+37.775,
+-122.419
+],
+"San Jose|USA": [
+37.304,
+-121.873
+],
+"San Juan|ARG": [
+-31.538,
+-68.536
+],
+"San Juan|PRI": null,
+"San Martín de los Andes|ARG": [
+-40.167,
+-71.35
+],
+"San Miguel de Allende|MEX": [
+20.846,
+-100.826
+],
+"San Pancho|MEX": [
+28.267,
+-113.847
+],
+"San Salvador|SLV": [
+13.698,
+-89.191
+],
+"Sandhamn|SWE": [
+59.287,
+18.912
+],
+"Sandusky|USA": [
+43.42,
+-82.83
+],
+"Sant Vicenç de Montalt|ESP": [
+41.58,
+2.509
+],
+"Santa Barbara|USA": [
+34.426,
+-119.714
+],
+"Santa Cruz|USA": [
+36.972,
+-122.026
+],
+"Santa Fe|USA": [
+35.667,
+-105.967
+],
+"Santa Lucía|MEX": [
+21.163,
+-98.707
+],
+"Santa Pola|ESP": [
+38.192,
+-0.566
+],
+"Santa Susanna|ESP": [
+41.637,
+2.708
+],
+"Santiago|CHL": [
+-33.438,
+-70.65
+],
+"Santo Domingo|DOM": [
+18.462,
+-69.936
+],
+"Santurtzi|ESP": [
+43.33,
+-3.031
+],
+"Sanya|CHN": [
+18.253,
+109.504
+],
+"Sapporo|JPN": [
+43.062,
+141.354
+],
+"Saquarema|BRA": [
+-22.92,
+-42.51
+],
+"Sarajevo|BIH": [
+43.856,
+18.413
+],
+"Schaumburg|USA": [
+42.03,
+-88.084
+],
+"Schleswig|DEU": [
+54.47,
+9.514
+],
+"Schoten|BEL": [
+51.25,
+4.5
+],
+"Scoresby|AUS": [
+-37.894,
+145.234
+],
+"Scottsdale|USA": [
+33.493,
+-111.926
+],
+"Scout Key|USA": [
+24.65,
+-81.311
+],
+"Seattle|USA": [
+47.605,
+-122.33
+],
+"Sebring|USA": [
+27.496,
+-81.444
+],
+"Segovia|ESP": [
+40.948,
+-4.118
+],
+"Senigallia|ITA": [
+43.713,
+13.218
+],
+"Seongnam|KOR": [
+37.439,
+127.138
+],
+"Seoul|KOR": [
+37.56,
+126.99
+],
+"Sequim|USA": [
+48.078,
+-123.101
+],
+"Sestriere|ITA": [
+44.958,
+6.879
+],
+"Setermoen|NOR": [
+68.861,
+18.348
+],
+"Seville|ESP": [
+37.389,
+-5.995
+],
+"Shanghai|CHN": [
+31.233,
+121.469
+],
+"Sharjah|ARE": [
+25.35,
+55.433
+],
+"Sharm El-Sheikh|EGY": [
+27.852,
+34.305
+],
+"Shieldaig|GBR": [
+57.523,
+-5.651
+],
+"Shizuoka|JPN": [
+34.976,
+138.382
+],
+"Sibiu|ROU": [
+45.8,
+24.15
+],
+"Siderópolis|BRA": [
+-28.598,
+-49.424
+],
+"Sidmouth|GBR": [
+50.68,
+-3.239
+],
+"Siem Reap|KHM": [
+13.362,
+103.86
+],
+"Sierra de la Ventana|ARG": [
+-38.139,
+-61.794
+],
+"Sierre|CHE": [
+46.292,
+7.532
+],
+"Silkeborg|DNK": [
+56.167,
+9.55
+],
+"Silvaplana|CHE": [
+46.467,
+9.8
+],
+"Singapore|SGP": [
+1.3,
+103.8
+],
+"Singen|DEU": [
+47.763,
+8.84
+],
+"Sippersfeld|DEU": [
+49.554,
+7.934
+],
+"Sisimiut|GRL": [
+66.939,
+-53.672
+],
+"Sitges|ESP": [
+41.234,
+1.804
+],
+"Skellefteå|SWE": [
+64.751,
+20.953
+],
+"Slane Castle|IRL": [
+53.709,
+-6.561
+],
+"Slane|IRL": [
+53.709,
+-6.561
+],
+"Slippery Rock|USA": [
+41.064,
+-80.056
+],
+"Slovenj Gradec|SVN": [
+46.509,
+15.079
+],
+"Snowbird|USA": [
+40.582,
+-111.656
+],
+"Solothurn|CHE": [
+47.208,
+7.537
+],
+"Someren|NLD": [
+51.386,
+5.714
+],
+"Sort|ESP": [
+42.41,
+1.129
+],
+"Southern Africa|ZAF": [
+-33.834,
+18.491
+],
+"Southern Germany|DEU": [
+48.489,
+10.23
+],
+"Spain to Morocco|ESP": null,
+"Spring Grove|USA": [
+43.561,
+-91.636
+],
+"Spring Lake|USA": [
+40.153,
+-74.028
+],
+"Springfield|USA": [
+42.104,
+-72.555
+],
+"Squamish|CAN": [
+49.685,
+-123.181
+],
+"St Andrews|GBR": [
+56.339,
+-2.799
+],
+"St Julian's|MLT": [
+35.919,
+14.49
+],
+"St Peter Port|GBR": null,
+"St. Florian|AUT": [
+46.824,
+15.319
+],
+"St. Kilda|AUS": [
+-37.861,
+145.002
+],
+"St. Michael|BRB": [
+13.118,
+-59.603
+],
+"St. Petersburg|USA": [
+27.773,
+-82.64
+],
+"St. Pölten|AUT": [
+48.2,
+15.617
+],
+"Stamford|GBR": [
+52.655,
+-0.487
+],
+"Staré Město pod Sněžníkem|CZE": [
+50.162,
+16.942
+],
+"State College|USA": [
+40.791,
+-77.859
+],
+"Stavelot|BEL": [
+50.395,
+5.93
+],
+"Sterling|USA": [
+41.8,
+-89.695
+],
+"Stillwater|USA": [
+36.113,
+-97.059
+],
+"Stockholm|SWE": [
+59.329,
+18.069
+],
+"Strasbourg|FRA": [
+48.573,
+7.752
+],
+"Stratford-upon-Avon|GBR": [
+52.193,
+-1.706
+],
+"Strömsund|SWE": [
+63.854,
+15.567
+],
+"Sturgis|USA": [
+44.41,
+-103.519
+],
+"Stuttgart|DEU": [
+48.778,
+9.18
+],
+"Suffern|USA": [
+41.112,
+-74.146
+],
+"Surf City|SLV": null,
+"Surfers Paradise|AUS": [
+-28.0,
+153.417
+],
+"Svendborg|DNK": [
+55.06,
+10.61
+],
+"Sveta Nedelja|HRV": [
+45.8,
+15.783
+],
+"Swaledale|GBR": [
+54.361,
+-1.838
+],
+"Swansea Bay|GBR": [
+51.583,
+-3.9
+],
+"Swellendam|ZAF": [
+-34.023,
+20.44
+],
+"Sydney|AUS": [
+-33.868,
+151.21
+],
+"Szklarska Poręba|POL": [
+50.826,
+15.523
+],
+"Szombathely|HUN": [
+47.233,
+16.633
+],
+"São José dos Campos|BRA": [
+-23.179,
+-45.887
+],
+"São Miguel|PRT": [
+37.8,
+-25.5
+],
+"São Paulo|BRA": [
+-23.55,
+-46.634
+],
+"São Sebastião|BRA": [
+-23.804,
+-45.405
+],
+"Sète|FRA": [
+43.404,
+3.697
+],
+"TBD - New York|USA": null,
+"TBD - Washington DC|USA": null,
+"TBD|PHL": null,
+"Taipei|TWN": [
+25.038,
+121.562
+],
+"Taitung|TWN": [
+22.758,
+121.144
+],
+"Tallinn|EST": [
+59.437,
+24.745
+],
+"Tampa|USA": [
+27.948,
+-82.459
+],
+"Tarbes|FRA": [
+43.233,
+0.074
+],
+"Tarifa|ESP": [
+36.015,
+-5.606
+],
+"Tarnów|POL": [
+50.013,
+20.988
+],
+"Tartu|EST": [
+58.38,
+26.723
+],
+"Taupo|NZL": [
+-38.69,
+176.08
+],
+"Taupō|NZL": [
+-38.69,
+176.08
+],
+"Tavarua|FJI": [
+-17.858,
+177.202
+],
+"Taíba|BRA": null,
+"Tbilisi|GEO": [
+41.722,
+44.792
+],
+"Teahupo'o|PYF": null,
+"Tegernsee|DEU": [
+47.709,
+11.757
+],
+"Telford|GBR": [
+52.679,
+-2.447
+],
+"Telluride|USA": [
+37.939,
+-107.816
+],
+"Tempe|USA": [
+33.426,
+-111.94
+],
+"Terracina|ITA": [
+41.283,
+13.25
+],
+"Terschelling|NLD": [
+53.401,
+5.331
+],
+"Teruel|ESP": [
+40.344,
+-1.107
+],
+"Tewkesbury|GBR": [
+51.986,
+-2.136
+],
+"The Hague|NLD": [
+52.08,
+4.31
+],
+"The Woodlands|USA": [
+30.177,
+-95.504
+],
+"Thun|CHE": [
+46.759,
+7.63
+],
+"Thurmansbang|DEU": [
+48.767,
+13.317
+],
+"Thônes|FRA": [
+45.882,
+6.326
+],
+"Tianjin|CHN": [
+39.147,
+117.206
+],
+"Tillsonburg|CAN": [
+42.868,
+-80.731
+],
+"Timbó|BRA": [
+-26.823,
+-49.272
+],
+"Toblach|ITA": [
+46.735,
+12.224
+],
+"Tofino|CAN": [
+49.153,
+-125.904
+],
+"Tokoname|JPN": [
+34.889,
+136.853
+],
+"Tokyo|JPN": [
+35.689,
+139.692
+],
+"Toledo|ESP": [
+39.867,
+-4.033
+],
+"Toowoomba|AUS": [
+-27.55,
+151.95
+],
+"Toronto|CAN": [
+43.67,
+-79.387
+],
+"Tota|COL": [
+5.56,
+-72.986
+],
+"Toulouse|FRA": [
+43.604,
+1.443
+],
+"Tours|FRA": [
+47.393,
+0.688
+],
+"Trakai|LTU": [
+54.633,
+24.933
+],
+"Trento|ITA": [
+46.067,
+11.117
+],
+"Truckee|USA": [
+39.342,
+-120.204
+],
+"Tucson|USA": [
+32.222,
+-110.926
+],
+"Tukums|LVA": [
+56.969,
+23.154
+],
+"Tulln an der Donau|AUT": [
+48.331,
+16.051
+],
+"Tunis|TUN": [
+34.0,
+10.0
+],
+"Turin|ITA": [
+45.079,
+7.676
+],
+"Turku|FIN": [
+60.452,
+22.267
+],
+"Turnhout|BEL": [
+51.317,
+4.933
+],
+"Tännforsen|SWE": [
+63.445,
+12.74
+],
+"Tórshavn|FRO": [
+62.01,
+-6.771
+],
+"Ubud|IDN": [
+-8.507,
+115.262
+],
+"Uckfield|GBR": [
+50.97,
+0.1
+],
+"Ulaanbaatar|MNG": [
+47.921,
+106.906
+],
+"Umag|HRV": [
+45.434,
+13.517
+],
+"Umeå|SWE": [
+63.828,
+20.271
+],
+"Unterjoch|DEU": [
+47.544,
+10.424
+],
+"Uppsala|SWE": [
+59.85,
+17.639
+],
+"Ustaoset|NOR": [
+60.5,
+8.067
+],
+"Utö|SWE": [
+58.958,
+18.291
+],
+"Vaasa|FIN": [
+63.096,
+21.615
+],
+"Vail|USA": [
+39.636,
+-106.363
+],
+"Val Masino|ITA": [
+46.213,
+9.637
+],
+"Val Thorens|FRA": [
+45.298,
+6.58
+],
+"Valdivia|CHL": [
+-39.814,
+-73.246
+],
+"Valdres|NOR": [
+60.917,
+9.167
+],
+"Valencia|ESP": [
+39.47,
+-0.376
+],
+"Valentine|USA": [
+42.874,
+-100.55
+],
+"Valkenburg|NLD": [
+50.864,
+5.831
+],
+"Vallejo|USA": [
+38.104,
+-122.257
+],
+"Valletta|MLT": [
+35.898,
+14.512
+],
+"Valloire|FRA": [
+45.165,
+6.428
+],
+"Valmorel|FRA": [
+45.462,
+6.443
+],
+"Vancouver|CAN": [
+49.261,
+-123.114
+],
+"Vansbro|SWE": [
+60.517,
+14.217
+],
+"Varese|ITA": [
+45.817,
+8.833
+],
+"Vasavere|EST": [
+59.294,
+27.52
+],
+"Vejen|DNK": [
+55.483,
+9.15
+],
+"Vejle|DNK": [
+55.708,
+9.533
+],
+"Velden am Wörther See|AUT": [
+46.612,
+14.042
+],
+"Velingrad|BGR": [
+42.028,
+23.991
+],
+"Velsen-Zuid|NLD": [
+52.46,
+4.65
+],
+"Veracruz|MEX": [
+19.839,
+-96.056
+],
+"Verbier|CHE": [
+46.1,
+7.217
+],
+"Vernon|CAN": [
+45.161,
+-75.462
+],
+"Vernon|USA": [
+40.096,
+-112.45
+],
+"Verona|ITA": [
+45.439,
+10.993
+],
+"Versailles|FRA": [
+48.805,
+2.135
+],
+"Viana do Castelo|PRT": [
+41.7,
+-8.833
+],
+"Vianden|LUX": [
+49.934,
+6.207
+],
+"Vichy|FRA": [
+46.127,
+3.426
+],
+"Victoria|CAN": [
+48.422,
+-123.366
+],
+"Vielha|ESP": [
+42.702,
+0.796
+],
+"Vienna|AUT": [
+48.208,
+16.372
+],
+"Vieux-Boucau-les-Bains|FRA": [
+43.786,
+-1.404
+],
+"Vigo|ESP": [
+42.236,
+-8.727
+],
+"Vilamoura|PRT": [
+37.078,
+-8.115
+],
+"Villa Cura Brochero|ARG": [
+-31.71,
+-65.02
+],
+"Villars-sur-Ollon|CHE": [
+46.3,
+7.05
+],
+"Vilnius|LTU": [
+54.687,
+25.28
+],
+"Vipiteno|ITA": [
+46.896,
+11.432
+],
+"Virginia Beach|USA": [
+36.851,
+-75.978
+],
+"Virgin|USA": [
+37.5,
+-79.0
+],
+"Vitoria-Gasteiz|ESP": [
+42.847,
+-2.673
+],
+"Voss|NOR": [
+60.703,
+6.423
+],
+"Vouliagmeni|GRC": [
+37.835,
+21.605
+],
+"Vuokatti|FIN": [
+64.146,
+28.272
+],
+"Válega|PRT": [
+40.831,
+-8.577
+],
+"Waco|USA": [
+31.549,
+-97.147
+],
+"Wakefield|CAN": [
+45.638,
+-75.931
+],
+"Walchsee|AUT": [
+47.651,
+12.319
+],
+"Waldeck|DEU": [
+51.2,
+9.067
+],
+"Wanaka|NZL": [
+-44.708,
+169.124
+],
+"Waregem|BEL": [
+50.881,
+3.4
+],
+"Warsaw|POL": [
+52.23,
+21.011
+],
+"Washington, D.C.|USA": [
+38.895,
+-77.037
+],
+"Washington|USA": [
+47.5,
+-120.5
+],
+"Waterford|IRL": [
+52.258,
+-7.119
+],
+"Waterford|USA": [
+41.35,
+-72.147
+],
+"Wellington|NZL": [
+-41.289,
+174.777
+],
+"Wernigerode|DEU": [
+51.835,
+10.785
+],
+"Werribee|AUS": [
+-37.9,
+144.664
+],
+"Westerland|DEU": [
+54.91,
+8.307
+],
+"Weymouth|GBR": [
+50.61,
+-2.455
+],
+"Whangārei|NZL": [
+-35.725,
+174.324
+],
+"Whistler|CAN": [
+50.121,
+-122.954
+],
+"Whitby|GBR": [
+54.486,
+-0.621
+],
+"Wiesbaden|DEU": [
+50.083,
+8.24
+],
+"Wigtown|GBR": [
+54.867,
+-4.444
+],
+"Wijk aan Zee|NLD": [
+52.494,
+4.594
+],
+"Wilmington|USA": [
+39.748,
+-75.551
+],
+"Windermere|GBR": [
+54.379,
+-2.906
+],
+"Windham|USA": [
+41.7,
+-72.157
+],
+"Windhoek|NAM": [
+-22.57,
+17.084
+],
+"Windsor|GBR": [
+51.484,
+-0.604
+],
+"Winnipeg|CAN": [
+49.896,
+-97.139
+],
+"Winterthur|CHE": [
+47.499,
+8.727
+],
+"Wolin|POL": [
+53.841,
+14.611
+],
+"Wuhan|CHN": [
+30.595,
+114.297
+],
+"Wujiang|CHN": [
+31.861,
+118.458
+],
+"Wānaka|NZL": [
+-44.708,
+169.124
+],
+"Xenia|USA": [
+39.684,
+-83.938
+],
+"Xiamen|CHN": [
+24.48,
+118.082
+],
+"Yellowknife|CAN": [
+62.442,
+-114.397
+],
+"Yokohama|JPN": [
+35.45,
+139.634
+],
+"York|GBR": [
+53.95,
+-1.083
+],
+"Zandvoort|NLD": [
+52.367,
+4.533
+],
+"Zeanuri|ESP": [
+43.099,
+-2.749
+],
+"Zegama|ESP": [
+42.976,
+-2.29
+],
+"Zell am See|AUT": [
+47.323,
+12.798
+],
+"Zephyrhills|USA": [
+28.237,
+-82.179
+],
+"Zermatt|CHE": [
+46.019,
+7.746
+],
+"Zundert|NLD": [
+51.47,
+4.66
+],
+"Zurich|CHE": [
+47.374,
+8.541
+],
+"Äkäslompolo|FIN": [
+67.605,
+24.146
+],
+"Ísafjörður|ISL": [
+66.074,
+-23.142
+],
+"Ölgii|MNG": [
+48.966,
+89.963
+],
+"Ölüdeniz|TUR": [
+36.567,
+29.145
+],
+"Östersund|SWE": [
+63.179,
+14.636
+],
+"Şirince|TUR": [
+37.941,
+27.433
+],
+"Šamorín|SVK": [
+48.027,
+17.312
+],
+"Žabljak|MNE": [
+43.158,
+19.13
+]
+}

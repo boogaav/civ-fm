@@ -1,0 +1,14 @@
+{
+ "name": "Gran fondo and road cycling",
+ "qa": [
+  {
+   "q": "When and where are the UCI Gran Fondo World Championships {year}?",
+   "topic": "finals"
+  },
+  {
+   "q": "How do you qualify for the UCI Gran Fondo World Championships?",
+   "a": "Ride one of the UCI Gran Fondo World Series events and finish in the top 25% of your age group."
+  }
+ ],
+ "source": "Source: the <a href=\"https://ucigranfondoworldseries.com/en/calendar/\" rel=\"noopener nofollow\">official UCI Gran Fondo World Series calendar</a> and each event's own site. CIV FM is not affiliated with the UCI. Also see <a href=\"/sport/gravel/\">gravel races</a>."
+}

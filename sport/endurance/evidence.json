@@ -242,16 +242,6 @@
     "date_found": false
    }
   },
-  "lavaredo-ultra-trail": {
-   "source": {
-    "status": 200,
-    "date_found": true
-   },
-   "official": {
-    "status": 200,
-    "date_found": true
-   }
-  },
   "london-marathon": {
    "source": {
     "status": 200,
@@ -342,16 +332,6 @@
     "date_found": false
    }
   },
-  "tarawera-ultra-trail": {
-   "source": {
-    "status": 200,
-    "date_found": true
-   },
-   "official": {
-    "status": 200,
-    "date_found": true
-   }
-  },
   "tokyo-marathon": {
    "source": {
     "status": 200,
@@ -380,16 +360,6 @@
    "official": {
     "status": 200,
     "date_found": false
-   }
-  },
-  "utmb-mont-blanc": {
-   "source": {
-    "status": 200,
-    "date_found": true
-   },
-   "official": {
-    "status": 200,
-    "date_found": true
    }
   },
   "valencia-marathon": {

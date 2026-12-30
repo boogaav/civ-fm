@@ -41,6 +41,21 @@
      "about": "Kite spots worldwide with their windy months, water type and level."
     },
     {
+     "id": "championships",
+     "name": "World championships",
+     "kind": "events",
+     "path": "/sport/championships/",
+     "data": "/sport/championships/data.json",
+     "about": "World Cups, world championships, Grand Slams and finals: where the big titles are decided.",
+     "noun": "championship",
+     "plural": "championships",
+     "title": "World championships and cups",
+     "emoji": "🏆",
+     "color": "#b8860b",
+     "schema": "SportsEvent",
+     "year": 2027
+    },
+    {
      "id": "motorsport",
      "name": "Motorsport",
      "kind": "events",
@@ -71,6 +86,299 @@
      "year": 2027
     },
     {
+     "id": "utmb",
+     "name": "UTMB World Series",
+     "kind": "events",
+     "path": "/sport/utmb/",
+     "data": "/sport/utmb/data.json",
+     "about": "Every UTMB World Series trail race of 2027 on one map: dates, distances and Running Stones.",
+     "noun": "race",
+     "plural": "races",
+     "title": "UTMB World Series",
+     "h1": "UTMB World Series 2027: every race on one map",
+     "emoji": "⛰️",
+     "color": "#0f62d6",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "featured": true,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "finals",
+       "name": "Finals",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "major",
+       "name": "Majors",
+       "color": "#d98200"
+      },
+      {
+       "id": "event",
+       "name": "World Series events",
+       "color": "#0f62d6"
+      }
+     ]
+    },
+    {
+     "id": "triathlon",
+     "name": "Ironman and triathlon",
+     "kind": "events",
+     "path": "/sport/triathlon/",
+     "data": "/sport/triathlon/data.json",
+     "about": "Ironman, 70.3, Challenge and other long-distance triathlons of 2027 on one map, with the world championships.",
+     "noun": "race",
+     "plural": "races",
+     "title": "Ironman and triathlon races",
+     "h1": "Ironman and triathlon 2027: every race on one map",
+     "emoji": "🏊",
+     "color": "#c43c3c",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "finals",
+       "name": "World Championships",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "ironman",
+       "name": "Ironman",
+       "color": "#0d0d0d"
+      },
+      {
+       "id": "half",
+       "name": "Ironman 70.3",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "challenge",
+       "name": "Challenge Family",
+       "color": "#e8590c"
+      },
+      {
+       "id": "other",
+       "name": "T100, XTRI and more",
+       "color": "#0f9d8a"
+      }
+     ]
+    },
+    {
+     "id": "hyrox",
+     "name": "HYROX",
+     "kind": "events",
+     "path": "/sport/hyrox/",
+     "data": "/sport/hyrox/data.json",
+     "about": "Every HYROX race of 2027 announced so far, on one map, with the World Championships.",
+     "noun": "race",
+     "plural": "races",
+     "title": "HYROX",
+     "h1": "HYROX 2027: every race on one map",
+     "emoji": "🏋️",
+     "color": "#b8860b",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "finals",
+       "name": "World Championships",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "race",
+       "name": "HYROX races",
+       "color": "#b8860b"
+      }
+     ]
+    },
+    {
+     "id": "obstacle",
+     "name": "Spartan and obstacle races",
+     "kind": "events",
+     "path": "/sport/obstacle/",
+     "data": "/sport/obstacle/data.json",
+     "about": "Spartan, DEKA and Tough Mudder weekends of 2027 in 27 countries, with the world championships.",
+     "noun": "race",
+     "plural": "races",
+     "title": "Spartan and obstacle races",
+     "h1": "Spartan Race, DEKA and Tough Mudder 2027: every race on one map",
+     "emoji": "🧗",
+     "color": "#8a3a5c",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "finals",
+       "name": "World Championships",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "spartan",
+       "name": "Spartan Race",
+       "color": "#8a3a5c"
+      },
+      {
+       "id": "deka",
+       "name": "DEKA",
+       "color": "#d98200"
+      },
+      {
+       "id": "mudder",
+       "name": "Tough Mudder",
+       "color": "#e8590c"
+      }
+     ]
+    },
+    {
+     "id": "gran-fondo",
+     "name": "Gran fondo cycling",
+     "kind": "events",
+     "path": "/sport/gran-fondo/",
+     "data": "/sport/gran-fondo/data.json",
+     "about": "UCI Gran Fondo World Series qualifiers and the great mass rides of 2027 on one map.",
+     "noun": "ride",
+     "plural": "rides",
+     "title": "Gran fondos",
+     "h1": "Gran fondo 2027: UCI World Series and the great rides on one map",
+     "emoji": "🚴",
+     "color": "#0f9d8a",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "finals",
+       "name": "World Championships",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "qualifier",
+       "name": "UCI World Series",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "road",
+       "name": "Classic rides",
+       "color": "#2f6fdf"
+      }
+     ]
+    },
+    {
+     "id": "gravel",
+     "name": "Gravel and bikepacking",
+     "kind": "events",
+     "path": "/sport/gravel/",
+     "data": "/sport/gravel/data.json",
+     "about": "UCI Gravel World Series qualifiers, gravel classics and bikepacking races of 2027 on one map.",
+     "noun": "race",
+     "plural": "races",
+     "title": "Gravel and bikepacking races",
+     "h1": "Gravel and bikepacking races 2027 on one map",
+     "emoji": "🚵",
+     "color": "#7a5cd6",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "finals",
+       "name": "World Championships",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "qualifier",
+       "name": "UCI World Series",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "gravel",
+       "name": "Gravel classics",
+       "color": "#5aa02c"
+      },
+      {
+       "id": "bikepacking",
+       "name": "Bikepacking",
+       "color": "#d98200"
+      }
+     ]
+    },
+    {
+     "id": "swimming",
+     "name": "Open-water swimming",
+     "kind": "events",
+     "path": "/sport/swimming/",
+     "data": "/sport/swimming/data.json",
+     "about": "Open-water swims, Oceanman races, swimrun and winter swimming around the world.",
+     "noun": "swim",
+     "plural": "swims",
+     "title": "Open-water swims",
+     "h1": "Open-water swimming 2027: Oceanman, swimrun and the great swims",
+     "emoji": "🌊",
+     "color": "#2aa5b8",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "oceanman",
+       "name": "Oceanman",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "swimrun",
+       "name": "Swimrun",
+       "color": "#e8590c"
+      },
+      {
+       "id": "swim",
+       "name": "Open-water swims",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "winter",
+       "name": "Winter swimming",
+       "color": "#7a5cd6"
+      }
+     ]
+    },
+    {
+     "id": "ski-marathons",
+     "name": "Ski marathons",
+     "kind": "events",
+     "path": "/sport/ski-marathons/",
+     "data": "/sport/ski-marathons/data.json",
+     "about": "Worldloppet, Ski Classics and other long-distance cross-country ski races.",
+     "noun": "race",
+     "plural": "races",
+     "title": "Ski marathons",
+     "h1": "Ski marathons 2027: Worldloppet, Ski Classics and more",
+     "emoji": "⛷️",
+     "color": "#2f6fdf",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "worldloppet",
+       "name": "Worldloppet",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "skiclassics",
+       "name": "Ski Classics",
+       "color": "#e8590c"
+      },
+      {
+       "id": "other",
+       "name": "More ski marathons",
+       "color": "#0f9d8a"
+      }
+     ]
+    },
+    {
      "id": "sailing",
      "name": "Sailing",
      "kind": "events",
@@ -99,6 +407,94 @@
      "color": "#5aa02c",
      "schema": "SportsEvent",
      "year": 2027
+    },
+    {
+     "id": "adventure",
+     "name": "Adventure sports",
+     "kind": "events",
+     "path": "/sport/adventure/",
+     "data": "/sport/adventure/data.json",
+     "about": "Paragliding, surfing, kitesurfing, climbing, mountain bike and freeride gatherings.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Adventure sports events",
+     "h1": "Adventure sports 2027: air, water, rock, bike and snow",
+     "emoji": "🪂",
+     "color": "#0f9d8a",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "water",
+       "name": "Surf, kite and freediving",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "bike",
+       "name": "Mountain bike",
+       "color": "#e8590c"
+      },
+      {
+       "id": "rock",
+       "name": "Climbing and mountains",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "snow",
+       "name": "Snow",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "air",
+       "name": "Paragliding and skydiving",
+       "color": "#c43c3c"
+      }
+     ]
+    },
+    {
+     "id": "masters",
+     "name": "World events you can enter",
+     "kind": "events",
+     "path": "/sport/masters/",
+     "data": "/sport/masters/data.json",
+     "about": "World games, masters championships and team tournaments where amateurs take part.",
+     "noun": "event",
+     "plural": "events",
+     "title": "World sports events you can enter",
+     "h1": "World sports events open to amateurs, 2027",
+     "emoji": "🏅",
+     "color": "#b8860b",
+     "schema": "SportsEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "games",
+       "name": "Multi-sport games",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "team",
+       "name": "Team sports",
+       "color": "#e8590c"
+      },
+      {
+       "id": "racket",
+       "name": "Racket sports",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "run",
+       "name": "Running and walking",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "other",
+       "name": "Other sports",
+       "color": "#c43c3c"
+      }
+     ]
     }
    ]
   },
@@ -190,6 +586,79 @@
      "color": "#c2417a",
      "schema": "Event",
      "year": 2027
+    },
+    {
+     "id": "tattoo",
+     "name": "Tattoo and street art",
+     "kind": "events",
+     "path": "/arts/tattoo/",
+     "data": "/arts/tattoo/data.json",
+     "about": "Tattoo conventions, body painting, mural festivals, and sand, snow and ice sculpture.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Tattoo and street art events",
+     "h1": "Tattoo conventions and street art festivals 2027",
+     "emoji": "🖋️",
+     "color": "#0d0d0d",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "street-art",
+       "name": "Street art and sculpture",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "tattoo",
+       "name": "Tattoo conventions",
+       "color": "#e8590c"
+      },
+      {
+       "id": "body",
+       "name": "Body art",
+       "color": "#0f9d8a"
+      }
+     ]
+    },
+    {
+     "id": "books",
+     "name": "Books and photography",
+     "kind": "events",
+     "path": "/arts/books/",
+     "data": "/arts/books/data.json",
+     "about": "Book fairs, literary festivals, comics festivals and photography weeks around the world.",
+     "noun": "festival",
+     "plural": "festivals",
+     "title": "Book fairs and literary festivals",
+     "h1": "Book fairs, literary and photography festivals 2027",
+     "emoji": "📚",
+     "color": "#8a3a5c",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "fair",
+       "name": "Book fairs",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "photo",
+       "name": "Photography",
+       "color": "#e8590c"
+      },
+      {
+       "id": "literary",
+       "name": "Literary festivals",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "comics",
+       "name": "Comics",
+       "color": "#7a5cd6"
+      }
+     ]
     }
    ]
   },
@@ -213,6 +682,50 @@
      "color": "#8a3a5c",
      "schema": "FoodEvent",
      "year": 2027
+    },
+    {
+     "id": "drinks",
+     "name": "Coffee, beer and spirits",
+     "kind": "events",
+     "path": "/food/drinks/",
+     "data": "/food/drinks/data.json",
+     "about": "Coffee championships, beer and whisky festivals, cocktail weeks, wine and chocolate.",
+     "noun": "festival",
+     "plural": "festivals",
+     "title": "Coffee, beer and whisky festivals",
+     "h1": "Coffee, beer, whisky and wine festivals 2027",
+     "emoji": "☕",
+     "color": "#8a5a2b",
+     "schema": "FoodEvent",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "coffee",
+       "name": "Coffee",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "beer",
+       "name": "Beer",
+       "color": "#e8590c"
+      },
+      {
+       "id": "sweet",
+       "name": "Chocolate, tea and barbecue",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "wine",
+       "name": "Wine",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "spirits",
+       "name": "Whisky and cocktails",
+       "color": "#c43c3c"
+      }
+     ]
     }
    ]
   },
@@ -326,8 +839,23 @@
    "id": "gatherings",
    "name": "Gatherings",
    "path": "/gatherings/",
-   "about": "Pilgrimages, retreats and temporary cities.",
+   "about": "Where communities travel to meet: dance, games, road trips, retreats and temporary cities.",
    "subcategories": [
+    {
+     "id": "moments",
+     "name": "Rare moments",
+     "kind": "events",
+     "path": "/gatherings/moments/",
+     "data": "/gatherings/moments/data.json",
+     "about": "What makes 2027 different: an eclipse, world expos, capitals of culture and festivals that move people across borders.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Rare moments and world events",
+     "emoji": "✨",
+     "color": "#2aa5b8",
+     "schema": "Event",
+     "year": 2027
+    },
     {
      "id": "wellness",
      "name": "Wellness and spiritual",
@@ -357,6 +885,441 @@
      "color": "#e8590c",
      "schema": "Event",
      "year": 2027
+    },
+    {
+     "id": "dance",
+     "name": "Dance",
+     "kind": "events",
+     "path": "/gatherings/dance/",
+     "data": "/gatherings/dance/data.json",
+     "about": "Salsa, bachata, kizomba, tango, swing and free dance festivals whose dancers travel the world.",
+     "noun": "festival",
+     "plural": "festivals",
+     "title": "Dance festivals",
+     "h1": "Dance festivals 2027: salsa, bachata, tango, swing and more",
+     "emoji": "💃",
+     "color": "#c2417a",
+     "schema": "DanceEvent",
+     "year": 2027,
+     "tagsLabel": "Dance",
+     "topics": [
+      {
+       "id": "free",
+       "name": "Folk, contact and ecstatic",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "latin",
+       "name": "Salsa and bachata",
+       "color": "#e8590c"
+      },
+      {
+       "id": "kizomba",
+       "name": "Kizomba, zouk and forró",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "street",
+       "name": "Street dance",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "tango",
+       "name": "Tango",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "swing",
+       "name": "Swing and blues",
+       "color": "#d98200"
+      }
+     ]
+    },
+    {
+     "id": "nomads",
+     "name": "Nomads and travellers",
+     "kind": "events",
+     "path": "/gatherings/nomads/",
+     "data": "/gatherings/nomads/data.json",
+     "about": "Digital nomad festivals, pop-up cities, language gatherings and traveller meetups.",
+     "noun": "gathering",
+     "plural": "gatherings",
+     "title": "Nomad and traveller gatherings",
+     "h1": "Digital nomad and traveller gatherings 2027",
+     "emoji": "🌍",
+     "color": "#0f9d8a",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "nomad",
+       "name": "Digital nomads",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "popup",
+       "name": "Pop-up cities",
+       "color": "#e8590c"
+      },
+      {
+       "id": "language",
+       "name": "Languages",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "travel",
+       "name": "Travellers",
+       "color": "#7a5cd6"
+      }
+     ]
+    },
+    {
+     "id": "road",
+     "name": "Road trips and rallies",
+     "kind": "events",
+     "path": "/gatherings/road/",
+     "data": "/gatherings/road/data.json",
+     "about": "Motorcycle rallies, vanlife meetups, classic car events and adventure rallies you can join.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Motorcycle, vanlife and road events",
+     "h1": "Motorcycle rallies, vanlife and classic car events 2027",
+     "emoji": "🏍️",
+     "color": "#6e6e80",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "vanlife",
+       "name": "Vanlife and overland",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "motorcycle",
+       "name": "Motorcycles",
+       "color": "#e8590c"
+      },
+      {
+       "id": "cycling",
+       "name": "Bike touring",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "rally",
+       "name": "Adventure rallies",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "classic",
+       "name": "Classic cars",
+       "color": "#c43c3c"
+      }
+     ]
+    },
+    {
+     "id": "flow",
+     "name": "Circus, acro and flow",
+     "kind": "events",
+     "path": "/gatherings/flow/",
+     "data": "/gatherings/flow/data.json",
+     "about": "Juggling conventions, acroyoga, fire and flow, street theatre, fringe and choir festivals.",
+     "noun": "festival",
+     "plural": "festivals",
+     "title": "Circus, acro and flow festivals",
+     "h1": "Juggling, acroyoga, fringe and flow festivals 2027",
+     "emoji": "🤹",
+     "color": "#e8590c",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "acro",
+       "name": "Acro and movement",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "fire",
+       "name": "Fire and flow",
+       "color": "#e8590c"
+      },
+      {
+       "id": "yoga",
+       "name": "Yoga",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "street",
+       "name": "Fringe and street theatre",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "music",
+       "name": "Music communities",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "juggling",
+       "name": "Juggling and circus",
+       "color": "#d98200"
+      }
+     ]
+    },
+    {
+     "id": "games",
+     "name": "Games, fandom and makers",
+     "kind": "events",
+     "path": "/gatherings/games/",
+     "data": "/gatherings/games/data.json",
+     "about": "Chess opens, poker and card festivals, fan conventions, hacker camps and maker fairs.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Chess, card, fandom and maker events",
+     "h1": "Chess, poker, fandom and maker events 2027",
+     "emoji": "♟️",
+     "color": "#7a5cd6",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "chess",
+       "name": "Chess and board classics",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "cards",
+       "name": "Poker and cards",
+       "color": "#e8590c"
+      },
+      {
+       "id": "makers",
+       "name": "Makers and hackers",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "fandom",
+       "name": "Fandom",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "minds",
+       "name": "Mind sports",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "tabletop",
+       "name": "Tabletop",
+       "color": "#d98200"
+      }
+     ]
+    },
+    {
+     "id": "sky",
+     "name": "Sky, lights and nature",
+     "kind": "events",
+     "path": "/gatherings/sky/",
+     "data": "/gatherings/sky/data.json",
+     "about": "Balloon fiestas, kite and light festivals, star parties, air shows, birding and flower festivals.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Balloon, light and nature festivals",
+     "h1": "Balloon, kite, light and nature festivals 2027",
+     "emoji": "🎈",
+     "color": "#2f6fdf",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "kites",
+       "name": "Kites",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "balloons",
+       "name": "Hot-air balloons",
+       "color": "#e8590c"
+      },
+      {
+       "id": "stars",
+       "name": "Star parties",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "lights",
+       "name": "Lights and fireworks",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "wildlife",
+       "name": "Birds and wildlife",
+       "color": "#c43c3c"
+      },
+      {
+       "id": "airshows",
+       "name": "Air shows",
+       "color": "#d98200"
+      },
+      {
+       "id": "flowers",
+       "name": "Flowers",
+       "color": "#5aa02c"
+      }
+     ]
+    },
+    {
+     "id": "parties",
+     "name": "Party travel",
+     "kind": "events",
+     "path": "/gatherings/parties/",
+     "data": "/gatherings/parties/data.json",
+     "about": "Music cruises, LGBTQ circuit parties, snow festivals, dance-music weeks and sober raves.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Music cruises and party weeks",
+     "h1": "Music cruises, circuit parties and party weeks 2027",
+     "emoji": "🛳️",
+     "color": "#c2417a",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "cruise",
+       "name": "Cruises",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "circuit",
+       "name": "Circuit parties",
+       "color": "#e8590c"
+      },
+      {
+       "id": "sober",
+       "name": "Sober and conscious",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "winter",
+       "name": "Snow weeks",
+       "color": "#7a5cd6"
+      },
+      {
+       "id": "island",
+       "name": "Dance-music weeks",
+       "color": "#c43c3c"
+      }
+     ]
+    },
+    {
+     "id": "youth",
+     "name": "Youth and families",
+     "kind": "events",
+     "path": "/gatherings/youth/",
+     "data": "/gatherings/youth/data.json",
+     "about": "Model UN conferences, youth summits and pop-ups for travelling families.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Youth and family gatherings",
+     "h1": "Model UN, youth summits and worldschooling events 2027",
+     "emoji": "🎒",
+     "color": "#5aa02c",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "mun",
+       "name": "Model UN",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "family",
+       "name": "Travelling families",
+       "color": "#e8590c"
+      },
+      {
+       "id": "youth",
+       "name": "Youth and students",
+       "color": "#0f9d8a"
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "name": "Living history and collecting",
+     "kind": "events",
+     "path": "/gatherings/history/",
+     "data": "/gatherings/history/data.json",
+     "about": "Reenactments, Viking and medieval gatherings, craft festivals, antiques fairs and heritage festivals.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Reenactments, craft and heritage events",
+     "h1": "Reenactments, craft, antiques and heritage events 2027",
+     "emoji": "🛡️",
+     "color": "#8a5a2b",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "heritage",
+       "name": "Heritage",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "craft",
+       "name": "Craft",
+       "color": "#e8590c"
+      },
+      {
+       "id": "collectors",
+       "name": "Collecting",
+       "color": "#0f9d8a"
+      },
+      {
+       "id": "reenactment",
+       "name": "Reenactment",
+       "color": "#c43c3c"
+      }
+     ]
+    },
+    {
+     "id": "animals",
+     "name": "Horses and dogs",
+     "kind": "events",
+     "path": "/gatherings/animals/",
+     "data": "/gatherings/animals/data.json",
+     "about": "Horse shows, races and fairs, dog shows and other animal gatherings.",
+     "noun": "event",
+     "plural": "events",
+     "title": "Horse and dog events",
+     "h1": "Horse shows, dog shows and animal gatherings 2027",
+     "emoji": "🐎",
+     "color": "#5aa02c",
+     "schema": "Event",
+     "year": 2027,
+     "tagsLabel": "Type",
+     "topics": [
+      {
+       "id": "dog",
+       "name": "Dogs",
+       "color": "#2f6fdf"
+      },
+      {
+       "id": "horse",
+       "name": "Horses",
+       "color": "#e8590c"
+      },
+      {
+       "id": "other",
+       "name": "Other animals",
+       "color": "#0f9d8a"
+      }
+     ]
     }
    ]
   }

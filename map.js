@@ -46,15 +46,15 @@ function civCard(map, layer, item, onShow) {
 // civMap(el).set(occurrences) redraws the dots.
 function civMap(el) {
   const COL = { music: "#7a5cd6", sport: "#e8590c", arts: "#c2417a", tech: "#2f6fdf", food: "#d9a21b", celebrations: "#c43c3c", gatherings: "#2aa5b8" };
-  const col = e => COL[e.category] || "#0d0d0d", kind = e => e.subcategory.replace(/-/g, " ");
-  const fc = list => ({ type: "FeatureCollection", features: list.map(e => ({ type: "Feature", geometry: { type: "Point", coordinates: [e.place.longitude, e.place.latitude] }, properties: { slug: e.id, color: col(e) } })) });
+  const col = e => e.subcategory === "utmb" ? "#0f62d6" : COL[e.category] || "#0d0d0d", kind = e => e.subcategory.replace(/-/g, " ");
+  const fc = list => ({ type: "FeatureCollection", features: list.map(e => ({ type: "Feature", geometry: { type: "Point", coordinates: [e.place.longitude, e.place.latitude] }, properties: { slug: e.id, color: col(e), hot: e.subcategory === "utmb" } })) });
   const map = new maplibregl.Map({ container: el, style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 25], zoom: 1.2, attributionControl: false, cooperativeGestures: true });
   let byId = new Map(), data = fc([]), card;
   map.on("style.load", () => map.setProjection({ type: "globe" }));
   map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
   map.on("load", () => {
     map.addSource("e", { type: "geojson", data });
-    map.addLayer({ id: "e", type: "circle", source: "e", paint: { "circle-radius": 6, "circle-color": ["get", "color"], "circle-stroke-color": "#fff", "circle-stroke-width": 2 } });
+    map.addLayer({ id: "e", type: "circle", source: "e", paint: { "circle-radius": ["case", ["get", "hot"], 8, 6], "circle-color": ["get", "color"], "circle-stroke-color": "#fff", "circle-stroke-width": 2 } });
     card = civCard(map, "e", id => { const e = byId.get(id); return { name: e.name, href: e.page.replace("https://civ.fm", ""), when: `${civWeek.fmt(e.start, e.end)} ${e.end.slice(0, 4)}`, start: e.start, end: e.end,
       where: `${e.place.name}, ${e.place.countryName}`, kind: kind(e), color: col(e), estimated: e.certainty === "estimated", about: e.genres.slice(0, 3).join(" · ") }; });
   });

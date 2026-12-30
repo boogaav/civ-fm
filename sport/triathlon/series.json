@@ -1,0 +1,18 @@
+{
+ "name": "Ironman and triathlon",
+ "qa": [
+  {
+   "q": "When and where are the Ironman World Championships {year}?",
+   "topic": "finals"
+  },
+  {
+   "q": "What is the difference between Ironman and Ironman 70.3?",
+   "a": "An Ironman is a 3.8 km swim, a 180 km bike ride and a 42.2 km run. Ironman 70.3 is half of each; 70.3 is the total in miles."
+  },
+  {
+   "q": "How do you qualify for the Ironman World Championship?",
+   "a": "By earning a slot at an Ironman race. Slots are given out by age-group results at each qualifying race."
+  }
+ ],
+ "source": "Source: public race calendars, host cities and organisers, named on each race page. CIV FM is not affiliated with IRONMAN, Challenge Family or T100. Also see <a href=\"/sport/swimming/\">open-water swims</a> and <a href=\"/sport/gran-fondo/\">gran fondos</a>."
+}

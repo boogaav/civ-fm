@@ -1,0 +1,247 @@
+{
+ "checked": "2026-12-28",
+ "source": "Google suggestions (are people typing this?) and Google trending searches",
+ "pages": {
+  "ai-conferences": {
+   "phrase": "ai conferences 2027",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "carnivals-europe": {
+   "phrase": "carnivals 2027 europe",
+   "score": 4,
+   "since": "2026-12-28"
+  },
+  "crypto-conferences": {
+   "phrase": "crypto conferences 2027",
+   "score": 3,
+   "since": "2026-12-28"
+  },
+  "edm-festivals": {
+   "phrase": "edm festivals 2027",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "edm-festivals-europe": {
+   "phrase": "edm festivals 2027 europe",
+   "score": 3,
+   "since": "2026-12-28"
+  },
+  "events-amsterdam": {
+   "phrase": "events 2027 amsterdam",
+   "score": 6,
+   "since": "2026-12-28"
+  },
+  "events-barcelona": {
+   "phrase": "events 2027 barcelona",
+   "score": 3,
+   "since": "2026-12-28"
+  },
+  "events-berlin": {
+   "phrase": "events 2027 berlin",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "events-dubai": {
+   "phrase": "events 2027 dubai",
+   "score": 5,
+   "since": "2026-12-28"
+  },
+  "events-hong-kong": {
+   "phrase": "events 2027 hong kong",
+   "score": 6,
+   "since": "2026-12-28"
+  },
+  "events-las-vegas": {
+   "phrase": "events 2027 las vegas",
+   "score": 9,
+   "since": "2026-12-28"
+  },
+  "events-london": {
+   "phrase": "events 2027 london",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "events-new-york": {
+   "phrase": "events 2027 new york",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "events-paris": {
+   "phrase": "events 2027 paris",
+   "score": 5,
+   "since": "2026-12-28"
+  },
+  "events-san-francisco": {
+   "phrase": "events 2027 san francisco",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "events-singapore": {
+   "phrase": "events 2027 singapore",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "events-sydney": {
+   "phrase": "events 2027 sydney",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "events-tokyo": {
+   "phrase": "events 2027 tokyo",
+   "score": 5,
+   "since": "2026-12-28"
+  },
+  "festivals": {
+   "phrase": "festivals 2027",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "festivals-asia": {
+   "phrase": "festivals 2027 asia",
+   "score": 6,
+   "since": "2026-12-28"
+  },
+  "festivals-australia": {
+   "phrase": "festivals 2027 australia",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "festivals-canada": {
+   "phrase": "festivals 2027 canada",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "festivals-europe": {
+   "phrase": "festivals 2027 europe",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "festivals-france": {
+   "phrase": "festivals 2027 france",
+   "score": 8,
+   "since": "2026-12-28"
+  },
+  "festivals-germany": {
+   "phrase": "festivals 2027 germany",
+   "score": 9,
+   "since": "2026-12-28"
+  },
+  "festivals-japan": {
+   "phrase": "festivals 2027 japan",
+   "score": 9,
+   "since": "2026-12-28"
+  },
+  "festivals-netherlands": {
+   "phrase": "festivals 2027 netherlands",
+   "score": 5,
+   "since": "2026-12-28"
+  },
+  "festivals-spain": {
+   "phrase": "festivals 2027 spain",
+   "score": 6,
+   "since": "2026-12-28"
+  },
+  "festivals-uk": {
+   "phrase": "festivals 2027 uk",
+   "score": 9,
+   "since": "2026-12-28"
+  },
+  "festivals-usa": {
+   "phrase": "festivals 2027 usa",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "marathons": {
+   "phrase": "marathons 2027",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "marathons-europe": {
+   "phrase": "marathons 2027 europe",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "music-festivals-asia": {
+   "phrase": "music festivals 2027 asia",
+   "score": 8,
+   "since": "2026-12-28"
+  },
+  "music-festivals-europe": {
+   "phrase": "music festivals 2027 europe",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "music-festivals-uk": {
+   "phrase": "music festivals 2027 uk",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "music-festivals-usa": {
+   "phrase": "music festivals 2027 usa",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "pride-europe": {
+   "phrase": "pride 2027 europe",
+   "score": 5,
+   "since": "2026-12-28"
+  },
+  "rock-festivals": {
+   "phrase": "rock festivals 2027",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "rock-festivals-europe": {
+   "phrase": "rock festivals 2027 europe",
+   "score": 3,
+   "since": "2026-12-28"
+  },
+  "rock-festivals-usa": {
+   "phrase": "rock festivals 2027 usa",
+   "score": 6,
+   "since": "2026-12-28"
+  },
+  "sporting-events": {
+   "phrase": "sporting events 2027",
+   "score": 10,
+   "since": "2026-12-28"
+  },
+  "sporting-events-australia": {
+   "phrase": "sporting events 2027 australia",
+   "score": 5,
+   "since": "2026-12-28"
+  },
+  "sporting-events-europe": {
+   "phrase": "sporting events 2027 europe",
+   "score": 7,
+   "since": "2026-12-28"
+  },
+  "sporting-events-japan": {
+   "phrase": "sporting events 2027 japan",
+   "score": 3,
+   "since": "2026-12-28"
+  },
+  "sporting-events-uk": {
+   "phrase": "sporting events 2027 uk",
+   "score": 9,
+   "since": "2026-12-28"
+  },
+  "sporting-events-usa": {
+   "phrase": "sporting events 2027 usa",
+   "score": 2,
+   "since": "2026-12-28"
+  },
+  "tech-conferences-usa": {
+   "phrase": "tech conferences 2027 usa",
+   "score": 2,
+   "since": "2026-12-28"
+  },
+  "trail-running-europe": {
+   "phrase": "trail running 2027 europe",
+   "score": 2,
+   "since": "2026-12-28"
+  }
+ },
+ "trending": []
+}

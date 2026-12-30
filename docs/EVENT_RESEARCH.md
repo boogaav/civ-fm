@@ -61,6 +61,8 @@ continents. Fewer, well-sourced records beat a long list.
   the same date twice. A series (a racing season, a tour) is one record per
   round, each with its own slug, city and dates.
 - `genres`: two to four lowercase tags describing the kind of event.
+- `seen` (optional): the day you read the date on a page that shows it only
+  with JavaScript, for example "2026-12-29". The check then counts it as found.
 - `note`: at most 200 characters. No sales language.
 
 ## Before finishing
@@ -81,3 +83,13 @@ were blocked, and anything doubtful.
    cited page and records whether the date is on it.
 4. `node api/build_occurrences.mjs` publishes eligible records to the API.
 5. `node build_guide.mjs` refreshes hubs, sitemap and llms.txt.
+
+## Known gaps (2026-12-29)
+
+The list is not complete. To research next, with an official 2027 date where one exists:
+
+- Series: second half of the HYROX season, Transcontinental Race (start town), Race Across America, PWA windsurf, XTERRA, racket sports.
+- Gatherings: World Ducati Week, Distinguished Gentleman's Ride, Fleadh Cheoil, magic and puppetry, falconry, cat shows, horse endurance.
+- Dance is a selection: community calendars list several hundred more tango, swing, West Coast Swing and kizomba weekends.
+- Regions that are thin in most sections: Asia, Africa and Latin America.
+- Third-party dates to recheck with the organiser: Ironman and 70.3 races, reenactments, book fairs.
