@@ -719,3 +719,16 @@ a.plain { color: inherit; text-decoration: none; } a.plain:hover { color: var(--
 /* a link out of the HERE card to a full page (Earth › Risk → survival plan) */
 .here-link { display: block; margin-top: 10px; font-size: 12.5px; font-weight: 600; color: var(--accent); text-decoration: none; }
 .here-link:hover { text-decoration: underline; }
+
+/* ---------- phones: bigger tap areas, same look ---------- */
+/* small controls get an invisible hit area around them, sized so neighbours never overlap */
+@media (pointer: coarse) {
+  #subdial button, #subdial a.room, #btn-locate, .pages a, .hide-x { position: relative; }
+  #subdial button::after, #subdial a.room::after, #btn-locate::after, .pages a::after, .hide-x::after {
+    content: ""; position: absolute;
+  }
+  #subdial button::after, #subdial a.room::after { inset: -6px 0; }
+  #btn-locate::after { inset: -8px -4px; }
+  .hide-x::after { inset: -10px -10px -10px -4px; }
+  .pages a::after { inset: -5px -4px; }
+}
