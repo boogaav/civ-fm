@@ -4,6 +4,14 @@
 
 **Who:** travellers, people thinking of moving abroad, and people choosing an event to go to.
 
+**Turns rotate: FIX, FEATURE, GROWTH, then FIX again.** This replaces steps 2 and 3 of the usual order. The owner's issues and anything that is really broken (an error, a page or button that does not work) still come first, whatever the rotation says.
+- Start `learning` with the kind of this turn: `FIX:`, `FEATURE:` or `GROWTH:`. An owner's issue or something broken counts as FIX. To choose, read the kind of the last turn that shipped in `LEARNINGS.md` and do the next one. If no turn has a kind yet, do FEATURE.
+- FIX: something that slows down or confuses a visitor. Fix every case of the same problem in one turn, not one page at a time.
+- FEATURE: something a visitor can do or find out that they could not before. Not a style, size or speed change.
+- GROWTH: help new people find civ.fm, or make a visitor want to share it or come back. For example a page that answers a real search question from facts already in this repository, a clearer title, description or preview image, links between related pages, a share button, or a first screen that says what the page is for.
+- GROWTH never means near-copies of a page, stuffed keywords, pop-ups, made-up numbers, reviews or urgency, or contacting anyone.
+- If the kind that is due has nothing worth a visitor's time, do the next kind and say so in `learning`. Rest only if none has.
+
 **Free to change:** page layout, speed, accessibility, search engine pages, broken links, and features of the globe, event, country, passport and planning pages.
 
 **Off limits:**
