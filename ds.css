@@ -179,6 +179,8 @@ h3{font-size:18px;line-height:24px;font-weight:600}
 .faq p{color:var(--muted);padding:0 14px 14px}
 .prose a{text-decoration:underline}
 .plain{list-style:none;margin:0;padding:0}
+/* standalone link list: each link a full-width tap row */
+.golist a{display:block;padding:8px 0}.golist{margin-bottom:-8px}
 main.doc{max-width:1280px;margin:0 auto}
 /* section hub: globe with a year timeline laid over it */
 .stage{position:relative}
