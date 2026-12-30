@@ -1,0 +1,246 @@
+{
+  "ATG": {
+    "own": "limits",
+    "rule": "Foreigners need a licence, which Cabinet may refuse or attach conditions to, to hold land.",
+    "url": "https://laws.gov.ag/wp-content/uploads/2019/03/Non-Citizens-Land-Holding-Regulations-Amendment-Act-2018-No.-9-of-2018..pdf",
+    "proof": "grant a licence to a non-citizen to hold land in Antigua and Barbuda",
+    "source": "Non-Citizens Land Holding Regulation (Amendment) Act 2018, s. 5"
+  },
+  "ARG": {
+    "own": "yes",
+    "rule": "Rural land has limits: foreigners 15% in total, 1,000 ha per owner in the core zone or equivalent, none on large water bodies.",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/190000-194999/192150/texact.htm",
+    "proof": "en el quince por ciento (15%)",
+    "source": "Law 26.737, arts. 8-10 (full force restored by Law 27.831 of December 2026)"
+  },
+  "BHS": {
+    "own": "limits",
+    "rule": "Foreigners may buy and register a home, but need a discretionary permit for over two acres, for renting out or for commercial development.",
+    "url": "https://www.trade.gov/country-commercial-guides/bahamas-market-entry-strategy",
+    "proof": "the approval to purchase land is within the FIB's discretion",
+    "source": "US Commerce, Bahamas Country Commercial Guide; International Persons Landholding Act 1993"
+  },
+  "BRB": {
+    "own": "yes",
+    "rule": "Foreigners have the same rights as citizens; non-residents need exchange control permission for the purchase.",
+    "url": "https://toronto.foreign.gov.bb/how-do-i-purchase-land-in-barbados/",
+    "proof": "There are no restrictions on foreign buyers owning land in Barbados",
+    "source": "Consulate General of Barbados at Toronto"
+  },
+  "BLZ": {
+    "own": "yes",
+    "rule": "Foreigners can fully own land.",
+    "url": "https://www.belizeembassyusa.mfa.gov.bz/business-in-belize-1",
+    "proof": "100% foreign ownership of both land and company assets",
+    "source": "Embassy of Belize in the United States, Business in Belize"
+  },
+  "BOL": {
+    "own": "yes",
+    "rule": "Foreigners can own private land, but not land acquired from the state, or any property within 50 km of the borders.",
+    "url": "https://www.constituteproject.org/constitution/Bolivia_2009",
+    "proof": "foreigners may not acquire lands of the state under any title whatsoever",
+    "source": "Constitution, Articles 262 and 396"
+  },
+  "BRA": {
+    "own": "limits",
+    "rule": "Urban land is not covered by the limits. Rural land is regulated for resident foreigners and authorised companies, with area and district caps.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "regulates the acquisition of rural property by an alien resident in the country",
+    "source": "Law Library of Congress 2023; Law 5.709 of 1971"
+  },
+  "CAN": {
+    "own": "limits",
+    "rule": "Home purchases by non-Canadians are banned until 2029, with exceptions; new homes are due to be exempted. Some provinces limit farmland.",
+    "url": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html",
+    "proof": "extend the ban on foreign purchases of existing residential properties",
+    "source": "Finance Canada, December 2026; Prohibition on Purchase of Residential Property Act"
+  },
+  "CHL": {
+    "own": "yes",
+    "rule": "Same terms as citizens, except some border and coastal public land, and border areas for nationals of neighbouring countries.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "have the same rights as Chilean citizens to acquire property rights",
+    "source": "Law Library of Congress 2023; Decree Law 1.939"
+  },
+  "COL": {
+    "own": "yes",
+    "rule": "Same rules as for Colombians. The rare exception is border-area land that began as state vacant land.",
+    "url": "https://investincolombia.com.co/sites/default/files/2025-07/chap-11-real-estate.pdf",
+    "proof": "are the same for Colombians as for foreigners",
+    "source": "ProColombia, Legal Guide to Doing Business, ch. 11 (2025)",
+    "hosts": {
+      "investincolombia.com.co": "ProColombia, the Colombian government's investment promotion agency"
+    }
+  },
+  "CRI": {
+    "own": "yes",
+    "rule": "Foreigners can own property with no title restrictions.",
+    "url": "https://www.trade.gov/country-commercial-guides/costa-rica-market-overview",
+    "proof": "foreigners can own property with no title restrictions",
+    "source": "US Commerce, Costa Rica Country Commercial Guide"
+  },
+  "CUB": {
+    "own": "lease",
+    "rule": "Land for building belongs to the state and is granted as a surface right. Foreigners may buy homes in approved developments.",
+    "url": "https://inviertaencuba.mincex.gob.cu/fr/questions-frequentes/",
+    "proof": "sont transférés par l'octroi d'un droit de superficie",
+    "source": "Ministry of Foreign Trade and Investment (MINCEX), FAQ; Law 118"
+  },
+  "DMA": {
+    "own": "limits",
+    "rule": "Under 1 acre for a home or 3 acres for business needs no licence, though a 10% fee applies. Above that a licence is required.",
+    "url": "https://investdominica.com/doing-business/purchase-of-land/",
+    "proof": "An alien may not hold more than one (1) acre of land",
+    "source": "Invest Dominica Authority; Alien Land Holding Licence Regulation Act 1995",
+    "hosts": {
+      "investdominica.com": "Invest Dominica Authority, the government's investment agency"
+    }
+  },
+  "DOM": {
+    "own": "yes",
+    "rule": "Foreigners have the same rights as nationals, subject to exceptions set by the constitution and laws.",
+    "url": "https://www.constituteproject.org/constitution/Dominican_Republic_2015",
+    "proof": "Foreigners have the same rights and duties as nationals",
+    "source": "Constitution, Article 25"
+  },
+  "ECU": {
+    "own": "yes",
+    "rule": "Foreigners have the same rights as Ecuadorians, but cannot acquire land in national security or protected areas.",
+    "url": "https://www.constituteproject.org/constitution/Ecuador_2021",
+    "proof": "will not be able to acquire any land deeds or concessions",
+    "source": "Constitution, Articles 9 and 405"
+  },
+  "SLV": {
+    "own": "limits",
+    "rule": "Rural land is closed to nationals of countries that do not give Salvadorans the same right, except for industrial sites.",
+    "url": "https://www.constituteproject.org/constitution/El_Salvador_2014",
+    "proof": "rural real estate shall not be acquired by foreigners in whose countries",
+    "source": "Constitution, Article 109"
+  },
+  "GRD": {
+    "own": "limits",
+    "rule": "Foreigners need a licence to own land; unlicensed holdings are forfeited. Yearly or shorter tenancies up to 5 acres are exempt.",
+    "url": "https://faolex.fao.org/docs/pdf/grn125546.pdf",
+    "proof": "neither land nor a mortgage on land shall be held by an unlicensed alien",
+    "source": "Aliens (Land-Holding Regulation) Act, Cap. 13, ss. 3-4"
+  },
+  "GTM": {
+    "own": "yes",
+    "rule": "Foreigners can own land, but rural land within 15 km of the borders is for Guatemalan-born owners. Some shore and riverside strips are restricted.",
+    "url": "https://www.constituteproject.org/constitution/Guatemala_1993",
+    "proof": "may own and possess real property located in a strip of fifteen kilometers",
+    "source": "Constitution, Articles 122-123"
+  },
+  "GUY": {
+    "own": "yes",
+    "rule": "Foreigners can own private land; state land is leased or sold on application to the Lands and Surveys Commission.",
+    "url": "https://www.trade.gov/market-intelligence/guyana-real-estate",
+    "proof": "foreign individuals/companies can own land in Guyana",
+    "source": "US Commerce, Guyana Real Estate (2024)"
+  },
+  "HTI": {
+    "own": "limits",
+    "rule": "Only foreigners resident in Haiti may own property, for their own stay and at most one dwelling per district. Non-residents have no such right.",
+    "url": "https://www.constituteproject.org/constitution/Haiti_2012",
+    "proof": "right to own real property is accorded to aliens resident in Haiti",
+    "source": "Constitution, Articles 55 and 55-1"
+  },
+  "HND": {
+    "own": "limits",
+    "rule": "Land within 40 km of both coasts, on islands and near borders is reserved to native-born Hondurans; urban plots there follow a special law.",
+    "url": "https://www.constituteproject.org/constitution/Honduras_2013",
+    "proof": "under any title only by native-born Hondurans",
+    "source": "Constitution, Article 107"
+  },
+  "JAM": {
+    "own": "yes",
+    "rule": "In general foreigners may buy or lease land; some parcels carry environmental or land-use limits.",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s457_e.pdf",
+    "proof": "In general, foreigners may buy or lease land in Jamaica",
+    "source": "WTO Trade Policy Review of Jamaica, 2024, para 2.39"
+  },
+  "MEX": {
+    "own": "limits",
+    "rule": "No direct ownership within 100 km of borders or 50 km of coasts (bank trust instead). Elsewhere allowed after agreeing with the Foreign Ministry.",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf",
+    "proof": "foreigners may not acquire direct ownership over lands located within 100 kilometers",
+    "source": "Law Library of Congress 2023; Constitution, Article 27"
+  },
+  "NIC": {
+    "own": "yes",
+    "rule": "Foreigners have the same rights as Nicaraguans, apart from political rights and other exceptions set by law.",
+    "url": "https://www.constituteproject.org/constitution/Nicaragua_2014",
+    "proof": "Foreigners have the same rights and duties as Nicaraguans",
+    "source": "Constitution, Article 27"
+  },
+  "PAN": {
+    "own": "yes",
+    "rule": "Foreigners can own land, except within 10 km of the borders. Island land can be transferred only under special conditions.",
+    "url": "https://www.constituteproject.org/constitution/Panama_2004",
+    "proof": "may acquire ownership of national or private lands situated at a distance",
+    "source": "Constitution, Article 291"
+  },
+  "PRY": {
+    "own": "yes",
+    "rule": "Foreign investors have the same property rights as nationals, limited only by the constitution and the laws.",
+    "url": "https://www.rediex.gov.py/en/atractivos-incentivos-fiscales-para-la-inversion/",
+    "proof": "for national and foreign investments, without any other limitation",
+    "source": "REDIEX (Ministry of Industry and Commerce), Law 117/91"
+  },
+  "PER": {
+    "own": "yes",
+    "rule": "Same conditions as Peruvians, except within 50 km of the borders unless a decree declares a public need.",
+    "url": "https://www.constituteproject.org/constitution/Peru_2021",
+    "proof": "fall under the same conditions as Peruvians",
+    "source": "Constitution, Article 71"
+  },
+  "KNA": {
+    "own": "limits",
+    "rule": "Foreigners need a licence to hold land, or it is forfeited. Yearly or shorter tenancies up to 5 acres are exempt.",
+    "url": "https://lawcommission.gov.kn/wp-content/documents/Revised-Acts-of-St-Kitts-and-Nevis/Revised-Acts-of-St-Kitts-and-Nevis-2020/Ch-10_01-Aliens-Land-Holding-Regulation-Act.pdf",
+    "proof": "be held by an unlicensed alien, and any land or mortgage so held",
+    "source": "Aliens Land Holding Regulation Act, Cap. 10.01, s. 3"
+  },
+  "LCA": {
+    "own": "limits",
+    "rule": "Foreigners must get an Alien's Landholding Licence, approved by the Prime Minister's Office, before buying land.",
+    "url": "https://archive.stlucia.gov.lc/faq/process_for_foreigners_to_purchase_land_in_saint_lucia.htm",
+    "proof": "must first acquire an Alien's Landholding License",
+    "source": "Government of Saint Lucia, FAQ (archive)"
+  },
+  "VCT": {
+    "own": "limits",
+    "rule": "Foreigners need a licence to hold land, or it is forfeited to the Crown. Yearly or shorter tenancies up to 5 acres are exempt.",
+    "url": "https://faolex.fao.org/docs/pdf/stv219969.pdf",
+    "proof": "be held by an unlicensed alien, and any land or mortgage so held",
+    "source": "Aliens (Land-Holding Regulation) Act, Cap. 316, s. 4"
+  },
+  "SUR": {
+    "own": "limits",
+    "rule": "Foreigners need Foreign Exchange Commission authorisation to buy property; state land also needs Council of Ministers approval.",
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s391_e.pdf",
+    "proof": "foreigners obtain authorization from the Foreign Exchange Commission to buy or sell",
+    "source": "WTO Trade Policy Review of Suriname, 2019"
+  },
+  "TTO": {
+    "own": "limits",
+    "rule": "Up to 1 acre for a home or 5 acres for business needs no licence in Trinidad. Larger plots, and some areas, need one.",
+    "url": "https://rgd.legalaffairs.gov.tt/laws2/alphabetical_list/lawspdfs/70.07.pdf",
+    "proof": "the area of which does not exceed one acre for residential purposes",
+    "source": "Foreign Investment Act, Chap. 70:07, ss. 6-7"
+  },
+  "USA": {
+    "own": "yes",
+    "rule": "No outright ban on foreigners owning real estate, but many states limit farmland or certain foreign buyers.",
+    "url": "https://www.trade.gov/sites/default/files/2025-03/Chapter%206%20-%20FDI%20Restriction.pdf",
+    "proof": "there are not outright restrictions on foreign investors owning real estate",
+    "source": "US Commerce, SelectUSA Investor Guide, ch. 6 (2025)"
+  },
+  "URY": {
+    "own": "yes",
+    "rule": "No restrictions on the location, size or use of land bought by foreigners; a company buyer must have registered shares.",
+    "url": "https://www.wto.org/english/news_e/news_docs/S486_e.pdf",
+    "proof": "no restrictions on the location, surface area or use of land",
+    "source": "WTO Trade Policy Review of Uruguay, 2026, para 2.35"
+  }
+}

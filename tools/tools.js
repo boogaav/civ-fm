@@ -201,6 +201,25 @@
     } catch (e) { failed($("ppMap")); }
   })();
 
+  /* ---------- /land/ : #THA opens a country ---------- */
+  if ($("landMap")) (async () => {
+    const map = $("landMap"), rows = [...document.querySelectorAll("#landList .erow")], keys = [...document.querySelectorAll("#landKeys .chip")], to = $("landTo");
+    const own = Object.fromEntries(rows.map((r) => [r.dataset.iso, r.dataset.own])), color = Object.fromEntries(keys.map((k) => [k.dataset.own, k.dataset.color]));
+    let key = "", sel = "";
+    const draw = () => paint(map, (i) => own[i] && (!key || own[i] === key) ? color[own[i]] : "", sel);
+    const show = (i, title) => {
+      const r = rows.find((x) => x.dataset.iso === i); sel = i; to.value = r ? i : "";
+      $("landPicked").innerHTML = r ? `<b>${r.querySelector("b").innerHTML}</b>: ${r.querySelector(".rule").innerHTML} <a href="${esc(r.href)}" target="_blank" rel="noopener" style="text-decoration:underline">Official source ↗</a>` : `<b>${esc(title)}</b>: no official source found yet.`;
+      if (r) history.replaceState(null, "", "#" + i);
+      draw();
+    };
+    $("landKeys").onclick = (e) => { const x = e.target.closest(".chip"); if (!x) return; key = x.dataset.own; keys.forEach((k) => k.setAttribute("aria-pressed", k === x)); rows.forEach((r) => { r.hidden = key && r.dataset.own !== key; }); draw(); };
+    to.onchange = () => { if (to.value) show(to.value); };
+    map.onclick = (e) => { if (e.target.dataset.iso) show(e.target.dataset.iso, e.target.textContent); };
+    if (own[location.hash.slice(1)]) show(location.hash.slice(1));
+    try { map.innerHTML = `<svg class="world" viewBox="0 0 1000 480" role="img" aria-label="World map">${paths(await shapes(), flat)}</svg>`; draw(); } catch (e) { failed(map); }
+  })();
+
   /* ---------- /plan/ : #JPN opens a country ---------- */
   if ($("threats")) (async () => {
     let P;

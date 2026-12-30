@@ -1,0 +1,347 @@
+{
+  "ALB": {
+    "own": "limits",
+    "proof": "still not met its obligation under the stabilisation and association agreement enabling eu",
+    "rule": "Foreigners cannot yet freely buy farmland, EU citizens included: Albania has not met its promise to open it to them.",
+    "source": "European Commission, Albania Report 2025, free movement of capital",
+    "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf"
+  },
+  "AND": {
+    "hosts": {
+      "bopa.ad": "Andorra's official gazette"
+    },
+    "own": "limits",
+    "proof": "la inversió estrangera immobiliària al principat d'andorra requereix sempre autorització administrativa prèvia",
+    "rule": "Every foreign property purchase needs prior government authorisation, and the law caps how much one foreign buyer may acquire.",
+    "source": "Llei 5/2025, articles 8 and 9 (official gazette BOPA)",
+    "url": "https://documents.bopa.ad/bopa-documents/037033/pdf/CGL_2025_03_24_10_37_43.pdf"
+  },
+  "AUT": {
+    "own": "limits",
+    "proof": "will only be granted if the acquisition is considered to be in the public",
+    "rule": "Non-EU buyers need permission from the federal state (Land), granted only if the purchase is in the public interest.",
+    "source": "EU-Australia trade agreement, EU reservations (Council doc 17423/26, 2026)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-17423-2026-ADD-3/en/pdf"
+  },
+  "BEL": {
+    "own": "yes",
+    "proof": "did not reveal any regulation limiting foreigners",
+    "rule": "No law limiting the right of foreigners to own land was found.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "BGR": {
+    "own": "lease",
+    "proof": "cannot acquire ownership of land",
+    "rule": "Non-EU foreigners cannot own land. Residents abroad can, with Finance Ministry permission, own buildings and hold use and building rights.",
+    "source": "EU-Mercosur agreement, EU schedule of reservations (Council doc 12450/25, 2025)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-12450-2025-ADD-10/en/pdf"
+  },
+  "BIH": {
+    "own": "limits",
+    "proof": "foreigners also cannot own agricultural land",
+    "rule": "Foreigners cannot own farmland. Other real estate can be bought only on reciprocity with the buyer's country.",
+    "source": "European Commission, Bosnia and Herzegovina Report 2025",
+    "url": "https://enlargement.ec.europa.eu/document/download/5d8fc547-f8f8-456f-84e3-b38998acfafd_en?filename=bosnia-and-herzegovina-report-2025.pdf"
+  },
+  "BLR": {
+    "own": "lease",
+    "proof": "does not provide a possibility for acquiring lots of land by foreign citizens",
+    "rule": "Foreigners cannot acquire land as property under Belarusian land law; they can lease it for up to 99 years.",
+    "source": "Belarus Ministry of Foreign Affairs, statement on acquisition of real estate",
+    "url": "https://mfa.gov.by/en/press/statements/ec0c74ef15ef7427.html"
+  },
+  "CHE": {
+    "own": "limits",
+    "proof": "foreigners must obtain prior authorization from the",
+    "rule": "Persons abroad need cantonal authorisation (Lex Koller). Business premises are exempt; holiday homes fall under cantonal quotas.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "CYP": {
+    "own": "limits",
+    "proof": "a foreigner shall not acquire, otherwise than mortis causa, any immovable property",
+    "rule": "Non-EU buyers need a permit to acquire any property except by inheritance; permits beyond a home or work premises carry extra conditions.",
+    "source": "EU-Australia trade agreement, EU reservations (Council doc 17423/26, 2026)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-17423-2026-ADD-3/en/pdf"
+  },
+  "CZE": {
+    "own": "yes",
+    "proof": "have faced no restrictions on the type of real estate they may acquire",
+    "rule": "Since May 2011 foreigners, EU or not, face no restrictions on the type of real estate they may acquire.",
+    "source": "CzechInvest fact sheet, Setting up a Business (Czech Foreign Ministry site)",
+    "url": "https://mzv.gov.cz/file/5366171/Setting_up_a_Business___CzechInvest.pdf"
+  },
+  "DEU": {
+    "own": "yes",
+    "proof": "germany does not impose any restrictions on foreigners buying property",
+    "rule": "Germany imposes no restrictions; it could add them by ordinance on reciprocity grounds, never against EU citizens, but has not.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "DNK": {
+    "hosts": {
+      "civilstyrelsen.dk": "Danish Department of Civil Affairs"
+    },
+    "own": "limits",
+    "proof": "you must obtain permission from the department of civil affairs",
+    "rule": "Non-EU citizens without Danish domicile or 5 years' past residence need Department of Civil Affairs permission, given for a specific property only.",
+    "source": "Danish Department of Civil Affairs, Acquisition of Property Act FAQ",
+    "url": "https://www.eng.civilstyrelsen.dk/acquisition-of-real-property/faq/i-am-a-citizen-of-a-country-outside-the-eueea-and-switzerland-can-i-buy-a-permanent-dwelling"
+  },
+  "ESP": {
+    "own": "yes",
+    "proof": "have the same rights as spanish citizens",
+    "rule": "Same rights as Spanish citizens, except in national defence zones: banned around military zones, prior permission in restricted-access areas.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "EST": {
+    "own": "limits",
+    "proof": "an immovable asset which contains agricultural or forest land only with the authorisation",
+    "rule": "Buyers from outside the EEA and OECD need official authorisation for any property containing farm or forest land.",
+    "source": "EU-India trade agreement, EU reservations (Council doc 13067/26, 2026)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-13067-2026-ADD-9/en/pdf"
+  },
+  "FIN": {
+    "hosts": {
+      "infofinland.fi": "Finnish authorities' official information service for immigrants"
+    },
+    "own": "limits",
+    "proof": "if you are not an eu or eea citizen and you are buying real",
+    "rule": "Non-EU/EEA buyers usually need a Defence Ministry permit for real estate. None is needed for shares in a housing company (a flat).",
+    "source": "InfoFinland (official public service information), Buying a home",
+    "url": "https://infofinland.fi/en/housing/buying-a-home"
+  },
+  "FRA": {
+    "own": "yes",
+    "proof": "search of relevant french law did not reveal any regulation",
+    "rule": "No law limiting the right of foreigners to own land was found.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "GBR": {
+    "own": "yes",
+    "proof": "no prohibitions on the foreign ownership of property across the uk",
+    "rule": "No prohibitions on foreign ownership; overseas companies (not individuals) must register their beneficial owners.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "GRC": {
+    "own": "yes",
+    "proof": "there appears to be no general prohibition on foreign persons",
+    "rule": "No general ban, except in designated border areas and islands, closed to non-EU/EFTA buyers unless a committee grants a waiver.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "HRV": {
+    "own": "limits",
+    "proof": "agricultural land cannot be acquired by foreigners",
+    "rule": "Foreigners cannot acquire agricultural land. Foreign firms also face conditions on property used to supply services.",
+    "source": "EU-Australia trade agreement, EU reservations (Council doc 17423/26, 2026)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-17423-2026-ADD-3/en/pdf"
+  },
+  "HUN": {
+    "hosts": {
+      "kormanyhivatalok.hu": "Hungary's county government offices"
+    },
+    "own": "limits",
+    "proof": "az ingatlan fekvése szerint illetékes fővárosi és vármegyei kormányhivatal engedélyével szerezheti meg",
+    "rule": "Non-EU citizens need a county government office permit to buy property other than farm or forest land.",
+    "source": "Government offices guide, Government Decree 251/2014 (X.2.)",
+    "url": "https://kormanyhivatalok.hu/sites/default/files/2026-07/kulfoldiek-ingatlanszerzese.pdf"
+  },
+  "IRL": {
+    "own": "yes",
+    "proof": "prior written consent of the land commission is necessary for the acquisition",
+    "rule": "Foreigners can own land in cities and towns. Land outside them formally needs written consent, waived for certified industrial use.",
+    "source": "EU-Mercosur agreement, EU schedule of reservations (Council doc 12450/25, 2025)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-12450-2025-ADD-10/en/pdf"
+  },
+  "ISL": {
+    "hosts": {
+      "government.is": "Government of Iceland"
+    },
+    "own": "limits",
+    "proof": "an application may be made to the minister for permission to acquire",
+    "rule": "Non-residents outside the EEA need a Justice Minister permit, for business use or strong ties to Iceland; one property up to 3.5 ha for personal use.",
+    "source": "Government of Iceland, Act 19/1966",
+    "url": "https://www.government.is/topics/foreign-nationals/foreign-nationals-real-property-rights/"
+  },
+  "ITA": {
+    "own": "limits",
+    "proof": "on condition of reciprocity and without prejudice to the provisions",
+    "rule": "Non-resident non-EU buyers may buy only on reciprocity: if their country lets Italians buy on equal terms. EU/EEA citizens are exempt.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "LIE": {
+    "hosts": {
+      "llv.li": "Liechtenstein National Administration"
+    },
+    "own": "limits",
+    "proof": "provided they can prove that they have lived in liechtenstein for at least",
+    "rule": "Buying land needs a permit. For housing, third-country nationals qualify only after 10 years' unbroken residence, so non-residents mostly cannot.",
+    "source": "Liechtenstein National Administration, Land Transfer Act guidance",
+    "url": "https://www.llv.li/en/individuals/building-and-living/land-transfer/prerequisite-for-the-granting-of-authorisation/domestic-housing-needs"
+  },
+  "LTU": {
+    "own": "limits",
+    "proof": "specified by the constitutional law in compliance with the criteria of european union",
+    "rule": "A constitutional law limits land ownership to foreigners meeting European and transatlantic criteria, such as OECD and NATO members.",
+    "source": "EU-India trade agreement, EU reservations (Council doc 13067/26, 2026)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-13067-2026-ADD-9/en/pdf"
+  },
+  "LUX": {
+    "own": "yes",
+    "proof": "real estate in all member states of the european union except at, bg,",
+    "rule": "The EU's treaty schedule lists no Luxembourg restriction on foreigners acquiring real estate.",
+    "source": "EU-Mercosur agreement, EU schedule of reservations (Council doc 12450/25, 2025)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-12450-2025-ADD-10/en/pdf"
+  },
+  "LVA": {
+    "hosts": {
+      "likumi.lv": "Latvia's official legislation site, run by the official gazette"
+    },
+    "own": "limits",
+    "proof": "agricultural and forest land, except for the territories in which construction is intended",
+    "rule": "Non-EU/OECD buyers cannot get border or coastal land, nature zones, or farm and forest land (save small building areas).",
+    "source": "Law on Land Privatisation in Rural Areas, sections 28 and 29",
+    "url": "https://likumi.lv/ta/en/en/id/74241-on-land-privatisation-in-rural-areas"
+  },
+  "MDA": {
+    "own": "limits",
+    "proof": "restrictions on the acquisition for agricultural land by eu citizens currently in force",
+    "rule": "Foreigners face a bar on buying farmland, which the EU says still applies even to its own citizens.",
+    "source": "EU Accession Conference with Moldova, common position (AD 79/1/26, 2026)",
+    "url": "https://data.consilium.europa.eu/doc/document/AD-79-2026-REV-1/en/pdf"
+  },
+  "MKD": {
+    "own": "limits",
+    "proof": "restrictions as regards the acquisition of privately-owned agricultural land by foreigners",
+    "rule": "Foreigners, EU citizens included, face restrictions on buying private farmland.",
+    "source": "European Commission screening report, North Macedonia, cluster 2 (2025)",
+    "url": "https://enlargement.ec.europa.eu/document/download/55101d35-f157-43d8-a33d-5f03b01b862d_en?filename=MK+Cluster+2_screening+report_Public_20250204.pdf"
+  },
+  "MLT": {
+    "hosts": {
+      "legislation.mt": "Laws of Malta, the government's legal publisher"
+    },
+    "own": "limits",
+    "proof": "a non-resident person may not acquire immovable property by or under any title",
+    "rule": "Non-EU non-residents need a permit, typically for one home above a minimum value. No permit is needed in special designated areas.",
+    "source": "Immovable Property (Acquisition by Non-Residents) Act, Cap. 246",
+    "url": "https://legislation.mt/eli/cap/246/eng/pdf"
+  },
+  "MNE": {
+    "own": "limits",
+    "proof": "there are restrictions on acquisition by foreigners of real estate, including agricultural land",
+    "rule": "Foreigners face restrictions on buying real estate, including farmland and forests.",
+    "source": "European Commission screening report, Montenegro, chapter 4 (2013)",
+    "url": "https://enlargement.ec.europa.eu/system/files/2018-12/screening_report_montenegro_ch04.pdf"
+  },
+  "NLD": {
+    "own": "yes",
+    "proof": "the netherlands does not impose any restrictions on foreigners",
+    "rule": "The Netherlands imposes no restrictions on foreigners buying property.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "NOR": {
+    "own": "yes",
+    "proof": "there are no restrictions on land ownership due to nationality",
+    "rule": "There are no restrictions on land ownership based on nationality.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "POL": {
+    "own": "limits",
+    "proof": "required a special permit issued by the ministry of interior",
+    "rule": "Non-EEA buyers need an Interior Ministry permit, which the Defence and, for farmland, Agriculture ministers can block. EEA and Swiss are mostly exempt.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "PRT": {
+    "own": "yes",
+    "proof": "did not reveal any restriction to foreign",
+    "rule": "No restriction on foreign land ownership was found in Portuguese law.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "ROU": {
+    "own": "limits",
+    "proof": "foreign and stateless persons may acquire private property of land only under",
+    "rule": "Foreigners can own land only where a treaty gives reciprocity (EU citizens under EU accession), or by inheritance.",
+    "source": "Constitution of Romania, Article 44(2)",
+    "url": "https://www.constituteproject.org/constitution/Romania_2003"
+  },
+  "RUS": {
+    "own": "limits",
+    "proof": "prohibit foreign ownership of agricultural land and land",
+    "rule": "No farmland, border-area or defence-zone land (farmland by lease, up to 49 years). Buyers from 'unfriendly' states need commission approval.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "SMR": {
+    "hosts": {
+      "consigliograndeegenerale.sm": "San Marino's parliament"
+    },
+    "own": "limits",
+    "proof": "per ottenere la suddetta autorizzazione è quello della residenza",
+    "rule": "Foreigners need authorisation from the Council of XII, which has wide discretion and treats residency as essential.",
+    "source": "San Marino parliament, powers of the Council of XII",
+    "url": "https://www.consigliograndeegenerale.sm/on-line/home/organismi-istituzionali-e-commissioni-consiliari/consiglio-dei-xii/competenze.html"
+  },
+  "SRB": {
+    "own": "limits",
+    "proof": "may, under reciprocity, acquire rights of ownership of an apartment",
+    "rule": "Only on reciprocity: a foreigner not doing business there may own a flat or house; one doing business may own property needed for it.",
+    "source": "Serbian government FAQ on foreigners owning real estate",
+    "url": "https://www.msp.gov.rs/en/citizens/frequently-asked-questions"
+  },
+  "SVK": {
+    "own": "limits",
+    "proof": "foreign companies or natural persons may not acquire agricultural and forest land",
+    "rule": "Foreigners may not acquire farm or forest land outside a municipality's built-up area, nor some other land such as lakes and public roads.",
+    "source": "EU-India trade agreement, EU reservations (Council doc 13067/26, 2026)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-13067-2026-ADD-9/en/pdf"
+  },
+  "SVN": {
+    "own": "limits",
+    "proof": "foreigners may acquire the right of ownership of immovable property under the conditions",
+    "rule": "Foreigners may own only where a statute or ratified treaty allows it; nationals of EU candidate countries also need a reciprocity decision.",
+    "source": "Ministry of Justice of Slovenia, Constitution Art. 68 (2023)",
+    "url": "https://www.gov.si/en/news/2023-01-31-innovations-in-the-procedure-of-establishing-reciprocity/"
+  },
+  "SWE": {
+    "own": "yes",
+    "proof": "sweden does not restrict the ownership of land based on nationality",
+    "rule": "Sweden does not restrict land ownership based on nationality or citizenship.",
+    "source": "US Library of Congress, Restrictions on Land Ownership by Foreigners (2023)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2023555905/2023555905.pdf"
+  },
+  "UKR": {
+    "own": "limits",
+    "proof": "be possible only after the relevant decision is taken through a national referendum",
+    "rule": "Foreigners cannot buy farmland unless a national referendum allows it, and even then not within 50 km of the state border.",
+    "source": "Cabinet of Ministers of Ukraine on the adopted land market law (2020)",
+    "url": "https://www.kmu.gov.ua/en/news/verhovna-rada-ukrayini-progolosuvala-za-vidkrittya-rinku-zemli"
+  },
+  "UNK": {
+    "own": "limits",
+    "proof": "foreign natural persons and foreign organizations may acquire ownership rights",
+    "rule": "Foreigners may own immovable property, subject to reasonable conditions set by law or international agreement.",
+    "source": "Constitution of Kosovo, Article 121(2)",
+    "url": "https://www.constituteproject.org/constitution/Kosovo_2016"
+  },
+  "VAT": {
+    "hosts": {
+      "vaticanstate.va": "Official site of Vatican City State"
+    },
+    "own": "no",
+    "proof": "all real estate is owned by the state",
+    "rule": "No private ownership: all real estate in Vatican City is owned by the State.",
+    "source": "Vatican City State, First National Communication on climate",
+    "url": "https://www.vaticanstate.va/images/transizione-ecologica/Vatican_City_State_National_Communication_01.pdf"
+  }
+}
