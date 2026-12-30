@@ -33,7 +33,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">16–18 Jul 2027</span><span class="small muted">estimated dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Chicago, Illinois</span><span class="small muted">United States 🇺🇸</span></div>
 <div class="fact"><span class="small muted">First held</span><span class="num">2006</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">—</span><span class="small muted">as of 2026-12-27</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num">—</span><span class="small muted"></span></div>
 </div>
 
 
@@ -43,7 +43,7 @@
 <tr><th>Music</th><td>indie, hip-hop, electronic</td></tr><tr><th>First held</th><td>2006</td></tr>
 <tr><th>Good to know</th><td>Defunct in Chicago: Pitchfork ended the festival after the 2024 edition and has announced no return; dates shown are only the former mid-July slot.</td></tr><tr><th>Local currency</th><td>United States dollar (USD)</td></tr><tr><th>Emergency numbers</th><td>911</td></tr>
 <tr><th>Official site</th><td><a href="https://pitchforkmusicfestival.com" rel="noopener nofollow">pitchforkmusicfestival.com</a></td></tr>
-<tr><th>Dates source</th><td><a href="https://en.wikipedia.org/wiki/Pitchfork_Music_Festival" rel="noopener nofollow">where we checked</a>, 2026-12-27</td></tr>
+<tr><th>Dates source</th><td><a href="https://en.wikipedia.org/wiki/Pitchfork_Music_Festival" rel="noopener nofollow">where we checked</a>, 2026-12-22</td></tr>
 </table>
 </div>
 <aside class="stack" style="--g:16px">
@@ -60,6 +60,7 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-87.6645, 41.884], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/music/festivals/data.json").then((r) => r.json());
@@ -69,7 +70,7 @@ m.on("load", async () => {
   civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "/music/festivals", "Festivals"));
 });
 </script>
-<section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-27. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/music/festivals/">All festivals</a></p></section>
+<section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" are not yet announced by the organiser and are projected from previous editions: always confirm on the official site before booking. Dates checked 2026-12-22. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/music/festivals/">All festivals</a></p></section>
 <footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/feedback/">Contact</a></nav></footer>
 <nav class="tabs" aria-label="Sections"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>This week</a><a href="/events/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Events</a><a href="/world/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>World data</a><a href="/tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg>Tools</a><a href="/calendar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 20c1-4 4-6 8-6s7 2 8 6"/></svg>Me</a></nav>
 <script src="/contact.js" defer></script>
