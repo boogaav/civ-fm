@@ -497,7 +497,10 @@ document.querySelectorAll("#theme button").forEach((b) =>
     theme = b.dataset.t;
     document.querySelectorAll("#theme button").forEach((x) => x.classList.toggle("active", x === b));
     document.body.classList.toggle("light", theme === "nature");
-    map.setStyle(await styleFor(theme)); // style.load re-runs setupTerrain
+    // diff: false reloads the style in full. maplibre 5.7's diff path threw
+    // "shaderPreludeCode" with terrain on, and skipped style.load, which
+    // re-runs setupTerrain.
+    map.setStyle(await styleFor(theme), { diff: false });
   })
 );
 
