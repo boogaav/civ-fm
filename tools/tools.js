@@ -239,6 +239,13 @@
       if (innerWidth <= 1100) $("threatCards").scrollIntoView({ block: "nearest" });
     };
     to.onchange = () => show(to.value);
+    // show() keeps #ISO in the address, so the shared link opens the same country
+    $("planShare").onclick = async () => {
+      const b = $("planShare"), url = location.href;
+      if (navigator.share) try { await navigator.share({ title: document.title, text: $("safeTitle").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+      try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+      setTimeout(() => { b.textContent = "Share"; }, 2000);
+    };
     addEventListener("hashchange", () => { const h = location.hash.slice(1).toUpperCase(); if (has(to, h) && h !== to.value) show(h); });
     try {
       P = await json("/plan/plan.json");
