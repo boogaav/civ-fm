@@ -199,6 +199,13 @@
       mode = x.dataset.mode; key = ""; all = false; show();
     };
     const loadTax = () => json(`${PROXY}/wb/GC.TAX.TOTL.GD.ZS`);
+    // phones hide the address bar, so the link that keeps this view needs a button
+    $("ppShare").onclick = async () => {
+      const b = $("ppShare"), url = location.href;
+      if (navigator.share) try { await navigator.share({ title: document.title, text: $("ppTitle").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+      try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+      setTimeout(() => { b.textContent = "Share this view"; }, 2000);
+    };
     // a shared link opens the view the sender was looking at
     if (Object.hasOwn(VIEW, m)) mode = m;
     try {
