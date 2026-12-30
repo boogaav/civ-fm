@@ -179,6 +179,8 @@ h3{font-size:18px;line-height:24px;font-weight:600}
 .faq p{color:var(--muted);padding:0 14px 14px}
 .prose a{text-decoration:underline}
 .plain{list-style:none;margin:0;padding:0}
+/* standalone link list: each link a full-width tap row */
+.golist a{display:block;padding:8px 0}.golist{margin-bottom:-8px}
 main.doc{max-width:1280px;margin:0 auto}
 /* section hub: globe with a year timeline laid over it */
 .stage{position:relative}
@@ -194,6 +196,7 @@ main.doc{max-width:1280px;margin:0 auto}
 .now{position:absolute;top:18px;bottom:0;width:2px;background:var(--live);pointer-events:none}
 .tl-cur{position:absolute;top:14px;bottom:-4px;width:3px;margin-left:-1px;background:var(--ink);border-radius:2px;pointer-events:none;z-index:3}
 #tl{width:100%;margin:6px 0 0;accent-color:var(--ink)}
+@media (pointer:coarse){#tl{height:36px;margin-top:0}.crumbs a{padding:4px 0;margin:-4px 0}.kv a{padding:5px 0}a.small{padding:4px 0;margin:-4px 0}}
 .card.pick{cursor:pointer;scroll-margin-top:90px}.card.pick:hover{background:#fafafa}.card.on{box-shadow:0 0 0 2px var(--ink),var(--lift)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 @media (max-width:720px){.tl-in{width:400%}.map.wide{height:540px}.kv th{width:120px}#tlOpen{width:44px;padding:0;font-size:0;flex:none}#tlOpen::after{content:"→";font-size:16px}#tlWhen{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}

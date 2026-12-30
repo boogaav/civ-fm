@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">25–28 Mar 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Copenhagen</span><span class="small muted">Denmark 🇩🇰</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">4 days</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">86 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">86 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="hyrox-copenhagen">Add to calendar</button><a class="btn alt big" href="https://hyrox.com/event/hyrox-copenhagen/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Copenhagen, Denmark</h3><div id="map" class="map small"></div><p class="cap muted">Other races in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/hyrox/hyrox-copenhagen/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/sport/hyrox/hyrox-cape-town/"><i class="dot" style="--c:#b8860b"></i><div>HYROX Cape Town<span>25–28 Mar 2027 · Cape Town</span></div></a><a class="erow" href="/sport/hyrox/hyrox-miami-beach/"><i class="dot" style="--c:#b8860b"></i><div>HYROX Miami Beach<span>26–28 Mar 2027 · Miami Beach</span></div></a></div>
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Denmark</div><div class="plain prose small"><a href="/passport/#DNK">Do you need a visa?</a><br><a href="/plan/#DNK">Safety and what to do in an emergency</a><br><a href="/gov/#DNK">Who governs Denmark</a><br><a href="/globe/?ch=earth&c=DNK">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Denmark</div><div class="plain prose small golist"><a href="/passport/#DNK">Do you need a visa?</a><a href="/plan/#DNK">Safety and what to do in an emergency</a><a href="/gov/#DNK">Who governs Denmark</a><a href="/globe/?ch=earth&c=DNK">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest races</h2><div class="list"><div class="li"><time datetime="2027-05-21">21–30 May 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-berlin/">HYROX Berlin</a></div><div class="p">Berlin, Germany · 355 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-berlin/">Open</a></div><div class="li"><time datetime="2027-01-22">22–31 Jan 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-amsterdam/">HYROX Amsterdam</a></div><div class="p">Amsterdam, Netherlands · 622 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-amsterdam/">Open</a></div><div class="li"><time datetime="2027-04-08">8–11 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-cologne/">HYROX Cologne</a></div><div class="p">Cologne, Germany · 645 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-cologne/">Open</a></div><div class="li"><time datetime="2027-04-07">7–11 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-warsaw/">HYROX Warsaw</a></div><div class="p">Warsaw, Poland · 672 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-warsaw/">Open</a></div><div class="li"><time datetime="2027-04-01">1–4 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-rotterdam/">HYROX Rotterdam</a></div><div class="p">Rotterdam, Netherlands · 675 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-rotterdam/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-03-25") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-03-28" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [12.569, 55.676], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/hyrox/data.json").then((r) => r.json());

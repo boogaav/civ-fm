@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">14–17 Apr 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Ísafjörður</span><span class="small muted">Iceland 🇮🇸</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">4 days</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">106 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">106 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="fossavatnsgangan">Add to calendar</button><a class="btn alt big" href="https://fossavatn.is/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Ísafjörður, Iceland</h3><div id="map" class="map small"></div><p class="cap muted">Other races in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/ski-marathons/fossavatnsgangan/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/sport/ski-marathons/skarverennet/"><i class="dot" style="--c:#0f9d8a"></i><div>Skarverennet<span>17 Apr 2027 · Ustaoset</span></div></a></div>
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Iceland</div><div class="plain prose small"><a href="/passport/#ISL">Do you need a visa?</a><br><a href="/plan/#ISL">Safety and what to do in an emergency</a><br><a href="/gov/#ISL">Who governs Iceland</a><br><a href="/globe/?ch=earth&c=ISL">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Iceland</div><div class="plain prose small golist"><a href="/passport/#ISL">Do you need a visa?</a><a href="/plan/#ISL">Safety and what to do in an emergency</a><a href="/gov/#ISL">Who governs Iceland</a><a href="/globe/?ch=earth&c=ISL">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest races</h2><div class="list"><div class="li"><time datetime="2027-04-02">2–4 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/sport/ski-marathons/arctic-circle-race/">Arctic Circle Race</a></div><div class="p">Sisimiut, Greenland · 1,344 km away</div></div><a class="btn alt" href="/sport/ski-marathons/arctic-circle-race/">Open</a></div><div class="li"><time datetime="2027-04-17">17 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#0f9d8a"></i><a href="/sport/ski-marathons/skarverennet/">Skarverennet</a></div><div class="p">Ustaoset, Norway · 1,655 km away</div></div><a class="btn alt" href="/sport/ski-marathons/skarverennet/">Open</a></div><div class="li"><time datetime="2027-04-03">3 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/sport/ski-marathons/reistadlopet/">Reistadløpet</a></div><div class="p">Setermoen, Norway · 1,759 km away</div></div><a class="btn alt" href="/sport/ski-marathons/reistadlopet/">Open</a></div><div class="li"><time datetime="2027-04-04">4 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/sport/ski-marathons/summit-2-senja/">Summit 2 Senja</a></div><div class="p">Bardufoss, Norway · 1,762 km away</div></div><a class="btn alt" href="/sport/ski-marathons/summit-2-senja/">Open</a></div><div class="li"><time datetime="2027-03-20">20 Mar 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/sport/ski-marathons/birkebeinerrennet/">Birkebeinerrennet</a></div><div class="p">Rena, Norway · 1,766 km away</div></div><a class="btn alt" href="/sport/ski-marathons/birkebeinerrennet/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-04-14") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-04-17" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-23.13, 66.07], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/ski-marathons/data.json").then((r) => r.json());

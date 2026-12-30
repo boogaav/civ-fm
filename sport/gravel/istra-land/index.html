@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">17 Sep 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Istria</span><span class="small muted">Croatia 🇭🇷</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">1 day</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">262 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">262 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="istra-land">Add to calendar</button><a class="btn alt big" href="https://www.istraland.cc/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Istria, Croatia</h3><div id="map" class="map small"></div><p class="cap muted">Other races in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/gravel/istra-land/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/sport/gravel/bwr-montana/"><i class="dot" style="--c:#5aa02c"></i><div>Belgian Waffle Ride Montana<span>17–18 Sep 2027 · Bozeman</span></div></a><a class="erow" href="/sport/gravel/trans-pyrenees-race/"><i class="dot" style="--c:#d98200"></i><div>Trans Pyrenees Race<span>17 Sep 2027 · Pyrenees</span></div></a></div>
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Croatia</div><div class="plain prose small"><a href="/passport/#HRV">Do you need a visa?</a><br><a href="/plan/#HRV">Safety and what to do in an emergency</a><br><a href="/gov/#HRV">Who governs Croatia</a><br><a href="/globe/?ch=earth&c=HRV">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Croatia</div><div class="plain prose small golist"><a href="/passport/#HRV">Do you need a visa?</a><a href="/plan/#HRV">Safety and what to do in an emergency</a><a href="/gov/#HRV">Who governs Croatia</a><a href="/globe/?ch=earth&c=HRV">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest races</h2><div class="list"><div class="li"><time datetime="2027-05-28">28 May 2027</time><div><div class="t"><i class="dot" style="--c:#d98200"></i><a href="/sport/gravel/trans-balkan-race/">Trans Balkan Race</a></div><div class="p">Dinaric Alps (start in Italy/Slovenia), Italy · 47 km away</div></div><a class="btn alt" href="/sport/gravel/trans-balkan-race/">Open</a></div><div class="li"><time datetime="2027-06-06">6 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#d98200"></i><a href="/sport/gravel/seven-serpents/">Seven Serpents</a></div><div class="p">Slovenia, Slovenia · 100 km away</div></div><a class="btn alt" href="/sport/gravel/seven-serpents/">Open</a></div><div class="li"><time datetime="2027-04-16">16 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#d98200"></i><a href="/sport/gravel/green-border-gravel/">Green Border Gravel</a></div><div class="p">South-east Slovenia, Slovenia · 114 km away</div></div><a class="btn alt" href="/sport/gravel/green-border-gravel/">Open</a></div><div class="li"><time datetime="2027-04-18">18 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/gravel/worthersee-gravel-race/">Wörthersee Gravel Race</a></div><div class="p">Velden am Wörther See, Austria · 153 km away</div></div><a class="btn alt" href="/sport/gravel/worthersee-gravel-race/">Open</a></div><div class="li"><time datetime="2027-07-24">24–29 Jul 2027</time><div><div class="t"><i class="dot" style="--c:#d98200"></i><a href="/sport/gravel/northcape4000/">NorthCape4000</a></div><div class="p">Rovereto, Italy · 237 km away</div></div><a class="btn alt" href="/sport/gravel/northcape4000/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-09-17") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-09-17" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [13.94, 45.24], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/gravel/data.json").then((r) => r.json());

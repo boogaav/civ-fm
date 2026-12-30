@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">11 Apr 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Remich</span><span class="small muted">Luxembourg 🇱🇺</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">1 day</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">103 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">103 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="gravel-festival-remich">Add to calendar</button><a class="btn alt big" href="https://ucigravelworldseries.com/en/remich/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Remich, Luxembourg</h3><div id="map" class="map small"></div><p class="cap muted">Other races in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/gravel/gravel-festival-remich/" rel="nofollow">Tell us</a></div>
 
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Luxembourg</div><div class="plain prose small"><a href="/passport/#LUX">Do you need a visa?</a><br><a href="/plan/#LUX">Safety and what to do in an emergency</a><br><a href="/gov/#LUX">Who governs Luxembourg</a><br><a href="/globe/?ch=earth&c=LUX">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Luxembourg</div><div class="plain prose small golist"><a href="/passport/#LUX">Do you need a visa?</a><a href="/plan/#LUX">Safety and what to do in an emergency</a><a href="/gov/#LUX">Who governs Luxembourg</a><a href="/globe/?ch=earth&c=LUX">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest races</h2><div class="list"><div class="li"><time datetime="2027-06-20">20 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/gravel/eislek-gravel-luxembourg/">Eislek Gravel Luxembourg</a></div><div class="p">Vianden, Luxembourg · 45 km away</div></div><a class="btn alt" href="/sport/gravel/eislek-gravel-luxembourg/">Open</a></div><div class="li"><time datetime="2027-05-02">2 May 2027</time><div><div class="t"><i class="dot" style="--c:#5aa02c"></i><a href="/sport/gravel/houffa-gravel/">Houffa Gravel</a></div><div class="p">Houffalize, Belgium · 77 km away</div></div><a class="btn alt" href="/sport/gravel/houffa-gravel/">Open</a></div><div class="li"><time datetime="2027-09-11">11 Sep 2027</time><div><div class="t"><i class="dot" style="--c:#5aa02c"></i><a href="/sport/gravel/the-river-traka/">The River by The Traka</a></div><div class="p">Bouillon, Belgium · 97 km away</div></div><a class="btn alt" href="/sport/gravel/the-river-traka/">Open</a></div><div class="li"><time datetime="2027-08-19">19 Aug 2027</time><div><div class="t"><i class="dot" style="--c:#d98200"></i><a href="/sport/gravel/arden2eifel/">Arden2Eifel</a></div><div class="p">Namur, Belgium · 148 km away</div></div><a class="btn alt" href="/sport/gravel/arden2eifel/">Open</a></div><div class="li"><time datetime="2027-05-09">9 May 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/gravel/marly-grav-race/">Marly Grav Race</a></div><div class="p">Valkenburg, Netherlands · 152 km away</div></div><a class="btn alt" href="/sport/gravel/marly-grav-race/">Open</a></div></div></section>
 <section class="sec stack"><h2>More races in Luxembourg</h2><div class="list"><div class="li"><time datetime="2027-06-20">20 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/gravel/eislek-gravel-luxembourg/">Eislek Gravel Luxembourg</a></div><div class="p">Vianden, Luxembourg</div></div><a class="btn alt" href="/sport/gravel/eislek-gravel-luxembourg/">Open</a></div></div></section>
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-04-11") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-04-11" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [6.367, 49.544], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/gravel/data.json").then((r) => r.json());

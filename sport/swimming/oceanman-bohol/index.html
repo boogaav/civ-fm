@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">14–16 May 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Panglao</span><span class="small muted">Philippines 🇵🇭</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">3 days</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">136 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">136 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="oceanman-bohol">Add to calendar</button><a class="btn alt big" href="https://oceanmanswim.com/races/bohol-philippines-2027" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Panglao, Philippines</h3><div id="map" class="map small"></div><p class="cap muted">Other swims in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/swimming/oceanman-bohol/" rel="nofollow">Tell us</a></div>
 
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Philippines</div><div class="plain prose small"><a href="/passport/#PHL">Do you need a visa?</a><br><a href="/plan/#PHL">Safety and what to do in an emergency</a><br><a href="/gov/#PHL">Who governs Philippines</a><br><a href="/globe/?ch=earth&c=PHL">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Philippines</div><div class="plain prose small golist"><a href="/passport/#PHL">Do you need a visa?</a><a href="/plan/#PHL">Safety and what to do in an emergency</a><a href="/gov/#PHL">Who governs Philippines</a><a href="/globe/?ch=earth&c=PHL">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest swims</h2><div class="list"><div class="li"><time datetime="2027-09-11">11–12 Sep 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/sport/swimming/oceanman-kota-kinabalu/">Oceanman Kota Kinabalu</a></div><div class="p">Kota Kinabalu, Malaysia · 938 km away</div></div><a class="btn alt" href="/sport/swimming/oceanman-kota-kinabalu/">Open</a></div><div class="li"><time datetime="2027-05-28">28–30 May 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/sport/swimming/oceanman-penghu/">Oceanman Penghu</a></div><div class="p">Magong, Taiwan · 1,618 km away</div></div><a class="btn alt" href="/sport/swimming/oceanman-penghu/">Open</a></div><div class="li"><time datetime="2027-06-25">25–27 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/sport/swimming/oceanman-bali/">Oceanman Bali</a></div><div class="p">Denpasar, Indonesia · 2,237 km away</div></div><a class="btn alt" href="/sport/swimming/oceanman-bali/">Open</a></div><div class="li"><time datetime="2027-03-13">13–14 Mar 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/sport/swimming/oceanman-krabi/">Oceanman Krabi</a></div><div class="p">Krabi, Thailand · 2,736 km away</div></div><a class="btn alt" href="/sport/swimming/oceanman-krabi/">Open</a></div><div class="li"><time datetime="2027-02-20">20 Feb 2027</time><div><div class="t"><i class="dot" style="--c:#0f9d8a"></i><a href="/sport/swimming/rottnest-channel-swim/">Rottnest Channel Swim</a></div><div class="p">Perth, Australia · 4,700 km away</div></div><a class="btn alt" href="/sport/swimming/rottnest-channel-swim/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-05-14") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-05-16" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [123.77, 9.58], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/swimming/data.json").then((r) => r.json());

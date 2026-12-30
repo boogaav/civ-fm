@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">27 Feb 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Chichibu</span><span class="small muted">Japan 🇯🇵</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">1 day</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">60 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">60 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="spartan-saitama-chichibu">Add to calendar</button><a class="btn alt big" href="https://jp.spartan.com/en/race/find-race" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Chichibu, Japan</h3><div id="map" class="map small"></div><p class="cap muted">Other races in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/obstacle/spartan-saitama-chichibu/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/sport/obstacle/spartan-jacksonville/"><i class="dot" style="--c:#8a3a5c"></i><div>Spartan Jacksonville<span>27–28 Feb 2027 · Jacksonville</span></div></a><a class="erow" href="/sport/obstacle/tough-mudder-austin/"><i class="dot" style="--c:#e8590c"></i><div>Tough Mudder Austin<span>27 Feb 2027 · Burnet</span></div></a></div>
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Japan</div><div class="plain prose small"><a href="/passport/#JPN">Do you need a visa?</a><br><a href="/plan/#JPN">Safety and what to do in an emergency</a><br><a href="/gov/#JPN">Who governs Japan</a><br><a href="/globe/?ch=earth&c=JPN">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Japan</div><div class="plain prose small golist"><a href="/passport/#JPN">Do you need a visa?</a><a href="/plan/#JPN">Safety and what to do in an emergency</a><a href="/gov/#JPN">Who governs Japan</a><a href="/globe/?ch=earth&c=JPN">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest races</h2><div class="list"><div class="li"><time datetime="2027-08-21">21–22 Aug 2027</time><div><div class="t"><i class="dot" style="--c:#d98200"></i><a href="/sport/obstacle/deka-manila/">DEKA Manila</a></div><div class="p">Manila, Philippines · 2,972 km away</div></div><a class="btn alt" href="/sport/obstacle/deka-manila/">Open</a></div><div class="li"><time datetime="2027-04-17">17 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#8a3a5c"></i><a href="/sport/obstacle/spartan-cavite/">Spartan Cavite</a></div><div class="p">Cavite, Philippines · 3,009 km away</div></div><a class="btn alt" href="/sport/obstacle/spartan-cavite/">Open</a></div><div class="li"><time datetime="2027-03-06">6 Mar 2027</time><div><div class="t"><i class="dot" style="--c:#d98200"></i><a href="/sport/obstacle/deka-cebu/">DEKA Cebu</a></div><div class="p">Cebu City, Philippines · 3,232 km away</div></div><a class="btn alt" href="/sport/obstacle/deka-cebu/">Open</a></div><div class="li"><time datetime="2027-05-15">15–16 May 2027</time><div><div class="t"><i class="dot" style="--c:#8a3a5c"></i><a href="/sport/obstacle/spartan-ivory-s-rock/">Spartan Ivory&#x27;s Rock</a></div><div class="p">Ipswich, Australia · 7,217 km away</div></div><a class="btn alt" href="/sport/obstacle/spartan-ivory-s-rock/">Open</a></div><div class="li"><time datetime="2027-08-20">20–22 Aug 2027</time><div><div class="t"><i class="dot" style="--c:#8a3a5c"></i><a href="/sport/obstacle/spartan-lahti/">Spartan Lahti</a></div><div class="p">Lahti, Finland · 7,673 km away</div></div><a class="btn alt" href="/sport/obstacle/spartan-lahti/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-02-27") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-02-27" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [138.933, 35.96], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/obstacle/data.json").then((r) => r.json());

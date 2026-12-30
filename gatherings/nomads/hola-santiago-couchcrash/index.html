@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">8–10 Jan 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Santiago</span><span class="small muted">Chile 🇨🇱</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">3 days</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">10 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">10 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="hola-santiago-couchcrash">Add to calendar</button><a class="btn alt big" href="https://blog.couchsurfing.com/calendar/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Santiago, Chile</h3><div id="map" class="map small"></div><p class="cap muted">Other gatherings in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/gatherings/nomads/hola-santiago-couchcrash/" rel="nofollow">Tell us</a></div>
 
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Chile</div><div class="plain prose small"><a href="/passport/#CHL">Do you need a visa?</a><br><a href="/plan/#CHL">Safety and what to do in an emergency</a><br><a href="/gov/#CHL">Who governs Chile</a><br><a href="/globe/?ch=earth&c=CHL">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Chile</div><div class="plain prose small golist"><a href="/passport/#CHL">Do you need a visa?</a><a href="/plan/#CHL">Safety and what to do in an emergency</a><a href="/gov/#CHL">Who governs Chile</a><a href="/globe/?ch=earth&c=CHL">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest gatherings</h2><div class="list"><div class="li"><time datetime="2027-10-03">3–7 Oct 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/gatherings/nomads/nomada-festival-puno/">Nomada Festival Puno</a></div><div class="p">Puno, Peru · 1,959 km away</div></div><a class="btn alt" href="/gatherings/nomads/nomada-festival-puno/">Open</a></div><div class="li"><time datetime="2027-05-27">27 May – 3 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/gatherings/nomads/ecco-casa-latina-ecovillage-gathering/">ECCO CASA Latina Ecovillage Gathering</a></div><div class="p">Oxapampa, Peru · 2,588 km away</div></div><a class="btn alt" href="/gatherings/nomads/ecco-casa-latina-ecovillage-gathering/">Open</a></div><div class="li"><time datetime="2027-01-28">28 Jan – 10 Feb 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/gatherings/nomads/carnaval-couchcrash-salvador/">Carnaval CouchCrash Salvador</a></div><div class="p">Salvador, Brazil · 3,971 km away</div></div><a class="btn alt" href="/gatherings/nomads/carnaval-couchcrash-salvador/">Open</a></div><div class="li"><time datetime="2027-09-04">4–8 Sep 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/gatherings/nomads/nomada-festival-santa-marta/">Nomada Festival Santa Marta</a></div><div class="p">Santa Marta, Colombia · 4,983 km away</div></div><a class="btn alt" href="/gatherings/nomads/nomada-festival-santa-marta/">Open</a></div><div class="li"><time datetime="2027-04-08">8–9 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/gatherings/nomads/digital-nomad-summit-santo-domingo/">Digital Nomad Summit Santo Domingo</a></div><div class="p">Santo Domingo, Dominican Republic · 5,774 km away</div></div><a class="btn alt" href="/gatherings/nomads/digital-nomad-summit-santo-domingo/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-01-08") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-01-10" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-70.67, -33.45], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/gatherings/nomads/data.json").then((r) => r.json());

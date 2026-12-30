@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">19 Sep 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Copenhagen</span><span class="small muted">Denmark 🇩🇰</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">1 day</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">264 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">264 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="copenhagen-half-marathon">Add to calendar</button><a class="btn alt big" href="https://www.superhalfs.com/en/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Copenhagen, Denmark</h3><div id="map" class="map small"></div><p class="cap muted">Other events in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/masters/copenhagen-half-marathon/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/sport/masters/open-masters-games-como-lake/"><i class="dot" style="--c:#2f6fdf"></i><div>Open Masters Games Como Lake<span>17–26 Sep 2027 · Como</span></div></a><a class="erow" href="/sport/masters/pikes-peak-marathon/"><i class="dot" style="--c:#7a5cd6"></i><div>Pikes Peak Marathon<span>18–19 Sep 2027 · Manitou Springs</span></div></a></div>
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Denmark</div><div class="plain prose small"><a href="/passport/#DNK">Do you need a visa?</a><br><a href="/plan/#DNK">Safety and what to do in an emergency</a><br><a href="/gov/#DNK">Who governs Denmark</a><br><a href="/globe/?ch=earth&c=DNK">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Denmark</div><div class="plain prose small golist"><a href="/passport/#DNK">Do you need a visa?</a><a href="/plan/#DNK">Safety and what to do in an emergency</a><a href="/gov/#DNK">Who governs Denmark</a><a href="/globe/?ch=earth&c=DNK">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest events</h2><div class="list"><div class="li"><time datetime="2027-05-22">22 May 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/goteborgsvarvet/">Göteborgsvarvet</a></div><div class="p">Gothenburg, Sweden · 229 km away</div></div><a class="btn alt" href="/sport/masters/goteborgsvarvet/">Open</a></div><div class="li"><time datetime="2027-04-04">4 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/berlin-half-marathon/">Berlin Half Marathon</a></div><div class="p">Berlin, Germany · 356 km away</div></div><a class="btn alt" href="/sport/masters/berlin-half-marathon/">Open</a></div><div class="li"><time datetime="2027-05-08">8 May 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/holmenkollstafetten/">Holmenkollstafetten</a></div><div class="p">Oslo, Norway · 483 km away</div></div><a class="btn alt" href="/sport/masters/holmenkollstafetten/">Open</a></div><div class="li"><time datetime="2027-07-25">25–31 Jul 2027</time><div><div class="t"><i class="dot" style="--c:#c43c3c"></i><a href="/sport/masters/o-ringen/">O-Ringen</a></div><div class="p">Stockholm, Sweden · 522 km away</div></div><a class="btn alt" href="/sport/masters/o-ringen/">Open</a></div><div class="li"><time datetime="2027-08-21">21 Aug 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/stockholm-half-marathon/">Stockholm Half Marathon</a></div><div class="p">Stockholm, Sweden · 522 km away</div></div><a class="btn alt" href="/sport/masters/stockholm-half-marathon/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-09-19") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-09-19" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [12.57, 55.68], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/masters/data.json").then((r) => r.json());

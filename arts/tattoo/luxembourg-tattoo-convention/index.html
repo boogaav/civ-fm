@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">29–31 Oct 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Luxembourg City</span><span class="small muted">Luxembourg 🇱🇺</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">3 days</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">304 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">304 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="luxembourg-tattoo-convention">Add to calendar</button><a class="btn alt big" href="https://lux-tattoo-convention.fr/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Luxembourg City, Luxembourg</h3><div id="map" class="map small"></div><p class="cap muted">Other events in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/arts/tattoo/luxembourg-tattoo-convention/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/arts/tattoo/singapore-ink-show/"><i class="dot" style="--c:#e8590c"></i><div>Singapore Ink Show<span>29–31 Oct 2027 · Singapore</span></div></a></div>
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Luxembourg</div><div class="plain prose small"><a href="/passport/#LUX">Do you need a visa?</a><br><a href="/plan/#LUX">Safety and what to do in an emergency</a><br><a href="/gov/#LUX">Who governs Luxembourg</a><br><a href="/globe/?ch=earth&c=LUX">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Luxembourg</div><div class="plain prose small golist"><a href="/passport/#LUX">Do you need a visa?</a><a href="/plan/#LUX">Safety and what to do in an emergency</a><a href="/gov/#LUX">Who governs Luxembourg</a><a href="/globe/?ch=earth&c=LUX">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest events</h2><div class="list"><div class="li"><time datetime="2027-06-10">10–14 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/arts/tattoo/meeting-of-styles-wiesbaden/">Meeting of Styles Germany</a></div><div class="p">Wiesbaden, Germany · 158 km away</div></div><a class="btn alt" href="/arts/tattoo/meeting-of-styles-wiesbaden/">Open</a></div><div class="li"><time datetime="2027-02-12">12–14 Feb 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/arts/tattoo/reims-tattoo-show/">Reims Tattoo Show</a><span class='tag est'>Date estimated</span></div><div class="p">Reims, France · 159 km away</div></div><a class="btn alt" href="/arts/tattoo/reims-tattoo-show/">Open</a></div><div class="li"><time datetime="2027-11-12">12–14 Nov 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/arts/tattoo/brussels-tattoo-convention/">Brussels Tattoo Convention</a><span class='tag est'>Date estimated</span></div><div class="p">Brussels, Belgium · 187 km away</div></div><a class="btn alt" href="/arts/tattoo/brussels-tattoo-convention/">Open</a></div><div class="li"><time datetime="2027-03-05">5–7 Mar 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/arts/tattoo/gods-of-ink/">Gods of Ink Tattoo Convention</a></div><div class="p">Frankfurt, Germany · 189 km away</div></div><a class="btn alt" href="/arts/tattoo/gods-of-ink/">Open</a></div><div class="li"><time datetime="2027-08-28">28–29 Aug 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/arts/tattoo/geldern-street-painting/">Geldern Street Art Festival</a></div><div class="p">Geldern, Germany · 211 km away</div></div><a class="btn alt" href="/arts/tattoo/geldern-street-painting/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-10-29") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-10-31" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [6.15, 49.63], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/arts/tattoo/data.json").then((r) => r.json());

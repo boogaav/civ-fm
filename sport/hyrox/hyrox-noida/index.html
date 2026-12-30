@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">16–17 Jan 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Noida</span><span class="small muted">India 🇮🇳</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">2 days</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">18 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">18 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="hyrox-noida">Add to calendar</button><a class="btn alt big" href="https://hyrox.com/event/hyrox-noida/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Noida, India</h3><div id="map" class="map small"></div><p class="cap muted">Other races in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/hyrox/hyrox-noida/" rel="nofollow">Tell us</a></div>
 
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to India</div><div class="plain prose small"><a href="/passport/#IND">Do you need a visa?</a><br><a href="/plan/#IND">Safety and what to do in an emergency</a><br><a href="/gov/#IND">Who governs India</a><br><a href="/globe/?ch=earth&c=IND">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to India</div><div class="plain prose small golist"><a href="/passport/#IND">Do you need a visa?</a><a href="/plan/#IND">Safety and what to do in an emergency</a><a href="/gov/#IND">Who governs India</a><a href="/globe/?ch=earth&c=IND">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest races</h2><div class="list"><div class="li"><time datetime="2027-05-19">19–23 May 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-bengaluru/">HYROX Bengaluru</a></div><div class="p">Bengaluru, India · 1,734 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-bengaluru/">Open</a></div><div class="li"><time datetime="2027-02-11">11–14 Feb 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-bangkok/">HYROX Bangkok</a></div><div class="p">Bangkok, Thailand · 2,906 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-bangkok/">Open</a></div><div class="li"><time datetime="2027-03-06">6–7 Mar 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-hanoi/">HYROX Hanoi</a></div><div class="p">Hanoi, Vietnam · 2,990 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-hanoi/">Open</a></div><div class="li"><time datetime="2027-01-07">7–10 Jan 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-hong-kong/">HYROX Hong Kong</a></div><div class="p">Hong Kong, Hong Kong · 3,750 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-hong-kong/">Open</a></div><div class="li"><time datetime="2027-06-10">10–13 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#c43c3c"></i><a href="/sport/hyrox/hyrox-world-championships/">HYROX World Championships</a></div><div class="p">Hong Kong, Hong Kong · 3,750 km away</div></div><a class="btn alt" href="/sport/hyrox/hyrox-world-championships/">Open</a></div></div></section>
 <section class="sec stack"><h2>More races in India</h2><div class="list"><div class="li"><time datetime="2027-05-19">19–23 May 2027</time><div><div class="t"><i class="dot" style="--c:#b8860b"></i><a href="/sport/hyrox/hyrox-bengaluru/">HYROX Bengaluru</a></div><div class="p">Bengaluru, India</div></div><a class="btn alt" href="/sport/hyrox/hyrox-bengaluru/">Open</a></div></div></section>
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-01-16") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-01-17" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [77.32, 28.57], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/hyrox/data.json").then((r) => r.json());

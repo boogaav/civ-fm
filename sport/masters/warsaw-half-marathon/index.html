@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">14 Mar 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Warsaw</span><span class="small muted">Poland 🇵🇱</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">1 day</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">75 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">75 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="warsaw-half-marathon">Add to calendar</button><a class="btn alt big" href="https://www.superhalfs.com/en/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Warsaw, Poland</h3><div id="map" class="map small"></div><p class="cap muted">Other events in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/masters/warsaw-half-marathon/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/sport/masters/world-police-and-fire-games/"><i class="dot" style="--c:#2f6fdf"></i><div>World Police and Fire Games<span>12–21 Mar 2027 · Perth</span></div></a></div>
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Poland</div><div class="plain prose small"><a href="/passport/#POL">Do you need a visa?</a><br><a href="/plan/#POL">Safety and what to do in an emergency</a><br><a href="/gov/#POL">Who governs Poland</a><br><a href="/globe/?ch=earth&c=POL">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Poland</div><div class="plain prose small golist"><a href="/passport/#POL">Do you need a visa?</a><a href="/plan/#POL">Safety and what to do in an emergency</a><a href="/gov/#POL">Who governs Poland</a><a href="/globe/?ch=earth&c=POL">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest events</h2><div class="list"><div class="li"><time datetime="2027-04-03">3 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/prague-half-marathon/">Prague Half Marathon</a></div><div class="p">Prague, Czechia · 517 km away</div></div><a class="btn alt" href="/sport/masters/prague-half-marathon/">Open</a></div><div class="li"><time datetime="2027-04-04">4 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/berlin-half-marathon/">Berlin Half Marathon</a></div><div class="p">Berlin, Germany · 517 km away</div></div><a class="btn alt" href="/sport/masters/berlin-half-marathon/">Open</a></div><div class="li"><time datetime="2027-04-18">18 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/vienna-half-marathon/">Vienna Half Marathon</a></div><div class="p">Vienna, Austria · 555 km away</div></div><a class="btn alt" href="/sport/masters/vienna-half-marathon/">Open</a></div><div class="li"><time datetime="2027-05-16">16 May 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/riga-half-marathon/">Riga Half Marathon</a></div><div class="p">Riga, Latvia · 561 km away</div></div><a class="btn alt" href="/sport/masters/riga-half-marathon/">Open</a></div><div class="li"><time datetime="2027-09-19">19 Sep 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/copenhagen-half-marathon/">Copenhagen Half Marathon</a></div><div class="p">Copenhagen, Denmark · 672 km away</div></div><a class="btn alt" href="/sport/masters/copenhagen-half-marathon/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-03-14") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-03-14" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [21.01, 52.23], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/masters/data.json").then((r) => r.json());

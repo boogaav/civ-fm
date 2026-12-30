@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">25 Jun 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Kufstein</span><span class="small muted">Austria 🇦🇹</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">1 day</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">178 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">178 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="kaiserkrone-skyrace">Add to calendar</button><a class="btn alt big" href="https://www.skyrunnerworldseries.com/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Kufstein, Austria</h3><div id="map" class="map small"></div><p class="cap muted">Other events in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/masters/kaiserkrone-skyrace/" rel="nofollow">Tell us</a></div>
 
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Austria</div><div class="plain prose small"><a href="/passport/#AUT">Do you need a visa?</a><br><a href="/plan/#AUT">Safety and what to do in an emergency</a><br><a href="/gov/#AUT">Who governs Austria</a><br><a href="/globe/?ch=earth&c=AUT">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Austria</div><div class="plain prose small golist"><a href="/passport/#AUT">Do you need a visa?</a><a href="/plan/#AUT">Safety and what to do in an emergency</a><a href="/gov/#AUT">Who governs Austria</a><a href="/globe/?ch=earth&c=AUT">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest events</h2><div class="list"><div class="li"><time datetime="2027-07-17">17–18 Jul 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/swissalpine/">Swissalpine</a><span class='tag est'>Date estimated</span></div><div class="p">Davos, Switzerland · 196 km away</div></div><a class="btn alt" href="/sport/masters/swissalpine/">Open</a></div><div class="li"><time datetime="2027-09-18">18 Sep 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/grigne-skymarathon/">Grigne Skymarathon</a></div><div class="p">Pasturo, Italy · 276 km away</div></div><a class="btn alt" href="/sport/masters/grigne-skymarathon/">Open</a></div><div class="li"><time datetime="2027-09-17">17–26 Sep 2027</time><div><div class="t"><i class="dot" style="--c:#2f6fdf"></i><a href="/sport/masters/open-masters-games-como-lake/">Open Masters Games Como Lake</a></div><div class="p">Como, Italy · 307 km away</div></div><a class="btn alt" href="/sport/masters/open-masters-games-como-lake/">Open</a></div><div class="li"><time datetime="2027-04-18">18 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/vienna-half-marathon/">Vienna Half Marathon</a></div><div class="p">Vienna, Austria · 321 km away</div></div><a class="btn alt" href="/sport/masters/vienna-half-marathon/">Open</a></div><div class="li"><time datetime="2027-04-03">3 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/prague-half-marathon/">Prague Half Marathon</a></div><div class="p">Prague, Czechia · 324 km away</div></div><a class="btn alt" href="/sport/masters/prague-half-marathon/">Open</a></div></div></section>
 <section class="sec stack"><h2>More events in Austria</h2><div class="list"><div class="li"><time datetime="2027-04-18">18 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/vienna-half-marathon/">Vienna Half Marathon</a></div><div class="p">Vienna, Austria</div></div><a class="btn alt" href="/sport/masters/vienna-half-marathon/">Open</a></div></div></section>
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-06-25") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-06-25" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [12.17, 47.58], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/masters/data.json").then((r) => r.json());

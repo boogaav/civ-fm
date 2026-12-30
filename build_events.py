@@ -27,7 +27,8 @@ NSC, TL, TL1 = NS[0].upper() + NS[1:], T[0].lower() + T[1:], CFG.get("titleOne",
 HERE = os.path.join(ROOT, PATH)
 SITE = "https://civ.fm"
 SERIES = json.load(open(os.path.join(HERE, "series.json"))) if os.path.exists(os.path.join(HERE, "series.json")) else {}   # copy for a named race series: questions and source line
-TODAY = dt.date.today()
+TODAY = dt.date.today()   # what is still ahead, and the timeline; never a claim about when dates were checked
+CHECKED = dt.date.fromisoformat(json.load(open(os.path.join(HERE, "evidence.json")))["checked"])   # when verify_events.py last looked
 WIN_START = dt.date(CFG['year'], 1, 1) if CFG.get('year', 0) > TODAY.year else TODAY.replace(day=1)   # a named year until it begins, then rolling
 WIN_END = (WIN_START.replace(year=WIN_START.year + 1) - dt.timedelta(days=1))  # 12 whole months
 esc = lambda s: html.escape(str(s if s is not None else ""), quote=True)
@@ -87,7 +88,6 @@ days = lambda r: (r["_e"] - r["_s"]).days + 1
 # found it on the cited page or the official site (verify_events.py). Run that first.
 _ev = os.path.join(HERE, "evidence.json")
 SEEN = {k for k, v in json.load(open(_ev))["records"].items() if v["source"]["date_found"] or v["official"]["date_found"]} if os.path.exists(_ev) else None
-CHECKED = json.load(open(_ev))["checked"] if os.path.exists(_ev) else TODAY.isoformat()
 def site(r):                                                              # the page the date was actually found on
     v = json.load(open(_ev))["records"].get(r["slug"]) if os.path.exists(_ev) else None
     return re.sub(r"^https?://(www\.)?|/.*$", "", r["source"] if not v or v["source"]["date_found"] or not r.get("website") else r["website"])
@@ -158,7 +158,7 @@ def page(r):
     nums = (PLAN.get(r.get("iso3")) or {}).get("n") or []
     cur = next(iter((c.get("currencies") or {}).items()), None)
     cancelled = r.get("status") == "cancelled"
-    until = (r["_s"] - TODAY).days
+    until = (r["_s"] - CHECKED).days
     when = f"{span(r, True)}" + ("" if conf(r) else " (not confirmed yet)")
     answer = (f"{r['name']} is not taking place as planned. {r.get('note', '')}" if cancelled else
               f"{r['name']} {y} takes place on {when} in {r['city']}, {cname}. It runs for {days(r)} day{'s' if days(r) != 1 else ''}"
@@ -202,7 +202,7 @@ def page(r):
 {fact('When', span(r), 'confirmed dates' if conf(r) else 'estimated dates')}
 {fact('Where', esc(r['city']), f"{esc(cname)} {c.get('flag', '')}")}
 {fact('People a day' if r.get('capacity') else 'First held' if r.get('founded') else 'Length', f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or f"{days(r)} day{'s' if days(r) != 1 else ''}")}
-{fact('Starts in', '—' if cancelled else (f'{until} days' if until > 0 else 'On now'), f'as of {TODAY.isoformat()}')}
+{fact('Starts in', '—' if cancelled else f'<span id="until">{until} days</span>', '' if cancelled else f'<span id="untilNote">as of {CHECKED.isoformat()}</span>')}
 </div>
 {'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">{"NASA eclipse page" if sky else "Official site and tickets"} ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
 {'' if conf(r) or cancelled else '<div class="note">We have not found these dates on an official page yet. They come from a listing or from past editions. If you add this event, your calendar updates when the date is confirmed.</div>'}
@@ -213,14 +213,14 @@ def page(r):
 {tr(TAGS, esc(', '.join(r.get('genres') or [])))}{tr('Daily capacity', f"{r['capacity']:,}" if r.get('capacity') else '')}{tr('First held', r.get('founded') or '')}
 {tr('Good to know', esc(r.get('note') or ''))}{tr('Local currency', esc(f"{cur[1].get('name')} ({cur[0]})") if cur else '')}{tr('Emergency numbers', esc(' · '.join(nums[:4])) if nums else '')}
 {tr('Official site', f'<a href="{esc(r.get("website"))}" rel="noopener nofollow">{esc(re.sub(r"^https?://(www[.])?|/$", "", r.get("website") or ""))}</a>' if r.get('website') else '')}
-{tr('Dates source', f'<a href="{esc(r.get("source"))}" rel="noopener nofollow">where we checked</a>, {TODAY.isoformat()}' if r.get('source') else '')}
+{tr('Dates source', f'<a href="{esc(r.get("source"))}" rel="noopener nofollow">where we checked</a>, {CHECKED.isoformat()}' if r.get('source') else '')}
 </table>
 </div>
 <aside class="stack" style="--g:16px">
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>{esc(r['city'])}, {esc(cname)}</h3><div id="map" class="map small"></div><p class="cap muted">Other {NS} in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page={P}/{r['slug']}/" rel="nofollow">Tell us</a></div>
 {f'<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div>' + ''.join(erow(x) for x in clash[:5]) + '</div>' if clash else ''}
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small"><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><br><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><br><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><br><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small golist"><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest {NS}</h2><div class="list">{''.join(li(x, f" · {km(r, x):,.0f} km away") for x in near)}</div></section>
 {f'<section class="sec stack"><h2>More {NS} in {esc(cname)}</h2><div class="list">' + ''.join(li(x) for x in same_country) + '</div></section>' if same_country else ''}
@@ -230,6 +230,8 @@ def page(r):
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{'' if cancelled else f"""{{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("{r['start']}") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "{r['end']}" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }}"""}
 const m = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [{r['lng']}, {r['lat']}], zoom: 8, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
 m.on("load", async () => {{
   const all = await fetch("{P}/data.json").then((r) => r.json());
@@ -239,7 +241,7 @@ m.on("load", async () => {{
   civCard(m, "o", (slug) => civItem(all.find((f) => f.slug === slug), "{P}", {json.dumps(CFG["name"])}));
 }});
 </script>
-""" + FOOT.format(today=TODAY.isoformat())
+""" + FOOT.format(today=CHECKED.isoformat())
     os.makedirs(os.path.join(HERE, r["slug"]), exist_ok=True)
     open(os.path.join(HERE, r["slug"], "index.html"), "w").write(h)
 
@@ -315,7 +317,7 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 {series}<section class="sec stack"><h2>{"About this list" if series else "Questions"}</h2>
 <div class="faq">
 {biggest}<details name="faq"><summary><h3>Which month has the most {NS}?</h3></summary><p>{(lambda m: f"{dt.date(2000, m[0], 1).strftime('%B')}, with {m[1]} of the {len(live)} {NS} starting that month.")(max(((mm, sum(r['_s'].month == mm for r in live)) for mm in range(1, 13)), key=lambda x: x[1]))}</p></details>
-<details name="faq"><summary><h3>How reliable are the dates?</h3></summary><p>Confirmed dates were found on an official page or a named source, checked on {TODAY.isoformat()}. Estimated dates were not found on an official page: they come from a listing or from past editions and may change. Each {N} page links to its source.</p></details>
+<details name="faq"><summary><h3>How reliable are the dates?</h3></summary><p>Confirmed dates were found on an official page or a named source, checked on {CHECKED.isoformat()}. Estimated dates were not found on an official page: they come from a listing or from past editions and may change. Each {N} page links to its source.</p></details>
 </div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
@@ -391,15 +393,15 @@ const bind = (sel, key, attr) => document.querySelectorAll(sel + " button").forE
 bind("#fRegion", "r", "r"); bind("#filters", "m", "m"); bind("#fTopic", "t", "t");
 map.on("load", () => setTimeout(applyFilters, 600));
 </script>
-""" + FOOT.format(today=TODAY.isoformat())
+""" + FOOT.format(today=CHECKED.isoformat())
 open(os.path.join(HERE, "index.html"), "w").write(hub)
 
 json.dump([{"category": CAT, "subcategory": SUB, "slug": r["slug"], "name": r["name"], "city": r["city"], "country": r["country"], "iso3": r.get("iso3"), "lat": r["lat"], "lng": r["lng"],
             "start": r["start"], "end": r["end"], **({"topic": r["topic"]} if TOPICS else {}), "region": region(r), "month": r["_s"].month, "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
             "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    f"  <url><loc>{SITE}{P}/</loc><lastmod>{TODAY}</lastmod></url>\n" +
-    "".join(f"  <url><loc>{SITE}{P}/{r['slug']}/</loc><lastmod>{TODAY}</lastmod></url>\n" for r in live + [x for x in off if x.get("status") == "cancelled"]) + "</urlset>\n")
+    f"  <url><loc>{SITE}{P}/</loc><lastmod>{CHECKED}</lastmod></url>\n" +
+    "".join(f"  <url><loc>{SITE}{P}/{r['slug']}/</loc><lastmod>{CHECKED}</lastmod></url>\n" for r in live + [x for x in off if x.get("status") == "cancelled"]) + "</urlset>\n")
 print(f"{PATH}: {len(live)} live ({n_conf} confirmed), {len(off)} outside the window or off, {countries} countries")
 
 # Old addresses keep working: a page that points browsers and search engines at the new one.

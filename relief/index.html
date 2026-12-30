@@ -12,6 +12,10 @@
 <meta property="og:url" content="https://civ.fm/relief/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Relief map of the Earth: mountains and ocean floor in 3D · CIV FM", "url": "https://civ.fm/relief/", "description": "A 3D relief map of the whole planet: mountain ranges, plains and the ocean floor, with exaggerated height you can tilt and spin."}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>">
+<link rel="preconnect" href="https://unpkg.com">
+<link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>
+<link rel="preconnect" href="https://tiles.basemaps.cartocdn.com" crossorigin>
+<link rel="preconnect" href="https://s3.amazonaws.com" crossorigin>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.7.0/dist/maplibre-gl.css">
 <style>
   :root {
@@ -45,7 +49,7 @@
   header { position: absolute; top: 20px; left: 24px; z-index: 10; pointer-events: none; }
   .title { font-size: 20px; font-weight: 700; letter-spacing: -.02em; }
   .sub { font-size: 12px; color: var(--muted); }
-  .back { pointer-events: auto; display: inline-block; margin-top: 10px;
+  .back { pointer-events: auto; display: inline-block; margin: 4px 0 -6px; padding: 6px 0;
     font: 500 12px var(--font); color: var(--accent); text-decoration: none; }
   .back:hover { text-decoration: underline; }
 
@@ -59,7 +63,9 @@
   #controls {
     position: absolute; top: 20px; right: 24px; z-index: 10;
     display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end;
+    pointer-events: none;   /* on phones this box spans the header; only the panels take taps */
   }
+  #controls > * { pointer-events: auto; }
   .seg { display: flex; gap: 3px; padding: 3px; }
   .seg button {
     appearance: none; background: none; border: none; cursor: pointer;
@@ -311,9 +317,13 @@ const BORDER_PAINT = {
 let satStylePromise = null;
 function getSatelliteStyle() {
   return (satStylePromise ??= (async () => {
-    let cartoSource = null;
+    // Copy the border layer's own source, source-layer and filter: Carto has
+    // renamed these before, and a hard-coded copy silently drew nothing.
+    let cartoSource = null, border = null;
     try {
-      cartoSource = (await (await fetch(THEMES.dark.style)).json()).sources.carto;
+      const dark = await (await fetch(THEMES.dark.style)).json();
+      border = dark.layers.find((l) => l.id === "boundary_country_inner");
+      cartoSource = border && dark.sources[border.source];
     } catch (e) { /* imagery still works, borders just unavailable */ }
     return {
       version: 8,
@@ -333,8 +343,8 @@ function getSatelliteStyle() {
           id: "boundary_country_inner",
           type: "line",
           source: "carto",
-          "source-layer": "boundary",
-          filter: ["all", ["==", "admin_level", 2], ["==", "maritime", 0]],
+          "source-layer": border["source-layer"],
+          ...(border.filter ? { filter: border.filter } : {}),
           layout: { visibility: "none" },
           paint: { "line-color": "#ffd60a", "line-width": 3 },
         }] : []),
@@ -385,6 +395,7 @@ const map = new maplibregl.Map({
   pitch: start.p,
   bearing: start.b,
   maxPitch: 80,
+  pixelRatio: Math.min(devicePixelRatio || 1, 2), // 3D terrain at 3x is slow on phones and looks the same
   attributionControl: { compact: true },
 });
 map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
@@ -488,7 +499,10 @@ document.querySelectorAll("#theme button").forEach((b) =>
     theme = b.dataset.t;
     document.querySelectorAll("#theme button").forEach((x) => x.classList.toggle("active", x === b));
     document.body.classList.toggle("light", theme === "nature");
-    map.setStyle(await styleFor(theme)); // style.load re-runs setupTerrain
+    // diff: false reloads the style in full. maplibre 5.7's diff path threw
+    // "shaderPreludeCode" with terrain on, and skipped style.load, which
+    // re-runs setupTerrain.
+    map.setStyle(await styleFor(theme), { diff: false });
   })
 );
 

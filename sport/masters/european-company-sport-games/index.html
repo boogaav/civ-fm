@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">16–20 Jun 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Athens</span><span class="small muted">Greece 🇬🇷</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">5 days</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">169 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">169 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="european-company-sport-games">Add to calendar</button><a class="btn alt big" href="https://athens2027.org/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Athens, Greece</h3><div id="map" class="map small"></div><p class="cap muted">Other events in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/masters/european-company-sport-games/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/sport/masters/world-medical-and-health-games/"><i class="dot" style="--c:#2f6fdf"></i><div>World Medical and Health Games<span>12–19 Jun 2027 · La Nucía</span></div></a></div>
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Greece</div><div class="plain prose small"><a href="/passport/#GRC">Do you need a visa?</a><br><a href="/plan/#GRC">Safety and what to do in an emergency</a><br><a href="/gov/#GRC">Who governs Greece</a><br><a href="/globe/?ch=earth&c=GRC">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Greece</div><div class="plain prose small golist"><a href="/passport/#GRC">Do you need a visa?</a><a href="/plan/#GRC">Safety and what to do in an emergency</a><a href="/gov/#GRC">Who governs Greece</a><a href="/globe/?ch=earth&c=GRC">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest events</h2><div class="list"><div class="li"><time datetime="2027-04-17">17 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/belgrade-half-marathon/">Belgrade Half Marathon</a></div><div class="p">Belgrade, Serbia · 805 km away</div></div><a class="btn alt" href="/sport/masters/belgrade-half-marathon/">Open</a></div><div class="li"><time datetime="2027-02-21">21 Feb 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/napoli-city-half-marathon/">Napoli City Half Marathon</a></div><div class="p">Napoli, Italy · 872 km away</div></div><a class="btn alt" href="/sport/masters/napoli-city-half-marathon/">Open</a></div><div class="li"><time datetime="2027-03-27">27–29 Mar 2027</time><div><div class="t"><i class="dot" style="--c:#e8590c"></i><a href="/sport/masters/paganello-beach-ultimate/">Paganello Beach Ultimate</a></div><div class="p">Rimini, Italy · 1,153 km away</div></div><a class="btn alt" href="/sport/masters/paganello-beach-ultimate/">Open</a></div><div class="li"><time datetime="2027-04-18">18 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/vienna-half-marathon/">Vienna Half Marathon</a></div><div class="p">Vienna, Austria · 1,284 km away</div></div><a class="btn alt" href="/sport/masters/vienna-half-marathon/">Open</a></div><div class="li"><time datetime="2027-06-25">25 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/masters/kaiserkrone-skyrace/">Kaiserkrone Skyrace</a></div><div class="p">Kufstein, Austria · 1,422 km away</div></div><a class="btn alt" href="/sport/masters/kaiserkrone-skyrace/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-06-16") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-06-20" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [23.73, 37.98], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/masters/data.json").then((r) => r.json());

@@ -34,7 +34,7 @@
 <div class="fact"><span class="small muted">When</span><span class="num">14–21 Feb 2027</span><span class="small muted">confirmed dates</span></div>
 <div class="fact"><span class="small muted">Where</span><span class="num">Buga</span><span class="small muted">Colombia 🇨🇴</span></div>
 <div class="fact"><span class="small muted">Length</span><span class="num">8 days</span><span class="small muted"></span></div>
-<div class="fact"><span class="small muted">Starts in</span><span class="num">47 days</span><span class="small muted">as of 2026-12-29</span></div>
+<div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">47 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-29</span></span></div>
 </div>
 <div class="cal-box"><button class="btn big" data-event="transcordilleras">Add to calendar</button><a class="btn alt big" href="https://transcordilleras.cc/" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
@@ -52,7 +52,7 @@
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>Buga, Colombia</h3><div id="map" class="map small"></div><p class="cap muted">Other races in this guide are the small dots.</p></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page=/sport/gravel/transcordilleras/" rel="nofollow">Tell us</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div><a class="erow" href="/sport/gravel/castellon-gravel-race/"><i class="dot" style="--c:#7a5cd6"></i><div>Castellon Gravel Race<span>21 Feb 2027 · Lucena del Cid</span></div></a></div>
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Colombia</div><div class="plain prose small"><a href="/passport/#COL">Do you need a visa?</a><br><a href="/plan/#COL">Safety and what to do in an emergency</a><br><a href="/gov/#COL">Who governs Colombia</a><br><a href="/globe/?ch=earth&c=COL">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to Colombia</div><div class="plain prose small golist"><a href="/passport/#COL">Do you need a visa?</a><a href="/plan/#COL">Safety and what to do in an emergency</a><a href="/gov/#COL">Who governs Colombia</a><a href="/globe/?ch=earth&c=COL">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest races</h2><div class="list"><div class="li"><time datetime="2027-06-24">24 Jun 2027</time><div><div class="t"><i class="dot" style="--c:#d98200"></i><a href="/sport/gravel/andean-raid/">Andean Raid</a></div><div class="p">Cusco, Peru · 1,996 km away</div></div><a class="btn alt" href="/sport/gravel/andean-raid/">Open</a></div><div class="li"><time datetime="2027-11-21">21 Nov 2027</time><div><div class="t"><i class="dot" style="--c:#5aa02c"></i><a href="/sport/gravel/bwr-mexico/">Belgian Waffle Ride Mexico</a></div><div class="p">Querétaro, Mexico · 3,199 km away</div></div><a class="btn alt" href="/sport/gravel/bwr-mexico/">Open</a></div><div class="li"><time datetime="2027-08-01">1 Aug 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/gravel/gravel-arteaga-mexico/">Gravel Arteaga Mexico</a></div><div class="p">Arteaga, Mexico · 3,550 km away</div></div><a class="btn alt" href="/sport/gravel/gravel-arteaga-mexico/">Open</a></div><div class="li"><time datetime="2027-04-24">24 Apr 2027</time><div><div class="t"><i class="dot" style="--c:#7a5cd6"></i><a href="/sport/gravel/highlands-gravel-classic/">Highlands Gravel Classic</a></div><div class="p">Fayetteville, United States · 4,017 km away</div></div><a class="btn alt" href="/sport/gravel/highlands-gravel-classic/">Open</a></div><div class="li"><time datetime="2027-10-09">9–17 Oct 2027</time><div><div class="t"><i class="dot" style="--c:#5aa02c"></i><a href="/sport/gravel/big-sugar-classic/">Big Sugar Classic</a></div><div class="p">Bentonville, United States · 4,049 km away</div></div><a class="btn alt" href="/sport/gravel/big-sugar-classic/">Open</a></div></div></section>
 
@@ -62,6 +62,8 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
+{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-02-14") - Date.parse(day)) / 864e5);
+  document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-02-21" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-76.3, 3.9], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/gravel/data.json").then((r) => r.json());
