@@ -296,6 +296,7 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 <p class="lead">{len(live)} {"" if series else "major "}{NS} in {countries} countries, on one map and one calendar. {n_conf} have dates we found on the cited page; the rest are estimates and marked. Tap a dot, a bar or a card: all three are linked.</p>
 <div class="grid" style="--n:3;max-width:720px"><div class="fact"><span class="num">{len(live)}</span><span class="small muted">{NS} listed</span></div><div class="fact"><span class="num">{n_conf}</span><span class="small muted">with confirmed dates</span></div><div class="fact"><span class="num">{countries}</span><span class="small muted">countries</span></div></div>
 {('<div class="wrap scroll" id="fTopic"><button class="chip on" data-t="">All</button>' + ''.join(f'<button class="chip" data-t="{k}"><i class="dot" style="--c:{t["color"]}"></i>{esc(t["name"])} <b>{sum(r["topic"] == k for r in live)}</b></button>' for k, t in TOPICS.items() if any(r["topic"] == k for r in live)) + '</div>') if TOPICS else ''}
+<input class="search" id="fFind" style="width:100%;max-width:560px;height:48px;background:var(--bg);box-shadow:var(--lift);font-size:16px" type="search" placeholder="Find a {N}, city or country" aria-label="Find a {N}, city or country" aria-controls="cards">
 <div class="wrap scroll" id="fRegion"><button class="chip on" data-r="">Everywhere</button>{''.join(f'<button class="chip" data-r="{k}">{n} <b>{sum(region(r) == k for r in live)}</b></button>' for k, n in REGIONS if any(region(r) == k for r in live))}</div>
 <div class="wrap scroll" id="filters"><button class="chip on" data-m="0">Any month</button>{''.join(f'<button class="chip" data-m="{m + 1}">{MON[m]}</button>' for m in months)}</div>
 <div class="stage">
@@ -378,8 +379,9 @@ document.getElementById("tlPrev").onclick = () => step(-1); document.getElementB
 document.querySelectorAll(".gb").forEach((b) => (b.onclick = () => select(b.dataset.s, "bar")));
 document.querySelectorAll(".card").forEach((c) => (c.onclick = (e) => {{ if (e.target.tagName !== "A") {{ select(c.dataset.s, "card"); document.getElementById("map").scrollIntoView({{ behavior: "smooth", block: "center" }}); }} }}));
 // filters: region and month narrow the globe, the timeline and the cards together
-const F = {{ r: "", m: "0", t: "" }};
-const ok = (f) => (!F.r || f.region === F.r) && (F.m === "0" || String(f.month) === F.m) && (!F.t || f.topic === F.t);
+// the search box matches name, city, country and type, ignoring case and accents
+const F = {{ r: "", m: "0", t: "", q: "" }}, plain = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const ok = (f) => (!F.r || f.region === F.r) && (F.m === "0" || String(f.month) === F.m) && (!F.t || f.topic === F.t) && (!F.q || plain([f.name, f.city, f.country, ...(f.genres || [])].join(" ")).includes(F.q));
 function applyFilters() {{
   const vis = ALL.filter(ok), set = new Set(vis.map((f) => f.slug));
   document.querySelectorAll(".gb, .card").forEach((e) => (e.hidden = !set.has(e.dataset.s)));
@@ -388,7 +390,7 @@ function applyFilters() {{
   document.getElementById("count").textContent = `${{vis.length}} {N}${{vis.length === 1 ? "" : "s"}} shown`;
   if (vis.length && map && map.getLayer("f")) {{
     const b = new maplibregl.LngLatBounds(); vis.forEach((f) => b.extend([f.lng, f.lat]));
-    F.r || F.m !== "0" || F.t ? map.fitBounds(b, {{ padding: {{ top: 60, left: 60, right: 60, bottom: 200 }}, maxZoom: 4.5, duration: 800 }}) : map.easeTo({{ center: [10, 30], zoom: 1.5, duration: 800 }});
+    F.r || F.m !== "0" || F.t || F.q ? map.fitBounds(b, {{ padding: {{ top: 60, left: 60, right: 60, bottom: 200 }}, maxZoom: 4.5, duration: 800 }}) : map.easeTo({{ center: [10, 30], zoom: 1.5, duration: 800 }});
     const sc = document.getElementById("tlScroll"); sc.scrollTo({{ left: Math.max(0, (dayOf(vis[0].start) / {total}) * sc.scrollWidth - 40), behavior: "smooth" }});
   }}
 }}
@@ -396,6 +398,7 @@ const bind = (sel, key, attr) => document.querySelectorAll(sel + " button").forE
   document.querySelectorAll(sel + " button").forEach((x) => x.classList.toggle("on", x === b)); F[key] = b.dataset[attr]; data.then(applyFilters);
 }}));
 bind("#fRegion", "r", "r"); bind("#filters", "m", "m"); bind("#fTopic", "t", "t");
+let typing; document.getElementById("fFind").addEventListener("input", (e) => {{ clearTimeout(typing); typing = setTimeout(() => {{ F.q = plain(e.target.value.trim()); data.then(applyFilters); }}, 200); }});
 if (map) map.on("load", () => setTimeout(applyFilters, 600)); else data.then(applyFilters);
 </script>
 """ + FOOT.format(today=CHECKED.isoformat())

@@ -30,6 +30,7 @@
 <p class="lead">97 major festivals in 34 countries, on one map and one calendar. 68 have dates we found on the cited page; the rest are estimates and marked. Tap a dot, a bar or a card: all three are linked.</p>
 <div class="grid" style="--n:3;max-width:720px"><div class="fact"><span class="num">97</span><span class="small muted">festivals listed</span></div><div class="fact"><span class="num">68</span><span class="small muted">with confirmed dates</span></div><div class="fact"><span class="num">34</span><span class="small muted">countries</span></div></div>
 <div class="wrap scroll" id="fTopic"><button class="chip on" data-t="">All</button><button class="chip" data-t="free"><i class="dot" style="--c:#2f6fdf"></i>Folk, contact and ecstatic <b>6</b></button><button class="chip" data-t="latin"><i class="dot" style="--c:#e8590c"></i>Salsa and bachata <b>13</b></button><button class="chip" data-t="kizomba"><i class="dot" style="--c:#0f9d8a"></i>Kizomba, zouk and forró <b>21</b></button><button class="chip" data-t="street"><i class="dot" style="--c:#7a5cd6"></i>Street dance <b>10</b></button><button class="chip" data-t="tango"><i class="dot" style="--c:#c43c3c"></i>Tango <b>20</b></button><button class="chip" data-t="swing"><i class="dot" style="--c:#d98200"></i>Swing and blues <b>27</b></button></div>
+<input class="search" id="fFind" style="width:100%;max-width:560px;height:48px;background:var(--bg);box-shadow:var(--lift);font-size:16px" type="search" placeholder="Find a festival, city or country" aria-label="Find a festival, city or country" aria-controls="cards">
 <div class="wrap scroll" id="fRegion"><button class="chip on" data-r="">Everywhere</button><button class="chip" data-r="europe">Europe <b>55</b></button><button class="chip" data-r="na">US & Canada <b>19</b></button><button class="chip" data-r="latam">Latin America <b>7</b></button><button class="chip" data-r="asia">Asia <b>9</b></button><button class="chip" data-r="oceania">Oceania <b>2</b></button><button class="chip" data-r="mea">Africa & Middle East <b>5</b></button></div>
 <div class="wrap scroll" id="filters"><button class="chip on" data-m="0">Any month</button><button class="chip" data-m="1">Jan</button><button class="chip" data-m="2">Feb</button><button class="chip" data-m="3">Mar</button><button class="chip" data-m="4">Apr</button><button class="chip" data-m="5">May</button><button class="chip" data-m="6">Jun</button><button class="chip" data-m="7">Jul</button><button class="chip" data-m="8">Aug</button><button class="chip" data-m="9">Sep</button><button class="chip" data-m="10">Oct</button><button class="chip" data-m="11">Nov</button><button class="chip" data-m="12">Dec</button></div>
 <div class="stage">
@@ -112,8 +113,9 @@ document.getElementById("tlPrev").onclick = () => step(-1); document.getElementB
 document.querySelectorAll(".gb").forEach((b) => (b.onclick = () => select(b.dataset.s, "bar")));
 document.querySelectorAll(".card").forEach((c) => (c.onclick = (e) => { if (e.target.tagName !== "A") { select(c.dataset.s, "card"); document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" }); } }));
 // filters: region and month narrow the globe, the timeline and the cards together
-const F = { r: "", m: "0", t: "" };
-const ok = (f) => (!F.r || f.region === F.r) && (F.m === "0" || String(f.month) === F.m) && (!F.t || f.topic === F.t);
+// the search box matches name, city, country and type, ignoring case and accents
+const F = { r: "", m: "0", t: "", q: "" }, plain = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const ok = (f) => (!F.r || f.region === F.r) && (F.m === "0" || String(f.month) === F.m) && (!F.t || f.topic === F.t) && (!F.q || plain([f.name, f.city, f.country, ...(f.genres || [])].join(" ")).includes(F.q));
 function applyFilters() {
   const vis = ALL.filter(ok), set = new Set(vis.map((f) => f.slug));
   document.querySelectorAll(".gb, .card").forEach((e) => (e.hidden = !set.has(e.dataset.s)));
@@ -122,7 +124,7 @@ function applyFilters() {
   document.getElementById("count").textContent = `${vis.length} festival${vis.length === 1 ? "" : "s"} shown`;
   if (vis.length && map && map.getLayer("f")) {
     const b = new maplibregl.LngLatBounds(); vis.forEach((f) => b.extend([f.lng, f.lat]));
-    F.r || F.m !== "0" || F.t ? map.fitBounds(b, { padding: { top: 60, left: 60, right: 60, bottom: 200 }, maxZoom: 4.5, duration: 800 }) : map.easeTo({ center: [10, 30], zoom: 1.5, duration: 800 });
+    F.r || F.m !== "0" || F.t || F.q ? map.fitBounds(b, { padding: { top: 60, left: 60, right: 60, bottom: 200 }, maxZoom: 4.5, duration: 800 }) : map.easeTo({ center: [10, 30], zoom: 1.5, duration: 800 });
     const sc = document.getElementById("tlScroll"); sc.scrollTo({ left: Math.max(0, (dayOf(vis[0].start) / 365) * sc.scrollWidth - 40), behavior: "smooth" });
   }
 }
@@ -130,6 +132,7 @@ const bind = (sel, key, attr) => document.querySelectorAll(sel + " button").forE
   document.querySelectorAll(sel + " button").forEach((x) => x.classList.toggle("on", x === b)); F[key] = b.dataset[attr]; data.then(applyFilters);
 }));
 bind("#fRegion", "r", "r"); bind("#filters", "m", "m"); bind("#fTopic", "t", "t");
+let typing; document.getElementById("fFind").addEventListener("input", (e) => { clearTimeout(typing); typing = setTimeout(() => { F.q = plain(e.target.value.trim()); data.then(applyFilters); }, 200); });
 if (map) map.on("load", () => setTimeout(applyFilters, 600)); else data.then(applyFilters);
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" were not found on an official page yet; they come from a listing or from previous editions: always confirm on the official site before booking. Dates checked 2026-12-29. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/gatherings/dance/">All festivals</a></p></section>
