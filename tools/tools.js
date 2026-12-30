@@ -176,9 +176,12 @@
       $("ppTitle").innerHTML = v.title; $("ppLead").innerHTML = v.lead(n); $("ppSrc").textContent = v.src;
       document.querySelectorAll("[data-mode]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.mode === mode));
       paint($("ppMap"), (i) => mode === "visa" && (i === from.value || (two() && i === partner.value)) ? "#0d0d0d" : v.key[v.cat(i)]?.[1]);
-      $("ppKeys").innerHTML = keys.map((k) => `<button class="chip" data-key="${esc(k)}" aria-pressed="${k === key}">${dot(v.key[k][1])}${esc(v.key[k][0])} <b>${n[k]}</b></button>`).join("");
-      const shown = isos.filter((i) => v.cat(i) === key);
-      $("ppList").innerHTML = (all ? shown : shown.slice(0, 24)).map((i) => { const [, flag, t] = names[i].match(/^(\S+)\s(.*)$/); return `<a class="erow" href="/country/${plain(t).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}/"><span class="flag" aria-hidden="true">${flag}</span><div>${esc(t)}<span>${v.note(i)}</span></div></a>`; }).join("");
+      const q = plain($("ppFind").value.trim()), label = (i) => names[i].replace(/^\S+\s/, "");
+      $("ppKeys").innerHTML = keys.map((k) => `<button class="chip" data-key="${esc(k)}" aria-pressed="${!q && k === key}">${dot(v.key[k][1])}${esc(v.key[k][0])} <b>${n[k]}</b></button>`).join("");
+      // typing a name searches every group, so one country can be checked without knowing its colour
+      const shown = q ? isos.filter((i) => plain(label(i)).includes(q)) : isos.filter((i) => v.cat(i) === key);
+      $("ppList").innerHTML = (all ? shown : shown.slice(0, 24)).map((i) => { const [, flag, t] = names[i].match(/^(\S+)\s(.*)$/); return `<a class="erow" href="/country/${plain(t).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}/"><span class="flag" aria-hidden="true">${flag}</span><div>${esc(t)}<span>${q ? dot(v.key[v.cat(i)]?.[1] || "var(--rule)") + " " : ""}${v.note(i)}</span></div></a>`; }).join("");
+      $("ppNone").hidden = !q || shown.length > 0;
       $("ppAll").hidden = all || shown.length <= 24; $("ppAll").textContent = `Show all ${shown.length}`;
       if (!keep) $("ppPicked").textContent = "Tap a country for details.";
       history.replaceState(null, "", "#" + from.value + (two() ? "+" + partner.value : ""));
@@ -188,7 +191,8 @@
     from.onchange = () => { save(from.value); all = false; show(); };
     partner.onchange = () => { mode = "visa"; key = ""; all = false; show(); };
     $("ppAll").onclick = () => { all = true; show(true); };
-    $("ppKeys").onclick = (e) => { const x = e.target.closest("[data-key]"); if (x) { key = x.dataset.key; all = false; show(true); $("ppKeys").querySelector("[aria-pressed=true]")?.focus(); } };
+    $("ppFind").oninput = () => { all = false; if (V) show(true); };
+    $("ppKeys").onclick = (e) => { const x = e.target.closest("[data-key]"); if (x) { key = x.dataset.key; all = false; $("ppFind").value = ""; show(true); $("ppKeys").querySelector("[aria-pressed=true]")?.focus(); } };
     $("ppModes").onclick = async (e) => {
       const x = e.target.closest("[data-mode]"); if (!x) return;
       if (x.dataset.mode === "tax" && !tax) try { tax = await json(`${PROXY}/wb/GC.TAX.TOTL.GD.ZS`); } catch (err) { $("ppPicked").textContent = "Tax figures did not load. Try again in a minute."; return; }

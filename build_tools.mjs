@@ -97,7 +97,7 @@ ${regions.map((r) => `<section class="sec stack" data-region><h2>${r}</h2><div c
 <div class="go-box">${pick("from", "Your passport", "", byIso)}${pick("with", "Your partner's passport", "Travelling alone", byIso)}</div>
 <div class="wrap" role="group" aria-label="What the map shows" id="ppModes">${[["visa", "Visa"], ["citizenship", "Citizenship"], ["immigration", "Moving there"], ["tax", "Taxes"]].map(([k, t]) => `<button class="chip" data-mode="${k}" aria-pressed="${k === "visa"}">${t}</button>`).join("")}</div></section>
 <section class="sec stack"><div class="stage-map"><div id="ppMap" style="aspect-ratio:1000/480"></div><p id="ppPicked" class="small" aria-live="polite">Tap a country for details.</p></div>
-<div class="wrap scroll" role="group" aria-label="Filter" id="ppKeys"></div><div class="places" id="ppList"></div><div><button class="btn alt" id="ppAll" hidden></button></div>
+<input class="search" id="ppFind" style="width:100%;max-width:560px;height:48px;background:var(--bg);box-shadow:var(--lift);font-size:16px" type="search" placeholder="Find a country" aria-label="Find a country" aria-controls="ppList"><div class="wrap scroll" role="group" aria-label="Filter" id="ppKeys"></div><div class="places" id="ppList"></div><p id="ppNone" class="muted" hidden>No country matches. Check the spelling.</p><div><button class="btn alt" id="ppAll" hidden></button></div>
 <p class="cap muted" id="ppSrc">Visa rules: Passport Index data. Always confirm with the embassy before you book.</p></section>` });
 
   /* ---------- /plan/ ---------- */
