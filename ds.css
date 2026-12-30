@@ -70,6 +70,7 @@ h3{font-size:18px;line-height:24px;font-weight:600}
 .chip[aria-pressed=true],.pill.on{background:var(--ink);color:var(--bg)}
 .chip[aria-pressed=true] b,.pill.on b{color:var(--bg);opacity:.7}
 .chip:not([aria-pressed=true]):hover,.pill:not(.on):hover{text-decoration:none;background:#fafafa}
+.wrap>.pill{max-width:100%;white-space:normal;padding-block:6px}.wrap>.pill b{white-space:nowrap}
 .days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
 .day{display:flex;flex-direction:column;gap:2px;align-items:flex-start;padding:10px 12px;border:0;box-shadow:var(--lift);border-radius:var(--rc);background:var(--bg);font:inherit;cursor:pointer;text-align:left;color:var(--ink)}
 .day .w{font-size:12px;color:var(--muted);font-weight:500}.day .d{font-size:22px;line-height:26px;font-weight:600}.day .c{font-size:12px;color:var(--muted)}
