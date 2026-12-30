@@ -62,12 +62,16 @@
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script>
 <script>
-const map = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.5, attributionControl: false, cooperativeGestures: true });
-let pick = () => {}, closeCard = () => {}, ALL = [];
+// the timeline, filters and cards get their data without waiting for the map, which may load late or not at all (no WebGL)
+let pick = () => {}, closeCard = () => {}, ALL = [], map = null;
+const data = fetch("data.json").then((r) => r.json()).then((a) => (ALL = a));
+try { map = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 30], zoom: 1.5, attributionControl: false, cooperativeGestures: true }); }
+catch (e) { document.getElementById("map").hidden = true; document.querySelector(".tl").style.position = "static"; }
+if (map) {
 map.on("style.load", () => map.setProjection({ type: "globe" }));
 map.addControl(new maplibregl.AttributionControl({ compact: true }), "top-right");
 map.on("load", async () => {
-  const all = (ALL = await fetch("data.json").then((r) => r.json()));
+  const all = await data;
   addSunShade(map, 0.16);
   map.addSource("f", { type: "geojson", data: { type: "FeatureCollection", features: all.map((f) => ({ type: "Feature", geometry: { type: "Point", coordinates: [f.lng, f.lat] }, properties: f })) } });
   map.addLayer({ id: "f", type: "circle", source: "f", paint: { "circle-radius": ["case", ["==", ["get", "slug"], ""], 12, 6], "circle-color": ["get", "color"], "circle-opacity": .85, "circle-stroke-color": "#fff", "circle-stroke-width": 1.5 } });
@@ -79,6 +83,7 @@ map.on("load", async () => {
     if (from !== "map") map.easeTo({ center: [f.lng, f.lat], zoom: Math.max(map.getZoom(), 2.6), duration: 700, padding: { bottom: 170 } });
   };
 });
+}
 // one selection drives the globe, the timeline and the cards
 const tl = document.getElementById("tl"), DAY = 864e5, T0 = Date.parse("2027-01-01");
 const dayOf = (iso) => Math.round((Date.parse(iso) - T0) / DAY);
@@ -118,19 +123,19 @@ function applyFilters() {
   const vis = ALL.filter(ok), set = new Set(vis.map((f) => f.slug));
   document.querySelectorAll(".gb, .card").forEach((e) => (e.hidden = !set.has(e.dataset.s)));
   closeCard();
-  if (map.getLayer("f")) map.setFilter("f", ["in", ["get", "slug"], ["literal", [...set]]]);
+  if (map && map.getLayer("f")) map.setFilter("f", ["in", ["get", "slug"], ["literal", [...set]]]);
   document.getElementById("count").textContent = `${vis.length} race${vis.length === 1 ? "" : "s"} shown`;
-  if (vis.length && map.getLayer("f")) {
+  if (vis.length && map && map.getLayer("f")) {
     const b = new maplibregl.LngLatBounds(); vis.forEach((f) => b.extend([f.lng, f.lat]));
     F.r || F.m !== "0" || F.t ? map.fitBounds(b, { padding: { top: 60, left: 60, right: 60, bottom: 200 }, maxZoom: 4.5, duration: 800 }) : map.easeTo({ center: [10, 30], zoom: 1.5, duration: 800 });
     const sc = document.getElementById("tlScroll"); sc.scrollTo({ left: Math.max(0, (dayOf(vis[0].start) / 365) * sc.scrollWidth - 40), behavior: "smooth" });
   }
 }
 const bind = (sel, key, attr) => document.querySelectorAll(sel + " button").forEach((b) => (b.onclick = () => {
-  document.querySelectorAll(sel + " button").forEach((x) => x.classList.toggle("on", x === b)); F[key] = b.dataset[attr]; applyFilters();
+  document.querySelectorAll(sel + " button").forEach((x) => x.classList.toggle("on", x === b)); F[key] = b.dataset[attr]; data.then(applyFilters);
 }));
 bind("#fRegion", "r", "r"); bind("#filters", "m", "m"); bind("#fTopic", "t", "t");
-map.on("load", () => setTimeout(applyFilters, 600));
+if (map) map.on("load", () => setTimeout(applyFilters, 600)); else data.then(applyFilters);
 </script>
 <section class="sec tight line"><p class="cap muted" style="max-width:860px">Dates marked "estimated" were not found on an official page yet; they come from a listing or from previous editions: always confirm on the official site before booking. Dates checked 2026-12-29. Country safety and emergency data: INFORM Risk Index and Wikidata. <a href="/sport/gravel/">All races</a></p></section>
 <footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="https://civfm-api.boogaav.workers.dev/">API and MCP</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/feedback/">Contact</a></nav></footer>
