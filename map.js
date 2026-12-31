@@ -48,7 +48,15 @@ function civMap(el) {
   const COL = { music: "#7a5cd6", sport: "#e8590c", arts: "#c2417a", tech: "#2f6fdf", food: "#d9a21b", celebrations: "#c43c3c", gatherings: "#2aa5b8" };
   const col = e => e.subcategory === "utmb" ? "#0f62d6" : COL[e.category] || "#0d0d0d", kind = e => e.subcategory.replace(/-/g, " ");
   const fc = list => ({ type: "FeatureCollection", features: list.map(e => ({ type: "Feature", geometry: { type: "Point", coordinates: [e.place.longitude, e.place.latitude] }, properties: { slug: e.id, color: col(e), hot: e.subcategory === "utmb" } })) });
-  const map = new maplibregl.Map({ container: el, style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 25], zoom: 1.2, attributionControl: false, cooperativeGestures: true });
+  let map;
+  // No WebGL, or maplibre did not load: say so in the globe's place and keep the page's lists and filters working.
+  try { map = new maplibregl.Map({ container: el, style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 25], zoom: 1.2, attributionControl: false, cooperativeGestures: true }); }
+  catch (e) {
+    const box = typeof el === "string" ? document.getElementById(el) : el;
+    if (box) { box.style.cssText += ";display:flex;align-items:center;justify-content:center;text-align:center;padding:15%;box-sizing:border-box";
+      box.innerHTML = `<p class="small muted" style="margin:0">${typeof maplibregl === "undefined" ? "The globe did not load. Reload the page to try again." : "The globe needs WebGL, which this browser has turned off."} The list works without it.</p>`; }
+    return { set() {} };
+  }
   let byId = new Map(), data = fc([]), card, icons = {};
   fetch("/api/v1/taxonomy.json").then(r => r.json()).then(t => t.categories.forEach(c => c.subcategories.forEach(s => (icons[c.id + "/" + s.id] = s.icon)))).catch(() => {});   // without it the card shows a dot
   map.on("style.load", () => map.setProjection({ type: "globe" }));
