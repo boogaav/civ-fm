@@ -297,6 +297,7 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 <div class="grid" style="--n:3;max-width:720px"><div class="fact"><span class="num">{len(live)}</span><span class="small muted">{NS} listed</span></div><div class="fact"><span class="num">{n_conf}</span><span class="small muted">with confirmed dates</span></div><div class="fact"><span class="num">{countries}</span><span class="small muted">countries</span></div></div>
 {('<div class="wrap scroll" id="fTopic"><button class="chip on" data-t="">All</button>' + ''.join(f'<button class="chip" data-t="{k}"><i class="dot" style="--c:{t["color"]}"></i>{esc(t["name"])} <b>{sum(r["topic"] == k for r in live)}</b></button>' for k, t in TOPICS.items() if any(r["topic"] == k for r in live)) + '</div>') if TOPICS else ''}
 <input class="search" id="fFind" style="width:100%;max-width:560px;height:48px;background:var(--bg);box-shadow:var(--lift);font-size:16px" type="search" placeholder="Find a {N}, city or country" aria-label="Find a {N}, city or country" aria-controls="cards">
+<p class="small muted" id="fNone" role="status" hidden>No {N} matches. Try a city or country, or <button class="chip" id="fClear" type="button">Clear the filters</button></p>
 <div class="wrap scroll" id="fRegion"><button class="chip on" data-r="">Everywhere</button>{''.join(f'<button class="chip" data-r="{k}">{n} <b>{sum(region(r) == k for r in live)}</b></button>' for k, n in REGIONS if any(region(r) == k for r in live))}</div>
 <div class="wrap scroll" id="filters"><button class="chip on" data-m="0">Any month</button>{''.join(f'<button class="chip" data-m="{m + 1}">{MON[m]}</button>' for m in months)}</div>
 <div class="stage">
@@ -388,6 +389,7 @@ function applyFilters() {{
   closeCard();
   if (map && map.getLayer("f")) map.setFilter("f", ["in", ["get", "slug"], ["literal", [...set]]]);
   document.getElementById("count").textContent = `${{vis.length}} {N}${{vis.length === 1 ? "" : "s"}} shown`;
+  document.getElementById("fNone").hidden = vis.length > 0;
   keep();
   if (vis.length && map && map.getLayer("f")) {{
     const b = new maplibregl.LngLatBounds(); vis.forEach((f) => b.extend([f.lng, f.lat]));
@@ -400,6 +402,12 @@ const bind = (sel, key, attr) => document.querySelectorAll(sel + " button").forE
 }}));
 bind("#fRegion", "r", "r"); bind("#filters", "m", "m"); bind("#fTopic", "t", "t");
 let typing, Q = ""; document.getElementById("fFind").addEventListener("input", (e) => {{ clearTimeout(typing); typing = setTimeout(() => {{ Q = e.target.value.trim(); F.q = plain(Q); data.then(applyFilters); }}, 200); }});
+// nothing matches: one tap puts back the full calendar
+document.getElementById("fClear").onclick = () => {{
+  clearTimeout(typing); Q = ""; Object.assign(F, {{ r: "", m: "0", t: "", q: "" }}); document.getElementById("fFind").value = "";
+  ["#fRegion", "#filters", "#fTopic"].forEach((sel) => document.querySelectorAll(sel + " button").forEach((x, i) => x.classList.toggle("on", !i)));
+  data.then(applyFilters);
+}};
 // the address keeps the search and the chips (#q=lisbon&r=europe&m=7), so a filtered calendar can be shared or bookmarked
 const L = globalThis.location, H = globalThis.history;
 function keep() {{

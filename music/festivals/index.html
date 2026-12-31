@@ -31,6 +31,7 @@
 <div class="grid" style="--n:3;max-width:720px"><div class="fact"><span class="num">122</span><span class="small muted">festivals listed</span></div><div class="fact"><span class="num">89</span><span class="small muted">with confirmed dates</span></div><div class="fact"><span class="num">38</span><span class="small muted">countries</span></div></div>
 
 <input class="search" id="fFind" style="width:100%;max-width:560px;height:48px;background:var(--bg);box-shadow:var(--lift);font-size:16px" type="search" placeholder="Find a festival, city or country" aria-label="Find a festival, city or country" aria-controls="cards">
+<p class="small muted" id="fNone" role="status" hidden>No festival matches. Try a city or country, or <button class="chip" id="fClear" type="button">Clear the filters</button></p>
 <div class="wrap scroll" id="fRegion"><button class="chip on" data-r="">Everywhere</button><button class="chip" data-r="europe">Europe <b>57</b></button><button class="chip" data-r="na">US & Canada <b>39</b></button><button class="chip" data-r="latam">Latin America <b>8</b></button><button class="chip" data-r="asia">Asia <b>10</b></button><button class="chip" data-r="oceania">Oceania <b>5</b></button><button class="chip" data-r="mea">Africa & Middle East <b>3</b></button></div>
 <div class="wrap scroll" id="filters"><button class="chip on" data-m="0">Any month</button><button class="chip" data-m="12">Dec</button><button class="chip" data-m="1">Jan</button><button class="chip" data-m="2">Feb</button><button class="chip" data-m="3">Mar</button><button class="chip" data-m="4">Apr</button><button class="chip" data-m="5">May</button><button class="chip" data-m="6">Jun</button><button class="chip" data-m="7">Jul</button><button class="chip" data-m="8">Aug</button><button class="chip" data-m="9">Sep</button><button class="chip" data-m="10">Oct</button><button class="chip" data-m="11">Nov</button></div>
 <div class="stage">
@@ -123,6 +124,7 @@ function applyFilters() {
   closeCard();
   if (map && map.getLayer("f")) map.setFilter("f", ["in", ["get", "slug"], ["literal", [...set]]]);
   document.getElementById("count").textContent = `${vis.length} festival${vis.length === 1 ? "" : "s"} shown`;
+  document.getElementById("fNone").hidden = vis.length > 0;
   keep();
   if (vis.length && map && map.getLayer("f")) {
     const b = new maplibregl.LngLatBounds(); vis.forEach((f) => b.extend([f.lng, f.lat]));
@@ -135,6 +137,12 @@ const bind = (sel, key, attr) => document.querySelectorAll(sel + " button").forE
 }));
 bind("#fRegion", "r", "r"); bind("#filters", "m", "m"); bind("#fTopic", "t", "t");
 let typing, Q = ""; document.getElementById("fFind").addEventListener("input", (e) => { clearTimeout(typing); typing = setTimeout(() => { Q = e.target.value.trim(); F.q = plain(Q); data.then(applyFilters); }, 200); });
+// nothing matches: one tap puts back the full calendar
+document.getElementById("fClear").onclick = () => {
+  clearTimeout(typing); Q = ""; Object.assign(F, { r: "", m: "0", t: "", q: "" }); document.getElementById("fFind").value = "";
+  ["#fRegion", "#filters", "#fTopic"].forEach((sel) => document.querySelectorAll(sel + " button").forEach((x, i) => x.classList.toggle("on", !i)));
+  data.then(applyFilters);
+};
 // the address keeps the search and the chips (#q=lisbon&r=europe&m=7), so a filtered calendar can be shared or bookmarked
 const L = globalThis.location, H = globalThis.history;
 function keep() {
