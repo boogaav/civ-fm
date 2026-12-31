@@ -388,6 +388,7 @@ function applyFilters() {{
   closeCard();
   if (map && map.getLayer("f")) map.setFilter("f", ["in", ["get", "slug"], ["literal", [...set]]]);
   document.getElementById("count").textContent = `${{vis.length}} {N}${{vis.length === 1 ? "" : "s"}} shown`;
+  keep();
   if (vis.length && map && map.getLayer("f")) {{
     const b = new maplibregl.LngLatBounds(); vis.forEach((f) => b.extend([f.lng, f.lat]));
     F.r || F.m !== "0" || F.t || F.q ? map.fitBounds(b, {{ padding: {{ top: 60, left: 60, right: 60, bottom: 200 }}, maxZoom: 4.5, duration: 800 }}) : map.easeTo({{ center: [10, 30], zoom: 1.5, duration: 800 }});
@@ -398,7 +399,22 @@ const bind = (sel, key, attr) => document.querySelectorAll(sel + " button").forE
   document.querySelectorAll(sel + " button").forEach((x) => x.classList.toggle("on", x === b)); F[key] = b.dataset[attr]; data.then(applyFilters);
 }}));
 bind("#fRegion", "r", "r"); bind("#filters", "m", "m"); bind("#fTopic", "t", "t");
-let typing; document.getElementById("fFind").addEventListener("input", (e) => {{ clearTimeout(typing); typing = setTimeout(() => {{ F.q = plain(e.target.value.trim()); data.then(applyFilters); }}, 200); }});
+let typing, Q = ""; document.getElementById("fFind").addEventListener("input", (e) => {{ clearTimeout(typing); typing = setTimeout(() => {{ Q = e.target.value.trim(); F.q = plain(Q); data.then(applyFilters); }}, 200); }});
+// the address keeps the search and the chips (#q=lisbon&r=europe&m=7), so a filtered calendar can be shared or bookmarked
+const L = globalThis.location, H = globalThis.history;
+function keep() {{
+  if (!L || !H) return;
+  const p = new URLSearchParams(); if (Q) p.set("q", Q); if (F.t) p.set("t", F.t); if (F.r) p.set("r", F.r); if (F.m !== "0") p.set("m", F.m);
+  const h = String(p) ? "#" + p : ""; if (h !== L.hash) H.replaceState(null, "", L.pathname + L.search + h);
+}}
+if (L && L.hash.length > 1) {{
+  const p = new URLSearchParams(L.hash.slice(1));
+  [["#fRegion", "r"], ["#filters", "m"], ["#fTopic", "t"]].forEach(([sel, key]) => {{
+    const bs = [...document.querySelectorAll(sel + " button")], b = bs.find((x) => x.dataset[key] === p.get(key));
+    if (b) {{ bs.forEach((x) => x.classList.toggle("on", x === b)); F[key] = b.dataset[key]; const c = b.parentNode; c.scrollLeft += b.getBoundingClientRect().left - c.getBoundingClientRect().left - 40; }}
+  }});
+  if (p.get("q")) {{ Q = p.get("q").trim(); F.q = plain(Q); document.getElementById("fFind").value = Q; }}
+}}
 if (map) map.on("load", () => setTimeout(applyFilters, 600)); else data.then(applyFilters);
 </script>
 """ + FOOT.format(today=CHECKED.isoformat())
