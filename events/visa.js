@@ -15,11 +15,14 @@
   const passports = (html) => [...(html.match(/<select id="from"[^>]*>([\s\S]*?)<\/select>/)?.[1] || "").matchAll(/<option value="([A-Z]{3})"[^>]*>([^<]*)<\/option>/g)].map(([, iso, name]) => ({ iso, name }));
   // the line a hub card shows: a dot, the rule and, when visa-free, for how long
   const line = (r) => { const v = rule(r); return v.home ? esc(v.text) : `<i class="dot" style="--c:${LABEL[v.cat][1]}"></i> ${esc(v.text)}${/^\d+$/.test(r) ? `, up to ${r} days` : ""}`; };
-  if (typeof document === "undefined") { if (typeof module !== "undefined") module.exports = { options, rule, rules, passports, line }; return; }
+  // an event hub address with the passport set or removed: withP("#r=asia", "IND") is "#r=asia&p=IND"
+  const withP = (hash, iso) => { const p = new URLSearchParams(String(hash).replace(/^#/, "")); iso ? p.set("p", iso) : p.delete("p"); return String(p) ? "#" + p : ""; };
+  if (typeof document === "undefined") { if (typeof module !== "undefined") module.exports = { options, rule, rules, passports, line, withP }; return; }
   const KEY = "civfm-passport", saved = () => { try { return localStorage.getItem(KEY) || ""; } catch (e) { return ""; } };
 
   // event hubs: "Visa for your passport" marks every card with the rule for that event's country. The table loads only on tap.
-  const hub = document.getElementById("fVisa");
+  const hub = document.getElementById("fVisa"), linked = new URLSearchParams(location.hash.slice(1)).get("p") || "";
+  if (hub && linked) hub.textContent = "Visa for the linked passport";
   if (hub) hub.onclick = async () => {
     hub.disabled = true; hub.textContent = "Loading visa rules…";
     let csv, list;
@@ -32,6 +35,7 @@
     sel.setAttribute("aria-label", "Your passport"); sel.setAttribute("aria-controls", "cards");
     sel.innerHTML = `<option value="">Visa for your passport</option>${list.map((o) => `<option value="${o.iso}">${esc(o.name)}</option>`).join("")}`;
     const mark = () => {
+      const h = withP(location.hash, sel.value); if (h !== location.hash) history.replaceState(null, "", location.pathname + location.search + h); // a shared link shows the same marks
       const mine = sel.value ? rules(csv, sel.value) : {};
       document.querySelectorAll("#cards [data-c]").forEach((card) => {
         let t = card.querySelector(".vz"); const r = mine[card.dataset.c];
@@ -42,7 +46,8 @@
     };
     sel.onchange = () => { try { localStorage.setItem(KEY, sel.value); } catch (e) {} mark(); };
     hub.replaceWith(sel);
-    if (list.some((o) => o.iso === saved())) { sel.value = saved(); mark(); } else sel.focus();
+    const want = linked || saved(); // a link's passport (#p=IND) comes before the one saved on this device
+    if (list.some((o) => o.iso === want)) { sel.value = want; mark(); } else sel.focus();
   };
 
   const box = document.getElementById("myVisa"); if (!box) return;

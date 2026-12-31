@@ -144,11 +144,12 @@ document.getElementById("fClear").onclick = () => {
   ["#fRegion", "#filters", "#fTopic"].forEach((sel) => document.querySelectorAll(sel + " button").forEach((x, i) => x.classList.toggle("on", !i)));
   data.then(applyFilters);
 };
-// the address keeps the search and the chips (#q=lisbon&r=europe&m=7), so a filtered calendar can be shared or bookmarked
+// the address keeps the search, the chips and the passport (#q=lisbon&r=europe&m=7&p=IND), so a filtered calendar can be shared or bookmarked
 const L = globalThis.location, H = globalThis.history;
 function keep() {
   if (!L || !H) return;
   const p = new URLSearchParams(); if (Q) p.set("q", Q); if (F.t) p.set("t", F.t); if (F.r) p.set("r", F.r); if (F.m !== "0") p.set("m", F.m);
+  const pass = new URLSearchParams(L.hash.slice(1)).get("p"); if (/^[A-Z]{3}$/.test(pass || "")) p.set("p", pass); // the passport chosen in events/visa.js stays
   const h = String(p) ? "#" + p : ""; if (h !== L.hash) H.replaceState(null, "", L.pathname + L.search + h);
 }
 if (L && L.hash.length > 1) {
