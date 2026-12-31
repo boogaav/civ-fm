@@ -27,6 +27,7 @@ const BASEMAP = {
 };
 const isDay = () => document.documentElement.dataset.theme === "day";
 const startMode = isDay() ? "day" : "night";
+if (civNoMap($("#map"))) { setStatus("No map"); throw new Error("the globe cannot start: no WebGL or maplibre"); }
 const map = new maplibregl.Map({
   container: "map",
   style: BASEMAP[startMode],

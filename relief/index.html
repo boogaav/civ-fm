@@ -215,6 +215,7 @@
 <div id="places" class="glass"></div>
 
 <script src="https://unpkg.com/maplibre-gl@5.7.0/dist/maplibre-gl.js"></script>
+<script src="/nogl.js"></script>
 <script>
 const PLACES = [
   { name: "Everest",       c: [86.925, 27.90], z: 10.8, p: 68, b: 340 },
@@ -387,6 +388,7 @@ function applyBorders() {
 }
 
 const start = PLACES[0];
+if (civNoMap(document.getElementById("map"))) throw new Error("the relief map cannot start: no WebGL or maplibre");
 const map = new maplibregl.Map({
   container: "map",
   style: THEMES.dark.style,
