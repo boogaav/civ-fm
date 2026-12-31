@@ -22,9 +22,12 @@
      "tagsLabel": "Music",
      "schema": "Festival",
      "emoji": "🎪",
-     "movedFrom": "festivals"
+     "movedFrom": "festivals",
+     "icon": "microphone-stage",
+     "scene": "stage"
     }
-   ]
+   ],
+   "icon": "music-notes"
   },
   {
    "id": "sport",
@@ -38,7 +41,9 @@
      "kind": "seasons",
      "path": "/sport/kitesurfing/",
      "data": "/sport/kitesurfing/data.json",
-     "about": "Kite spots worldwide with their windy months, water type and level."
+     "about": "Kite spots worldwide with their windy months, water type and level.",
+     "icon": "wind",
+     "scene": "sea"
     },
     {
      "id": "championships",
@@ -53,7 +58,9 @@
      "emoji": "🏆",
      "color": "#b8860b",
      "schema": "SportsEvent",
-     "year": 2027
+     "year": 2027,
+     "icon": "trophy",
+     "scene": "arena"
     },
     {
      "id": "motorsport",
@@ -68,7 +75,9 @@
      "emoji": "🏎️",
      "color": "#c43c3c",
      "schema": "SportsEvent",
-     "year": 2027
+     "year": 2027,
+     "icon": "flag-checkered",
+     "scene": "road"
     },
     {
      "id": "endurance",
@@ -83,7 +92,9 @@
      "emoji": "🏃",
      "color": "#2f6fdf",
      "schema": "SportsEvent",
-     "year": 2027
+     "year": 2027,
+     "icon": "person-simple-run",
+     "scene": "city"
     },
     {
      "id": "utmb",
@@ -106,19 +117,23 @@
       {
        "id": "finals",
        "name": "Finals",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "crown"
       },
       {
        "id": "major",
        "name": "Majors",
-       "color": "#d98200"
+       "color": "#d98200",
+       "icon": "medal"
       },
       {
        "id": "event",
        "name": "World Series events",
        "color": "#0f62d6"
       }
-     ]
+     ],
+     "icon": "mountains",
+     "scene": "peaks"
     },
     {
      "id": "triathlon",
@@ -140,7 +155,8 @@
       {
        "id": "finals",
        "name": "World Championships",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "crown"
       },
       {
        "id": "ironman",
@@ -162,7 +178,9 @@
        "name": "T100, XTRI and more",
        "color": "#0f9d8a"
       }
-     ]
+     ],
+     "icon": "person-simple-swim",
+     "scene": "sea"
     },
     {
      "id": "hyrox",
@@ -184,14 +202,17 @@
       {
        "id": "finals",
        "name": "World Championships",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "crown"
       },
       {
        "id": "race",
        "name": "HYROX races",
        "color": "#b8860b"
       }
-     ]
+     ],
+     "icon": "barbell",
+     "scene": "arena"
     },
     {
      "id": "obstacle",
@@ -213,7 +234,8 @@
       {
        "id": "finals",
        "name": "World Championships",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "crown"
       },
       {
        "id": "spartan",
@@ -230,7 +252,9 @@
        "name": "Tough Mudder",
        "color": "#e8590c"
       }
-     ]
+     ],
+     "icon": "wall",
+     "scene": "fields"
     },
     {
      "id": "gran-fondo",
@@ -252,7 +276,8 @@
       {
        "id": "finals",
        "name": "World Championships",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "crown"
       },
       {
        "id": "qualifier",
@@ -264,7 +289,9 @@
        "name": "Classic rides",
        "color": "#2f6fdf"
       }
-     ]
+     ],
+     "icon": "person-simple-bike",
+     "scene": "road"
     },
     {
      "id": "gravel",
@@ -286,7 +313,8 @@
       {
        "id": "finals",
        "name": "World Championships",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "crown"
       },
       {
        "id": "qualifier",
@@ -301,9 +329,12 @@
       {
        "id": "bikepacking",
        "name": "Bikepacking",
-       "color": "#d98200"
+       "color": "#d98200",
+       "icon": "tent"
       }
-     ]
+     ],
+     "icon": "bicycle",
+     "scene": "fields"
     },
     {
      "id": "swimming",
@@ -330,19 +361,24 @@
       {
        "id": "swimrun",
        "name": "Swimrun",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "person-simple-run"
       },
       {
        "id": "swim",
        "name": "Open-water swims",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "person-simple-swim"
       },
       {
        "id": "winter",
        "name": "Winter swimming",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "snowflake"
       }
-     ]
+     ],
+     "icon": "waves",
+     "scene": "sea"
     },
     {
      "id": "ski-marathons",
@@ -376,7 +412,9 @@
        "name": "More ski marathons",
        "color": "#0f9d8a"
       }
-     ]
+     ],
+     "icon": "person-simple-ski",
+     "scene": "snow"
     },
     {
      "id": "sailing",
@@ -391,7 +429,9 @@
      "emoji": "⛵",
      "color": "#2aa5b8",
      "schema": "SportsEvent",
-     "year": 2027
+     "year": 2027,
+     "icon": "sailboat",
+     "scene": "sea"
     },
     {
      "id": "traditional",
@@ -406,7 +446,9 @@
      "emoji": "🏇",
      "color": "#5aa02c",
      "schema": "SportsEvent",
-     "year": 2027
+     "year": 2027,
+     "icon": "horse",
+     "scene": "fields"
     },
     {
      "id": "adventure",
@@ -428,29 +470,36 @@
       {
        "id": "water",
        "name": "Surf, kite and freediving",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "wind"
       },
       {
        "id": "bike",
        "name": "Mountain bike",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "person-simple-bike"
       },
       {
        "id": "rock",
        "name": "Climbing and mountains",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "mountains"
       },
       {
        "id": "snow",
        "name": "Snow",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "snowflake"
       },
       {
        "id": "air",
        "name": "Paragliding and skydiving",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "parachute"
       }
-     ]
+     ],
+     "icon": "parachute",
+     "scene": "peaks"
     },
     {
      "id": "masters",
@@ -472,31 +521,39 @@
       {
        "id": "games",
        "name": "Multi-sport games",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "medal"
       },
       {
        "id": "team",
        "name": "Team sports",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "soccer-ball"
       },
       {
        "id": "racket",
        "name": "Racket sports",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "tennis-ball"
       },
       {
        "id": "run",
        "name": "Running and walking",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "person-simple-run"
       },
       {
        "id": "other",
        "name": "Other sports",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "trophy"
       }
-     ]
+     ],
+     "icon": "medal",
+     "scene": "arena"
     }
-   ]
+   ],
+   "icon": "trophy"
   },
   {
    "id": "celebrations",
@@ -517,7 +574,9 @@
      "emoji": "🎭",
      "color": "#e8590c",
      "schema": "Event",
-     "year": 2027
+     "year": 2027,
+     "icon": "mask-happy",
+     "scene": "party"
     },
     {
      "id": "pride",
@@ -532,9 +591,12 @@
      "emoji": "🏳️‍🌈",
      "color": "#c2417a",
      "schema": "Event",
-     "year": 2027
+     "year": 2027,
+     "icon": "rainbow",
+     "scene": "party"
     }
-   ]
+   ],
+   "icon": "confetti"
   },
   {
    "id": "arts",
@@ -555,7 +617,9 @@
      "emoji": "🎨",
      "color": "#7a5cd6",
      "schema": "ExhibitionEvent",
-     "year": 2027
+     "year": 2027,
+     "icon": "palette",
+     "scene": "hall"
     },
     {
      "id": "film",
@@ -570,7 +634,9 @@
      "emoji": "🎬",
      "color": "#c43c3c",
      "schema": "Festival",
-     "year": 2027
+     "year": 2027,
+     "icon": "film-slate",
+     "scene": "city"
     },
     {
      "id": "fashion",
@@ -585,7 +651,9 @@
      "emoji": "👗",
      "color": "#c2417a",
      "schema": "Event",
-     "year": 2027
+     "year": 2027,
+     "icon": "dress",
+     "scene": "city"
     },
     {
      "id": "tattoo",
@@ -607,19 +675,24 @@
       {
        "id": "street-art",
        "name": "Street art and sculpture",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "spray-bottle"
       },
       {
        "id": "tattoo",
        "name": "Tattoo conventions",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "pen-nib"
       },
       {
        "id": "body",
        "name": "Body art",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "paint-brush"
       }
-     ]
+     ],
+     "icon": "paint-brush",
+     "scene": "hall"
     },
     {
      "id": "books",
@@ -641,26 +714,33 @@
       {
        "id": "fair",
        "name": "Book fairs",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "books"
       },
       {
        "id": "photo",
        "name": "Photography",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "camera"
       },
       {
        "id": "literary",
        "name": "Literary festivals",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "book-open"
       },
       {
        "id": "comics",
        "name": "Comics",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "chat-centered-text"
       }
-     ]
+     ],
+     "icon": "books",
+     "scene": "hall"
     }
-   ]
+   ],
+   "icon": "palette"
   },
   {
    "id": "food",
@@ -681,7 +761,9 @@
      "emoji": "🍷",
      "color": "#8a3a5c",
      "schema": "FoodEvent",
-     "year": 2027
+     "year": 2027,
+     "icon": "fork-knife",
+     "scene": "party"
     },
     {
      "id": "drinks",
@@ -703,31 +785,39 @@
       {
        "id": "coffee",
        "name": "Coffee",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "coffee"
       },
       {
        "id": "beer",
        "name": "Beer",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "beer-stein"
       },
       {
        "id": "sweet",
        "name": "Chocolate, tea and barbecue",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "cookie"
       },
       {
        "id": "wine",
        "name": "Wine",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "wine"
       },
       {
        "id": "spirits",
        "name": "Whisky and cocktails",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "martini"
       }
-     ]
+     ],
+     "icon": "wine",
+     "scene": "fields"
     }
-   ]
+   ],
+   "icon": "fork-knife"
   },
   {
    "id": "tech",
@@ -754,69 +844,84 @@
       {
        "id": "ai",
        "name": "AI",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "robot"
       },
       {
        "id": "crypto",
        "name": "Crypto",
-       "color": "#f7931a"
+       "color": "#f7931a",
+       "icon": "currency-btc"
       },
       {
        "id": "startups",
        "name": "Startups and tech",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "rocket"
       },
       {
        "id": "developer",
        "name": "Developers and cloud",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "code"
       },
       {
        "id": "security",
        "name": "Security",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "shield-check"
       },
       {
        "id": "marketing",
        "name": "Marketing and creators",
-       "color": "#e0457b"
+       "color": "#e0457b",
+       "icon": "megaphone"
       },
       {
        "id": "commerce",
        "name": "Commerce",
-       "color": "#b8860b"
+       "color": "#b8860b",
+       "icon": "shopping-cart"
       },
       {
        "id": "media",
        "name": "Film and media",
-       "color": "#8e44ad"
+       "color": "#8e44ad",
+       "icon": "film-slate"
       },
       {
        "id": "design",
        "name": "Design and product",
-       "color": "#ff6b4a"
+       "color": "#ff6b4a",
+       "icon": "pen-nib"
       },
       {
        "id": "fintech",
        "name": "Fintech",
-       "color": "#1f8f4e"
+       "color": "#1f8f4e",
+       "icon": "bank"
       },
       {
        "id": "health",
        "name": "Health and biotech",
-       "color": "#00a3c4"
+       "color": "#00a3c4",
+       "icon": "heartbeat"
       },
       {
        "id": "climate",
        "name": "Climate and energy",
-       "color": "#5aa02c"
+       "color": "#5aa02c",
+       "icon": "leaf"
       },
       {
        "id": "hardware",
        "name": "Hardware, robotics and space",
-       "color": "#6e6e80"
+       "color": "#6e6e80",
+       "icon": "cpu"
       }
-     ]
+     ],
+     "icon": "presentation",
+     "scene": "city"
     },
     {
      "id": "gaming",
@@ -831,9 +936,12 @@
      "emoji": "🎮",
      "color": "#7a5cd6",
      "schema": "Event",
-     "year": 2027
+     "year": 2027,
+     "icon": "game-controller",
+     "scene": "arena"
     }
-   ]
+   ],
+   "icon": "laptop"
   },
   {
    "id": "gatherings",
@@ -854,7 +962,9 @@
      "emoji": "✨",
      "color": "#2aa5b8",
      "schema": "Event",
-     "year": 2027
+     "year": 2027,
+     "icon": "sparkle",
+     "scene": "sky"
     },
     {
      "id": "wellness",
@@ -869,7 +979,9 @@
      "emoji": "🧘",
      "color": "#d9a21b",
      "schema": "Event",
-     "year": 2027
+     "year": 2027,
+     "icon": "flower-lotus",
+     "scene": "fields"
     },
     {
      "id": "alternative",
@@ -884,7 +996,9 @@
      "emoji": "🔥",
      "color": "#e8590c",
      "schema": "Event",
-     "year": 2027
+     "year": 2027,
+     "icon": "campfire",
+     "scene": "fields"
     },
     {
      "id": "dance",
@@ -933,7 +1047,9 @@
        "name": "Swing and blues",
        "color": "#d98200"
       }
-     ]
+     ],
+     "icon": "disco-ball",
+     "scene": "stage"
     },
     {
      "id": "nomads",
@@ -955,24 +1071,30 @@
       {
        "id": "nomad",
        "name": "Digital nomads",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "laptop"
       },
       {
        "id": "popup",
        "name": "Pop-up cities",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "tent"
       },
       {
        "id": "language",
        "name": "Languages",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "chats-circle"
       },
       {
        "id": "travel",
        "name": "Travellers",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "backpack"
       }
-     ]
+     ],
+     "icon": "backpack",
+     "scene": "city"
     },
     {
      "id": "road",
@@ -994,29 +1116,36 @@
       {
        "id": "vanlife",
        "name": "Vanlife and overland",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "van"
       },
       {
        "id": "motorcycle",
        "name": "Motorcycles",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "motorcycle"
       },
       {
        "id": "cycling",
        "name": "Bike touring",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "bicycle"
       },
       {
        "id": "rally",
        "name": "Adventure rallies",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "flag-checkered"
       },
       {
        "id": "classic",
        "name": "Classic cars",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "car-profile"
       }
-     ]
+     ],
+     "icon": "van",
+     "scene": "road"
     },
     {
      "id": "flow",
@@ -1043,29 +1172,36 @@
       {
        "id": "fire",
        "name": "Fire and flow",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "fire"
       },
       {
        "id": "yoga",
        "name": "Yoga",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "flower-lotus"
       },
       {
        "id": "street",
        "name": "Fringe and street theatre",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "mask-happy"
       },
       {
        "id": "music",
        "name": "Music communities",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "guitar"
       },
       {
        "id": "juggling",
        "name": "Juggling and circus",
-       "color": "#d98200"
+       "color": "#d98200",
+       "icon": "circles-three"
       }
-     ]
+     ],
+     "icon": "person-simple-tai-chi",
+     "scene": "party"
     },
     {
      "id": "games",
@@ -1087,34 +1223,42 @@
       {
        "id": "chess",
        "name": "Chess and board classics",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "checkerboard"
       },
       {
        "id": "cards",
        "name": "Poker and cards",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "cards-three"
       },
       {
        "id": "makers",
        "name": "Makers and hackers",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "hammer"
       },
       {
        "id": "fandom",
        "name": "Fandom",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "mask-happy"
       },
       {
        "id": "minds",
        "name": "Mind sports",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "brain"
       },
       {
        "id": "tabletop",
        "name": "Tabletop",
-       "color": "#d98200"
+       "color": "#d98200",
+       "icon": "dice-five"
       }
-     ]
+     ],
+     "icon": "dice-five",
+     "scene": "hall"
     },
     {
      "id": "sky",
@@ -1136,7 +1280,8 @@
       {
        "id": "kites",
        "name": "Kites",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "wind"
       },
       {
        "id": "balloons",
@@ -1146,29 +1291,36 @@
       {
        "id": "stars",
        "name": "Star parties",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "shooting-star"
       },
       {
        "id": "lights",
        "name": "Lights and fireworks",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "sparkle"
       },
       {
        "id": "wildlife",
        "name": "Birds and wildlife",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "bird"
       },
       {
        "id": "airshows",
        "name": "Air shows",
-       "color": "#d98200"
+       "color": "#d98200",
+       "icon": "airplane-tilt"
       },
       {
        "id": "flowers",
        "name": "Flowers",
-       "color": "#5aa02c"
+       "color": "#5aa02c",
+       "icon": "flower"
       }
-     ]
+     ],
+     "icon": "balloon",
+     "scene": "sky"
     },
     {
      "id": "parties",
@@ -1190,29 +1342,36 @@
       {
        "id": "cruise",
        "name": "Cruises",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "boat"
       },
       {
        "id": "circuit",
        "name": "Circuit parties",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "disco-ball"
       },
       {
        "id": "sober",
        "name": "Sober and conscious",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "leaf"
       },
       {
        "id": "winter",
        "name": "Snow weeks",
-       "color": "#7a5cd6"
+       "color": "#7a5cd6",
+       "icon": "snowflake"
       },
       {
        "id": "island",
        "name": "Dance-music weeks",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "island"
       }
-     ]
+     ],
+     "icon": "confetti",
+     "scene": "sea"
     },
     {
      "id": "youth",
@@ -1234,19 +1393,24 @@
       {
        "id": "mun",
        "name": "Model UN",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "globe"
       },
       {
        "id": "family",
        "name": "Travelling families",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "baby"
       },
       {
        "id": "youth",
        "name": "Youth and students",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "student"
       }
-     ]
+     ],
+     "icon": "student",
+     "scene": "city"
     },
     {
      "id": "history",
@@ -1268,24 +1432,30 @@
       {
        "id": "heritage",
        "name": "Heritage",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "castle-turret"
       },
       {
        "id": "craft",
        "name": "Craft",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "hammer"
       },
       {
        "id": "collectors",
        "name": "Collecting",
-       "color": "#0f9d8a"
+       "color": "#0f9d8a",
+       "icon": "coins"
       },
       {
        "id": "reenactment",
        "name": "Reenactment",
-       "color": "#c43c3c"
+       "color": "#c43c3c",
+       "icon": "sword"
       }
-     ]
+     ],
+     "icon": "castle-turret",
+     "scene": "hall"
     },
     {
      "id": "animals",
@@ -1307,21 +1477,26 @@
       {
        "id": "dog",
        "name": "Dogs",
-       "color": "#2f6fdf"
+       "color": "#2f6fdf",
+       "icon": "dog"
       },
       {
        "id": "horse",
        "name": "Horses",
-       "color": "#e8590c"
+       "color": "#e8590c",
+       "icon": "horse"
       },
       {
        "id": "other",
        "name": "Other animals",
        "color": "#0f9d8a"
       }
-     ]
+     ],
+     "icon": "paw-print",
+     "scene": "fields"
     }
-   ]
+   ],
+   "icon": "users-three"
   }
  ]
 }

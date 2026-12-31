@@ -2,7 +2,7 @@
 
 // Card fields from a section's data.json row (build_events.py).
 const civItem = (f, path, section) => ({ name: f.name, href: `${path}/${f.slug}/`, when: f.when, start: f.start, end: f.end, where: `${f.city}, ${f.country}`,
-  kind: section, color: f.color, estimated: !f.confirmed, about: [...f.genres, f.capacity && f.capacity.toLocaleString("en") + " a day"].filter(Boolean).slice(0, 3).join(" · ") });
+  kind: section, color: f.color, icon: f.icon, estimated: !f.confirmed, about: [...f.genres, f.capacity && f.capacity.toLocaleString("en") + " a day"].filter(Boolean).slice(0, 3).join(" · ") });
 
 // "Starts in 12 days", "On now, day 2 of 4". Dates are ISO days, end inclusive.
 function civTiming(start, end, today) {
@@ -20,7 +20,7 @@ function civCard(map, layer, item, onShow) {
   const pop = new maplibregl.Popup({ closeButton: true, closeOnClick: false, anchor: "bottom", offset: 14, maxWidth: "300px", className: "evcard", locationOccludedOpacity: 0 });
   const show = (hits, i) => {
     const e = hits[i], est = e.estimated ? '<span class="tag est">Date estimated</span>' : '<span class="tag">Confirmed</span>';
-    pop.setHTML(`<div class="eyebrow"><i class="dot" style="--c:${esc(e.color)}"></i>${esc(e.kind)}</div><h3>${esc(e.name)}</h3>
+    pop.setHTML(`<div class="eyebrow">${e.icon ? `<svg class="ic" style="--c:${esc(e.color)}" aria-hidden="true"><use href="/icons.svg#${esc(e.icon)}"/></svg>` : `<i class="dot" style="--c:${esc(e.color)}"></i>`}${esc(e.kind)}</div><h3>${esc(e.name)}</h3>
 <div class="ev-when">${esc(e.when)}</div><div class="small muted">${esc(civTiming(e.start, e.end, new Date().toLocaleDateString("en-CA")))}</div>
 <div class="small">${esc(e.where)}</div>${e.about ? `<div class="cap muted">${esc(e.about)}</div>` : ""}<div class="ev-tag">${est}</div>
 <div class="ev-foot"><a class="btn" href="${esc(e.href)}">Open guide</a>${hits.length > 1 ? `<span class="ev-step"><button type="button" data-n="-1" aria-label="Previous event here">‹</button>${i + 1} of ${hits.length}<button type="button" data-n="1" aria-label="Next event here">›</button></span>` : ""}</div>`)
@@ -49,14 +49,15 @@ function civMap(el) {
   const col = e => e.subcategory === "utmb" ? "#0f62d6" : COL[e.category] || "#0d0d0d", kind = e => e.subcategory.replace(/-/g, " ");
   const fc = list => ({ type: "FeatureCollection", features: list.map(e => ({ type: "Feature", geometry: { type: "Point", coordinates: [e.place.longitude, e.place.latitude] }, properties: { slug: e.id, color: col(e), hot: e.subcategory === "utmb" } })) });
   const map = new maplibregl.Map({ container: el, style: "https://basemaps.cartocdn.com/gl/positron-nolabels-gl-style/style.json", center: [10, 25], zoom: 1.2, attributionControl: false, cooperativeGestures: true });
-  let byId = new Map(), data = fc([]), card;
+  let byId = new Map(), data = fc([]), card, icons = {};
+  fetch("/api/v1/taxonomy.json").then(r => r.json()).then(t => t.categories.forEach(c => c.subcategories.forEach(s => (icons[c.id + "/" + s.id] = s.icon)))).catch(() => {});   // without it the card shows a dot
   map.on("style.load", () => map.setProjection({ type: "globe" }));
   map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
   map.on("load", () => {
     map.addSource("e", { type: "geojson", data });
     map.addLayer({ id: "e", type: "circle", source: "e", paint: { "circle-radius": ["case", ["get", "hot"], 8, 6], "circle-color": ["get", "color"], "circle-stroke-color": "#fff", "circle-stroke-width": 2 } });
     card = civCard(map, "e", id => { const e = byId.get(id); return { name: e.name, href: e.page.replace("https://civ.fm", ""), when: `${civWeek.fmt(e.start, e.end)} ${e.end.slice(0, 4)}`, start: e.start, end: e.end,
-      where: `${e.place.name}, ${e.place.countryName}`, kind: kind(e), color: col(e), estimated: e.certainty === "estimated", about: e.genres.slice(0, 3).join(" · ") }; });
+      where: `${e.place.name}, ${e.place.countryName}`, kind: kind(e), color: col(e), icon: icons[e.category + "/" + e.subcategory], estimated: e.certainty === "estimated", about: e.genres.slice(0, 3).join(" · ") }; });
   });
   return { set(list) { byId = new Map(list.map(e => [e.id, e])); data = fc(list); if (card) { card.close(); map.getSource("e").setData(data); } } };
 }

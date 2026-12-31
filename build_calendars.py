@@ -29,7 +29,7 @@ def page(path, title, h1, answer, rows, faq, more, crumb):
     by = collections.defaultdict(list)
     for o in rows: by[(o["category"], o["subcategory"])].append(o)
     body = "".join(f'<div class="stack" style="--g:8px"><h2><a href="{SUB[k][1]["path"]}">{esc(SUB[k][1].get("title", SUB[k][1]["name"]))}</a> <span class="muted" style="font-weight:400">· {len(v)}</span></h2><div class="list">' + "".join(
-        f'<div class="li"><time datetime="{o["start"]}">{when(o)}</time><div><div class="t"><i class="dot" style="--c:var(--{k[0]})"></i><a href="{esc(o["page"].replace(SITE, ""))}">{esc(o["name"])}</a>{"" if o["certainty"] == "confirmed" else "<span class=\'tag est\'>Dates not confirmed</span>"}</div><div class="p">{esc(o["place"]["name"])}, {esc(o["place"]["countryName"])}</div></div><a class="btn alt" href="{esc(o["page"].replace(SITE, ""))}">Open</a></div>' for o in v) + "</div></div>"
+        f'<div class="li"><time datetime="{o["start"]}">{when(o)}</time><div><div class="t"><svg class="ic" style="--c:var(--{k[0]})" aria-hidden="true"><use href="/icons.svg#{SUB[k][1]["icon"]}"/></svg><a href="{esc(o["page"].replace(SITE, ""))}">{esc(o["name"])}</a>{"" if o["certainty"] == "confirmed" else "<span class=\'tag est\'>Dates not confirmed</span>"}</div><div class="p">{esc(o["place"]["name"])}, {esc(o["place"]["countryName"])}</div></div><a class="btn alt" href="{esc(o["page"].replace(SITE, ""))}">Open</a></div>' for o in v) + "</div></div>"
         for k, v in sorted(by.items(), key=lambda kv: -len(kv[1])))
     out = os.path.join(ROOT, path.strip("/")); os.makedirs(out, exist_ok=True)
     open(os.path.join(out, "index.html"), "w").write(f"""<!doctype html>

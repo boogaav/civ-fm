@@ -26,6 +26,7 @@ N, NS, T, TAGS, SCHEMA = CFG["noun"], CFG["plural"], CFG["title"], CFG.get("tags
 NSC, TL, TL1 = NS[0].upper() + NS[1:], T[0].lower() + T[1:], CFG.get("titleOne", N)
 HERE = os.path.join(ROOT, PATH)
 SITE = "https://civ.fm"
+API = "https://civfm-api.boogaav.workers.dev"
 SERIES = json.load(open(os.path.join(HERE, "series.json"))) if os.path.exists(os.path.join(HERE, "series.json")) else {}   # copy for a named race series: questions and source line
 TODAY = dt.date.today()   # what is still ahead, and the timeline; never a claim about when dates were checked
 CHECKED = dt.date.fromisoformat(json.load(open(os.path.join(HERE, "evidence.json")))["checked"])   # when verify_events.py last looked
@@ -99,6 +100,11 @@ def colour(r):
     g = " ".join(r.get("genres") or []).lower()
     if TOPICS: return TOPICS[r["topic"]]["color"]
     return next((c for k, c in GENRE_COL if k in g), "#2aa5b8") if PATH == "music/festivals" else CFG.get("color", "#2aa5b8")
+
+# pictures: one icon per section (some topics have their own), one banner scene per section, both tinted by the colour above
+icon = lambda r: TOPICS.get(r.get("topic"), {}).get("icon", CFG["icon"])
+ic = lambda name, c, cls="ic": f'<svg class="{cls}" style="--c:{c}" aria-hidden="true"><use href="/icons.svg#{name}"/></svg>'
+SCENE = f'<svg class="scene" aria-hidden="true"><use href="/scenes.svg#{CFG["scene"]}"/></svg>'
 
 CHROME = json.load(open(os.path.join(ROOT, "chrome.json")))   # header, footer and style sheet shared by every page
 HEAD = """<!doctype html>
@@ -186,24 +192,26 @@ def page(r):
                        "location": {"@type": "Place", "name": r["city"], "address": {"@type": "PostalAddress", "addressLocality": r["city"], "addressCountry": c.get("cca2", cname)},
                                     "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lng"]}},
                        **({"maximumAttendeeCapacity": r["capacity"]} if r.get("capacity") else {})}))
-    li = lambda x, extra="": f'<div class="li"><time datetime="{x["start"]}">{span(x)}</time><div><div class="t"><i class="dot" style="--c:{colour(x)}"></i><a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>{"" if conf(x) else "<span class=\'tag est\'>Date estimated</span>"}</div><div class="p">{esc(x["city"])}, {esc(x["country"])}{extra}</div></div><a class="btn alt" href="{P}/{x["slug"]}/">Open</a></div>'
-    erow = lambda x: f'<a class="erow" href="{P}/{x["slug"]}/"><i class="dot" style="--c:{colour(x)}"></i><div>{esc(x["name"])}<span>{span(x)} · {esc(x["city"])}</span></div></a>'
+    li = lambda x, extra="": f'<div class="li"><time datetime="{x["start"]}">{span(x)}</time><div><div class="t">{ic(icon(x), colour(x))}<a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>{"" if conf(x) else "<span class=\'tag est\'>Date estimated</span>"}</div><div class="p">{esc(x["city"])}, {esc(x["country"])}{extra}</div></div><a class="btn alt" href="{P}/{x["slug"]}/">Open</a></div>'
+    erow = lambda x: f'<a class="erow" href="{P}/{x["slug"]}/">{ic(icon(x), colour(x))}<div>{esc(x["name"])}<span>{span(x)} · {esc(x["city"])}</span></div></a>'
     fact = lambda k, v, sub="": f'<div class="fact"><span class="small muted">{k}</span><span class="num">{v}</span><span class="small muted">{sub}</span></div>'
     tr = lambda k, v: f"<tr><th>{k}</th><td>{v}</td></tr>" if v else ""
     title = next(t for t in (*((f"{r['name']} {y}: dates, distances and map",) if kms else ()), f"{r['name']} {y}: dates, location and travel guide", f"{r['name']} {y}: dates and location", f"{r['name']} {y}") if len(t) <= 60 or t.endswith(str(y)))
     desc = (answer + (f" {len(races)} races, {min(kms):g} to {max(kms):g} km." if len(kms) > 1 else "") + f" Map, nearby {NS}, what else is on that weekend, and local emergency numbers.")[:300]
-    h = HEAD.format(title=esc(title), desc=esc(desc), url=url, ld="\n".join(lds))
+    h = HEAD.format(title=esc(title), desc=esc(desc), url=url, ld="\n".join(lds) + f'\n<link rel="alternate" type="application/json" href="{API}/v1/occurrences{P}/{r["slug"]}">\n<link rel="alternate" type="text/calendar" href="{API}/v1/occurrences{P}/{r["slug"]}.ics">')
     h += f"""<main>
-<section class="sec side"><div class="stack">
+<section class="sec stack" style="padding-bottom:20px">
 {crumbs(("Events", "/events/"), (CATEGORY["name"], CATEGORY["path"]), (CFG["name"], P + "/"), (r["name"], ""))}
-<div class="eyebrow"><i class="dot" style="--c:{colour(r)}"></i>{esc(CATEGORY["name"])} · {esc(CFG["name"])} · {esc(cname)}</div>
+<div class="banner art" style="--c:{colour(r)}">{SCENE}{ic(icon(r), colour(r), "ic lg")}
+<div class="eyebrow">{esc(CFG["name"])}</div>
 <h1>{esc(r['name'])} {y}</h1>
+<div class="meta"><span>{ic("calendar-blank", colour(r))}{span(r)}{"" if conf(r) or cancelled else " (estimated)"}</span><span>{ic("map-pin", colour(r))}{esc(r['city'])}, {esc(cname)} {c.get('flag', '')}</span></div></div></section>
+<section class="sec side"><div class="stack">
 <p class="lead">{esc(answer)}</p>
 <div class="wrap">{status_pill(r)} {' '.join(f'<span class="tag new">{esc(g)}</span>' for g in r.get('genres') or [])}</div>
 <div class="grid" style="--n:4;--g:24px">
-{fact('When', span(r), 'confirmed dates' if conf(r) else 'estimated dates')}
-{fact('Where', esc(r['city']), f"{esc(cname)} {c.get('flag', '')}")}
-{fact('People a day' if r.get('capacity') else 'First held' if r.get('founded') else 'Length', f"{r['capacity']:,}" if r.get('capacity') else r.get('founded') or f"{days(r)} day{'s' if days(r) != 1 else ''}")}
+{fact('Length', f"{days(r)} day{'s' if days(r) != 1 else ''}")}
+{fact('People a day', f"{r['capacity']:,}") if r.get('capacity') else ''}{fact('First held', r['founded']) if r.get('founded') else ''}
 {fact('Starts in', '—' if cancelled else f'<span id="until">{until} days</span>', '' if cancelled else f'<span id="untilNote">as of {CHECKED.isoformat()}</span>')}
 </div>
 {'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">{"NASA eclipse page" if sky else "Official site and tickets"} ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
@@ -260,7 +268,7 @@ rows_html = "".join(
     for r in live)
 cards = "".join(
     f'<article class="card pick" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}">'
-    f'<div class="top"><span class="eyebrow"><i class="dot" style="--c:{colour(r)}"></i>{esc((r.get("genres") or [N])[0])}</span>{"" if conf(r) else "<span class=\'tag est\'>Date estimated</span>"}</div>'
+    f'<div class="top"><span class="eyebrow">{ic(icon(r), colour(r), "ic lg")}<span>{esc((r.get("genres") or [N])[0])}</span></span>{"" if conf(r) else "<span class=\'tag est\'>Date estimated</span>"}</div>'
     f'<h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {named(r)}</a></h3><div class="small muted">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
     f'<div class="small" style="font-weight:500;margin-top:4px">{span(r)}</div><div class="cap faint">{esc(" · ".join((r.get("genres") or [])[1:]))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div></article>'
     for r in live)
@@ -294,11 +302,12 @@ if SERIES:
 hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".join(hub_ld)) + f"""<main>
 <section class="sec stack">
 {crumbs(("CIV FM", "/"), ("Events", "/events/"), (CATEGORY["name"], CATEGORY["path"]), (CFG["name"], ""))}
-<div class="eyebrow"><i class="dot" style="--c:var(--{CAT})"></i>{esc(CATEGORY["name"])} · {first} to {last}</div>
-<h1>{CFG.get("h1") or f"{T} around the world, {first} to {last}"}</h1>
+<div class="banner art" style="--c:{CFG.get("color", f"var(--{CAT})")}">{SCENE}{ic(CFG["icon"], CFG.get("color", f"var(--{CAT})"), "ic lg")}
+<div class="eyebrow">{esc(CATEGORY["name"])} · {first} to {last}</div>
+<h1>{CFG.get("h1") or f"{T} around the world, {first} to {last}"}</h1></div>
 <p class="lead">{len(live)} {"" if series else "major "}{NS} in {countries} countries, on one map and one calendar. {n_conf} have dates we found on the cited page; the rest are estimates and marked. Tap a dot, a bar or a card: all three are linked.</p>
 <div class="grid" style="--n:3;max-width:720px"><div class="fact"><span class="num">{len(live)}</span><span class="small muted">{NS} listed</span></div><div class="fact"><span class="num">{n_conf}</span><span class="small muted">with confirmed dates</span></div><div class="fact"><span class="num">{countries}</span><span class="small muted">countries</span></div></div>
-{('<div class="wrap scroll" id="fTopic"><button class="chip on" data-t="">All</button>' + ''.join(f'<button class="chip" data-t="{k}"><i class="dot" style="--c:{t["color"]}"></i>{esc(t["name"])} <b>{sum(r["topic"] == k for r in live)}</b></button>' for k, t in TOPICS.items() if any(r["topic"] == k for r in live)) + '</div>') if TOPICS else ''}
+{('<div class="wrap scroll" id="fTopic"><button class="chip on" data-t="">All</button>' + ''.join(f'<button class="chip" data-t="{k}">{ic(t.get("icon", CFG["icon"]), t["color"])}{esc(t["name"])} <b>{sum(r["topic"] == k for r in live)}</b></button>' for k, t in TOPICS.items() if any(r["topic"] == k for r in live)) + '</div>') if TOPICS else ''}
 <input class="search" id="fFind" style="width:100%;max-width:560px;height:48px;background:var(--bg);box-shadow:var(--lift);font-size:16px" type="search" placeholder="Find a {N}, city or country" aria-label="Find a {N}, city or country" aria-controls="cards">
 <p class="small muted" id="fNone" role="status" hidden>No {N} matches. Try a city or country, or <button class="chip" id="fClear" type="button">Clear the filters</button></p>
 <div class="wrap scroll" id="fRegion"><button class="chip on" data-r="">Everywhere</button>{''.join(f'<button class="chip" data-r="{k}">{n} <b>{sum(region(r) == k for r in live)}</b></button>' for k, n in REGIONS if any(region(r) == k for r in live))}</div>
@@ -458,7 +467,7 @@ open(os.path.join(HERE, "index.html"), "w").write(hub)
 
 json.dump([{"category": CAT, "subcategory": SUB, "slug": r["slug"], "name": r["name"], "city": r["city"], "country": r["country"], "iso3": r.get("iso3"), "lat": r["lat"], "lng": r["lng"],
             "start": r["start"], "end": r["end"], **({"topic": r["topic"]} if TOPICS else {}), "region": region(r), "month": r["_s"].month, "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
-            "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+            "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r), "icon": icon(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     f"  <url><loc>{SITE}{P}/</loc><lastmod>{CHECKED}</lastmod></url>\n" +
     "".join(f"  <url><loc>{SITE}{P}/{r['slug']}/</loc><lastmod>{CHECKED}</lastmod></url>\n" for r in live + [x for x in off if x.get("status") == "cancelled"]) + "</urlset>\n")

@@ -112,7 +112,10 @@ ${rooms.length ? `<div class="grid" style="--n:${Math.min(rooms.length, 3)}">${r
 fs.writeFileSync("guide/index.html", `<!doctype html><html lang="en"><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="${SITE}/world/"><meta http-equiv="refresh" content="0;url=${SITE}/world/"><p><a href="${SITE}/world/">This page moved to ${SITE}/world/</a></p></html>\n`);
 
 /* ---------- /tools/, /country/, /passport/, /plan/ ---------- */
-const COUNTRY_PAGES = buildTools({ doc, crumbs, esc, EV, SITE });
+await import("./week.js"); // defines civWeek, the renderer the home page also runs in the browser
+const { fmt, ic, art } = globalThis.civWeek;
+const ICONS = Object.fromEntries(LIVE.flatMap((c) => c.subcategories.map((s) => [c.id + "/" + s.id, s.icon])));
+const COUNTRY_PAGES = buildTools({ doc, crumbs, esc, EV, SITE, ic: (e) => ic(ICONS[e.category + "/" + e.subcategory], `var(--${e.category})`) });
 
 // the older tools are hand-written pages with their own scripts; only the head links, menu and footer are filled in here
 for (const p of ["civic", "civic/atlas", "civic/compare", "civic/constitution", "gov"]) {
@@ -129,6 +132,27 @@ for (const p of ["civic", "civic/atlas", "civic/compare", "civic/constitution", 
 fs.writeFileSync("llms.txt", `# CIV FM
 
 > CIV FM (civ.fm) is a free, open-data globe that explains how the human world works, country by country, in seven layers: Earth (the planet), Body (the species), Home (the settlement), Money (the exchange), State (the rules), Mind (the meaning) and Future (the trajectory). Every figure names its source: World Bank, WHO, Open-Meteo, USGS, NASA, Global Data Lab, Constitute Project, Wikidata, CIA World Factbook and others.
+
+## For AI agents: ask, do not browse
+
+One call replaces opening pages. Free, no key, read only. Every answer names its sources and gives the civ.fm link to cite.
+
+- MCP server (Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp
+- Find events: https://civfm-api.boogaav.workers.dev/v1/events?q=trail+running&country=Spain&from=2027-05-01&to=2027-07-01 (country names work, or region=Asia; "to" is exclusive; "confirmed": false means the date is an estimate)
+- Before a trip: https://civfm-api.boogaav.workers.dev/v1/trip/Japan?passport=Germany&from=2027-04-01&to=2027-04-15 (entry rule, emergency numbers, risks, currency and events in one answer)
+- Moving to a country: https://civfm-api.boogaav.workers.dev/v1/immigration/Portugal?type=work (routes with the government page for each)
+- Any event page as data: put its path after /v1/occurrences, for example https://civfm-api.boogaav.workers.dev/v1/occurrences/sport/utmb/utmb-mont-blanc (add .ics for a calendar file)
+- Kinds of event and how many are coming up: https://civfm-api.boogaav.workers.dev/v1/categories
+
+- [API index](https://civfm-api.boogaav.workers.dev/): endpoints and examples
+- [Country profile](https://civfm-api.boogaav.workers.dev/v1/country/Ukraine): government, constitution, parties, power, taxes, indicators, trade and migration links
+- [Rank countries](https://civfm-api.boogaav.workers.dev/v1/rank?indicator=life_expectancy&region=Europe): by any of 19 named indicators or a World Bank code
+- [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
+- [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
+- [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
+- MCP tools: get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, trip_brief, immigration_routes, get_coverage, get_changes
+
+## The globe
 
 Deep links open any layer for any country: ${SITE}/globe/?ch=<layer>&sub=<section>&c=<ISO3>, for example ${SITE}/globe/?ch=state&sub=tax&c=DEU.
 
@@ -161,18 +185,6 @@ ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- 
 - [Events by country](${SITE}/events/in/japan/): every listed event in a country, at ${SITE}/events/in/{country}/
 - [All categories](${SITE}/events/): the index of every category, month and country page
 
-## API and MCP
-
-Free, no key. Every answer names its sources and links back to the globe.
-
-- [API index](https://civfm-api.boogaav.workers.dev/): endpoints and examples
-- [Country profile](https://civfm-api.boogaav.workers.dev/v1/country/Ukraine): government, constitution, parties, power, taxes, indicators, trade and migration links
-- [Rank countries](https://civfm-api.boogaav.workers.dev/v1/rank?indicator=life_expectancy&region=Europe): by any of 19 named indicators or a World Bank code
-- [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
-- [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
-- [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
-- MCP (Model Context Protocol, Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp with tools get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, get_coverage, get_changes
-
 ## Optional
 
 - [Constitution comparison](${SITE}/civic/compare/): what the world's constitutions share, topic by topic
@@ -180,34 +192,32 @@ Free, no key. Every answer names its sources and links back to the globe.
 `);
 
 /* ---------- category hubs: /music/, /sport/ ---------- */
-await import("./week.js"); // defines civWeek, the renderer the home page also runs in the browser
-const { fmt } = globalThis.civWeek;
-const rowsOf = (x) => x.kind === "events" ? JSON.parse(fs.readFileSync(x.data.slice(1), "utf8")).filter((e) => e.end >= TODAY).map((e) => ({ ...e, path: x.path, sub: x.name })) : [];
-const li = (e, cat) => `<div class="li"><time datetime="${e.start}">${esc(e.when)}</time><div><div class="t"><i class="dot" ${cv(cat)}></i><a href="${e.path}${e.slug}/">${esc(e.name)}</a>${e.confirmed ? "" : '<span class="tag est">Date estimated</span>'}</div><div class="p">${esc(e.city)}, ${esc(e.country)} · ${esc(e.sub)}</div></div><a class="btn alt" href="${e.path}${e.slug}/">Open</a></div>`;
-const erow = (e, cat) => `<a class="erow" href="${e.path}${e.slug}/"><i class="dot" ${cv(cat)}></i><div>${esc(e.name)}<span>${esc(e.when)} · ${esc(e.city)}</span></div></a>`;
+const rowsOf = (x) => x.kind === "events" ? JSON.parse(fs.readFileSync(x.data.slice(1), "utf8")).filter((e) => e.end >= TODAY).map((e) => ({ ...e, path: x.path, sub: x.name, scene: x.scene })) : [];
+const li = (e, cat) => `<div class="li"><time datetime="${e.start}">${esc(e.when)}</time><div><div class="t">${ic(e.icon, `var(--${cat})`)}<a href="${e.path}${e.slug}/">${esc(e.name)}</a>${e.confirmed ? "" : '<span class="tag est">Date estimated</span>'}</div><div class="p">${esc(e.city)}, ${esc(e.country)} · ${esc(e.sub)}</div></div><a class="btn alt" href="${e.path}${e.slug}/">Open</a></div>`;
+const erow = (e, cat) => `<a class="erow" href="${e.path}${e.slug}/">${ic(e.icon, `var(--${cat})`)}<div>${esc(e.name)}<span>${esc(e.when)} · ${esc(e.city)}</span></div></a>`;
 for (const c of LIVE) {
   const url = SITE + c.path, all = c.subcategories.flatMap(rowsOf).sort((a, b) => a.start.localeCompare(b.start));
   doc(c.path, { title: c.name + " events around the world in 2027 · CIV FM", on: "/events/", head: MAPLIBRE + "\n",
     desc: (c.about + " " + c.subcategories.map((s) => s.name).join(", ") + " around the world in 2027, each on a globe and a timeline with sourced dates.").slice(0, 290),
     ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: c.name + " on CIV FM", url, hasPart: c.subcategories.map((s) => ({ "@type": "WebPage", name: s.name, url: SITE + s.path })) },
     body: `<section class="sec split"><div class="stack">${crumbs(["CIV FM", "/"], ["Events", "/events/"], [c.name])}
-<div class="eyebrow"><i class="dot" ${cv(c.id)}></i>${all.length} events listed</div><h1>${c.name} events around the world</h1><p class="lead">${esc(c.about)}</p>
+<div class="eyebrow">${ic(c.icon, `var(--${c.id})`, "ic lg")}${all.length} events listed</div><h1>${c.name} events around the world</h1><p class="lead">${esc(c.about)}</p>
 <div class="wrap scroll">${LIVE.map((x) => `<a class="pill${x.id === c.id ? " on" : ""}" href="${x.path}">${x.name}</a>`).join("")}</div></div>
 <div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p></div></section>
 <section class="sec soft stack"><div class="between"><h2>Sections</h2></div><div class="grid" style="--n:${Math.min(c.subcategories.length, 3)}">${c.subcategories.map((s) => { const r = rowsOf(s);
-  return `<div class="card" style="padding:24px;gap:12px"><h3><a href="${s.path}">${esc(s.title || s.name)}</a></h3><p class="small muted">${esc(s.about)}</p>${s.kind === "events" ? `<div class="cap muted">${r.length} ${s.plural} listed, ${r.filter((e) => e.confirmed).length} with confirmed dates</div><div class="stack" style="--g:8px">${r.slice(0, 3).map((e) => erow(e, c.id)).join("")}</div>` : ""}<a class="small" style="font-weight:500;margin-top:auto" href="${s.path}">Open the globe and timeline →</a></div>`; }).join("")}</div></section>
+  return `<div class="card" style="gap:12px">${art(s, s.color || `var(--${c.id})`)}<h3><a href="${s.path}">${esc(s.title || s.name)}</a></h3><p class="small muted">${esc(s.about)}</p>${s.kind === "events" ? `<div class="cap muted">${r.length} ${s.plural} listed, ${r.filter((e) => e.confirmed).length} with confirmed dates</div><div class="stack" style="--g:8px">${r.slice(0, 3).map((e) => erow(e, c.id)).join("")}</div>` : ""}<a class="small" style="font-weight:500;margin-top:auto" href="${s.path}">Open the globe and timeline →</a></div>`; }).join("")}</div></section>
 ${all.length ? `<section class="sec stack"><div class="between"><h2>Next up</h2></div><div class="list">${all.slice(0, 12).map((e) => li(e, c.id)).join("")}</div></section>` : ""}`,
     tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script>
 <script>{ const m = civMap("map"), today = new Date().toLocaleDateString("en-CA"); fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => m.set(o.results.filter(e => e.category === ${JSON.stringify(c.id)} && e.status === "scheduled" && e.page && e.end >= today))); }</script>\n` });
 }
 
 /* ---------- /2027/: the year, things to do, and the phrases the SEO worker found ---------- */
-const YEAR_PAGES = build2027({ doc, crumbs, esc, EV, SITE, LIVE, CAL, fmt, maplibre: MAPLIBRE, maplibreJs: MAPLIBRE_JS });
+const YEAR_PAGES = build2027({ doc, crumbs, esc, EV, SITE, LIVE, CAL, fmt, ic, art, maplibre: MAPLIBRE, maplibreJs: MAPLIBRE_JS });
 // the highlighted series (taxonomy "featured"): a banner here and on the home page, ringed dots on the maps
 const FEATURED = LIVE.flatMap((c) => c.subcategories.filter((x) => x.featured).map((x) => ({ ...x, cat: c.id, rows: rowsOf(x) })));
-const banner = FEATURED.map((x) => `<section class="sec stack" id="${x.id}"><div class="between"><div class="stack" style="--g:4px"><div class="eyebrow"><i class="dot" style="--c:${x.color}"></i>People are searching for this</div><h2>${esc(x.title)} ${x.year}</h2></div><a class="btn" href="${x.path}">All ${x.rows.length} ${x.plural} on one map</a></div>
+const banner = FEATURED.map((x) => `<section class="sec stack" id="${x.id}"><div class="between"><div class="stack" style="--g:4px"><div class="eyebrow">${ic(x.icon, x.color)}People are searching for this</div><h2>${esc(x.title)} ${x.year}</h2></div><a class="btn" href="${x.path}">All ${x.rows.length} ${x.plural} on one map</a></div>
 <p class="lead">${x.rows.length} trail ${x.plural} in ${new Set(x.rows.map((e) => e.country)).size} countries, with dates, distances and Running Stones.</p>
-<div class="grid">${x.rows.filter((e) => e.confirmed && e.topic !== "event").slice(0, 4).map((e) => `<article class="card"><div class="top"><span class="eyebrow"><i class="dot" style="--c:${e.color}"></i>${e.topic === "finals" ? "Finals" : "Major"}</span></div><h3><a href="${x.path}${e.slug}/">${esc(e.name)}</a></h3><div class="small muted">${esc(e.city)}, ${esc(e.country)}</div><div class="small" style="font-weight:500">${esc(e.when)}</div></article>`).join("")}</div></section>`).join("\n");
+<div class="grid">${x.rows.filter((e) => e.confirmed && e.topic !== "event").slice(0, 4).map((e) => `<article class="card">${art(e, e.color)}<div class="top"><span class="eyebrow">${e.topic === "finals" ? "Finals" : "Major"}</span></div><h3><a href="${x.path}${e.slug}/">${esc(e.name)}</a></h3><div class="small muted">${esc(e.city)}, ${esc(e.country)}</div><div class="small" style="font-weight:500">${esc(e.when)}</div></article>`).join("")}</div></section>`).join("\n");
 
 /* ---------- /events/: search, every kind, months and countries ---------- */
 const byMonth = {}, byCountry = {};
@@ -222,17 +232,17 @@ doc("/events/", { title: "World events calendar by category · CIV FM", on: "/ev
 <div class="list" id="hits" style="max-width:860px" aria-live="polite" hidden></div>
 <div class="wrap"><a class="pill on" href="/2027/">What is happening in 2027</a><a class="pill on" href="/2027/things-to-do/">Things to do in 2027</a>${LIVE.flatMap((c) => c.subcategories).filter((x) => fs.existsSync(new URL("." + x.path + "series.json", import.meta.url))).map((x) => `<a class="pill" href="${x.path}">${esc(x.name)} ${x.year} <b>${rowsOf(x).length}</b></a>`).join("")}</div></section>
 ${banner}
-<section class="sec soft stack"><div class="between"><h2>By kind</h2></div><div class="cols">${LIVE.map((c) => `<div class="card" style="gap:12px;padding:24px"><div class="rowx"><i class="dot" style="--c:var(--${c.id});width:12px;height:12px"></i><h3><a href="${c.path}">${c.name}</a></h3></div><p class="small muted">${esc(c.about)}</p>
-<div class="list">${c.subcategories.map((x) => `<a class="li" style="grid-template-columns:1fr auto;min-height:48px;padding:10px 0" href="${x.path}"><span style="font-weight:500">${esc(x.name)}</span><span class="small muted">${x.kind === "events" ? rowsOf(x).length + " " + x.plural : "by season"} ›</span></a>`).join("")}</div></div>`).join("")}</div></section>
+<section class="sec soft stack"><div class="between"><h2>By kind</h2></div><div class="cols">${LIVE.map((c) => `<div class="card" style="gap:12px;padding:24px"><div class="rowx">${ic(c.icon, `var(--${c.id})`, "ic lg")}<h3><a href="${c.path}">${c.name}</a></h3></div><p class="small muted">${esc(c.about)}</p>
+<div class="list">${c.subcategories.map((x) => `<a class="li" style="grid-template-columns:1fr auto;min-height:48px;padding:10px 0" href="${x.path}"><span class="rowx" style="font-weight:500">${ic(x.icon, x.color || `var(--${c.id})`)}${esc(x.name)}</span><span class="small muted">${x.kind === "events" ? rowsOf(x).length + " " + x.plural : "by season"} ›</span></a>`).join("")}</div></div>`).join("")}</div></section>
 ${CAL.months.length ? `<section class="sec stack"><div class="between"><h2>By month</h2></div><div class="bars">${CAL.months.map((p) => { const i = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"].indexOf(p.split("/")[3]), n = byMonth["2027-" + String(i + 1).padStart(2, "0")] || 0;
   return `<a href="${p}" title="${n} events start in ${MON[i]} 2027"><span>${n}</span><i style="height:${Math.round(n / maxMonth * 80)}%"></i>${MON[i]}</a>`; }).join("")}</div><p class="cap muted">Events starting each month of 2027. Each month has its own page.</p></section>
 <section class="sec line stack" id="countries"><div class="between"><h2>By country</h2></div><div class="wrap">${CAL.countries.map(([n, p]) => `<a class="pill" href="${p}">${esc(n)} <b>${byCountry[n] || ""}</b></a>`).join("")}</div></section>` : ""}`,
   tail: `<script src="/week.js"></script>
-<script>{ const q = document.getElementById("q"), hits = document.getElementById("hits"), esc = s => String(s).replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";"); let all;
+<script>{ const ICONS = ${JSON.stringify(ICONS)}, q = document.getElementById("q"), hits = document.getElementById("hits"), esc = s => String(s).replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";"); let all;
 const show = async () => { const v = q.value.trim().toLowerCase(); hits.hidden = !v; if (!v) return;
   all ??= (await fetch("/api/v1/occurrences.json").then(r => r.json())).results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start));
   const r = all.filter(e => (e.name + " " + e.place.name + " " + e.place.countryName).toLowerCase().includes(v)).slice(0, 12);
-  hits.innerHTML = r.map(e => \`<div class="li"><time>\${civWeek.fmt(e.start, e.end)} \${e.end.slice(0, 4)}</time><div><div class="t"><i class="dot" style="--c:var(--\${e.category})"></i><a href="\${e.page.replace("https://civ.fm", "")}">\${esc(e.name)}</a></div><div class="p">\${esc(e.place.name)}, \${esc(e.place.countryName)}</div></div><a class="btn alt" href="\${e.page.replace("https://civ.fm", "")}">Open</a></div>\`).join("") || '<p class="muted" style="padding:16px 0">No events match. Try a city or a country, or <a href="/feedback/?kind=missing" style="text-decoration:underline">tell us what is missing</a>.</p>'; };
+  hits.innerHTML = r.map(e => \`<div class="li"><time>\${civWeek.fmt(e.start, e.end)} \${e.end.slice(0, 4)}</time><div><div class="t">\${civWeek.ic(ICONS[e.category + "/" + e.subcategory], \`var(--\${e.category})\`)}<a href="\${e.page.replace("https://civ.fm", "")}">\${esc(e.name)}</a></div><div class="p">\${esc(e.place.name)}, \${esc(e.place.countryName)}</div></div><a class="btn alt" href="\${e.page.replace("https://civ.fm", "")}">Open</a></div>\`).join("") || '<p class="muted" style="padding:16px 0">No events match. Try a city or a country, or <a href="/feedback/?kind=missing" style="text-decoration:underline">tell us what is missing</a>.</p>'; };
 q.value = new URLSearchParams(location.search).get("q") || ""; q.addEventListener("input", show); show(); }</script>\n` });
 
 /* ---------- /calendar/: the visitor's saved events and account (drawn by account.js) ---------- */
@@ -244,10 +254,21 @@ doc("/calendar/", { title: "My calendar · CIV FM", noindex: true, stats: false,
   tail: '<script src="/account.js"></script>\n' });
 
 /* ---------- /privacy/: keep this true whenever the site stores something new ---------- */
+doc("/agents/", { title: "CIV FM for AI agents: MCP server and API · CIV FM", desc: "Give your AI assistant world events, visa rules, safety and immigration routes. A free MCP server and API, no key, short answers with sources.",
+  body: `<section class="sec stack" style="max-width:920px;margin:0 auto">${crumbs(["CIV FM", "/"], ["For AI agents"])}<h1>Give your AI the world</h1>
+<p class="lead">Your assistant asks CIV FM directly instead of opening pages: events, visas, safety and ways to move abroad. Free, no key, and every answer names its source.</p>
+<h2>Connect</h2>
+<div class="grid" style="--n:2">${[["Claude Code", "Run this once in your terminal.", "claude mcp add --transport http civ-fm https://civfm-api.boogaav.workers.dev/mcp"], ["Claude, or any app that takes a remote MCP server", "Add a custom connector and paste this address.", "https://civfm-api.boogaav.workers.dev/mcp"]].map(([t, d, v]) => `<div class="card" style="gap:12px;padding:24px"><h3>${t}</h3><p class="small muted">${d}</p><pre style="margin:0;padding:14px;border-radius:12px;background:var(--page);font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere">${v}</pre><button class="btn" type="button" data-copy style="margin-top:auto;align-self:flex-start">Copy</button></div>`).join("")}</div>
+<h2>Then just ask</h2>
+<div class="grid" style="--n:2;--g:12px">${[["mountains", "sport", "Which trail races are in Spain in May and June 2027?"], ["backpack", "gatherings", "I have a German passport and two weeks in Japan in April. What do I need, and what is on?"], ["presentation", "tech", "Find AI conferences in Asia in 2027 with confirmed dates."], ["globe", "tech", "How can I move to Portugal for work? Show the government pages."]].map(([i, c, q]) => `<div class="card" style="flex-direction:row;align-items:center;gap:14px">${ic(i, `var(--${c})`, "ic lg")}<p>${q}</p></div>`).join("")}</div>
+<h2>Without MCP</h2>
+<table class="kv">${[["Find events", "/v1/events?q=trail+running&country=Spain&from=2027-05-01&to=2027-07-01"], ["Before a trip", "/v1/trip/Japan?passport=Germany"], ["Ways to move", "/v1/immigration/Portugal?type=work"], ["One event", "/v1/occurrences/sport/utmb/utmb-mont-blanc"], ["Kinds of event", "/v1/categories"], ["Everything else", "/"]].map(([t, p]) => `<tr><th>${t}</th><td style="overflow-wrap:anywhere"><a href="https://civfm-api.boogaav.workers.dev${esc(p)}">${esc(p === "/" ? "All addresses" : p)}</a></td></tr>`).join("")}</table>
+<p class="small muted">Read only. Dates marked as not confirmed are estimates. Overview for language models: <a href="/llms.txt" style="text-decoration:underline">llms.txt</a>.</p></section>`,
+  tail: `<script>document.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => navigator.clipboard.writeText(b.previousElementSibling.textContent).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); }, () => { b.textContent = "Select and copy"; }));</script>\n` });
 doc("/privacy/", { title: "Privacy · CIV FM", desc: "What CIV FM stores about visitors, who handles it and how to delete it.",
   body: `<section class="sec stack" style="max-width:800px;margin:0 auto"><h1>Privacy</h1>
 <p class="lead">You can use CIV FM without an account. We do not sell personal data or show ads.</p>
-<p class="small muted">Last updated 26 December 2026</p>
+<p class="small muted">Last updated 31 December 2026</p>
 <h2>If you sign in with Google</h2>
 <p>We get your name, email address and a Google account number. We store them with the events you save, only to run your CIV FM calendar and, when email is on, to send you invitations to events you add. We cannot see your Google Calendar, contacts, files or password.</p>
 <p>We never use your Google data for advertising, sell it, or use it to train AI models. The page with your calendar has no analytics.</p>
@@ -257,7 +278,7 @@ doc("/privacy/", { title: "Privacy · CIV FM", desc: "What CIV FM stores about v
 <p>We store your message, the page you came from and your email if you give it. The site owner reads it, with help from an AI assistant. Please do not include anything private.</p>
 <p><b>To delete it:</b> <a href="/feedback/" style="text-decoration:underline">ask us here</a>.</p>
 <h2>When you browse</h2>
-<p>We measure which pages and buttons are used, to improve the site. Google Analytics and Microsoft Clarity do this with cookies; Clarity also records how a page is scrolled and clicked. Our own counter keeps a random number in your browser, the pages and buttons you use, the page that sent you here and your browser type.</p>
+<p>We measure which pages and buttons are used, to improve the site. Google Analytics and Microsoft Clarity do this with cookies; Clarity also records how a page is scrolled and clicked. Our own counter keeps a random number in your browser, the pages and buttons you use, how long a page is in use and how far you scroll, the page that sent you here and your browser type.</p>
 <p>Your browser also remembers settings, such as the globe theme. You can block or clear cookies and site data in your browser, and the site still works.</p>
 <h2>Who handles the data</h2>
 <p>Cloudflare stores accounts, messages and our own counter. GitHub hosts the pages. Google provides sign-in, fonts and analytics. Microsoft provides Clarity. CARTO provides map backgrounds and unpkg the map software. The live globe also loads radio and data straight from their providers. Like any website, they receive your IP address when your browser loads something from them.</p>
@@ -286,7 +307,7 @@ f.onsubmit = async e => { e.preventDefault(); const b = f.querySelector("button"
   catch (x) { s.textContent = x instanceof TypeError ? "Could not send. Check your connection and try again; your text is still here." : x.message; b.disabled = false; b.removeAttribute("aria-busy"); } }; }</script>\n` });
 
 /* ---------- /: this week on Earth ---------- */
-const TAXMIN = LIVE.map((c) => ({ id: c.id, name: c.name, subcategories: c.subcategories.map((s) => ({ id: s.id, name: s.name })) }));
+const TAXMIN = LIVE.map((c) => ({ id: c.id, name: c.name, icon: c.icon, subcategories: c.subcategories.map((s) => ({ id: s.id, name: s.name, icon: s.icon, scene: s.scene })) }));
 const wk = globalThis.civWeek.render(EV, TAXMIN, CAL, { off: 0, day: TODAY, cat: "" }, TODAY);
 doc("/", { title: "Events around the world this week: map and calendar · CIV FM",
   desc: "What is happening in the world this week: festivals, sport, carnivals and conferences on a globe and day by day, with sourced dates.",
@@ -297,11 +318,11 @@ doc("/", { title: "Events around the world this week: map and calendar · CIV FM
   // links made for the globe before it moved (?ch=state&c=UKR) still open it
   head: `<script>if (/[?&](ch|sub|c|locality)=/.test(location.search)) location.replace("/globe/" + location.search + location.hash);</script>\n${MAPLIBRE}\n`,
   body: `<section class="sec split"><div class="stack" id="w-hero" style="--g:28px">${wk.hero}</div>
-<div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p>${FEATURED.map((x) => `<div style="text-align:center;margin-top:12px"><button class="chip" data-hot="${x.id}" aria-pressed="false"><i class="dot" style="--c:${x.color}"></i>${esc(x.title)} ${x.year} <b>${x.rows.length}</b></button></div>`).join("")}</div></section>
+<div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p>${FEATURED.map((x) => `<div style="text-align:center;margin-top:12px"><button class="chip" data-hot="${x.id}" aria-pressed="false">${ic(x.icon, x.color)}${esc(x.title)} ${x.year} <b>${x.rows.length}</b></button></div>`).join("")}</div></section>
 <div id="w-rest">${wk.rest}</div>
 ${banner}
 ${CAL.months.length ? `<section class="sec line stack"><div class="between"><h2>Plan ahead</h2><a class="small" style="font-weight:500" href="/events/">All events →</a></div><div class="wrap"><a class="pill on" href="/2027/">What is happening in 2027</a><a class="pill on" href="/2027/things-to-do/">Things to do in 2027</a>${CAL.months.map((p) => `<a class="pill" href="${p}">${p.split("/")[3][0].toUpperCase() + p.split("/")[3].slice(1)} 2027</a>`).join("")}</div></section>` : ""}
-<section class="sec soft stack"><div class="between"><h2>Explore by what you love</h2></div><div class="grid" style="--n:${LIVE.length};--g:12px">${LIVE.map((c) => `<a class="tile" href="${c.path}"><i class="dot" style="--c:var(--${c.id});width:12px;height:12px"></i><h3>${c.name}</h3><span class="cap muted">${c.subcategories.map((s) => esc(s.name)).join(" · ")}</span><span class="go">Open →</span></a>`).join("")}</div></section>
+<section class="sec soft stack"><div class="between"><h2>Explore by what you love</h2></div><div class="grid" style="--n:${LIVE.length};--g:12px">${LIVE.map((c) => `<a class="tile" href="${c.path}">${ic(c.icon, `var(--${c.id})`, "ic lg")}<h3>${c.name}</h3><span class="cap muted">${c.subcategories.map((s) => esc(s.name)).join(" · ")}</span><span class="go">Open →</span></a>`).join("")}</div></section>
 <section class="sec stack"><div class="between"><h2>How the human world works</h2><a class="small" style="font-weight:500" href="/world/">World data →</a></div>
 <p class="lead">Beyond the calendar, CIV FM explains every country in seven layers, each with its sources: ${LAYERS.map(([, name, , kind]) => `${name} (${kind.toLowerCase()})`).join(", ")}.</p>
 <div class="wrap"><a class="pill" href="/world/">World data →</a><a class="pill" href="/globe/">Live globe →</a>${LAYERS.flatMap((l) => l[7]).map(([href, label]) => `<a class="pill" href="/${href}">${label} →</a>`).join("")}</div></section>`,
@@ -315,7 +336,7 @@ document.addEventListener("click", e => { const t = e.target.closest("[data-day]
 fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => { ev = o.results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start)); draw(); }); }</script>\n` });
 
 /* ---------- sitemap.xml + robots.txt ---------- */
-const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "passport/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/", ...COUNTRY_PAGES, ...YEAR_PAGES];
+const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "passport/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/", "agents/", ...COUNTRY_PAGES, ...YEAR_PAGES];
 const dated = new Set(["", "events/", ...LIVE.map((c) => c.path.slice(1)), ...YEAR_PAGES]); // pages rebuilt from the event data
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

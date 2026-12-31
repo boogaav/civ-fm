@@ -6,7 +6,8 @@ Use api/worker/smoke.mjs for working calls. A minimal discovery request is
 {"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}
 ```
 
-The six tools are get_country_profile, rank_countries, compare_countries,
+The tools are listed by tools/list and in llms.txt; the short answers for agents live in
+api/worker/src/agent.js (search_events, trip_brief, immigration_routes, list_categories). The country tools are get_country_profile, rank_countries, compare_countries,
 get_links, search_constitution and constitutions_with_topic. Malformed JSON
 returns -32700 and unknown methods return -32601.
 

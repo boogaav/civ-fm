@@ -115,7 +115,7 @@ test("cursor pages are stable and complete", () => {
 });
 
 test("Worker REST, MCP and the widget return the same records for one query", async t => {
-  const files = {"/api/v1/occurrences.json": "api/v1/occurrences.json", "/api/v1/changes.json": "api/v1/changes.json"};
+  const files = {"/api/v1/occurrences.json": "api/v1/occurrences.json", "/api/v1/changes.json": "api/v1/changes.json", "/vendor/world-countries.json": "vendor/world-countries.json"};
   t.mock.method(globalThis, "fetch", async url => {
     const file = files[new URL(url).pathname];
     return file ? new Response(readFileSync(file)) : new Response("", {status: 404});
@@ -128,7 +128,7 @@ test("Worker REST, MCP and the widget return the same records for one query", as
   const direct = find(query), rest = await (await get("/v1/occurrences?" + new URLSearchParams(query))).json();
   assert.ok(direct.results.length >= 2);
   assert.deepEqual(rest, direct);
-  assert.deepEqual(await call("search_events", query), direct);
+  assert.deepEqual(await call("search_events", {...query, detail: "full"}), direct);
   assert.deepEqual(await (await get("/v1/occurrences")).json(), find({}));       // default window uses the same clock
   const one = direct.results[0];
   assert.deepEqual(await (await get("/v1/occurrences/" + one.id)).json(), one);

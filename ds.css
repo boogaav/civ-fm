@@ -241,3 +241,19 @@ main.doc{max-width:1280px;margin:0 auto}
 @media (max-width:720px){.pick-in{flex-basis:100%;max-width:none}.go-box .btn{width:100%}.stage-map{padding:12px;margin:0 -8px}.steps3{grid-template-columns:minmax(0,1fr)}.kit{columns:1}.li.thr{grid-template-columns:minmax(0,1fr) 70px 36px}.thbtn{grid-template-columns:minmax(0,1fr) 70px 40px}.places{grid-template-columns:minmax(0,1fr)}.tool{padding-top:24px}}
 @media print{.nav,.tabs,.foot,.go-box,.crumbs{display:none!important}body{background:#fff;padding:0}.sec{padding:12px 0}.threat[hidden]{display:flex!important}.threats{display:none}.side[style]{display:block}.threat{break-inside:avoid;margin-bottom:12px}.faq details::details-content{height:auto;content-visibility:visible}}
 .kv.races th,.kv.races thead th{width:auto}.kv.races td{white-space:nowrap;font-variant-numeric:tabular-nums}.kv.races tbody th{color:var(--ink);min-width:150px}
+/* ---- pictures: icons (icons.svg) and the event banner (scenes.svg). Both take one colour, --c ---- */
+.ic{width:20px;height:20px;flex:none;fill:currentColor;color:color-mix(in srgb,var(--c,var(--ink)) 86%,#000)}
+.ic.lg{width:40px;height:40px;padding:8px;border-radius:12px;background:color-mix(in srgb,var(--c,var(--ink)) 12%,#fff)}
+.eyebrow .ic.lg+span{min-width:0}.erow .ic{margin-top:-1px}
+.art{--s0:#fff;--s1:color-mix(in srgb,var(--c) 17%,#fff);--s2:color-mix(in srgb,var(--c) 34%,#fff);--s3:color-mix(in srgb,var(--c) 58%,#fff);--s4:color-mix(in srgb,var(--c) 88%,#000);position:relative;overflow:hidden;background:linear-gradient(color-mix(in srgb,var(--c) 5%,#fff),color-mix(in srgb,var(--c) 12%,#fff))}
+.art>.scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.card>.art{height:88px;margin:-18px -18px 8px;border-radius:var(--r) var(--r) 0 0}
+.card>.art .ic{position:absolute;left:14px;bottom:12px;background:#fff;box-shadow:var(--lift)}
+.banner{border-radius:28px;box-shadow:var(--lift);min-height:340px;padding:36px 40px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.banner>:not(.scene){position:relative}.banner>.scene{mask-image:linear-gradient(90deg,rgba(0,0,0,.22) 25%,#000 62%)}   /* pale behind the words */
+.week .erow{padding:8px 2px}
+.banner h1{max-width:15em;text-wrap:balance}.banner .eyebrow{color:var(--ink)}
+.banner .ic.lg{width:56px;height:56px;padding:11px;border-radius:17px;background:#fff;box-shadow:var(--lift)}
+.banner .meta{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:600;font-size:18px;line-height:26px}.banner .meta span{display:flex;align-items:center;gap:8px}
+@media (max-width:720px){.banner{min-height:340px;padding:20px 20px 130px;border-radius:22px;gap:12px}.banner>.scene{inset:auto 0 0;height:180px;mask-image:linear-gradient(transparent,#000 45%)}.banner .meta{font-size:16px;line-height:24px;flex-direction:column}}
+@media print{.scene{display:none}}
