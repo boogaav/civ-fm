@@ -68,7 +68,7 @@ ${regions.map((r) => `<section class="sec stack" data-region><h2>${r}</h2><div c
     // a page that no longer exists proves nothing
     return [c.cca3, { ...d, routes: d.routes.filter((r) => at(r)[0] !== "dead").map((r) => ({ ...r, state: at(r)[0], day: at(r)[1] })).sort((a, b) => order.indexOf(a.type) - order.indexOf(b.type)) }];
   }));
-  const movers = list.filter((c) => MOVE[c.cca3]), moveUrl = (c) => `/immigration/${c.slug}/`, wayChips = (used, all) => `<div class="wrap" role="group" aria-label="Reason for moving" id="ways"><button class="chip" data-way="" aria-pressed="true">All <b>${all}</b></button>${order.filter((k) => used[k]).map((k) => `<button class="chip" data-way="${k}" aria-pressed="false">${WAYS[k]} <b>${used[k]}</b></button>`).join("")}</div>`;
+  const movers = list.filter((c) => MOVE[c.cca3]), moveUrl = (c) => `/immigration/${c.slug}/`, wayChips = (used, all) => `<div class="wrap" role="group" aria-label="Reason for moving" id="ways"><button class="chip" data-way="" aria-pressed="true">All <b>${all}</b></button>${order.filter((k) => used[k]).map((k) => `<button class="chip" data-way="${k}" aria-pressed="false">${WAYS[k]} <b>${used[k]}</b></button>`).join("")}<button class="chip" id="waysShare" type="button">Share this view</button></div>`;
   const tally = (a) => a.reduce((n, k) => ({ ...n, [k]: (n[k] || 0) + 1 }), {});
   const NOTE = "This is a guide, not legal advice, and a country can have more routes than we list. Rules, fees and quotas change: the government page is always right.";
   for (const c of movers) {

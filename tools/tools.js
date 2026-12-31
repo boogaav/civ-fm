@@ -9,7 +9,7 @@
 
   /* ---------- /immigration/: filter by reason; the choice travels in the address, so a link opens filtered ---------- */
   if ($("ways")) {
-    const routes = document.querySelectorAll(".route"), rows = document.querySelectorAll("#movers .erow"), chips = [...$("ways").children];
+    const routes = document.querySelectorAll(".route"), rows = document.querySelectorAll("#movers .erow"), chips = [...$("ways").querySelectorAll("[data-way]")];
     const pick = (way) => {
       if (!chips.some((b) => b.dataset.way === way)) way = "";
       chips.forEach((b) => b.setAttribute("aria-pressed", b.dataset.way === way));
@@ -26,6 +26,13 @@
     $("ways").onclick = (e) => { const b = e.target.closest("[data-way]"); if (b) { history.replaceState(null, "", b.dataset.way ? "#" + b.dataset.way : location.pathname); pick(b.dataset.way); } };
     addEventListener("hashchange", () => pick(location.hash.slice(1)));
     pick(location.hash.slice(1));
+    // the chosen reason is already in the address, so sharing location.href opens the same filter
+    $("waysShare").onclick = async () => {
+      const b = $("waysShare"), url = location.href;
+      if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+      try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+      setTimeout(() => { b.textContent = "Share this view"; }, 2000);
+    };
   }
   const has = (sel, v) => !!v && [...sel.options].some((o) => o.value === v);
   const name = (sel) => sel.selectedOptions[0].textContent.replace(/^\S+\s/, "");
