@@ -93,6 +93,13 @@
     if (has(from, saved())) from.value = saved();
     from.onchange = () => { save(from.value); show(); };
     show();
+    // a travel companion gets the brief through a button, since phones hide the address bar
+    $("briefShare").onclick = async () => {
+      const b = $("briefShare"), url = location.href.split("#")[0];
+      if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+      try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+      setTimeout(() => { b.textContent = "Share"; }, 2000);
+    };
   }
 
   /* ---------- /country/ ---------- */
