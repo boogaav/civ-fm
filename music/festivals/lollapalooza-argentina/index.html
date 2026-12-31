@@ -40,7 +40,7 @@
 <div class="fact"><span class="small muted">First held</span><span class="num">2014</span><span class="small muted"></span></div>
 <div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">80 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-22</span></span></div>
 </div>
-<div class="cal-box"><button class="btn big" data-event="lollapalooza-argentina">Add to calendar</button><a class="btn alt big" href="https://www.lollapaloozaar.com" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
+<div class="cal-box"><button class="btn big" data-event="lollapalooza-argentina">Add to calendar</button><a class="btn alt big" href="https://www.lollapaloozaar.com" rel="noopener nofollow">Official site and tickets ↗</a><button class="btn alt big" type="button" id="share">Share</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
 
 <h2>Key facts</h2>
@@ -69,6 +69,13 @@
 <script>
 { const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-03-12") - Date.parse(day)) / 864e5);
   document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-03-14" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
+// phones hide the address bar, so a friend who might come along gets the guide through a button
+document.getElementById("share").onclick = async (e) => {
+  const b = e.currentTarget, url = location.href.split("#")[0];
+  if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+  try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+  setTimeout(() => { b.textContent = "Share"; }, 2000);
+};
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-58.518, -34.48], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/music/festivals/data.json").then((r) => r.json());

@@ -40,7 +40,7 @@
 
 <div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">269 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-28</span></span></div>
 </div>
-<div class="cal-box"><button class="btn big" data-event="paraty-brazil">Add to calendar</button><a class="btn alt big" href="https://paraty.utmb.world" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
+<div class="cal-box"><button class="btn big" data-event="paraty-brazil">Add to calendar</button><a class="btn alt big" href="https://paraty.utmb.world" rel="noopener nofollow">Official site and tickets ↗</a><button class="btn alt big" type="button" id="share">Share</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
 <h2>Races and distances</h2><div style="overflow-x:auto"><table class="kv races"><thead><tr><th>Race</th><th>Distance</th><th>Climb</th><th>Start</th><th>Running Stones</th></tr></thead><tbody><tr><th>PTR 100</th><td>101 km</td><td>4,850 m</td><td>Fri 24 Sep</td><td>3</td></tr><tr><th>PTR 55</th><td>53 km</td><td>3,200 m</td><td>Sat 25 Sep</td><td>2</td></tr><tr><th>PTR 34</th><td>34 km</td><td>1,100 m</td><td>Sat 25 Sep</td><td>1</td></tr><tr><th>PTR 25</th><td>25 km</td><td>750 m</td><td>Sat 25 Sep</td><td>1</td></tr><tr><th>PTR 17</th><td>17 km</td><td>550 m</td><td>Sat 25 Sep</td><td>1</td></tr><tr><th>RUN 7</th><td>7 km</td><td>50 m</td><td>Sun 26 Sep</td><td>—</td></tr></tbody></table></div>
 <h2>Key facts</h2>
@@ -69,6 +69,13 @@
 <script>
 { const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-09-23") - Date.parse(day)) / 864e5);
   document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-09-26" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
+// phones hide the address bar, so a friend who might come along gets the guide through a button
+document.getElementById("share").onclick = async (e) => {
+  const b = e.currentTarget, url = location.href.split("#")[0];
+  if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+  try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+  setTimeout(() => { b.textContent = "Share"; }, 2000);
+};
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-44.713, -23.218], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/utmb/data.json").then((r) => r.json());

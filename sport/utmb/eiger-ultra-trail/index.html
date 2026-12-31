@@ -40,7 +40,7 @@
 
 <div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">198 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-28</span></span></div>
 </div>
-<div class="cal-box"><button class="btn big" data-event="eiger-ultra-trail">Add to calendar</button><a class="btn alt big" href="https://eiger.utmb.world" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
+<div class="cal-box"><button class="btn big" data-event="eiger-ultra-trail">Add to calendar</button><a class="btn alt big" href="https://eiger.utmb.world" rel="noopener nofollow">Official site and tickets ↗</a><button class="btn alt big" type="button" id="share">Share</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
 <h2>Races and distances</h2><div style="overflow-x:auto"><table class="kv races"><thead><tr><th>Race</th><th>Distance</th><th>Climb</th><th>Start</th><th>Running Stones</th></tr></thead><tbody><tr><th>E250 - UNESCO Trail</th><td>261 km</td><td>18,000 m</td><td>Wed 14 Jul</td><td>—</td></tr><tr><th>E101 - Ultra Trail</th><td>101 km</td><td>6,700 m</td><td>Sat 17 Jul</td><td>3</td></tr><tr><th>E51 - Panorama Trail</th><td>51 km</td><td>3,100 m</td><td>Sat 17 Jul</td><td>2</td></tr><tr><th>E35 - North Face Trail</th><td>35 km</td><td>2,500 m</td><td>Sat 17 Jul</td><td>2</td></tr><tr><th>E16 - Pleasure Trail</th><td>16 km</td><td>950 m</td><td>Sat 17 Jul</td><td>1</td></tr><tr><th>Trail Surprise</th><td>15 km</td><td>800 m</td><td>Fri 16 Jul</td><td>1</td></tr><tr><th>Kids Race</th><td>—</td><td>—</td><td>Fri 16 Jul</td><td>—</td></tr></tbody></table></div>
 <h2>Key facts</h2>
@@ -69,6 +69,13 @@
 <script>
 { const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-07-14") - Date.parse(day)) / 864e5);
   document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-07-18" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
+// phones hide the address bar, so a friend who might come along gets the guide through a button
+document.getElementById("share").onclick = async (e) => {
+  const b = e.currentTarget, url = location.href.split("#")[0];
+  if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+  try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+  setTimeout(() => { b.textContent = "Share"; }, 2000);
+};
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [8.034, 46.624], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/utmb/data.json").then((r) => r.json());

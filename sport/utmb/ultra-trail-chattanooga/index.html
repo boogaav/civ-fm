@@ -40,7 +40,7 @@
 
 <div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">158 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-28</span></span></div>
 </div>
-<div class="cal-box"><button class="btn big" data-event="ultra-trail-chattanooga">Add to calendar</button><a class="btn alt big" href="https://chattanooga.utmb.world" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
+<div class="cal-box"><button class="btn big" data-event="ultra-trail-chattanooga">Add to calendar</button><a class="btn alt big" href="https://chattanooga.utmb.world" rel="noopener nofollow">Official site and tickets ↗</a><button class="btn alt big" type="button" id="share">Share</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
 <h2>Races and distances</h2><div style="overflow-x:auto"><table class="kv races"><thead><tr><th>Race</th><th>Distance</th><th>Climb</th><th>Start</th><th>Running Stones</th></tr></thead><tbody><tr><th>100K</th><td>100 km</td><td>7,995 m</td><td>Sat 5 Jun</td><td>3</td></tr><tr><th>50K</th><td>31.4 km</td><td>3,818 m</td><td>Sat 5 Jun</td><td>2</td></tr><tr><th>20K</th><td>12.8 km</td><td>1,348 m</td><td>Sun 6 Jun</td><td>1</td></tr></tbody></table></div>
 <h2>Key facts</h2>
@@ -69,6 +69,13 @@
 <script>
 { const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-06-04") - Date.parse(day)) / 864e5);
   document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-06-06" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
+// phones hide the address bar, so a friend who might come along gets the guide through a button
+document.getElementById("share").onclick = async (e) => {
+  const b = e.currentTarget, url = location.href.split("#")[0];
+  if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+  try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+  setTimeout(() => { b.textContent = "Share"; }, 2000);
+};
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [-85.263, 35.047], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/utmb/data.json").then((r) => r.json());

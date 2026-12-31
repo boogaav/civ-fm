@@ -218,7 +218,7 @@ def page(r):
 {fact('People a day', f"{r['capacity']:,}") if r.get('capacity') else ''}{fact('First held', r['founded']) if r.get('founded') else ''}
 {fact('Starts in', '—' if cancelled else f'<span id="until">{until} days</span>', '' if cancelled else f'<span id="untilNote">as of {CHECKED.isoformat()}</span>')}
 </div>
-{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">{"NASA eclipse page" if sky else "Official site and tickets"} ↗</a>""" if r.get("website") else ""}<div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
+{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">{"NASA eclipse page" if sky else "Official site and tickets"} ↗</a>""" if r.get("website") else ""}<button class="btn alt big" type="button" id="share">Share</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
 {'' if conf(r) or cancelled else '<div class="note">We have not found these dates on an official page yet. They come from a listing or from past editions. If you add this event, your calendar updates when the date is confirmed.</div>'}
 {race_table(r)}
 <h2>Key facts</h2>
@@ -247,6 +247,13 @@ def page(r):
 <script>
 {'' if cancelled else f"""{{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("{r['start']}") - Date.parse(day)) / 864e5);
   document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "{r['end']}" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }}"""}
+{'' if cancelled else """// phones hide the address bar, so a friend who might come along gets the guide through a button
+document.getElementById("share").onclick = async (e) => {
+  const b = e.currentTarget, url = location.href.split("#")[0];
+  if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+  try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+  setTimeout(() => { b.textContent = "Share"; }, 2000);
+};"""}
 const m = new maplibregl.Map({{ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [{r['lng']}, {r['lat']}], zoom: 8, attributionControl: {{ compact: true }}, cooperativeGestures: true }});
 m.on("load", async () => {{
   const all = await fetch("{P}/data.json").then((r) => r.json());

@@ -67,6 +67,7 @@
 <script src="/sun.js"></script><script src="/map.js"></script><script src="/events/visa.js" defer></script>
 <script>
 
+
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [173.955, -41.512], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/food/festivals/data.json").then((r) => r.json());

@@ -40,7 +40,7 @@
 
 <div class="fact"><span class="small muted">Starts in</span><span class="num"><span id="until">136 days</span></span><span class="small muted"><span id="untilNote">as of 2026-12-28</span></span></div>
 </div>
-<div class="cal-box"><button class="btn big" data-event="ultra-trail-australia">Add to calendar</button><a class="btn alt big" href="https://uta.utmb.world" rel="noopener nofollow">Official site and tickets ↗</a><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
+<div class="cal-box"><button class="btn big" data-event="ultra-trail-australia">Add to calendar</button><a class="btn alt big" href="https://uta.utmb.world" rel="noopener nofollow">Official site and tickets ↗</a><button class="btn alt big" type="button" id="share">Share</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>
 
 <h2>Races and distances</h2><div style="overflow-x:auto"><table class="kv races"><thead><tr><th>Race</th><th>Distance</th><th>Climb</th><th>Start</th><th>Running Stones</th></tr></thead><tbody><tr><th>UTAMiler</th><td>161.1 km</td><td>7,200 m</td><td>Fri 14 May</td><td>8</td></tr><tr><th>UTA100</th><td>101 km</td><td>4,400 m</td><td>Sat 15 May</td><td>6</td></tr><tr><th>UTA50</th><td>51 km</td><td>2,400 m</td><td>Sat 15 May</td><td>4</td></tr><tr><th>UTA22</th><td>22 km</td><td>1,200 m</td><td>Fri 14 May</td><td>2</td></tr><tr><th>UTA11</th><td>11.4 km</td><td>731 m</td><td>Thu 13 May</td><td>—</td></tr><tr><th>UTA Kids</th><td>1 km</td><td>25 m</td><td>Sun 16 May</td><td>—</td></tr></tbody></table></div>
 <h2>Key facts</h2>
@@ -69,6 +69,13 @@
 <script>
 { const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-05-13") - Date.parse(day)) / 864e5);
   document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-05-16" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
+// phones hide the address bar, so a friend who might come along gets the guide through a button
+document.getElementById("share").onclick = async (e) => {
+  const b = e.currentTarget, url = location.href.split("#")[0];
+  if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
+  try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
+  setTimeout(() => { b.textContent = "Share"; }, 2000);
+};
 const m = new maplibregl.Map({ container: "map", style: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json", center: [150.3, -33.729], zoom: 8, attributionControl: { compact: true }, cooperativeGestures: true });
 m.on("load", async () => {
   const all = await fetch("/sport/utmb/data.json").then((r) => r.json());
