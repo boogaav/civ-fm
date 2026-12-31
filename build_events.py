@@ -9,7 +9,7 @@ Input:  <path>/raw_*.json (see docs/EVENT_RESEARCH.md), api/v1/taxonomy.json
         (wording, colour and window for the subcategory), plan/plan.json, vendor/world-countries.json
 Output: <path>/index.html, <path>/<slug>/index.html, <path>/data.json, <path>/sitemap.xml
 """
-import datetime as dt, glob, html, json, math, os, re, subprocess, sys
+import datetime as dt, glob, html, json, math, os, re, subprocess, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TAX = json.load(open(os.path.join(ROOT, "api", "v1", "taxonomy.json")))
@@ -54,6 +54,10 @@ for f in sorted(glob.glob(os.path.join(HERE, "raw_*.json"))):
         seen.add(r["slug"]); rows.append(r)
 
 W = {c["cca3"]: c for c in json.load(open(os.path.join(ROOT, "vendor", "world-countries.json")))}
+def brief(c):   # the /country/<slug>/ page build_tools.mjs makes for this country, same slug rule; '' if there is none
+    n = (c.get("name") or {}).get("common") or ""
+    p = "/country/" + re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()).strip("-") + "/"
+    return p if n and os.path.isfile(os.path.join(ROOT, p.strip("/"), "index.html")) else ""
 PLAN = json.load(open(os.path.join(ROOT, "plan", "plan.json")))
 live = [r for r in rows if r.get("status") not in ("cancelled", "uncertain") and r["_e"] >= max(TODAY, WIN_START) and r["_s"] <= WIN_END]
 live.sort(key=lambda r: (r["_s"], r["name"]))
@@ -230,7 +234,7 @@ def page(r):
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>{esc(r['city'])}, {esc(cname)}</h3><div id="map" class="map small"></div><p class="cap muted">Other {NS} in this guide are the small dots.</p><a class="btn alt" href="https://www.openstreetmap.org/?mlat={r['lat']:.4f}&amp;mlon={r['lng']:.4f}#map=12/{r['lat']:.4f}/{r['lng']:.4f}" rel="noopener nofollow" id="openmap">Open {esc(r['city'])} in a full map ↗</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page={P}/{r['slug']}/" rel="nofollow">Tell us</a></div>
 {f'<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div>' + ''.join(erow(x) for x in clash[:5]) + '</div>' if clash else ''}
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small golist"><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small golist">{f'<a href="{brief(c)}">Country guide: entry, safety, laws and money</a>' if brief(c) else ''}<a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest {NS}</h2><div class="list">{''.join(li(x, f" · {km(r, x):,.0f} km away") for x in near)}</div></section>
 {f'<section class="sec stack" id="trip"><h2>Also nearby, within six weeks</h2><p class="small muted">More {NS} within {TRIP_KM:,} km of {esc(r["city"])} that are on up to six weeks before or after. They could fit into the same trip.</p><div class="list">' + ''.join(li(x, f" · {km(r, x):,.0f} km away") for x in trip) + '</div></section>' if trip else ''}
