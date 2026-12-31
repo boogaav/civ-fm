@@ -94,18 +94,21 @@ export function searchOccurrences(data, query, today) {
   if (!Number.isInteger(limit) || limit < 1 || limit > 100) throw bad("limit is 1 to 100");
   const cursor = query.get("cursor");
   if (cursor !== null && !/^\d{4}-\d{2}-\d{2}_[a-f0-9-]{36}$/.test(cursor)) throw bad("cursor comes from nextCursor");
-  const key = o => o.start + "_" + o.id;
+  const key = o => o.start + "_" + o.id, plain = s => " " + fold(s).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  // a short word must start a word, or "ai" would find Spain
+  const words = plain(q).split(" ").filter(Boolean).map(w => w.length < 4 ? " " + w : w);
+  const text = o => plain([o.name, o.place.name, o.place.countryName, o.category, o.subcategory, ...o.genres].join(" "));
   const hits = rows.filter(o => o.start < to && o.end >= from
     && (!certainty || o.certainty === "confirmed")
     && (!category || o.category === category) && (!subcategory || o.subcategory === subcategory)
     && (!genre || o.genres.some(g => fold(g).includes(fold(genre))))
-    && [o.name, o.place.name].some(v => fold(v).includes(fold(q)))
-    && (!cursor || key(o) > cursor));
-  const results = hits.slice(0, limit);
+    && words.every(w => text(o).includes(w)));
+  const rest = cursor ? hits.filter(o => key(o) > cursor) : hits;
+  const results = rest.slice(0, limit);
   return {
     schemaVersion: data.schemaVersion, query: {from, to, limit},
-    coverage: coverage(data, rows, today), results,
-    nextCursor: hits.length > limit ? key(results.at(-1)) : null
+    coverage: coverage(data, rows, today), total: hits.length, results,
+    nextCursor: rest.length > limit ? key(results.at(-1)) : null
   };
 }
 

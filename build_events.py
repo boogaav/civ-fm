@@ -26,6 +26,7 @@ N, NS, T, TAGS, SCHEMA = CFG["noun"], CFG["plural"], CFG["title"], CFG.get("tags
 NSC, TL, TL1 = NS[0].upper() + NS[1:], T[0].lower() + T[1:], CFG.get("titleOne", N)
 HERE = os.path.join(ROOT, PATH)
 SITE = "https://civ.fm"
+API = "https://civfm-api.boogaav.workers.dev"
 SERIES = json.load(open(os.path.join(HERE, "series.json"))) if os.path.exists(os.path.join(HERE, "series.json")) else {}   # copy for a named race series: questions and source line
 TODAY = dt.date.today()   # what is still ahead, and the timeline; never a claim about when dates were checked
 CHECKED = dt.date.fromisoformat(json.load(open(os.path.join(HERE, "evidence.json")))["checked"])   # when verify_events.py last looked
@@ -197,7 +198,7 @@ def page(r):
     tr = lambda k, v: f"<tr><th>{k}</th><td>{v}</td></tr>" if v else ""
     title = next(t for t in (*((f"{r['name']} {y}: dates, distances and map",) if kms else ()), f"{r['name']} {y}: dates, location and travel guide", f"{r['name']} {y}: dates and location", f"{r['name']} {y}") if len(t) <= 60 or t.endswith(str(y)))
     desc = (answer + (f" {len(races)} races, {min(kms):g} to {max(kms):g} km." if len(kms) > 1 else "") + f" Map, nearby {NS}, what else is on that weekend, and local emergency numbers.")[:300]
-    h = HEAD.format(title=esc(title), desc=esc(desc), url=url, ld="\n".join(lds))
+    h = HEAD.format(title=esc(title), desc=esc(desc), url=url, ld="\n".join(lds) + f'\n<link rel="alternate" type="application/json" href="{API}/v1/occurrences{P}/{r["slug"]}">\n<link rel="alternate" type="text/calendar" href="{API}/v1/occurrences{P}/{r["slug"]}.ics">')
     h += f"""<main>
 <section class="sec stack" style="padding-bottom:20px">
 {crumbs(("Events", "/events/"), (CATEGORY["name"], CATEGORY["path"]), (CFG["name"], P + "/"), (r["name"], ""))}

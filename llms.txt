@@ -2,6 +2,27 @@
 
 > CIV FM (civ.fm) is a free, open-data globe that explains how the human world works, country by country, in seven layers: Earth (the planet), Body (the species), Home (the settlement), Money (the exchange), State (the rules), Mind (the meaning) and Future (the trajectory). Every figure names its source: World Bank, WHO, Open-Meteo, USGS, NASA, Global Data Lab, Constitute Project, Wikidata, CIA World Factbook and others.
 
+## For AI agents: ask, do not browse
+
+One call replaces opening pages. Free, no key, read only. Every answer names its sources and gives the civ.fm link to cite.
+
+- MCP server (Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp
+- Find events: https://civfm-api.boogaav.workers.dev/v1/events?q=trail+running&country=Spain&from=2027-05-01&to=2027-07-01 (country names work, or region=Asia; "to" is exclusive; "confirmed": false means the date is an estimate)
+- Before a trip: https://civfm-api.boogaav.workers.dev/v1/trip/Japan?passport=Germany&from=2027-04-01&to=2027-04-15 (entry rule, emergency numbers, risks, currency and events in one answer)
+- Moving to a country: https://civfm-api.boogaav.workers.dev/v1/immigration/Portugal?type=work (routes with the government page for each)
+- Any event page as data: put its path after /v1/occurrences, for example https://civfm-api.boogaav.workers.dev/v1/occurrences/sport/utmb/utmb-mont-blanc (add .ics for a calendar file)
+- Kinds of event and how many are coming up: https://civfm-api.boogaav.workers.dev/v1/categories
+
+- [API index](https://civfm-api.boogaav.workers.dev/): endpoints and examples
+- [Country profile](https://civfm-api.boogaav.workers.dev/v1/country/Ukraine): government, constitution, parties, power, taxes, indicators, trade and migration links
+- [Rank countries](https://civfm-api.boogaav.workers.dev/v1/rank?indicator=life_expectancy&region=Europe): by any of 19 named indicators or a World Bank code
+- [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
+- [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
+- [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
+- MCP tools: get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, trip_brief, immigration_routes, get_coverage, get_changes
+
+## The globe
+
 Deep links open any layer for any country: https://civ.fm/globe/?ch=<layer>&sub=<section>&c=<ISO3>, for example https://civ.fm/globe/?ch=state&sub=tax&c=DEU.
 
 ## Guide
@@ -146,18 +167,6 @@ All of it is moving. The last layer asks where a place is heading this century. 
 - [Events by month](https://civ.fm/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at https://civ.fm/events/2027/{month}/
 - [Events by country](https://civ.fm/events/in/japan/): every listed event in a country, at https://civ.fm/events/in/{country}/
 - [All categories](https://civ.fm/events/): the index of every category, month and country page
-
-## API and MCP
-
-Free, no key. Every answer names its sources and links back to the globe.
-
-- [API index](https://civfm-api.boogaav.workers.dev/): endpoints and examples
-- [Country profile](https://civfm-api.boogaav.workers.dev/v1/country/Ukraine): government, constitution, parties, power, taxes, indicators, trade and migration links
-- [Rank countries](https://civfm-api.boogaav.workers.dev/v1/rank?indicator=life_expectancy&region=Europe): by any of 19 named indicators or a World Bank code
-- [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
-- [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
-- [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
-- MCP (Model Context Protocol, Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp with tools get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, get_coverage, get_changes
 
 ## Optional
 

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIV FM for AI agents: MCP server and API · CIV FM</title>
+<meta name="description" content="Give your AI assistant world events, visa rules, safety and immigration routes. A free MCP server and API, no key, short answers with sources.">
+<link rel="canonical" href="https://civ.fm/agents/">
+<meta property="og:title" content="CIV FM for AI agents: MCP server and API · CIV FM">
+<meta property="og:description" content="Give your AI assistant world events, visa rules, safety and immigration routes. A free MCP server and API, no key, short answers with sources.">
+<meta property="og:url" content="https://civ.fm/agents/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CIV FM","item":"https://civ.fm/"},{"@type":"ListItem","position":2,"name":"For AI agents","item":"https://civ.fm/agents/"}]}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ds.css">
+</head>
+<body>
+<header class="nav"><div class="rowx" style="--g:40px"><a class="logo" href="/">CIV FM</a><nav class="links" aria-label="Main"><a href="/">This week</a><a href="/events/">Events</a><a href="/world/">World data</a><a href="/tools/">Tools</a></nav></div><div class="rowx"><form action="/events/" role="search"><input class="search" type="search" name="q" placeholder="Search events, cities, countries" aria-label="Search events"></form><a class="btn alt" href="/calendar/">My calendar</a></div></header>
+<main>
+<section class="sec stack" style="max-width:920px;margin:0 auto"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">CIV FM</a><span>/</span><span aria-current="page">For AI agents</span></nav><h1>Give your AI the world</h1>
+<p class="lead">Your assistant asks CIV FM directly instead of opening pages: events, visas, safety and ways to move abroad. Free, no key, and every answer names its source.</p>
+<h2>Connect</h2>
+<div class="grid" style="--n:2"><div class="card" style="gap:12px;padding:24px"><h3>Claude Code</h3><p class="small muted">Run this once in your terminal.</p><pre style="margin:0;padding:14px;border-radius:12px;background:var(--page);font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere">claude mcp add --transport http civ-fm https://civfm-api.boogaav.workers.dev/mcp</pre><button class="btn" type="button" data-copy style="margin-top:auto;align-self:flex-start">Copy</button></div><div class="card" style="gap:12px;padding:24px"><h3>Claude, or any app that takes a remote MCP server</h3><p class="small muted">Add a custom connector and paste this address.</p><pre style="margin:0;padding:14px;border-radius:12px;background:var(--page);font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere">https://civfm-api.boogaav.workers.dev/mcp</pre><button class="btn" type="button" data-copy style="margin-top:auto;align-self:flex-start">Copy</button></div></div>
+<h2>Then just ask</h2>
+<div class="grid" style="--n:2;--g:12px"><div class="card" style="flex-direction:row;align-items:center;gap:14px"><svg class="ic lg" style="--c:var(--sport)" aria-hidden="true"><use href="/icons.svg#mountains"/></svg><p>Which trail races are in Spain in May and June 2027?</p></div><div class="card" style="flex-direction:row;align-items:center;gap:14px"><svg class="ic lg" style="--c:var(--gatherings)" aria-hidden="true"><use href="/icons.svg#backpack"/></svg><p>I have a German passport and two weeks in Japan in April. What do I need, and what is on?</p></div><div class="card" style="flex-direction:row;align-items:center;gap:14px"><svg class="ic lg" style="--c:var(--tech)" aria-hidden="true"><use href="/icons.svg#presentation"/></svg><p>Find AI conferences in Asia in 2027 with confirmed dates.</p></div><div class="card" style="flex-direction:row;align-items:center;gap:14px"><svg class="ic lg" style="--c:var(--tech)" aria-hidden="true"><use href="/icons.svg#globe"/></svg><p>How can I move to Portugal for work? Show the government pages.</p></div></div>
+<h2>Without MCP</h2>
+<table class="kv"><tr><th>Find events</th><td style="overflow-wrap:anywhere"><a href="https://civfm-api.boogaav.workers.dev/v1/events?q=trail+running&amp;country=Spain&amp;from=2027-05-01&amp;to=2027-07-01">/v1/events?q=trail+running&amp;country=Spain&amp;from=2027-05-01&amp;to=2027-07-01</a></td></tr><tr><th>Before a trip</th><td style="overflow-wrap:anywhere"><a href="https://civfm-api.boogaav.workers.dev/v1/trip/Japan?passport=Germany">/v1/trip/Japan?passport=Germany</a></td></tr><tr><th>Ways to move</th><td style="overflow-wrap:anywhere"><a href="https://civfm-api.boogaav.workers.dev/v1/immigration/Portugal?type=work">/v1/immigration/Portugal?type=work</a></td></tr><tr><th>One event</th><td style="overflow-wrap:anywhere"><a href="https://civfm-api.boogaav.workers.dev/v1/occurrences/sport/utmb/utmb-mont-blanc">/v1/occurrences/sport/utmb/utmb-mont-blanc</a></td></tr><tr><th>Kinds of event</th><td style="overflow-wrap:anywhere"><a href="https://civfm-api.boogaav.workers.dev/v1/categories">/v1/categories</a></td></tr><tr><th>Everything else</th><td style="overflow-wrap:anywhere"><a href="https://civfm-api.boogaav.workers.dev/">All addresses</a></td></tr></table>
+<p class="small muted">Read only. Dates marked as not confirmed are estimates. Overview for language models: <a href="/llms.txt" style="text-decoration:underline">llms.txt</a>.</p></section>
+</main>
+<footer class="foot"><span>CIV FM is an independent guide, not affiliated with any event listed. Every date links to its source; “estimated” means the organisers have not confirmed yet.</span><nav aria-label="Footer"><a href="/agents/">For AI agents</a><a href="/embed/">Embed</a><a href="/globe/">Live globe</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/feedback/">Contact</a></nav></footer>
+<nav class="tabs" aria-label="Sections"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>This week</a><a href="/events/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Events</a><a href="/world/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>World data</a><a href="/tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg>Tools</a><a href="/calendar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 20c1-4 4-6 8-6s7 2 8 6"/></svg>Me</a></nav>
+<script src="/contact.js" defer></script>
+<script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
+<script src="/track.js" defer></script>
+<script>document.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => navigator.clipboard.writeText(b.previousElementSibling.textContent).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); }, () => { b.textContent = "Select and copy"; }));</script>
+</body>
+</html>

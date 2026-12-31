@@ -2,9 +2,10 @@ import { discoveryContract } from "./discovery-contract.js";
 import { searchCatalog } from "./catalog.js";
 import { searchSpots } from "./spots.js";
 import { searchLocalities } from "./localities.js";
-import { account, feed } from "./account.js";
+import { account, feed, ics } from "./account.js";
+import { categories, events, immigration, occurrence, trip } from "./agent.js";
 import { feedback } from "./feedback.js";
-import { getCoverage, getOccurrence, searchChanges, searchOccurrences } from "./occurrences.js";
+import { getCoverage, searchChanges, searchOccurrences } from "./occurrences.js";
 
 // civfm-api — CIV FM's data as a public JSON API and an MCP server, so people
 // and AI assistants can ask the same globe questions without the globe.
@@ -13,7 +14,7 @@ import { getCoverage, getOccurrence, searchChanges, searchOccurrences } from "./
 // from the civfm-proxy Worker's 12-hour cache through a service binding.
 
 const SITE = "https://civ.fm";
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 // friendly indicator names → World Bank codes (any raw WB code also works)
 const INDICATORS = {
@@ -318,6 +319,12 @@ const today = () => new Date().toISOString().slice(0, 10);   // UTC calendar dat
 const occurrenceData = () => site("/api/v1/occurrences.json", 900);
 // MCP arguments use the same filters as the query string, so the two cannot drift
 const params = (a = {}) => new URLSearchParams(Object.entries(a).filter(([, v]) => v !== undefined && v !== null && v !== "").map(([k, v]) => [k, String(v)]));
+async function inRegion(q) {
+  const { rows } = await countries(), n = norm(q), hit = rows.filter((c) => norm(c.region) === n || norm(c.subregion) === n);
+  if (!hit.length) throw fail(400, `Unknown region. Use one of: ${[...new Set(rows.flatMap((c) => [c.region, c.subregion]))].filter(Boolean).join(", ")}.`);
+  return new Set(hit.map((c) => c.cca2));
+}
+const agentData = async () => ({ site, need, inRegion, today: today(), data: await occurrenceData() });   // for agent.js
 const AREA = { country: { type: "string", description: "Two-letter country code, e.g. ES" }, near: { type: "string", description: "latitude,longitude" }, radius_km: { type: "number", description: "1 to 500, default 100; needs near" } };
 
 const TOOLS = [
@@ -345,15 +352,21 @@ const TOOLS = [
   { name: "get_festival", description: "One music festival by name or slug: dates and whether they are confirmed, place and coordinates, capacity, official site, festivals on the same dates, the nearest festivals, and visa and safety links for the country.",
     inputSchema: { type: "object", properties: { festival: { type: "string", description: "Name or slug, e.g. 'Glastonbury', 'tomorrowland'" } }, required: ["festival"] },
     run: (env, a) => festival(a.festival) },
-  { name: "list_categories", description: "The categories and subcategories CIV FM covers (music/festivals, sport/kitesurfing, ...), what kind of record each holds, and where its page and data live.",
+  { name: "list_categories", description: "The kinds of event CIV FM covers (category and subcategory ids for search_events), with how many are coming up in each.",
     inputSchema: { type: "object", properties: {} },
-    run: () => site("/api/v1/taxonomy.json", 3600) },
-  { name: "search_events", description: "Dated events near a place or in a country: major international events in music, sport, celebrations, arts, food, tech and gatherings (list_categories names the subcategories). Returns stable ids, local dates (from inclusive, to exclusive; default the next 90 days), date certainty, cancellations, the cited source and when it was checked, plus a coverage block: an empty list with coverage 'none' means no data for that area, not that nothing is happening.",
-    inputSchema: { type: "object", properties: { ...AREA, from: { type: "string", description: "YYYY-MM-DD" }, to: { type: "string", description: "YYYY-MM-DD, exclusive" }, category: { type: "string", description: "category id from list_categories, e.g. music" }, subcategory: { type: "string", description: "e.g. festivals" }, genre: { type: "string" }, certainty: { type: "string", enum: ["confirmed"] }, q: { type: "string", description: "event name or city" }, limit: { type: "integer", default: 20, maximum: 100 }, cursor: { type: "string", description: "nextCursor from the previous page" } } },
-    run: async (env, a) => searchOccurrences(await occurrenceData(), params(a), today()) },
-  { name: "get_occurrence", description: "One dated event edition by its stable id or slug: dates, certainty, status, place, official link and evidence.",
-    inputSchema: { type: "object", properties: { id: { type: "string", description: "Occurrence id or slug, e.g. 'sonar'" } }, required: ["id"] },
-    run: async (env, a) => getOccurrence(await occurrenceData(), String(a.id ?? "")) },
+    run: async () => categories(await site("/api/v1/taxonomy.json", 3600), await occurrenceData(), today()) },
+  { name: "search_events", description: "Find events worldwide: festivals, races, championships, conferences, carnivals, art, food, gatherings. Example: {q: 'trail running', country: 'Spain', from: '2027-05-01', to: '2027-07-01'}. Returns name, dates, place, whether the date is confirmed, and links. Default window: the next 90 days.",
+    inputSchema: { type: "object", properties: { q: { type: "string", description: "Words that must all match the name, city, country, kind or tags" }, ...AREA, country: { type: "string", description: "Country name or code" }, region: { type: "string", description: "Europe, Asia, Africa, Americas, Oceania, or a part such as South America or South-Eastern Asia" }, from: { type: "string", description: "YYYY-MM-DD" }, to: { type: "string", description: "YYYY-MM-DD, exclusive" }, category: { type: "string", description: "category id from list_categories, e.g. music" }, subcategory: { type: "string", description: "e.g. festivals" }, genre: { type: "string" }, certainty: { type: "string", enum: ["confirmed"], description: "Only confirmed dates" }, limit: { type: "integer", default: 20, maximum: 100 }, cursor: { type: "string", description: "nextCursor from the previous page" }, detail: { type: "string", enum: ["brief", "full"], default: "brief", description: "full adds ids, coordinates and evidence" } } },
+    run: async (env, a) => events(a, await agentData()) },
+  { name: "trip_brief", description: "One call before a trip: entry rule for a passport, emergency numbers, main risks, currency, languages, and the events on during the dates.",
+    inputSchema: { type: "object", properties: { country: { type: "string", description: "Where to: name or code" }, passport: { type: "string", description: "Country that issued the passport" }, from: { type: "string", description: "YYYY-MM-DD" }, to: { type: "string", description: "YYYY-MM-DD, exclusive" } }, required: ["country"] },
+    run: async (env, a) => trip(a, await agentData()) },
+  { name: "immigration_routes", description: "Legal ways to move to a country (work, study, family, remote work, retirement...), who each is for, what it needs, and the government page that proves it. About 48 countries researched.",
+    inputSchema: { type: "object", properties: { country: { type: "string" }, type: { type: "string", description: "free, work, talent, jobseeker, remote, study, youth, business, invest, family, ancestry, retire, protection, permanent or citizenship" } }, required: ["country"] },
+    run: async (env, a) => immigration(a, { site, need }) },
+  { name: "get_occurrence", description: "One event by its page address, slug or id: dates, certainty, status, place, official link and evidence.",
+    inputSchema: { type: "object", properties: { id: { type: "string", description: "Page address or path (sport/utmb/utmb-mont-blanc), slug or id" } }, required: ["id"] },
+    run: async (env, a) => occurrence(await occurrenceData(), a.id) },
   { name: "get_coverage", description: "How much event data CIV FM holds for a country or around a point, and when its sources were last checked. Call this before treating an empty search as 'nothing on'.",
     inputSchema: { type: "object", properties: AREA },
     run: async (env, a) => getCoverage(await occurrenceData(), params(a), today()) },
@@ -376,9 +389,9 @@ async function rpc(m, env) {
     case "initialize":
       return ok({ protocolVersion: m.params?.protocolVersion || "2025-06-18", capabilities: { tools: {} },
         serverInfo: { name: "civ-fm", title: "CIV FM — how the human world works", version: VERSION },
-        instructions: "Sourced facts about every country: government, constitutions, parties, power, taxes, World Bank indicators, trade and migration links. Cite the sources and the civ.fm links each tool returns." });
+        instructions: "World events, travel and country facts, every answer with its source. Events: search_events (plain country names and words work), then get_occurrence for proof. Travel: trip_brief answers visa, safety and what is on in one call. Moving: immigration_routes. Countries: get_country_profile, rank_countries, compare_countries. confirmed false means the date is an estimate: say so. Link the url fields when you answer; no need to open the web pages." });
     case "ping": return ok({});
-    case "tools/list": return ok({ tools: TOOLS.map(({ run, ...t }) => t) });
+    case "tools/list": return ok({ tools: TOOLS.map(({ run, ...t }) => ({ ...t, annotations: { readOnlyHint: true, openWorldHint: false } })) });
     case "tools/call": {
       const tool = TOOLS.find((t) => t.name === m.params?.name);
       if (!tool) return { jsonrpc: "2.0", id: m.id, error: { code: -32602, message: `Unknown tool ${m.params?.name}` } };
@@ -396,7 +409,7 @@ async function rpc(m, env) {
 /* ---------------- HTTP ---------------- */
 
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS", "Access-Control-Allow-Headers": "Content-Type, Accept, Authorization, Mcp-Session-Id, Mcp-Protocol-Version" };
-const json = (data, status = 200, maxAge = 0) => new Response(JSON.stringify(data, null, 1), { status, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8", "Cache-Control": maxAge ? `public, max-age=${maxAge}` : "no-store" } });
+const json = (data, status = 200, maxAge = 0) => new Response(JSON.stringify(data), { status, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8", "Cache-Control": maxAge ? `public, max-age=${maxAge}` : "no-store" } });
 
 const INDEX = {
   name: "CIV FM API", version: VERSION, about: "Sourced facts about every country, from the same data as the civ.fm globe. Free, no key. Please link to civ.fm when you use it.",
@@ -416,9 +429,14 @@ const INDEX = {
     "GET /v1/topic?q=right to health": "which constitutions cover a topic",
     "POST /v1/auth/google, GET /v1/me, PUT|DELETE /v1/me/events/{id or slug}": "personal calendar for signed-in people (used by civ.fm/calendar/)",
     "POST /v1/feedback": "report missing data, a mistake or an idea: {kind: missing|wrong|idea, message, page?, email?}",
+    "GET /v1/events?q=trail running&country=Spain&from=2027-05-01&to=2027-07-01": "short event list for agents: names, dates, place, confirmed or not, links. Same filters as /v1/occurrences, plus region=Asia; country names work",
+    "GET /v1/categories": "event kinds with how many are coming up",
+    "GET /v1/trip/{country}?passport=Germany&from=2027-06-01&to=2027-06-14": "entry rule, emergency numbers, risks, currency and events, in one call",
+    "GET /v1/immigration/{country}?type=work": "legal routes to move there, each with its government page",
+    "GET /v1/occurrences/{ref}.ics": "one event as a calendar file",
     "GET /v1/taxonomy": "categories and subcategories, with the page and data address of each",
     "GET /v1/occurrences?country=ES&from=2027-06-01&to=2027-07-01": "dated events with stable ids, certainty, evidence and coverage; also near=lat,lng, radius_km, category, subcategory, genre, certainty, q, limit, cursor",
-    "GET /v1/occurrences/{id or slug}": "one event edition",
+    "GET /v1/occurrences/{page path, slug or id}": "one event edition, e.g. /v1/occurrences/sport/utmb/utmb-mont-blanc",
     "GET /v1/coverage?near=52.37,4.90&radius_km=150": "what we hold for an area and when it was last checked",
     "GET /v1/changes?since=2026-12-01": "events added, cancelled, re-dated or withdrawn",
     "GET /v1/festivals?region=europe&month=jul&genre=rock": "music festivals in the next 12 months; also country, q, from, to, confirmed_only",
@@ -426,7 +444,7 @@ const INDEX = {
     "GET /v1/ua/territories?q=Бровари": "Ukraine: find any region, district, community or village (no q: the 27 regions)",
     "GET /v1/ua/territories/{KATOTTG}": "Ukraine: one unit with its parents and children (31,428 units)",
   },
-  guide: SITE + "/guide/", llms: SITE + "/llms.txt",
+  guide: SITE + "/agents/", llms: SITE + "/llms.txt",
 };
 
 export default {
@@ -455,7 +473,12 @@ export default {
       if ((m = p.match(/^\/v1\/constitution\/(.+)$/))) return json(await constitutionSearch(m[1], q.get("q") || "", Math.min(30, Number(q.get("limit")) || 8)), 200, 3600);
       if (p === "/v1/taxonomy") return json(await site("/api/v1/taxonomy.json", 3600), 200, 3600);
       if (p === "/v1/occurrences") return json(searchOccurrences(await occurrenceData(), q, today()), 200, 900);
-      if ((m = p.match(/^\/v1\/occurrences\/([^/]+)$/))) return json(getOccurrence(await occurrenceData(), m[1]), 200, 900);
+      if ((m = p.match(/^\/v1\/occurrences\/(.+)\.ics$/))) return new Response(ics([occurrence(await occurrenceData(), m[1])], new Date()), { headers: { ...CORS, "Content-Type": "text/calendar; charset=utf-8", "Content-Disposition": "attachment; filename=event.ics", "Cache-Control": "public, max-age=900" } });
+      if ((m = p.match(/^\/v1\/occurrences\/(.+)$/))) return json(occurrence(await occurrenceData(), m[1]), 200, 900);
+      if (p === "/v1/events") return json(await events(Object.fromEntries(q), await agentData()), 200, 900);
+      if (p === "/v1/categories") return json(categories(await site("/api/v1/taxonomy.json", 3600), await occurrenceData(), today()), 200, 900);
+      if ((m = p.match(/^\/v1\/trip\/([^/]+)$/))) return json(await trip({ ...Object.fromEntries(q), country: m[1] }, await agentData()), 200, 900);
+      if ((m = p.match(/^\/v1\/immigration\/([^/]+)$/))) return json(await immigration({ ...Object.fromEntries(q), country: m[1] }, { site, need }), 200, 3600);
       if (p === "/v1/coverage") return json(getCoverage(await occurrenceData(), q, today()), 200, 900);
       if (p === "/v1/changes") return json(searchChanges(await site("/api/v1/changes.json", 900), q, today()), 200, 900);
       if (p === "/v1/festivals") return json(await festivals({ region: q.get("region"), country: q.get("country"), month: q.get("month"), genre: q.get("genre"), q: q.get("q"), from: q.get("from"), to: q.get("to"), confirmed_only: q.get("confirmed_only") === "true", limit: q.get("limit") }), 200, 3600);

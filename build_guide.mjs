@@ -133,6 +133,27 @@ fs.writeFileSync("llms.txt", `# CIV FM
 
 > CIV FM (civ.fm) is a free, open-data globe that explains how the human world works, country by country, in seven layers: Earth (the planet), Body (the species), Home (the settlement), Money (the exchange), State (the rules), Mind (the meaning) and Future (the trajectory). Every figure names its source: World Bank, WHO, Open-Meteo, USGS, NASA, Global Data Lab, Constitute Project, Wikidata, CIA World Factbook and others.
 
+## For AI agents: ask, do not browse
+
+One call replaces opening pages. Free, no key, read only. Every answer names its sources and gives the civ.fm link to cite.
+
+- MCP server (Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp
+- Find events: https://civfm-api.boogaav.workers.dev/v1/events?q=trail+running&country=Spain&from=2027-05-01&to=2027-07-01 (country names work, or region=Asia; "to" is exclusive; "confirmed": false means the date is an estimate)
+- Before a trip: https://civfm-api.boogaav.workers.dev/v1/trip/Japan?passport=Germany&from=2027-04-01&to=2027-04-15 (entry rule, emergency numbers, risks, currency and events in one answer)
+- Moving to a country: https://civfm-api.boogaav.workers.dev/v1/immigration/Portugal?type=work (routes with the government page for each)
+- Any event page as data: put its path after /v1/occurrences, for example https://civfm-api.boogaav.workers.dev/v1/occurrences/sport/utmb/utmb-mont-blanc (add .ics for a calendar file)
+- Kinds of event and how many are coming up: https://civfm-api.boogaav.workers.dev/v1/categories
+
+- [API index](https://civfm-api.boogaav.workers.dev/): endpoints and examples
+- [Country profile](https://civfm-api.boogaav.workers.dev/v1/country/Ukraine): government, constitution, parties, power, taxes, indicators, trade and migration links
+- [Rank countries](https://civfm-api.boogaav.workers.dev/v1/rank?indicator=life_expectancy&region=Europe): by any of 19 named indicators or a World Bank code
+- [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
+- [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
+- [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
+- MCP tools: get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, trip_brief, immigration_routes, get_coverage, get_changes
+
+## The globe
+
 Deep links open any layer for any country: ${SITE}/globe/?ch=<layer>&sub=<section>&c=<ISO3>, for example ${SITE}/globe/?ch=state&sub=tax&c=DEU.
 
 ## Guide
@@ -163,18 +184,6 @@ ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- 
 - [Events by month](${SITE}/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at ${SITE}/events/2027/{month}/
 - [Events by country](${SITE}/events/in/japan/): every listed event in a country, at ${SITE}/events/in/{country}/
 - [All categories](${SITE}/events/): the index of every category, month and country page
-
-## API and MCP
-
-Free, no key. Every answer names its sources and links back to the globe.
-
-- [API index](https://civfm-api.boogaav.workers.dev/): endpoints and examples
-- [Country profile](https://civfm-api.boogaav.workers.dev/v1/country/Ukraine): government, constitution, parties, power, taxes, indicators, trade and migration links
-- [Rank countries](https://civfm-api.boogaav.workers.dev/v1/rank?indicator=life_expectancy&region=Europe): by any of 19 named indicators or a World Bank code
-- [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
-- [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
-- [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
-- MCP (Model Context Protocol, Streamable HTTP): https://civfm-api.boogaav.workers.dev/mcp with tools get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, get_coverage, get_changes
 
 ## Optional
 
@@ -245,6 +254,17 @@ doc("/calendar/", { title: "My calendar · CIV FM", noindex: true, stats: false,
   tail: '<script src="/account.js"></script>\n' });
 
 /* ---------- /privacy/: keep this true whenever the site stores something new ---------- */
+doc("/agents/", { title: "CIV FM for AI agents: MCP server and API · CIV FM", desc: "Give your AI assistant world events, visa rules, safety and immigration routes. A free MCP server and API, no key, short answers with sources.",
+  body: `<section class="sec stack" style="max-width:920px;margin:0 auto">${crumbs(["CIV FM", "/"], ["For AI agents"])}<h1>Give your AI the world</h1>
+<p class="lead">Your assistant asks CIV FM directly instead of opening pages: events, visas, safety and ways to move abroad. Free, no key, and every answer names its source.</p>
+<h2>Connect</h2>
+<div class="grid" style="--n:2">${[["Claude Code", "Run this once in your terminal.", "claude mcp add --transport http civ-fm https://civfm-api.boogaav.workers.dev/mcp"], ["Claude, or any app that takes a remote MCP server", "Add a custom connector and paste this address.", "https://civfm-api.boogaav.workers.dev/mcp"]].map(([t, d, v]) => `<div class="card" style="gap:12px;padding:24px"><h3>${t}</h3><p class="small muted">${d}</p><pre style="margin:0;padding:14px;border-radius:12px;background:var(--page);font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere">${v}</pre><button class="btn" type="button" data-copy style="margin-top:auto;align-self:flex-start">Copy</button></div>`).join("")}</div>
+<h2>Then just ask</h2>
+<div class="grid" style="--n:2;--g:12px">${[["mountains", "sport", "Which trail races are in Spain in May and June 2027?"], ["backpack", "gatherings", "I have a German passport and two weeks in Japan in April. What do I need, and what is on?"], ["presentation", "tech", "Find AI conferences in Asia in 2027 with confirmed dates."], ["globe", "tech", "How can I move to Portugal for work? Show the government pages."]].map(([i, c, q]) => `<div class="card" style="flex-direction:row;align-items:center;gap:14px">${ic(i, `var(--${c})`, "ic lg")}<p>${q}</p></div>`).join("")}</div>
+<h2>Without MCP</h2>
+<table class="kv">${[["Find events", "/v1/events?q=trail+running&country=Spain&from=2027-05-01&to=2027-07-01"], ["Before a trip", "/v1/trip/Japan?passport=Germany"], ["Ways to move", "/v1/immigration/Portugal?type=work"], ["One event", "/v1/occurrences/sport/utmb/utmb-mont-blanc"], ["Kinds of event", "/v1/categories"], ["Everything else", "/"]].map(([t, p]) => `<tr><th>${t}</th><td style="overflow-wrap:anywhere"><a href="https://civfm-api.boogaav.workers.dev${esc(p)}">${esc(p === "/" ? "All addresses" : p)}</a></td></tr>`).join("")}</table>
+<p class="small muted">Read only. Dates marked as not confirmed are estimates. Overview for language models: <a href="/llms.txt" style="text-decoration:underline">llms.txt</a>.</p></section>`,
+  tail: `<script>document.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => navigator.clipboard.writeText(b.previousElementSibling.textContent).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); }, () => { b.textContent = "Select and copy"; }));</script>\n` });
 doc("/privacy/", { title: "Privacy · CIV FM", desc: "What CIV FM stores about visitors, who handles it and how to delete it.",
   body: `<section class="sec stack" style="max-width:800px;margin:0 auto"><h1>Privacy</h1>
 <p class="lead">You can use CIV FM without an account. We do not sell personal data or show ads.</p>
@@ -316,7 +336,7 @@ document.addEventListener("click", e => { const t = e.target.closest("[data-day]
 fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => { ev = o.results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start)); draw(); }); }</script>\n` });
 
 /* ---------- sitemap.xml + robots.txt ---------- */
-const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "passport/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/", ...COUNTRY_PAGES, ...YEAR_PAGES];
+const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "passport/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/", "agents/", ...COUNTRY_PAGES, ...YEAR_PAGES];
 const dated = new Set(["", "events/", ...LIVE.map((c) => c.path.slice(1)), ...YEAR_PAGES]); // pages rebuilt from the event data
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
