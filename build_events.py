@@ -145,12 +145,14 @@ def race_table(r):
             '<div style="overflow-x:auto"><table class="kv races"><thead><tr><th>Race</th><th>Distance</th><th>Climb</th><th>Start</th><th>Running Stones</th></tr></thead><tbody>' +
             "".join(f"<tr><th>{esc(x['name'])}</th><td>{cell(x['km'], ' km')}</td><td>{cell(x['climb'], ' m')}</td><td>{d(x)}</td><td>{cell(x['stones'])}</td></tr>" for x in races) + "</tbody></table></div>")
 
+SIX, TRIP_KM = dt.timedelta(weeks=6), 1500   # "nearby within six weeks": dates overlap the event ± 6 weeks, no further than this
 # ---------- one page per {N} ----------
 def page(r):
     y, c = named(r), W.get(r.get("iso3"), {})
     sky = any("eclipse" in g for g in r.get("genres") or [])   # nobody announces an eclipse
     cname = r["country"]
     near = sorted((x for x in live if x is not r), key=lambda x: km(r, x))[:5]
+    trip = sorted((x for x in live if x is not r and x not in near and x["_s"] <= r["_e"] + SIX and x["_e"] >= r["_s"] - SIX and km(r, x) <= TRIP_KM), key=lambda x: km(r, x))[:3]   # worth adding to the same trip, beyond the nearest few
     clash = [x for x in live if x is not r and x["_s"] <= r["_e"] and x["_e"] >= r["_s"]][:8]
     same_country = [x for x in live if x is not r and x.get("iso3") == r.get("iso3")][:8]
     bigger = sorted((x for x in live if x.get("capacity")), key=lambda x: -x["capacity"])
@@ -223,6 +225,7 @@ def page(r):
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small golist"><a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest {NS}</h2><div class="list">{''.join(li(x, f" · {km(r, x):,.0f} km away") for x in near)}</div></section>
+{f'<section class="sec stack" id="trip"><h2>Also nearby, within six weeks</h2><p class="small muted">More {NS} within {TRIP_KM:,} km of {esc(r["city"])} that are on up to six weeks before or after. They could fit into the same trip.</p><div class="list">' + ''.join(li(x, f" · {km(r, x):,.0f} km away") for x in trip) + '</div></section>' if trip else ''}
 {f'<section class="sec stack"><h2>More {NS} in {esc(cname)}</h2><div class="list">' + ''.join(li(x) for x in same_country) + '</div></section>' if same_country else ''}
 <section class="sec line stack"><h2>Questions</h2>
 <div class="faq">{''.join(f'<details name="faq"><summary><h3>{esc(q)}</h3></summary><p>{esc(a)}</p></details>' for q, a in faq)}</div></section>
