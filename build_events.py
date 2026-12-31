@@ -154,7 +154,7 @@ def page(r):
     near = sorted((x for x in live if x is not r), key=lambda x: km(r, x))[:5]
     trip = sorted((x for x in live if x is not r and x not in near and x["_s"] <= r["_e"] + SIX and x["_e"] >= r["_s"] - SIX and km(r, x) <= TRIP_KM), key=lambda x: km(r, x))[:3]   # worth adding to the same trip, beyond the nearest few
     clash = [x for x in live if x is not r and x["_s"] <= r["_e"] and x["_e"] >= r["_s"]][:8]
-    same_country = [x for x in live if x is not r and x.get("iso3") == r.get("iso3")][:8]
+    same_country = [x for x in live if x is not r and x.get("iso3") == r.get("iso3") and x not in near and x not in trip][:8]   # leave out what the lists above already show
     bigger = sorted((x for x in live if x.get("capacity")), key=lambda x: -x["capacity"])
     rank = bigger.index(r) + 1 if r in bigger else None
     nums = (PLAN.get(r.get("iso3")) or {}).get("n") or []
