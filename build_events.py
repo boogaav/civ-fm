@@ -234,7 +234,7 @@ def page(r):
 <div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>{esc(r['city'])}, {esc(cname)}</h3><div id="map" class="map small"></div><p class="cap muted">Other {NS} in this guide are the small dots.</p><a class="btn alt" href="https://www.openstreetmap.org/?mlat={r['lat']:.4f}&amp;mlon={r['lng']:.4f}#map=12/{r['lat']:.4f}/{r['lng']:.4f}" rel="noopener nofollow" id="openmap">Open {esc(r['city'])} in a full map ↗</a></div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page={P}/{r['slug']}/" rel="nofollow">Tell us</a></div>
 {f'<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div>' + ''.join(erow(x) for x in clash[:5]) + '</div>' if clash else ''}
-<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to {esc(cname)}</div><div class="plain prose small golist">{f'<a href="{brief(c)}">Country guide: entry, safety, laws and money</a>' if brief(c) else ''}<a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
+<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to {esc(cname)}</div>{f'<div id="myVisa" class="stack" style="--g:8px" data-brief="{brief(c)}"><button class="btn alt" type="button">Check with your passport</button></div>' if brief(c) else ''}<div class="plain prose small golist">{f'<a href="{brief(c)}">Country guide: entry, safety, laws and money</a>' if brief(c) else ''}<a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
 </aside></section>
 <section class="sec soft stack"><h2>Nearest {NS}</h2><div class="list">{''.join(li(x, f" · {km(r, x):,.0f} km away") for x in near)}</div></section>
 {f'<section class="sec stack" id="trip"><h2>Also nearby, within six weeks</h2><p class="small muted">More {NS} within {TRIP_KM:,} km of {esc(r["city"])} that are on up to six weeks before or after. They could fit into the same trip.</p><div class="list">' + ''.join(li(x, f" · {km(r, x):,.0f} km away") for x in trip) + '</div></section>' if trip else ''}
@@ -243,7 +243,7 @@ def page(r):
 <div class="faq">{''.join(f'<details name="faq"><summary><h3>{esc(q)}</h3></summary><p>{esc(a)}</p></details>' for q, a in faq)}</div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script><script src="/map.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script><script src="/events/visa.js" defer></script>
 <script>
 {'' if cancelled else f"""{{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("{r['start']}") - Date.parse(day)) / 864e5);
   document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "{r['end']}" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }}"""}

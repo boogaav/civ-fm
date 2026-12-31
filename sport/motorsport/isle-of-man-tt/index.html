@@ -65,7 +65,7 @@
 <div class="faq"><details name="faq"><summary><h3>When is Isle of Man TT 2027?</h3></summary><p>Isle of Man TT 2027 is on 31 May – 12 June 2027.</p></details><details name="faq"><summary><h3>Where is Isle of Man TT held?</h3></summary><p>Isle of Man TT is held in Douglas, Isle of Man, at latitude 54.150, longitude -4.478.</p></details><details name="faq"><summary><h3>Are the Isle of Man TT 2027 dates confirmed?</h3></summary><p>Yes. They are published on iomttraces.com, checked on 2026-12-22.</p></details><details name="faq"><summary><h3>Which races are on at the same time as Isle of Man TT?</h3></summary><p>Monaco Grand Prix (Monte Carlo, 4–6 Jun 2027), 24 Hours of Le Mans (Le Mans, 9–13 Jun 2027).</p></details><details name="faq"><summary><h3>What is the emergency number in Isle of Man?</h3></summary><p>In Isle of Man call 112 or 999. 112 also works from most mobile phones.</p></details></div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script><script src="/map.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script><script src="/events/visa.js" defer></script>
 <script>
 { const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("2027-05-31") - Date.parse(day)) / 864e5);
   document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "2027-06-12" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }
