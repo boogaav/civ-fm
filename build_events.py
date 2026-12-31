@@ -312,7 +312,7 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 </div>
 <p class="cap muted">Six months show at a time: scroll the line sideways for the rest. Solid bars are confirmed dates, faded ones are estimates, the red line is today.</p>
 </section>
-<section class="sec soft stack"><div class="between"><h2>Every {N}</h2><span class="small muted" id="count"></span></div>
+<section class="sec soft stack"><div class="between"><h2>Every {N}</h2><div class="wrap" style="align-items:center"><span class="small muted" id="count"></span><button class="chip" id="fNear" type="button" aria-pressed="false" aria-controls="cards">Nearest first</button></div></div>
 <div class="cards" id="cards">{cards}</div>
 {('<h3>Cancelled or not announced yet</h3><ul class="prose">' + ''.join(f'<li>{f"""<a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>""" if x.get("status") == "cancelled" else esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain")) + '</ul>') if any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
 </section>
@@ -423,6 +423,31 @@ if (L && L.hash.length > 1) {{
   }});
   if (p.get("q")) {{ Q = p.get("q").trim(); F.q = plain(Q); document.getElementById("fFind").value = Q; }}
 }}
+// nearest first: the browser's location stays on this page; the cards sort by distance and say how far each one is
+const km = (a, b, c, d) => {{ const r = Math.PI / 180, x = Math.sin(((c - a) * r) / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(((d - b) * r) / 2) ** 2; return 12742 * Math.asin(Math.sqrt(Math.min(1, x))); }};
+function nearest(lat, lng) {{ return ALL.map((f) => ({{ slug: f.slug, km: km(lat, lng, f.lat, f.lng) }})).sort((a, b) => a.km - b.km); }}
+function away(k) {{ return k < 50 ? "Near you" : `About ${{(k < 1000 ? Math.round(k / 10) * 10 : Math.round(k / 100) * 100).toLocaleString("en")}} km away`; }}
+let here = null, byDate = null;
+const near = document.getElementById("fNear"), box = document.getElementById("cards");
+function sortNear(on) {{
+  byDate ??= [...box.children];
+  const d = on ? new Map(nearest(here.lat, here.lng).map((x) => [x.slug, x.km])) : null;
+  (on ? [...byDate].sort((a, b) => d.get(a.dataset.s) - d.get(b.dataset.s)) : byDate).forEach((c) => {{
+    let t = c.querySelector(".km"); if (on && !t) t = c.appendChild(Object.assign(document.createElement("div"), {{ className: "cap muted km" }}));
+    if (t) {{ t.hidden = !on; if (on) t.textContent = away(d.get(c.dataset.s)); }}
+    box.appendChild(c);
+  }});
+  near.classList.toggle("on", on); near.setAttribute("aria-pressed", String(on)); near.textContent = "Nearest first";
+}}
+near.onclick = () => {{
+  if (near.getAttribute("aria-pressed") === "true") return sortNear(false);
+  if (here) return sortNear(true);
+  const geo = globalThis.navigator && navigator.geolocation;
+  if (!geo) return void (near.textContent = "Location not available");
+  near.textContent = "Finding you…";
+  geo.getCurrentPosition((p) => data.then(() => {{ here = {{ lat: p.coords.latitude, lng: p.coords.longitude }}; sortNear(true); }}),
+    () => (near.textContent = "Location not shared: try again"), {{ timeout: 15000, maximumAge: 6e5 }});
+}};
 if (map) map.on("load", () => setTimeout(applyFilters, 600)); else data.then(applyFilters);
 </script>
 """ + FOOT.format(today=CHECKED.isoformat())
