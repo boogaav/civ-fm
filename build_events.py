@@ -278,7 +278,7 @@ rows_html = "".join(
     f'<i class="gb{"" if conf(r) else " est"}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}" title="{esc(r["name"])} · {span(r)}" style="left:{pos(r["_s"]):.2f}%;width:{max(.5, pos(r["_e"] + dt.timedelta(days=1)) - pos(r["_s"])):.2f}%;background:{colour(r)};color:{colour(r)}"></i>'
     for r in live)
 cards = "".join(
-    f'<article class="card pick" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}">'
+    f'<article class="card pick" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}" data-c="{esc(r.get("iso3") or "")}">'
     f'<div class="top"><span class="eyebrow">{ic(icon(r), colour(r), "ic lg")}<span>{esc((r.get("genres") or [N])[0])}</span></span>{"" if conf(r) else "<span class=\'tag est\'>Date estimated</span>"}</div>'
     f'<h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {named(r)}</a></h3><div class="small muted">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
     f'<div class="small" style="font-weight:500;margin-top:4px">{span(r)}</div><div class="cap faint">{esc(" · ".join((r.get("genres") or [])[1:]))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div></article>'
@@ -335,7 +335,7 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 </div>
 <p class="cap muted">Six months show at a time: scroll the line sideways for the rest. Solid bars are confirmed dates, faded ones are estimates, the red line is today.</p>
 </section>
-<section class="sec soft stack"><div class="between"><h2>Every {N}</h2><div class="wrap" style="align-items:center"><span class="small muted" id="count"></span><button class="chip" id="fNear" type="button" aria-pressed="false" aria-controls="cards">Nearest first</button></div></div>
+<section class="sec soft stack"><div class="between"><h2>Every {N}</h2><div class="wrap" style="align-items:center"><span class="small muted" id="count"></span><button class="chip" id="fNear" type="button" aria-pressed="false" aria-controls="cards">Nearest first</button><button class="chip" id="fVisa" type="button" aria-controls="cards">Visa for your passport</button></div></div>
 <div class="cards" id="cards">{cards}</div>
 {('<h3>Cancelled or not announced yet</h3><ul class="prose">' + ''.join(f'<li>{f"""<a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>""" if x.get("status") == "cancelled" else esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain")) + '</ul>') if any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
 </section>
@@ -346,7 +346,7 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 </div></section>
 </main>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="/sun.js"></script><script src="/map.js"></script>
+<script src="/sun.js"></script><script src="/map.js"></script><script src="/events/visa.js" defer></script>
 <script>
 // the timeline, filters and cards get their data without waiting for the map, which may load late or not at all (no WebGL)
 let pick = () => {{}}, closeCard = () => {{}}, ALL = [], map = null;
