@@ -723,12 +723,13 @@ a.plain { color: inherit; text-decoration: none; } a.plain:hover { color: var(--
 /* ---------- phones: bigger tap areas, same look ---------- */
 /* small controls get an invisible hit area around them, sized so neighbours never overlap */
 @media (pointer: coarse) {
-  #subdial button, #subdial a.room, #btn-locate, .pages a, .hide-x { position: relative; }
-  #subdial button::after, #subdial a.room::after, #btn-locate::after, .pages a::after, .hide-x::after {
+  #subdial button, #subdial a.room, #btn-locate, #btn-explain, .pages a, .hide-x { position: relative; }
+  #subdial button::after, #subdial a.room::after, #btn-locate::after, #btn-explain::after, .pages a::after, .hide-x::after {
     content: ""; position: absolute;
   }
   #subdial button::after, #subdial a.room::after { inset: -6px 0; }
   #btn-locate::after { inset: -8px -4px; }
+  #btn-explain::after { inset: -10px -4px -10px -10px; }  /* #statusline starts 4px to the right */
   .hide-x::after { inset: -10px -10px -10px -4px; }
   .pages a::after { inset: -5px -4px; }
   /* chips that wrap close together get real padding instead */
