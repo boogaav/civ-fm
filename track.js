@@ -24,11 +24,41 @@
     document.head.appendChild(s);
   }
 
+  // PostHog: visitors, paths, funnels, people who come back. Same project as
+  // goldprice.earth: filter on host civ.fm. The phc_ key is public by design.
+  // Off outside civ.fm, in automated browsers, and in any browser that once
+  // opened civ.fm/?team=1 (?team=0 turns it on again).
+  const PH_KEY = "phc_xcAtQ5LBoHpUUd7Q96wCdYY9VHeQu9KpWd9Rz4pKALHf";
+  let team = "";
+  try {
+    const m = /[?&]team=([01])/.exec(location.search);
+    if (m) m[1] === "1" ? localStorage.setItem("civ-team", "1") : localStorage.removeItem("civ-team");
+    team = localStorage.getItem("civ-team");
+  } catch (e) {}
+  const ph = PH_KEY && location.hostname === "civ.fm" && !navigator.webdriver && !team;
+  if (ph) {
+    const q = window.posthog = [];
+    q.__SV = 1;
+    q._i = [[PH_KEY, {
+      api_host: "https://us.i.posthog.com", person_profiles: "identified_only", persistence: "localStorage",
+      disable_session_recording: true,   // Clarity already records visits
+      before_send: (ev) => {             // what a visitor picked in a tool lives after the #: keep it out
+        for (const k in ev && ev.properties) if (/url|href/.test(k) && typeof ev.properties[k] === "string") ev.properties[k] = ev.properties[k].split("#")[0];
+        return ev;
+      },
+    }]];
+    q.capture = function () { q.push(["capture"].concat([].slice.call(arguments))); };
+    const s = document.createElement("script");
+    s.async = true; s.src = "https://us-assets.i.posthog.com/static/array.js";
+    document.head.appendChild(s);
+  }
+
   // one event goes to every tool that is switched on
   const t = (name, props) => {
     try { window.booga && window.booga.track(name, props); } catch (e) {}
     try { GA_ID && window.gtag("event", name.replace(/[^a-z0-9_]+/gi, "_").slice(0, 40), props || {}); } catch (e) {}
     try { CLARITY_ID && window.clarity("event", name.slice(0, 64)); } catch (e) {}
+    try { ph && !name.startsWith("click:") && window.posthog.capture(name, props || {}); } catch (e) {}   // it records clicks itself
   };
   window.civTrack = t;
 
