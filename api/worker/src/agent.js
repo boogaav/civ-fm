@@ -54,7 +54,7 @@ export async function trip({country, passport, from, to}, {site, need, data, tod
     ...(guide ? {
       weather: guide.cities.map(x => ({city: x.name, month: m + 1, high: x.climate.high[m], low: x.climate.low[m], rainMm: x.climate.rain[m], rainDays: x.climate.days[m], usually: {some: "some rain"}[x.verdict[m]] ?? x.verdict[m]})),
       everyWeek: guide.regular.map(x => ({name: x.name, city: x.city, days: x.days, time: x.time, source: x.source})),
-      thingsToDo: "Ask find_experiences (GET /v1/things) for tours, classes, shows and parks with prices; request_offers asks local companies."
+      thingsToDo: "Ask find_experiences (GET /v1/things) for tours, classes, shows and parks with prices, booking pages and local companies."
     } : {}),
     links: {...(guide ? {whatsOn: `${SITE}/${local.id}/`, allAsData: `${SITE}/${local.id}/events.json`, thingsToDo: `${SITE}/${local.id}/things-to-do/`} : {}), visa: `${SITE}/passport/#${iso}`, safety: `${SITE}/plan/#${iso}`, government: `${SITE}/gov/#${iso}`},
     ...(move ? {movingThere: `Ask immigration_routes for ${c.name.common}: ${move.routes.filter(r => r.status === "open").length} open routes.`} : {}),

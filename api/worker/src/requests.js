@@ -41,8 +41,8 @@ export async function things({country, city, type, date, q, limit = 20}, site) {
   const all = g.experiences.filter(x => (!c || x.city === c.name) && (!type || x.type === type) && (!date || openOn(x, date))
     && words(q).split(/\s+/).every(w => words([x.name, x.local, x.note, x.type, x.city].join(" ")).includes(w)));
   return {country: g.country, total: all.length, checked: g.checked,
-    results: all.slice(0, Math.min(100, Math.max(1, Number(limit) || 20))).map(x => ({id: x.slug, name: x.name, city: x.city, type: x.type, hours: x.hours, price: x.price, open: x.open, days: x.days, months: x.months, note: x.note, book: x.book, url: x.page})),
-    next: "To get offers from local companies, use request_offers (POST /v1/requests) with the id as 'experience'."};
+    results: all.slice(0, Math.min(100, Math.max(1, Number(limit) || 20))).map(x => ({id: x.slug, name: x.name, city: x.city, type: x.type, hours: x.hours, price: x.price, open: x.open, days: x.days, months: x.months, note: x.note, book: x.book || x.website, companies: g.providers.filter(p => p.does.includes(x.slug)).map(p => ({name: p.name, url: p.booking || p.website, licence: p.licence?.register ? p.licence.number : null})), url: x.page})),
+    next: "To book, send the traveller to 'book' or to one of the companies. CIV FM takes no booking and no money."};
 }
 
 // ---- requests ----
@@ -59,6 +59,7 @@ const SAYS = {
 };
 
 export async function create(b, {env, site, ip, now = new Date()}) {
+  if (env.OFFERS !== "on") throw fail(503, `Requests are off for now. Contact the companies directly: ${SITE}/vietnam/providers/`);
   if (Number(JSON.stringify(b ?? null).length) > 5000) throw fail(413, "That is too long");
   if (text(b, "website", 200)) return {received: true};      // a field people cannot see: only bots fill it in
   const g = await guide(site, text(b, "country", 40)), today = now.toISOString().slice(0, 10);

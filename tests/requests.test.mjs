@@ -10,7 +10,7 @@ const GUIDE = {country: "Vietnam", checked: "2027-01-01", types: {class: "Classe
   providers: [{slug: "red-pan", name: "Red Pan", city: "Hoi An", website: "https://redpan.invalid", booking: null, does: ["cooking"], licence: null}, {slug: "blue-pot", name: "Blue Pot", city: "Hoi An", website: "https://bluepot.invalid", booking: null, does: ["cooking"], licence: null}]};
 function setup(t, extra = {}) {
   const store = new Map();
-  const env = {FEEDBACK_KEY: "owner", ...extra, FEEDBACK: {
+  const env = {FEEDBACK_KEY: "owner", OFFERS: "on", ...extra, FEEDBACK: {
     get: async k => store.has(k) ? JSON.parse(store.get(k)) : null, put: async (k, v, o) => { assert.ok(o.expiration > Date.now() / 1000, k + " must expire"); store.set(k, v); }, delete: async k => void store.delete(k),
     list: async ({prefix}) => ({keys: [...store.keys()].filter(k => k.startsWith(prefix)).map(name => ({name})), list_complete: true})}};
   t.mock.method(globalThis, "fetch", async url => String(url).includes("experiences.json") ? Response.json(GUIDE) : new Response("", {status: 404}));
@@ -89,4 +89,11 @@ test("things to do: by city, by day, and with Vietnamese letters", async t => {
   assert.equal((await call("/things?q=lop nau"))[1].results[0].id, "cooking");
   assert.equal((await call("/things?type=show&date=" + monday))[1].total, 1); assert.equal((await call("/things?type=show&date=" + tuesday))[1].total, 0);
   assert.equal((await call("/things?city=Paris"))[0], 404); assert.equal((await call("/things?type=nope"))[0], 400);
+});
+
+test("switched off: no request is taken, and agents get the companies instead", async t => {
+  const {store, call, tool} = setup(t, {OFFERS: undefined});
+  assert.equal((await call("/requests", "POST", ask))[0], 503); assert.equal(store.size, 0);
+  assert.ok((await tool()).tools.every(x => x.annotations.readOnlyHint && !("offers" in x)));
+  assert.deepEqual((await call("/things?q=cooking"))[1].results[0].companies.map(c => c.url), ["https://redpan.invalid", "https://bluepot.invalid"]);
 });

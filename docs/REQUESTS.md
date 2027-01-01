@@ -1,4 +1,7 @@
-# Requests and offers (trial)
+# Requests and offers (off)
+
+**Off since 2027-01-01.** Travellers go straight to the booking page or the company. Each of those clicks is the event `go_out` (`to`, `site`, `page`) in PostHog and GA4: that is the traffic to show companies later.
+To switch requests on again: `"offers": true` for the country in `places.json` and rebuild, `"OFFERS": "on"` under `vars` in `api/worker/wrangler.jsonc` and deploy, then restore the tool names in `build_guide.mjs`.
 
 A traveller, or their AI agent, says what they want. Local companies answer. The traveller picks one and deals with it directly.
 CIV FM takes no booking, no payment and no commission. Code: `api/worker/src/requests.js`, `place/ask.js`, tests: `tests/requests.test.mjs`.
