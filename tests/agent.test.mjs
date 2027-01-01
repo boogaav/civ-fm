@@ -53,6 +53,9 @@ test("trip brief: visa rule for the passport, emergency numbers and events", asy
   assert.equal(d.visa.rule, "visa free"); assert.ok(d.visa.days >= 30);
   assert.ok(d.emergency.includes("110") && d.events.total > 0 && d.events.first.every(e => e.where.endsWith("Japan")));
   assert.equal(typeof (await body("/v1/trip/JP")).visa, "string");
+  const v = await body("/v1/trip/Vietnam?from=2027-10-01&to=2027-11-01");   // a country section adds weather and weekly things
+  assert.ok(v.weather.find(w => w.city === "Da Nang").usually === "wet" && v.everyWeek.length && v.links.whatsOn === "https://civ.fm/vietnam/");
+  assert.equal(d.weather, undefined);
   const csv = "Passport,Destination,Requirement\nAAA,BBB,90\nAAA,CCC,e-visa";
   assert.deepEqual([visaRule(csv, "AAA", "BBB"), visaRule(csv, "AAA", "CCC"), visaRule(csv, "AAA", "AAA"), visaRule(csv, "AAA", "DDD")],
     [{rule: "visa free", days: 90}, {rule: "e-visa"}, {rule: "own passport"}, {rule: "unknown"}]);

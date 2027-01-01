@@ -40,7 +40,7 @@ export function buildTools({ doc, crumbs, esc, EV, SITE, ic }) {
   const threats = (iso) => Object.entries(PLAN[iso]?.h || {}).filter(([k, v]) => GUIDE[k] && v >= (k === "war" ? 6.5 : 1)).sort((a, b) => b[1] - a[1]);
   for (const c of list) {
     const p = PLAN[c.cca3] || {}, g = CIVIC[c.cca3] || {}, con = ATLAS.cons.find((x) => x.iso === c.cca3), ev = EV.filter((e) => e.place.country === c.cca2), cur = Object.entries(c.currencies || {})[0];
-    const free = list.filter((x) => x !== c && OPEN_CATS.includes(classify(visa[x.cca3][c.cca3]).cat)).length, th = threats(c.cca3), cal = `/events/in/${slug(ev[0]?.place.countryName || "-")}/`;
+    const free = list.filter((x) => x !== c && OPEN_CATS.includes(classify(visa[x.cca3][c.cca3]).cat)).length, th = threats(c.cca3), cal = fs.existsSync(`${slug(c.n)}/events.json`) ? `/${slug(c.n)}/` : `/events/in/${slug(ev[0]?.place.countryName || "-")}/`;
     const nums = p.n?.length ? p.n : ["112"], day = (e) => { const f = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }); return `${e.start === e.end ? f(e.start) : `${f(e.start)} – ${f(e.end)}`} ${e.end.slice(0, 4)}`; };
     const row = (k, v) => v ? `<tr><th scope="row">${k}</th><td>${v}</td></tr>` : "";
     const desc = `${c.n} before you go: whether you need a visa, the emergency numbers${p.n?.length ? ` (${p.n.slice(0, 3).join(", ")})` : ""}, the main risks, alcohol and drug laws, money, who is in charge and what is on.`;

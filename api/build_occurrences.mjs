@@ -2,7 +2,8 @@
 // api/v1/changes.json when a rebuild differs from the tracked projection.
 // Inputs: for each "events" subcategory in v1/taxonomy.json, its raw_*.json,
 // data.json (published confirmation flag and page) and evidence.json; plus
-// music/festivals/policy.json (withdrawals, for every subcategory).
+// music/festivals/policy.json (withdrawals, for every subcategory). The local events
+// of each country in places.json join the subcategory their topic names there.
 // Usage: node api/build_occurrences.mjs   (deterministic: no clock, no network)
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -18,9 +19,13 @@ export function stableId(key) {
 const countries = new Map(read("../vendor/world-countries.json").map(c => [c.cca3, c]));
 // every "events" subcategory in the taxonomy that has researched records
 const policy = read("../music/festivals/policy.json"), checks = {checked: "", records: {}}, slugs = new Set(), rows = [];
-for (const category of read("v1/taxonomy.json").categories) for (const sub of category.subcategories) {
-  const path = category.id + "/" + sub.id, dir = new URL("../" + path + "/", import.meta.url);
-  const files = sub.kind === "events" && existsSync(dir) ? readdirSync(dir).filter(f => /^raw_.*\.json$/.test(f)).sort() : [];
+const places = read("../places.json"), topic = new Map(places.topics.map(t => [t.id, t]));
+// a topic can send some first genres elsewhere: a golf open is not an endurance race
+const target = r => { const t = topic.get(r.topic); return (t.toByGenre?.[r.genres?.[0]] ?? t.to).split("/"); };
+const subs = read("v1/taxonomy.json").categories.flatMap(c => c.subcategories.map(s => ({...s, category: c.id, path: c.id + "/" + s.id})));
+for (const {path, ...sub} of [...subs.filter(s => s.kind === "events"), ...places.countries.map(c => ({path: c.id}))]) {
+  const dir = new URL("../" + path + "/", import.meta.url);
+  const files = existsSync(dir) ? readdirSync(dir).filter(f => /^raw_.*\.json$/.test(f)).sort() : [];
   if (!files.length || !existsSync(new URL("data.json", dir))) continue;   // researched but not built yet
   const published = new Map(read("../" + path + "/data.json").map(f => [f.slug, f]));
   const evidence = existsSync(new URL("evidence.json", dir)) ? read("../" + path + "/evidence.json") : {checked: null, records: {}};
@@ -34,9 +39,10 @@ for (const category of read("v1/taxonomy.json").categories) for (const sub of ca
     const ns = path === "music/festivals" ? "festival" : r.movedFrom ?? path;
     const live = published.get(slug), c = countries.get(r.iso3), key = path + ":" + slug;
     if (evidence.records[slug]) checks.records[key] = {...evidence.records[slug], checked: evidence.checked};
+    const [category, subcategory] = sub.id ? [sub.category, sub.id] : target(r);
     rows.push({
       key, slug, name: r.name, start: r.start, end: r.end, status: r.status, genres: r.genres ?? [],
-      category: category.id, subcategory: sub.id, format: sub.noun,
+      category, subcategory, format: sub.noun ?? r.topic,
       eventId: stableId(ns + ":" + slug), id: stableId(ns + ":" + slug + ":" + r.start.slice(0, 4)),
       // the published hub already downgrades thinly sourced dates; stay in step with it
       confirmed: live ? live.confirmed : r.date_status === "confirmed",

@@ -4,7 +4,8 @@ cards) and one static page per event, all plain HTML so search engines and AI
 crawlers read them without running JavaScript.
 
 Usage:  python3 build_events.py music/festivals
-        python3 build_events.py --all          every "events" subcategory in the taxonomy
+        python3 build_events.py vietnam        the local events of a country in places.json (its hub: build_country.py)
+        python3 build_events.py --all          every "events" subcategory in the taxonomy and every country
 Input:  <path>/raw_*.json (see docs/EVENT_RESEARCH.md), api/v1/taxonomy.json
         (wording, colour and window for the subcategory), plan/plan.json, vendor/world-countries.json
 Output: <path>/index.html, <path>/<slug>/index.html, <path>/data.json, <path>/sitemap.xml
@@ -14,12 +15,17 @@ import datetime as dt, glob, html, json, math, os, re, subprocess, sys, unicoded
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TAX = json.load(open(os.path.join(ROOT, "api", "v1", "taxonomy.json")))
 SUBS = {c["id"] + "/" + s["id"]: (c, s) for c in TAX["categories"] for s in c["subcategories"] if s["kind"] == "events"}
+# a country section holds its local events on topics from places.json; each topic says which subcategory the record belongs to
+PLACES = json.load(open(os.path.join(ROOT, "places.json")))
+for c in PLACES["countries"]:
+    SUBS[c["id"]] = ({"id": c["id"], "name": c["name"], "path": f"/{c['id']}/"}, {"id": c["id"], "name": c["name"], "title": f"Events in {c['name']}", "noun": "event", "plural": "events",
+                     "icon": "map-pin", "scene": c["scene"], "year": 2027, "topics": PLACES["topics"], "place": True})
 if sys.argv[1:] == ["--all"]:
     for path in SUBS:
         if glob.glob(os.path.join(ROOT, path, "raw_*.json")): subprocess.run([sys.executable, __file__, path], check=True)
     sys.exit()
 PATH = (sys.argv[1:] or [""])[0].strip("/")
-assert PATH in SUBS, "usage: build_events.py <category>/<subcategory>, one of: " + ", ".join(SUBS)
+assert PATH in SUBS, "usage: build_events.py <category>/<subcategory> or <country>, one of: " + ", ".join(SUBS)
 CATEGORY, CFG = SUBS[PATH]
 CAT, SUB, P = CATEGORY["id"], CFG["id"], "/" + PATH
 N, NS, T, TAGS, SCHEMA = CFG["noun"], CFG["plural"], CFG["title"], CFG.get("tagsLabel", "Type"), CFG.get("schema", "Event")
@@ -156,12 +162,20 @@ def race_table(r):
             '<div style="overflow-x:auto"><table class="kv races"><thead><tr><th>Race</th><th>Distance</th><th>Climb</th><th>Start</th><th>Running Stones</th></tr></thead><tbody>' +
             "".join(f"<tr><th>{esc(x['name'])}</th><td>{cell(x['km'], ' km')}</td><td>{cell(x['climb'], ' m')}</td><td>{d(x)}</td><td>{cell(x['stones'])}</td></tr>" for x in races) + "</tbody></table></div>")
 
+# something that repeats in the year (slug ends in -2027-05) lists all its dates on each page
+stem = lambda r: re.sub(r"-\d{4}-\d\d$", "", r["slug"])
+def repeats(r):
+    same = [x for x in rows if x["slug"] != r["slug"] and stem(x) == stem(r) != r["slug"]]
+    if not same: return ""
+    return f'<h2>All dates in {r["_s"].year}</h2><div class="wrap">' + "".join(f'<a class="pill{" on" if x is r else ""}" href="{P}/{x["slug"]}/">{x["_s"]:%a} {x["_s"].day} {x["_s"]:%b}</a>' for x in sorted(same + [r], key=lambda x: x["_s"])) + "</div>"
+
 SIX, TRIP_KM = dt.timedelta(weeks=6), 1500   # "nearby within six weeks": dates overlap the event ± 6 weeks, no further than this
 # ---------- one page per {N} ----------
 def page(r):
     y, c = named(r), W.get(r.get("iso3"), {})
     sky = any("eclipse" in g for g in r.get("genres") or [])   # nobody announces an eclipse
     cname = r["country"]
+    where = cname if r["city"] == "Nationwide" else f"{r['city']}, {cname}"
     near = sorted((x for x in live if x is not r), key=lambda x: km(r, x))[:5]
     trip = sorted((x for x in live if x is not r and x not in near and x["_s"] <= r["_e"] + SIX and x["_e"] >= r["_s"] - SIX and km(r, x) <= TRIP_KM), key=lambda x: km(r, x))[:3]   # worth adding to the same trip, beyond the nearest few
     clash = [x for x in live if x is not r and x["_s"] <= r["_e"] and x["_e"] >= r["_s"]][:8]
@@ -175,11 +189,11 @@ def page(r):
     until = (r["_s"] - CHECKED).days
     when = f"{span(r, True)}" + ("" if conf(r) else " (not confirmed yet)")
     answer = (f"{r['name']} is not taking place as planned. {r.get('note', '')}" if cancelled else
-              f"{r['name']} {y} took place on {when} in {r['city']}, {cname}. The next dates are not in this guide yet." if over else
-              f"{r['name']} {y} takes place on {when} in {r['city']}, {cname}. It runs for {days(r)} day{'s' if days(r) != 1 else ''}"
+              f"{r['name']} {y} took place on {when} in {where}. The next dates are not in this guide yet." if over else
+              f"{r['name']} {y} takes place on {when} in {where}. It runs for {days(r)} day{'s' if days(r) != 1 else ''}"
               + (f" and holds about {r['capacity']:,} people a day" if r.get("capacity") else "") + ".")
     faq = [(f"When is {r['name']} {y}?", f"{r['name']} {y} {'was' if over else 'is'} on {when}." + ("" if conf(r) else f" We have not found this date on an official page yet; it comes from a listing or from the {N}'s usual calendar slot.")),
-           (f"Where is {r['name']} held?", f"{r['name']} is held in {r['city']}, {cname}, at latitude {r['lat']:.3f}, longitude {r['lng']:.3f}."),
+           (f"Where is {r['name']} held?", f"{r['name']} is observed across {cname}." if r["city"] == "Nationwide" else f"{r['name']} is held in {r['city']}, {cname}, at latitude {r['lat']:.3f}, longitude {r['lng']:.3f}."),
            (f"Are the {r['name']} {y} dates confirmed?", "Yes. The date of an eclipse is calculated by astronomers years ahead and does not change." if sky else f"Yes. They are published on {site(r)}, checked on {CHECKED}." if conf(r) else "Not yet. They come from a listing or from previous editions, and we update them once an official page shows them.")]
     if r.get("capacity"): faq.append((f"How big is {r['name']}?", f"About {r['capacity']:,} people a day" + (f", which makes it number {rank} of the {len(bigger)} {NS} in this guide with a known capacity." if rank else ".")))
     if clash: faq.append((f"Which {NS} are on at the same time as {r['name']}?", ", ".join(f"{x['name']} ({x['city']}, {span(x)})" for x in clash[:5]) + "."))
@@ -208,7 +222,7 @@ def page(r):
     h = HEAD.format(title=esc(title), desc=esc(desc), url=url, ld="\n".join(lds) + f'\n<link rel="alternate" type="application/json" href="{API}/v1/occurrences{P}/{r["slug"]}">\n<link rel="alternate" type="text/calendar" href="{API}/v1/occurrences{P}/{r["slug"]}.ics">')
     h += f"""<main>
 <section class="sec stack" style="padding-bottom:20px">
-{crumbs(("Events", "/events/"), (CATEGORY["name"], CATEGORY["path"]), (CFG["name"], P + "/"), (r["name"], ""))}
+{crumbs(("Events", "/events/"), *([] if "place" in CFG else [(CATEGORY["name"], CATEGORY["path"])]), (CFG["name"], P + "/"), (r["name"], ""))}
 <div class="banner art" style="--c:{colour(r)}">{SCENE}{ic(icon(r), colour(r), "ic lg")}
 <div class="eyebrow">{esc(CFG["name"])}</div>
 <h1>{esc(r['name'])} {y}</h1>
@@ -223,11 +237,11 @@ def page(r):
 </div>
 {'' if stop else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">{"NASA eclipse page" if sky else "Official site and tickets"} ↗</a>""" if r.get("website") else ""}<button class="btn alt big" type="button" id="share">Share</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
 {'' if conf(r) or stop else '<div class="note">We have not found these dates on an official page yet. They come from a listing or from past editions. If you add this event, your calendar updates when the date is confirmed.</div>'}
-{race_table(r)}
+{race_table(r)}{repeats(r)}
 <h2>Key facts</h2>
 <table class="kv">
-{tr('Dates', span(r, True) + ('' if conf(r) else ' (estimated)'))}{tr('Length', f"{days(r)} day{'s' if days(r) != 1 else ''}")}{tr('Location', f"{esc(r['city'])}, {esc(cname)}")}
-{tr(TAGS, esc(', '.join(r.get('genres') or [])))}{tr('Daily capacity', f"{r['capacity']:,}" if r.get('capacity') else '')}{tr('First held', r.get('founded') or '')}
+{tr('Local name', esc(r.get('local') or ''))}{tr('Dates', span(r, True) + ('' if conf(r) else ' (estimated)'))}{tr('Length', f"{days(r)} day{'s' if days(r) != 1 else ''}")}{tr('Location', f"{esc(r['city'])}, {esc(cname)}")}
+{tr('Lunar date', esc(r.get('lunar') or ''))}{tr(TAGS, esc(', '.join(r.get('genres') or [])))}{tr('Daily capacity', f"{r['capacity']:,}" if r.get('capacity') else '')}{tr('First held', r.get('founded') or '')}
 {tr('Good to know', esc(r.get('note') or ''))}{tr('Local currency', esc(f"{cur[1].get('name')} ({cur[0]})") if cur else '')}{tr('Emergency numbers', esc(' · '.join(nums[:4])) if nums else '')}
 {tr('Official site', f'<a href="{esc(r.get("website"))}" rel="noopener nofollow">{esc(re.sub(r"^https?://(www[.])?|/$", "", r.get("website") or ""))}</a>' if r.get('website') else '')}
 {tr('Dates source', f'<a href="{esc(r.get("source"))}" rel="noopener nofollow">where we checked</a>, {CHECKED.isoformat()}' if r.get('source') else '')}
@@ -273,6 +287,14 @@ m.on("load", async () => {{
 for r in live + [x for x in off if x.get("status") == "cancelled"] + ended:
     page(r)
 
+json.dump([{"category": CAT, "subcategory": SUB, "slug": r["slug"], "name": r["name"], "city": r["city"], "country": r["country"], "iso3": r.get("iso3"), "lat": r["lat"], "lng": r["lng"],
+            "start": r["start"], "end": r["end"], **({"topic": r["topic"]} if TOPICS else {}), "region": region(r), "month": r["_s"].month, "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
+            "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r), "icon": icon(r), **({"local": r.get("local"), "lunar": r.get("lunar")} if "place" in CFG else {})} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+n_conf, countries = sum(conf(r) for r in live), len({r.get("iso3") for r in live})
+if "place" in CFG:   # the country hub, its city and month pages and the sitemap come from build_country.py
+    json.dump([r["slug"] for r in live + [x for x in off if x.get("status") == "cancelled"] + ended], open(os.path.join(HERE, "pages.json"), "w"))
+    print(f"{PATH}: {len(live)} live ({n_conf} confirmed), {len(off)} outside the window or off"); sys.exit()
+
 # ---------- hub ----------
 total = (WIN_END - WIN_START).days + 1
 pos = lambda d: max(0, min(100, (d - WIN_START).days / total * 100))
@@ -287,7 +309,6 @@ cards = "".join(
     f'<div class="small" style="font-weight:500;margin-top:4px">{span(r)}</div><div class="cap faint">{esc(" · ".join((r.get("genres") or [])[1:]))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div>'
     f'<div class="acts cal-box"><button class="btn alt" data-event="{esc(r["slug"])}">Add to calendar</button><div class="cal-slot"></div><p class="cal-note" role="status"></p></div></article>'
     for r in live)
-n_conf, countries = sum(conf(r) for r in live), len({r.get("iso3") for r in live})
 first, last = MON[WIN_START.month - 1] + f" {WIN_START.year}", MON[WIN_END.month - 1] + f" {WIN_END.year}"
 title = next(t for t in (f"{T} {WIN_END.year}: world map and 12-month calendar", f"{T} {WIN_END.year}: map and calendar") if len(t) <= 62 or t.endswith("map and calendar"))
 desc = f"{len(live)} {SERIES['name'] + ' ' + NS if SERIES else 'major ' + TL} in {countries} countries from {first} to {last}{SERIES.get('with', ',')} on a world map and a month-by-month timeline, with dates, places and which are officially confirmed."
@@ -481,9 +502,6 @@ if (map) map.on("load", () => setTimeout(applyFilters, 600)); else data.then(app
 """ + FOOT.format(today=CHECKED.isoformat())
 open(os.path.join(HERE, "index.html"), "w").write(hub)
 
-json.dump([{"category": CAT, "subcategory": SUB, "slug": r["slug"], "name": r["name"], "city": r["city"], "country": r["country"], "iso3": r.get("iso3"), "lat": r["lat"], "lng": r["lng"],
-            "start": r["start"], "end": r["end"], **({"topic": r["topic"]} if TOPICS else {}), "region": region(r), "month": r["_s"].month, "when": span(r), "confirmed": conf(r), "genres": r.get("genres") or [], "capacity": r.get("capacity"),
-            "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r), "icon": icon(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     f"  <url><loc>{SITE}{P}/</loc><lastmod>{CHECKED}</lastmod></url>\n" +
     "".join(f"  <url><loc>{SITE}{P}/{r['slug']}/</loc><lastmod>{CHECKED}</lastmod></url>\n" for r in live + [x for x in off if x.get("status") == "cancelled"] + ended) + "</urlset>\n")

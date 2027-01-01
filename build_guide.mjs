@@ -12,6 +12,8 @@ const EXPLAIN = new Function(src.slice(0, src.indexOf("\n};", src.indexOf("const
 const SITE = "https://civ.fm";
 // api/v1/taxonomy.json is the one list of categories; hubs, llms.txt, sitemaps and the API all read it.
 // Only subcategories whose page has been built are linked.
+const PLACES = JSON.parse(fs.readFileSync("places.json", "utf8")); // countries with their own section: /vietnam/
+const TRADITION = new Set(PLACES.topics.filter((t) => t.to === "celebrations/traditions").map((t) => t.id));
 const LIVE = JSON.parse(fs.readFileSync("api/v1/taxonomy.json", "utf8")).categories
   .map((c) => ({ ...c, subcategories: c.subcategories.filter((x) => fs.existsSync(x.path.slice(1) + "index.html")) })).filter((c) => c.subcategories.length);
 
@@ -183,6 +185,7 @@ ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- 
 - Race series 2027, every race on one map: ${["hyrox", "obstacle", "triathlon", "gran-fondo", "gravel"].flatMap((id) => LIVE.flatMap((c) => c.subcategories).filter((x) => x.id === id)).map((x) => `[${x.name}](${SITE}${x.path})`).join(", ")}
 - [Events by month](${SITE}/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at ${SITE}/events/2027/{month}/
 - [Events by country](${SITE}/events/in/japan/): every listed event in a country, at ${SITE}/events/in/{country}/
+${PLACES.countries.map((p) => `- [Everything on in ${p.name}](${SITE}/${p.id}/): local festivals, holidays, races, concerts and weekly markets on one map, with monthly weather; one page per month (${SITE}/${p.id}/june/) and per city (${p.cities.map((c) => `${SITE}/${p.id}/${c.id}/`).join(", ")}); all of it as data at ${SITE}/${p.id}/events.json`).join("\n")}
 - [All categories](${SITE}/events/): the index of every category, month and country page
 
 ## Optional
@@ -192,7 +195,7 @@ ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- 
 `);
 
 /* ---------- category hubs: /music/, /sport/ ---------- */
-const rowsOf = (x) => x.kind === "events" ? JSON.parse(fs.readFileSync(x.data.slice(1), "utf8")).filter((e) => e.end >= TODAY).map((e) => ({ ...e, path: x.path, sub: x.name, scene: x.scene })) : [];
+const rowsOf = (x) => x.kind !== "seasons" ? JSON.parse(fs.readFileSync(x.data.slice(1), "utf8")).filter((e) => e.end >= TODAY && (x.kind === "events" || TRADITION.has(e.topic))).map((e) => ({ ...e, path: x.path, sub: x.name, scene: x.scene })) : [];
 const li = (e, cat) => `<div class="li"><time datetime="${e.start}">${esc(e.when)}</time><div><div class="t">${ic(e.icon, `var(--${cat})`)}<a href="${e.path}${e.slug}/">${esc(e.name)}</a>${e.confirmed ? "" : '<span class="tag est">Date estimated</span>'}</div><div class="p">${esc(e.city)}, ${esc(e.country)} · ${esc(e.sub)}</div></div><a class="btn alt" href="${e.path}${e.slug}/">Open</a></div>`;
 const erow = (e, cat) => `<a class="erow" href="${e.path}${e.slug}/">${ic(e.icon, `var(--${cat})`)}<div>${esc(e.name)}<span>${esc(e.when)} · ${esc(e.city)}</span></div></a>`;
 for (const c of LIVE) {
@@ -205,7 +208,7 @@ for (const c of LIVE) {
 <div class="wrap scroll">${LIVE.map((x) => `<a class="pill${x.id === c.id ? " on" : ""}" href="${x.path}">${x.name}</a>`).join("")}</div></div>
 <div><div class="map" id="map"></div><p class="cap muted" style="text-align:center;margin-top:16px">Drag to turn the globe. Tap a dot for the event.</p></div></section>
 <section class="sec soft stack"><div class="between"><h2>Sections</h2></div><div class="grid" style="--n:${Math.min(c.subcategories.length, 3)}">${c.subcategories.map((s) => { const r = rowsOf(s);
-  return `<div class="card" style="gap:12px">${art(s, s.color || `var(--${c.id})`)}<h3><a href="${s.path}">${esc(s.title || s.name)}</a></h3><p class="small muted">${esc(s.about)}</p>${s.kind === "events" ? `<div class="cap muted">${r.length} ${s.plural} listed, ${r.filter((e) => e.confirmed).length} with confirmed dates</div><div class="stack" style="--g:8px">${r.slice(0, 3).map((e) => erow(e, c.id)).join("")}</div>` : ""}<a class="small" style="font-weight:500;margin-top:auto" href="${s.path}">Open the globe and timeline →</a></div>`; }).join("")}</div></section>
+  return `<div class="card" style="gap:12px">${art(s, s.color || `var(--${c.id})`)}<h3><a href="${s.path}">${esc(s.title || s.name)}</a></h3><p class="small muted">${esc(s.about)}</p>${s.kind !== "seasons" ? `<div class="cap muted">${r.length} ${s.plural} listed, ${r.filter((e) => e.confirmed).length} with confirmed dates</div><div class="stack" style="--g:8px">${r.slice(0, 3).map((e) => erow(e, c.id)).join("")}</div>` : ""}<a class="small" style="font-weight:500;margin-top:auto" href="${s.path}">${s.kind === "local" ? "Open the country map" : "Open the globe and timeline"} →</a></div>`; }).join("")}</div></section>
 ${all.length ? `<section class="sec stack"><div class="between"><h2>Next up</h2></div><div class="list">${all.slice(0, 12).map((e) => li(e, c.id)).join("")}</div></section>` : ""}`,
     tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script><script src="/account.js" defer></script>
 <script>{ const m = civMap("map"), today = new Date().toLocaleDateString("en-CA"); fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => m.set(o.results.filter(e => e.category === ${JSON.stringify(c.id)} && e.status === "scheduled" && e.page && e.end >= today))); }</script>\n` });
@@ -233,7 +236,7 @@ doc("/events/", { title: "World events calendar by category · CIV FM", on: "/ev
 <div class="wrap"><a class="pill on" href="/2027/">What is happening in 2027</a><a class="pill on" href="/2027/things-to-do/">Things to do in 2027</a>${LIVE.flatMap((c) => c.subcategories).filter((x) => fs.existsSync(new URL("." + x.path + "series.json", import.meta.url))).map((x) => `<a class="pill" href="${x.path}">${esc(x.name)} ${x.year} <b>${rowsOf(x).length}</b></a>`).join("")}</div></section>
 ${banner}
 <section class="sec soft stack"><div class="between"><h2>By kind</h2></div><div class="cols">${LIVE.map((c) => `<div class="card" style="gap:12px;padding:24px"><div class="rowx">${ic(c.icon, `var(--${c.id})`, "ic lg")}<h3><a href="${c.path}">${c.name}</a></h3></div><p class="small muted">${esc(c.about)}</p>
-<div class="list">${c.subcategories.map((x) => `<a class="li" style="grid-template-columns:1fr auto;min-height:48px;padding:10px 0" href="${x.path}"><span class="rowx" style="font-weight:500">${ic(x.icon, x.color || `var(--${c.id})`)}${esc(x.name)}</span><span class="small muted">${x.kind === "events" ? rowsOf(x).length + " " + x.plural : "by season"} ›</span></a>`).join("")}</div></div>`).join("")}</div></section>
+<div class="list">${c.subcategories.map((x) => `<a class="li" style="grid-template-columns:1fr auto;min-height:48px;padding:10px 0" href="${x.path}"><span class="rowx" style="font-weight:500">${ic(x.icon, x.color || `var(--${c.id})`)}${esc(x.name)}</span><span class="small muted">${x.kind !== "seasons" ? rowsOf(x).length + " " + x.plural : "by season"} ›</span></a>`).join("")}</div></div>`).join("")}</div></section>
 ${CAL.months.length ? `<section class="sec stack"><div class="between"><h2>By month</h2></div><div class="bars">${CAL.months.map((p) => { const i = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"].indexOf(p.split("/")[3]), n = byMonth["2027-" + String(i + 1).padStart(2, "0")] || 0;
   return `<a href="${p}" title="${n} events start in ${MON[i]} 2027"><span>${n}</span><i style="height:${Math.round(n / maxMonth * 80)}%"></i>${MON[i]}</a>`; }).join("")}</div><p class="cap muted">Events starting each month of 2027. Each month has its own page.</p></section>
 <section class="sec line stack" id="countries"><div class="between"><h2>By country</h2></div><div class="wrap">${CAL.countries.map(([n, p]) => `<a class="pill" href="${p}">${esc(n)} <b>${byCountry[n] || ""}</b></a>`).join("")}</div></section>` : ""}`,
@@ -336,7 +339,7 @@ document.addEventListener("click", e => { const t = e.target.closest("[data-day]
 fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => { ev = o.results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start)); draw(); }); }</script>\n` });
 
 /* ---------- sitemap.xml + robots.txt ---------- */
-const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "passport/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind !== "events").map((x) => x.path.slice(1))]), "about/", "agents/", ...COUNTRY_PAGES, ...YEAR_PAGES];
+const pages = ["", "world/", "globe/", "tools/", "civic/", "civic/atlas/", "civic/compare/", "civic/constitution/", "passport/", "plan/", "gov/", "events/", ...LIVE.flatMap((c) => [c.path.slice(1), ...c.subcategories.filter((x) => x.kind === "seasons").map((x) => x.path.slice(1))]), "about/", "agents/", ...COUNTRY_PAGES, ...YEAR_PAGES];
 const dated = new Set(["", "events/", ...LIVE.map((c) => c.path.slice(1)), ...YEAR_PAGES]); // pages rebuilt from the event data
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -350,6 +353,7 @@ Disallow: /projects/
 
 Sitemap: ${SITE}/sitemap.xml
 ${LIVE.flatMap((c) => c.subcategories.filter((x) => x.kind === "events").map((x) => "Sitemap: " + SITE + x.path + "sitemap.xml")).join("\n")}
+${PLACES.countries.map((p) => `Sitemap: ${SITE}/${p.id}/sitemap.xml`).join("\n")}
 Sitemap: ${SITE}/events/sitemap.xml
 `);
 console.log("home, world, tools, events, category hubs, calendar, llms.txt, sitemap.xml, robots.txt");

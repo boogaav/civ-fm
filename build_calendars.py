@@ -17,6 +17,7 @@ def when(o):
     s, e = D(o["start"]), D(o["end"])
     return f"{s.day} {s:%b}" if s == e else f"{s.day}–{e.day} {s:%b}" if s.month == e.month else f"{s.day} {s:%b} – {e.day} {e:%b}"
 slug = lambda name: re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+SECTION = {c["name"]: f"/{c['id']}/" for c in json.load(open(os.path.join(ROOT, "places.json")))["countries"]}   # countries with their own section (build_country.py)
 CHROME = json.load(open(os.path.join(ROOT, "chrome.json")))   # header, footer and style sheet shared by every page
 on = lambda h: h.replace('href="/events/">', 'href="/events/" aria-current="page">')
 WORLD = {c["cca2"]: c for c in json.load(open(os.path.join(ROOT, "vendor/world-countries.json")))}
@@ -82,7 +83,8 @@ kinds = lambda rows: ", ".join(f"{n} {SUB[k][1]['plural'] if k in SUB else 'even
 countries = collections.Counter(o["place"]["countryName"] for o in ev)
 big = sorted(c for c, n in countries.items() if n >= MIN_COUNTRY)
 month_links = "".join(f'<a class="pill" href="/events/2027/{m}/">{m.title()}</a>' for m in MONTHS)
-country_links = "".join(f'<a class="pill" href="/events/in/{slug(c)}/">{esc(c)}</a>' for c in big)
+at = lambda c: SECTION.get(c) or f"/events/in/{slug(c)}/"
+country_links = "".join(f'<a class="pill" href="{at(c)}">{esc(c)}</a>' for c in big)
 for i, m in enumerate(MONTHS, 1):
     first, last = dt.date(2027, i, 1), (dt.date(2027 + i // 12, i % 12 + 1, 1) - dt.timedelta(days=1))
     rows = sorted((o for o in ev if D(o["start"]) <= last and D(o["end"]) >= first), key=lambda o: o["start"])
@@ -97,6 +99,10 @@ for i, m in enumerate(MONTHS, 1):
           (f"Are the {M} 2027 dates confirmed?", f"{conf} of {len(rows)} are confirmed by a source we checked on {data['retrieved']}. The rest were not found on an official page and are marked.")],
          month_links + country_links, f"{M} 2027")
 for c in big:
+    if c in SECTION:   # the old address points at the section
+        out, to = os.path.join(ROOT, "events", "in", slug(c)), SITE + SECTION[c]; os.makedirs(out)
+        open(os.path.join(out, "index.html"), "w").write(f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0;url={to}"><p><a href="{to}">This page moved to {to}</a></p></html>\n')
+        continue
     rows = sorted((o for o in ev if o["place"]["countryName"] == c), key=lambda o: o["start"])
     conf, cities = sum(o["certainty"] == "confirmed" for o in rows), collections.Counter(o["place"]["name"] for o in rows).most_common(3)
     busiest = collections.Counter(D(o["start"]).month for o in rows).most_common(1)[0]
@@ -110,5 +116,5 @@ for c in big:
          country_links + month_links, c, travel(c, b) if (b := brief(rows[0]["place"]["country"])) else "")
 open(os.path.join(ROOT, "events", "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{data['retrieved']}</lastmod></url>\n" for p in written) + "</urlset>\n")
-open(os.path.join(ROOT, "events", "calendars.json"), "w").write(json.dumps({"months": [p for p in written if "/2027/" in p], "countries": [[c, f"/events/in/{slug(c)}/"] for c in big]}))
+open(os.path.join(ROOT, "events", "calendars.json"), "w").write(json.dumps({"months": [p for p in written if "/2027/" in p], "countries": [[c, at(c)] for c in big]}))
 print(f"calendars: {len(written)} pages ({len(big)} countries)")

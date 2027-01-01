@@ -41,6 +41,8 @@ const routesOf = (d, checked) => d.routes.map(r => ({r, c: checked[d.iso + "|" +
 export async function trip({country, passport, from, to}, {site, need, data, today}) {
   const c = await need(country), iso = c.cca3, p = passport ? await need(passport) : null;
   const [plan, csv, move] = await Promise.all([site("/plan/plan.json"), p && site("/vendor/passport-index-tidy-iso3.csv", 86400), site(`/immigration/data/${iso}.json`).catch(() => null)]);
+  const local = (await site("/places.json", 3600).catch(() => null))?.countries.find(x => x.iso3 === iso);   // a country with its own section
+  const guide = local && await site(`/${local.id}/events.json`, 900).catch(() => null), m = +(from ?? today).slice(5, 7) - 1;
   const risk = plan[iso], on = searchOccurrences(data, params({country: c.cca2, from, to, limit: 10}), today);
   return {
     country: c.name.common, iso3: iso, capital: c.capital?.[0] ?? null,
@@ -49,7 +51,11 @@ export async function trip({country, passport, from, to}, {site, need, data, tod
     emergency: risk?.n ?? [],
     risk: risk ? {score: risk.risk, of: 10, level: risk.cls, top: Object.entries(risk.h).sort((a, b) => b[1] - a[1]).slice(0, 3).filter(h => h[1] > 0).map(h => ({hazard: h[0], score: h[1]}))} : null,
     events: {total: on.total, from: on.query.from, to: on.query.to, first: on.results.map(brief)},
-    links: {visa: `${SITE}/passport/#${iso}`, safety: `${SITE}/plan/#${iso}`, government: `${SITE}/gov/#${iso}`},
+    ...(guide ? {
+      weather: guide.cities.map(x => ({city: x.name, month: m + 1, high: x.climate.high[m], low: x.climate.low[m], rainMm: x.climate.rain[m], rainDays: x.climate.days[m], usually: {some: "some rain"}[x.verdict[m]] ?? x.verdict[m]})),
+      everyWeek: guide.regular.map(x => ({name: x.name, city: x.city, days: x.days, time: x.time, source: x.source}))
+    } : {}),
+    links: {...(guide ? {whatsOn: `${SITE}/${local.id}/`, allAsData: `${SITE}/${local.id}/events.json`} : {}), visa: `${SITE}/passport/#${iso}`, safety: `${SITE}/plan/#${iso}`, government: `${SITE}/gov/#${iso}`},
     ...(move ? {movingThere: `Ask immigration_routes for ${c.name.common}: ${move.routes.filter(r => r.status === "open").length} open routes.`} : {}),
     sources: ["Passport Index dataset (visa)", "INFORM Risk Index (risk)", "Wikidata (emergency numbers)", "CIV FM event calendars"]
   };
