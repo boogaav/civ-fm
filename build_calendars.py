@@ -3,7 +3,7 @@
   /events/2027/<month>/   everything that month       /events/in/<country>/   everything in a country (8+ events)
 Plain HTML, one direct answer at the top, a table, FAQ and structured data. Writes events/sitemap.xml.
 Usage: python3 build_calendars.py   (after api/build_occurrences.mjs; deterministic, uses the data date)"""
-import collections, datetime as dt, html, json, os, re, shutil
+import collections, datetime as dt, html, json, os, re, shutil, unicodedata
 
 ROOT = os.path.dirname(os.path.abspath(__file__)); SITE = "https://civ.fm"; MIN_COUNTRY = 8
 data = json.load(open(os.path.join(ROOT, "api/v1/occurrences.json")))
@@ -19,8 +19,17 @@ def when(o):
 slug = lambda name: re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 CHROME = json.load(open(os.path.join(ROOT, "chrome.json")))   # header, footer and style sheet shared by every page
 on = lambda h: h.replace('href="/events/">', 'href="/events/" aria-current="page">')
+WORLD = {c["cca2"]: c for c in json.load(open(os.path.join(ROOT, "vendor/world-countries.json")))}
+def brief(cca2):   # the /country/<slug>/ page build_tools.mjs makes for this country, same slug rule as build_events.py; '' if there is none
+    n = WORLD.get(cca2, {}).get("name", {}).get("common") or ""
+    p = "/country/" + re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()).strip("-") + "/"
+    return p if n and os.path.isfile(os.path.join(ROOT, p.strip("/"), "index.html")) else ""
+def travel(c, b):   # "Before you travel": the passport check from events/visa.js and the country brief
+    return (f'<div class="card" style="padding:16px;gap:8px;max-width:560px"><div class="eyebrow">Before you travel to {esc(c)}</div>'
+            f'<div id="myVisa" class="stack" style="--g:8px" data-brief="{b}"><button class="btn alt" type="button">Check with your passport</button></div>'
+            f'<div class="plain prose small golist"><a href="{b}">Country guide: entry, safety, laws and money</a></div></div>')
 written = []
-def page(path, title, h1, answer, rows, faq, more, crumb):
+def page(path, title, h1, answer, rows, faq, more, crumb, before=""):
     assert len(title) <= 65, title
     url = SITE + path
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + p} for i, (n, p) in enumerate([("CIV FM", "/"), ("Events", "/events/"), (crumb, path)])]},
@@ -52,7 +61,7 @@ def page(path, title, h1, answer, rows, faq, more, crumb):
 <section class="sec stack"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">CIV FM</a><span>/</span><a href="/events/">Events</a><span>/</span><span aria-current="page">{esc(crumb)}</span></nav>
 <h1>{esc(h1)}</h1>
 <p class="lead">{esc(answer)}</p>
-<p class="cap muted">Dates checked {data["retrieved"]}. Each event page links to the source of its dates. Dates marked "not confirmed" were not found on an official page: they come from a listing or from past editions.</p></section>
+<p class="cap muted">Dates checked {data["retrieved"]}. Each event page links to the source of its dates. Dates marked "not confirmed" were not found on an official page: they come from a listing or from past editions.</p>{before}</section>
 <section class="sec line stack" style="--g:40px">{body}</section>
 <section class="sec soft stack"><h2>Questions</h2>
 <div class="faq">{"".join(f"<details name='faq'><summary><h3>{esc(q)}</h3></summary><p>{esc(a)}</p></details>" for q, a in faq)}</div></section>
@@ -61,7 +70,7 @@ def page(path, title, h1, answer, rows, faq, more, crumb):
 <p class="small muted prose">The same list as data: <a href="https://civfm-api.boogaav.workers.dev/v1/occurrences">API</a> · <a href="/events/">All categories</a></p></section>
 </main>
 {on(CHROME["foot"])}
-<script src="/track.js" defer></script>
+<script src="/track.js" defer></script>{'<script src="/events/visa.js" defer></script>' if before else ''}
 </body>
 </html>
 """)
@@ -98,7 +107,7 @@ for c in big:
           (f"When is the best month for events in {c}?", f"{MONTHS[busiest[0] - 1].title()} has the most, with {busiest[1]} of the {len(rows)} starting then."),
           (f"Which places in {c} host the most events?", ", ".join(f"{p} ({n})" for p, n in cities) + "."),
           (f"What kinds of events does {c} host?", kinds(rows) + ".")],
-         country_links + month_links, c)
+         country_links + month_links, c, travel(c, b) if (b := brief(rows[0]["place"]["country"])) else "")
 open(os.path.join(ROOT, "events", "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{data['retrieved']}</lastmod></url>\n" for p in written) + "</urlset>\n")
 open(os.path.join(ROOT, "events", "calendars.json"), "w").write(json.dumps({"months": [p for p in written if "/2027/" in p], "countries": [[c, f"/events/in/{slug(c)}/"] for c in big]}))
