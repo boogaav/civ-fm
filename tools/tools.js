@@ -90,9 +90,19 @@
       $("enter").innerHTML = !from.value ? base[0] : cat ? `${dot(VISA[cat][1])} ${VISA[cat][0]}` : "No data";
       $("enterNote").innerHTML = !from.value ? base[1] : cat === "home" ? "This is your own passport" : `${days(req) ? days(req) + ". " : ""}Check the embassy before booking.`;
     };
+    // "Next door by land": each neighbour gets the rule for the chosen passport, read from that neighbour's own brief (fetched once, on choice)
+    const near = [...document.querySelectorAll('nav[aria-label="Countries that share a land border"] a.pill')], briefs = {};
+    const marks = () => near.forEach(async (a) => {
+      const iso = from.value; a.querySelector(".vz")?.remove();
+      if (!iso) return;
+      let html; try { html = await (briefs[a.href] ||= fetch(a.href).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })); } catch (e) { delete briefs[a.href]; return; }
+      const req = html.match(new RegExp(`<option value="${iso}" data-r="([^"]*)">`))?.[1], cat = rule(req);
+      if (from.value !== iso || !cat || a.querySelector(".vz")) return;
+      a.insertAdjacentHTML("beforeend", `<b class="vz">${cat === "home" ? "" : dot(VISA[cat][1]) + " "}${VISA[cat][0]}</b>`);
+    });
     if (has(from, saved())) from.value = saved();
-    from.onchange = () => { save(from.value); show(); };
-    show();
+    from.onchange = () => { save(from.value); show(); marks(); };
+    show(); marks();
     // a travel companion gets the brief through a button, since phones hide the address bar
     $("briefShare").onclick = async () => {
       const b = $("briefShare"), url = location.href.split("#")[0];
