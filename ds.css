@@ -158,6 +158,7 @@ h3{font-size:18px;line-height:24px;font-weight:600}
 .cal-box{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
 .cal-slot:empty,.cal-note:empty{display:none}.cal-slot,.cal-note{flex-basis:100%;font-size:14px;margin:0}
 .cal-note a{text-decoration:underline}
+.card.pick .acts{margin-top:auto;padding-top:12px}.evcard .cal-box{margin-top:4px}
 .map{width:100%;max-width:600px;aspect-ratio:1;margin:0 auto;border-radius:50%;overflow:hidden;background:var(--sea)}
 .map.wide{max-width:none;aspect-ratio:auto;height:640px;border-radius:var(--r);box-shadow:var(--lift)}
 .map.small{max-width:none;aspect-ratio:auto;height:300px;border-radius:var(--r)}

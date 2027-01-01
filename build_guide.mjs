@@ -207,7 +207,7 @@ for (const c of LIVE) {
 <section class="sec soft stack"><div class="between"><h2>Sections</h2></div><div class="grid" style="--n:${Math.min(c.subcategories.length, 3)}">${c.subcategories.map((s) => { const r = rowsOf(s);
   return `<div class="card" style="gap:12px">${art(s, s.color || `var(--${c.id})`)}<h3><a href="${s.path}">${esc(s.title || s.name)}</a></h3><p class="small muted">${esc(s.about)}</p>${s.kind === "events" ? `<div class="cap muted">${r.length} ${s.plural} listed, ${r.filter((e) => e.confirmed).length} with confirmed dates</div><div class="stack" style="--g:8px">${r.slice(0, 3).map((e) => erow(e, c.id)).join("")}</div>` : ""}<a class="small" style="font-weight:500;margin-top:auto" href="${s.path}">Open the globe and timeline →</a></div>`; }).join("")}</div></section>
 ${all.length ? `<section class="sec stack"><div class="between"><h2>Next up</h2></div><div class="list">${all.slice(0, 12).map((e) => li(e, c.id)).join("")}</div></section>` : ""}`,
-    tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script>
+    tail: `${MAPLIBRE_JS}<script src="/week.js"></script><script src="/map.js"></script><script src="/account.js" defer></script>
 <script>{ const m = civMap("map"), today = new Date().toLocaleDateString("en-CA"); fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => m.set(o.results.filter(e => e.category === ${JSON.stringify(c.id)} && e.status === "scheduled" && e.page && e.end >= today))); }</script>\n` });
 }
 
@@ -217,7 +217,7 @@ const YEAR_PAGES = build2027({ doc, crumbs, esc, EV, SITE, LIVE, CAL, fmt, ic, a
 const FEATURED = LIVE.flatMap((c) => c.subcategories.filter((x) => x.featured).map((x) => ({ ...x, cat: c.id, rows: rowsOf(x) })));
 const banner = FEATURED.map((x) => `<section class="sec stack" id="${x.id}"><div class="between"><div class="stack" style="--g:4px"><div class="eyebrow">${ic(x.icon, x.color)}People are searching for this</div><h2>${esc(x.title)} ${x.year}</h2></div><a class="btn" href="${x.path}">All ${x.rows.length} ${x.plural} on one map</a></div>
 <p class="lead">${x.rows.length} trail ${x.plural} in ${new Set(x.rows.map((e) => e.country)).size} countries, with dates, distances and Running Stones.</p>
-<div class="grid">${x.rows.filter((e) => e.confirmed && e.topic !== "event").slice(0, 4).map((e) => `<article class="card">${art(e, e.color)}<div class="top"><span class="eyebrow">${e.topic === "finals" ? "Finals" : "Major"}</span></div><h3><a href="${x.path}${e.slug}/">${esc(e.name)}</a></h3><div class="small muted">${esc(e.city)}, ${esc(e.country)}</div><div class="small" style="font-weight:500">${esc(e.when)}</div></article>`).join("")}</div></section>`).join("\n");
+<div class="grid">${x.rows.filter((e) => e.confirmed && e.topic !== "event").slice(0, 4).map((e) => `<article class="card">${art(e, e.color)}<div class="top"><span class="eyebrow">${e.topic === "finals" ? "Finals" : "Major"}</span></div><h3><a href="${x.path}${e.slug}/">${esc(e.name)}</a></h3><div class="small muted">${esc(e.city)}, ${esc(e.country)}</div><div class="small" style="font-weight:500">${esc(e.when)}</div><div class="acts cal-box"><button class="btn alt" data-event="${esc(e.slug)}">Add to calendar</button><div class="cal-slot"></div><p class="cal-note" role="status"></p></div></article>`).join("")}</div></section>`).join("\n");
 
 /* ---------- /events/: search, every kind, months and countries ---------- */
 const byMonth = {}, byCountry = {};
@@ -237,7 +237,7 @@ ${banner}
 ${CAL.months.length ? `<section class="sec stack"><div class="between"><h2>By month</h2></div><div class="bars">${CAL.months.map((p) => { const i = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"].indexOf(p.split("/")[3]), n = byMonth["2027-" + String(i + 1).padStart(2, "0")] || 0;
   return `<a href="${p}" title="${n} events start in ${MON[i]} 2027"><span>${n}</span><i style="height:${Math.round(n / maxMonth * 80)}%"></i>${MON[i]}</a>`; }).join("")}</div><p class="cap muted">Events starting each month of 2027. Each month has its own page.</p></section>
 <section class="sec line stack" id="countries"><div class="between"><h2>By country</h2></div><div class="wrap">${CAL.countries.map(([n, p]) => `<a class="pill" href="${p}">${esc(n)} <b>${byCountry[n] || ""}</b></a>`).join("")}</div></section>` : ""}`,
-  tail: `<script src="/week.js"></script>
+  tail: `<script src="/week.js"></script><script src="/account.js" defer></script>
 <script>{ const ICONS = ${JSON.stringify(ICONS)}, q = document.getElementById("q"), hits = document.getElementById("hits"), esc = s => String(s).replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";"); let all;
 const show = async () => { const v = q.value.trim().toLowerCase(); hits.hidden = !v; if (!v) return;
   all ??= (await fetch("/api/v1/occurrences.json").then(r => r.json())).results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start));
@@ -249,8 +249,7 @@ q.value = new URLSearchParams(location.search).get("q") || ""; q.addEventListene
 // no analytics here: the page shows a name, an email address and a private calendar link
 doc("/calendar/", { title: "My calendar · CIV FM", noindex: true, stats: false, on: "/calendar/",
   body: `<section class="sec stack" style="max-width:920px;margin:0 auto"><h1>My calendar</h1>
-<div id="mycal" class="stack" aria-live="polite"><noscript>This page needs JavaScript to show your saved events.</noscript></div>
-<p class="small muted">Signing in stores your Google name and email address with the events you save, so we can show your calendar and email you invitations. Nothing else is read from your Google account. You can delete it all here at any time.</p></section>`,
+<div id="mycal" class="stack" aria-live="polite"><noscript>This page needs JavaScript to show your saved events.</noscript></div></section>`,
   tail: '<script src="/account.js"></script>\n' });
 
 /* ---------- /privacy/: keep this true whenever the site stores something new ---------- */
@@ -268,12 +267,12 @@ doc("/agents/", { title: "CIV FM for AI agents: MCP server and API · CIV FM", d
 doc("/privacy/", { title: "Privacy · CIV FM", desc: "What CIV FM stores about visitors, who handles it and how to delete it.",
   body: `<section class="sec stack" style="max-width:800px;margin:0 auto"><h1>Privacy</h1>
 <p class="lead">You can use CIV FM without an account. We do not sell personal data or show ads.</p>
-<p class="small muted">Last updated 31 December 2026</p>
+<p class="small muted">Last updated 1 January 2027</p>
 <h2>If you sign in with Google</h2>
 <p>We get your name, email address and a Google account number. We store them with the events you save, only to run your CIV FM calendar and, when email is on, to send you invitations to events you add. We cannot see your Google Calendar, contacts, files or password.</p>
 <p>We never use your Google data for advertising, sell it, or use it to train AI models. The page with your calendar has no analytics.</p>
 <p>Your calendar has a private link for calendar apps. Anyone you give that link to can see your saved events.</p>
-<p><b>To delete it:</b> open <a href="/calendar/" style="text-decoration:underline">My calendar</a> and press Delete. Your name, email and saved events are removed. You are signed out after 30 days.</p>
+<p><b>To delete it:</b> open <a href="/calendar/" style="text-decoration:underline">My calendar</a>, then Settings, and press Delete. Your name, email and saved events are removed. You are signed out after 30 days.</p>
 <h2>If you send us a message</h2>
 <p>We store your message, the page you came from and your email if you give it. The site owner reads it, with help from an AI assistant. Please do not include anything private.</p>
 <p><b>To delete it:</b> <a href="/feedback/" style="text-decoration:underline">ask us here</a>.</p>
@@ -296,7 +295,8 @@ doc("/feedback/", { title: "Suggest a fix or an idea · CIV FM", desc: "Tell CIV
 <input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <p class="small muted" id="fb-p" hidden></p>
 <div class="acts"><button class="btn">Send</button><span class="small" id="fb-s" role="status"></span></div>
-<p class="cap muted">We store your message, the page you came from and your email if you give it. Ask us here to delete them.</p></form></section>`,
+<p class="cap muted">We store your message, the page you came from and your email if you give it. Ask us here to delete them.</p></form>
+<p><a href="/agents/" style="text-decoration:underline">Connect your AI agent to CIV FM</a></p></section>`,
   tail: `<script>{ const f = document.getElementById("fb"), s = document.getElementById("fb-s"), q = new URLSearchParams(location.search);
 let page = q.get("page") || ""; try { const r = new URL(document.referrer); if (!page && r.origin === location.origin) page = r.pathname; } catch {}
 if (page && page !== "/feedback/") { const p = document.getElementById("fb-p"); p.textContent = "About the page: " + page; p.hidden = false; } else page = "";

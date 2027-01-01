@@ -34,7 +34,7 @@
 <script src="/contact.js" defer></script>
 <script src="https://booga-sdk.boogaav.workers.dev/v1.js" data-app="civfm" defer></script>
 <script src="/track.js" defer></script>
-<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script><script src="/week.js"></script><script src="/map.js"></script>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script><script src="/week.js"></script><script src="/map.js"></script><script src="/account.js" defer></script>
 <script>{ const m = civMap("map"), today = new Date().toLocaleDateString("en-CA"); fetch("/api/v1/occurrences.json").then(r => r.json()).then(o => m.set(o.results.filter(e => e.category === "tech" && e.status === "scheduled" && e.page && e.end >= today))); }</script>
 </body>
 </html>

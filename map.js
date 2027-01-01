@@ -23,9 +23,10 @@ function civCard(map, layer, item, onShow) {
     pop.setHTML(`<div class="eyebrow">${e.icon ? `<svg class="ic" style="--c:${esc(e.color)}" aria-hidden="true"><use href="/icons.svg#${esc(e.icon)}"/></svg>` : `<i class="dot" style="--c:${esc(e.color)}"></i>`}${esc(e.kind)}</div><h3>${esc(e.name)}</h3>
 <div class="ev-when">${esc(e.when)}</div><div class="small muted">${esc(civTiming(e.start, e.end, new Date().toLocaleDateString("en-CA")))}</div>
 <div class="small">${esc(e.where)}</div>${e.about ? `<div class="cap muted">${esc(e.about)}</div>` : ""}<div class="ev-tag">${est}</div>
-<div class="ev-foot"><a class="btn" href="${esc(e.href)}">Open guide</a>${hits.length > 1 ? `<span class="ev-step"><button type="button" data-n="-1" aria-label="Previous event here">‹</button>${i + 1} of ${hits.length}<button type="button" data-n="1" aria-label="Next event here">›</button></span>` : ""}</div>`)
+<div class="ev-foot"><a class="btn" href="${esc(e.href)}">Open guide</a>${hits.length > 1 ? `<span class="ev-step"><button type="button" data-n="-1" aria-label="Previous event here">‹</button>${i + 1} of ${hits.length}<button type="button" data-n="1" aria-label="Next event here">›</button></span>` : ""}</div>${window.civBind && e.end >= new Date().toLocaleDateString("en-CA") ? `<div class="cal-box"><button class="btn alt" type="button" data-event="${esc(e.slug)}">Add to calendar</button><div class="cal-slot"></div><p class="cal-note" role="status"></p></div>` : ""}`)
       .setLngLat(e.at).addTo(map);
     pop.getElement().querySelectorAll("[data-n]").forEach(b => (b.onclick = () => { show(hits, (i + +b.dataset.n + hits.length) % hits.length); pop.getElement().querySelector(`[data-n="${b.dataset.n}"]`).focus(); }));
+    window.civBind && civBind(pop.getElement());
     onShow && onShow(e.slug);
   };
   map.on("click", ev => {

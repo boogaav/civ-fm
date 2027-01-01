@@ -284,7 +284,8 @@ cards = "".join(
     f'<article class="card pick" id="f-{r["slug"]}" data-s="{r["slug"]}" data-r="{region(r)}" data-m="{r["_s"].month}" data-t="{r.get("topic", "")}" data-c="{esc(r.get("iso3") or "")}">'
     f'<div class="top"><span class="eyebrow">{ic(icon(r), colour(r), "ic lg")}<span>{esc((r.get("genres") or [N])[0])}</span></span>{"" if conf(r) else "<span class=\'tag est\'>Date estimated</span>"}</div>'
     f'<h3><a href="{P}/{r["slug"]}/">{esc(r["name"])} {named(r)}</a></h3><div class="small muted">{esc(r["city"])}, {esc(r["country"])} {W.get(r.get("iso3"), {}).get("flag", "")}</div>'
-    f'<div class="small" style="font-weight:500;margin-top:4px">{span(r)}</div><div class="cap faint">{esc(" · ".join((r.get("genres") or [])[1:]))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div></article>'
+    f'<div class="small" style="font-weight:500;margin-top:4px">{span(r)}</div><div class="cap faint">{esc(" · ".join((r.get("genres") or [])[1:]))}{f" · {r["capacity"]:,}/day" if r.get("capacity") else ""}</div>'
+    f'<div class="acts cal-box"><button class="btn alt" data-event="{esc(r["slug"])}">Add to calendar</button><div class="cal-slot"></div><p class="cal-note" role="status"></p></div></article>'
     for r in live)
 n_conf, countries = sum(conf(r) for r in live), len({r.get("iso3") for r in live})
 first, last = MON[WIN_START.month - 1] + f" {WIN_START.year}", MON[WIN_END.month - 1] + f" {WIN_END.year}"
@@ -404,7 +405,7 @@ const step = (n) => {{
 }};
 document.getElementById("tlPrev").onclick = () => step(-1); document.getElementById("tlNext").onclick = () => step(1);
 document.querySelectorAll(".gb").forEach((b) => (b.onclick = () => select(b.dataset.s, "bar")));
-document.querySelectorAll(".card").forEach((c) => (c.onclick = (e) => {{ if (e.target.tagName !== "A") {{ select(c.dataset.s, "card"); document.getElementById("map").scrollIntoView({{ behavior: "smooth", block: "center" }}); }} }}));
+document.querySelectorAll(".card").forEach((c) => (c.onclick = (e) => {{ if (!e.target.closest("a, .cal-box")) {{ select(c.dataset.s, "card"); document.getElementById("map").scrollIntoView({{ behavior: "smooth", block: "center" }}); }} }}));
 // filters: region and month narrow the globe, the timeline and the cards together
 // the search box matches name, city, country and type, ignoring case and accents
 const F = {{ r: "", m: "0", t: "", q: "" }}, plain = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
