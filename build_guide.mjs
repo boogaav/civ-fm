@@ -152,7 +152,7 @@ One call replaces opening pages. Free, no key, read only. Every answer names its
 - [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
 - [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
 - [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
-- MCP tools: get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, trip_brief, immigration_routes, get_coverage, get_changes
+- MCP tools: get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, trip_brief, immigration_routes, get_coverage, get_changes, find_experiences, request_offers, get_offers, accept_offer, answer_request
 
 ## The globe
 
@@ -185,7 +185,7 @@ ${LAYERS.flatMap(([, , , , , , , rooms]) => rooms).map(([href, label, d]) => `- 
 - Race series 2027, every race on one map: ${["hyrox", "obstacle", "triathlon", "gran-fondo", "gravel"].flatMap((id) => LIVE.flatMap((c) => c.subcategories).filter((x) => x.id === id)).map((x) => `[${x.name}](${SITE}${x.path})`).join(", ")}
 - [Events by month](${SITE}/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at ${SITE}/events/2027/{month}/
 - [Events by country](${SITE}/events/in/japan/): every listed event in a country, at ${SITE}/events/in/{country}/
-${PLACES.countries.map((p) => `- [Everything on in ${p.name}](${SITE}/${p.id}/): local festivals, holidays, races, concerts and weekly markets on one map, with monthly weather; one page per month (${SITE}/${p.id}/june/) and per city (${p.cities.map((c) => `${SITE}/${p.id}/${c.id}/`).join(", ")}); all of it as data at ${SITE}/${p.id}/events.json`).join("\n")}
+${PLACES.countries.map((p) => `- [Everything on in ${p.name}](${SITE}/${p.id}/): local festivals, holidays, races, concerts and weekly markets on one map, with monthly weather; one page per month (${SITE}/${p.id}/june/) and per city (${p.cities.map((c) => `${SITE}/${p.id}/${c.id}/`).join(", ")}); all of it as data at ${SITE}/${p.id}/events.json${fs.existsSync(`${p.id}/things.json`) ? `\n- [Things to do in ${p.name}](${SITE}/${p.id}/things-to-do/): tours, classes, shows, parks and food with prices, opening days and booking pages, and the [local companies](${SITE}/${p.id}/providers/) that run them, tour licences checked; data at ${SITE}/${p.id}/experiences.json. To ask those companies for an offer: POST https://civfm-api.boogaav.workers.dev/v1/requests, or the request_offers tool` : ""}`).join("\n")}
 - [All categories](${SITE}/events/): the index of every category, month and country page
 
 ## Optional
@@ -262,10 +262,10 @@ doc("/agents/", { title: "CIV FM for AI agents: MCP server and API · CIV FM", d
 <h2>Connect</h2>
 <div class="grid" style="--n:2">${[["Claude Code", "Run this once in your terminal.", "claude mcp add --transport http civ-fm https://civfm-api.boogaav.workers.dev/mcp"], ["Claude, or any app that takes a remote MCP server", "Add a custom connector and paste this address.", "https://civfm-api.boogaav.workers.dev/mcp"]].map(([t, d, v]) => `<div class="card" style="gap:12px;padding:24px"><h3>${t}</h3><p class="small muted">${d}</p><pre style="margin:0;padding:14px;border-radius:12px;background:var(--page);font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere">${v}</pre><button class="btn" type="button" data-copy style="margin-top:auto;align-self:flex-start">Copy</button></div>`).join("")}</div>
 <h2>Then just ask</h2>
-<div class="grid" style="--n:2;--g:12px">${[["mountains", "sport", "Which trail races are in Spain in May and June 2027?"], ["backpack", "gatherings", "I have a German passport and two weeks in Japan in April. What do I need, and what is on?"], ["presentation", "tech", "Find AI conferences in Asia in 2027 with confirmed dates."], ["globe", "tech", "How can I move to Portugal for work? Show the government pages."]].map(([i, c, q]) => `<div class="card" style="flex-direction:row;align-items:center;gap:14px">${ic(i, `var(--${c})`, "ic lg")}<p>${q}</p></div>`).join("")}</div>
+<div class="grid" style="--n:2;--g:12px">${[["mountains", "sport", "Which trail races are in Spain in May and June 2027?"], ["backpack", "gatherings", "I have a German passport and two weeks in Japan in April. What do I need, and what is on?"], ["presentation", "tech", "Find AI conferences in Asia in 2027 with confirmed dates."], ["globe", "tech", "How can I move to Portugal for work? Show the government pages."], ["fork-knife", "food", "Find a cooking class in Hoi An next Thursday for 4 people, one vegetarian, and ask for offers."], ["users-three", "gatherings", "I run a tour company. Here is my CIV FM link: read the request and help me answer it."]].map(([i, c, q]) => `<div class="card" style="flex-direction:row;align-items:center;gap:14px">${ic(i, `var(--${c})`, "ic lg")}<p>${q}</p></div>`).join("")}</div>
 <h2>Without MCP</h2>
 <table class="kv">${[["Find events", "/v1/events?q=trail+running&country=Spain&from=2027-05-01&to=2027-07-01"], ["Before a trip", "/v1/trip/Japan?passport=Germany"], ["Ways to move", "/v1/immigration/Portugal?type=work"], ["One event", "/v1/occurrences/sport/utmb/utmb-mont-blanc"], ["Kinds of event", "/v1/categories"], ["Everything else", "/"]].map(([t, p]) => `<tr><th>${t}</th><td style="overflow-wrap:anywhere"><a href="https://civfm-api.boogaav.workers.dev${esc(p)}">${esc(p === "/" ? "All addresses" : p)}</a></td></tr>`).join("")}</table>
-<p class="small muted">Read only. Dates marked as not confirmed are estimates. Overview for language models: <a href="/llms.txt" style="text-decoration:underline">llms.txt</a>.</p></section>`,
+<p class="small muted">Reading only, except request_offers, accept_offer and answer_request: they send something, so your assistant should ask you first. Nothing is booked or paid. Dates marked as not confirmed are estimates. Overview for language models: <a href="/llms.txt" style="text-decoration:underline">llms.txt</a>.</p></section>`,
   tail: `<script>document.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => navigator.clipboard.writeText(b.previousElementSibling.textContent).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); }, () => { b.textContent = "Select and copy"; }));</script>\n` });
 doc("/privacy/", { title: "Privacy · CIV FM", desc: "What CIV FM stores about visitors, who handles it and how to delete it.",
   body: `<section class="sec stack" style="max-width:800px;margin:0 auto"><h1>Privacy</h1>
@@ -279,11 +279,14 @@ doc("/privacy/", { title: "Privacy · CIV FM", desc: "What CIV FM stores about v
 <h2>If you send us a message</h2>
 <p>We store your message, the page you came from and your email if you give it. The site owner reads it, with help from an AI assistant. Please do not include anything private.</p>
 <p><b>To delete it:</b> <a href="/feedback/" style="text-decoration:underline">ask us here</a>.</p>
+<h2>If you ask companies for an offer</h2>
+<p>We store what you ask for: the place, date, number of people and your notes, without your name. We show it to the local companies that could do it. If you choose an offer, you give a name and a contact, and we show them only to that company. These pages have no analytics.</p>
+<p><b>To delete it:</b> open your request and press Delete. Otherwise everything is deleted 30 days after your date.</p>
 <h2>When you browse</h2>
 <p>We measure which pages and buttons are used, to improve the site. Google Analytics and Microsoft Clarity do this with cookies; Clarity also records how a page is scrolled and clicked. PostHog does it with a random number kept in your browser, without recordings. Our own counter keeps a random number in your browser, the pages and buttons you use, how long a page is in use and how far you scroll, the page that sent you here and your browser type.</p>
 <p>Your browser also remembers settings, such as the globe theme. You can block or clear cookies and site data in your browser, and the site still works.</p>
 <h2>Who handles the data</h2>
-<p>Cloudflare stores accounts, messages and our own counter. GitHub hosts the pages. Google provides sign-in, fonts and analytics. Microsoft provides Clarity. PostHog, in the United States, stores its own counts. CARTO provides map backgrounds and unpkg the map software. The live globe also loads radio and data straight from their providers. Like any website, they receive your IP address when your browser loads something from them.</p>
+<p>Cloudflare stores accounts, messages, requests, offers and our own counter. GitHub hosts the pages. Google provides sign-in, fonts and analytics. Microsoft provides Clarity. PostHog, in the United States, stores its own counts. CARTO provides map backgrounds and unpkg the map software. The live globe also loads radio and data straight from their providers. Like any website, they receive your IP address when your browser loads something from them.</p>
 <h2>Questions</h2>
 <p>To ask what we hold about you, correct it or have it deleted, <a href="/feedback/" style="text-decoration:underline">write to us</a> and leave your email so we can reply. If this page changes, the date at the top changes too.</p></section>` });
 
@@ -292,7 +295,7 @@ doc("/feedback/", { title: "Suggest a fix or an idea · CIV FM", desc: "Tell CIV
   body: `<section class="sec stack" style="max-width:800px;margin:0 auto"><h1>Help us get it right</h1>
 <p class="lead">Is an event missing, a date wrong, or do you want something new? Tell us. A person reads every message.</p>
 <form id="fb" class="fb">
-<fieldset class="wrap"><legend>What is it about?</legend>${[["missing", "Missing data"], ["wrong", "Something is wrong"], ["idea", "An idea"]].map(([v, l], i) => `<label class="chip"><input type="radio" name="kind" value="${v}"${i ? "" : " checked"}>${l}</label>`).join("")}</fieldset>
+<fieldset class="wrap"><legend>What is it about?</legend>${[["missing", "Missing data"], ["wrong", "Something is wrong"], ["idea", "An idea"], ["company", "I run this company"]].map(([v, l], i) => `<label class="chip"><input type="radio" name="kind" value="${v}"${i ? "" : " checked"}>${l}</label>`).join("")}</fieldset>
 <label for="fb-m">Your message</label><textarea id="fb-m" name="message" rows="6" required minlength="10" maxlength="3000" placeholder="For example: the Songkran festival in Chiang Mai is missing. Dates and a link help us most."></textarea>
 <label for="fb-e">Your email <span class="muted">(optional, only to reply to you)</span></label><input id="fb-e" name="email" type="email" maxlength="200" autocomplete="email">
 <input class="fb-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
