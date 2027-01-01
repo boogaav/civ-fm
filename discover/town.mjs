@@ -15,7 +15,10 @@ export function metadata(path, title, description, publication = policy) {
 <meta property="og:type" content="website">
 <meta property="og:title" content="${escape(title)}">
 <meta property="og:description" content="${escape(description)}">
-<meta property="og:url" content="${url}">`;
+<meta property="og:url" content="${url}">
+<meta property="og:site_name" content="CIV FM">
+<meta property="og:image" content="https://civ.fm/og.png">
+<meta name="twitter:card" content="summary_large_image">`;
 }
 
 // Great-circle distance between locality centers, rounded to whole km.
