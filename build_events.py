@@ -62,6 +62,7 @@ PLAN = json.load(open(os.path.join(ROOT, "plan", "plan.json")))
 live = [r for r in rows if r.get("status") not in ("cancelled", "uncertain") and r["_e"] >= max(TODAY, WIN_START) and r["_s"] <= WIN_END]
 live.sort(key=lambda r: (r["_s"], r["name"]))
 off = [r for r in rows if r not in live]
+ended = [r for r in off if r.get("status") not in ("cancelled", "uncertain") and r["_e"] < TODAY]   # a past edition keeps its page, marked as over, until the next dates are added
 assert len(live) >= 10, f"only {len(live)} {NS} in the window"
 
 def region(r):
@@ -142,7 +143,7 @@ HEAD = HEAD.replace("__HEAD__", CHROME["head"]).replace("__NAV__", on(CHROME["na
 FOOT = FOOT.replace("__FOOT__", on(CHROME["foot"])).replace("__P__", P).replace("__NS__", NS)
 crumbs = lambda *a: '<nav class="crumbs" aria-label="Breadcrumb">' + "".join(f'<a href="{h}">{esc(t)}</a><span>/</span>' if h else f'<span aria-current="page">{esc(t)}</span>' for t, h in a) + "</nav>"
 ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>"
-status_pill = lambda r: ('<span class="tag bad">Cancelled</span>' if r.get("status") == "cancelled" else '<span class="tag">Dates confirmed</span>' if conf(r) else '<span class="tag est">Dates estimated</span>')
+status_pill = lambda r: ('<span class="tag bad">Cancelled</span>' if r.get("status") == "cancelled" else '<span class="tag new">Ended</span>' if r in ended else '<span class="tag">Dates confirmed</span>' if conf(r) else '<span class="tag est">Dates estimated</span>')
 
 # an exhibition open from last autumn to this summer is searched under this year
 named = lambda r: CFG["year"] if "year" in CFG and r["_s"].year < CFG["year"] <= r["_e"].year and days(r) > 60 else r["_s"].year
@@ -169,13 +170,15 @@ def page(r):
     rank = bigger.index(r) + 1 if r in bigger else None
     nums = (PLAN.get(r.get("iso3")) or {}).get("n") or []
     cur = next(iter((c.get("currencies") or {}).items()), None)
-    cancelled = r.get("status") == "cancelled"
+    cancelled, over = r.get("status") == "cancelled", r in ended
+    stop = cancelled or over   # nothing left to add to a calendar or count down to
     until = (r["_s"] - CHECKED).days
     when = f"{span(r, True)}" + ("" if conf(r) else " (not confirmed yet)")
     answer = (f"{r['name']} is not taking place as planned. {r.get('note', '')}" if cancelled else
+              f"{r['name']} {y} took place on {when} in {r['city']}, {cname}. The next dates are not in this guide yet." if over else
               f"{r['name']} {y} takes place on {when} in {r['city']}, {cname}. It runs for {days(r)} day{'s' if days(r) != 1 else ''}"
               + (f" and holds about {r['capacity']:,} people a day" if r.get("capacity") else "") + ".")
-    faq = [(f"When is {r['name']} {y}?", f"{r['name']} {y} is on {when}." + ("" if conf(r) else f" We have not found this date on an official page yet; it comes from a listing or from the {N}'s usual calendar slot.")),
+    faq = [(f"When is {r['name']} {y}?", f"{r['name']} {y} {'was' if over else 'is'} on {when}." + ("" if conf(r) else f" We have not found this date on an official page yet; it comes from a listing or from the {N}'s usual calendar slot.")),
            (f"Where is {r['name']} held?", f"{r['name']} is held in {r['city']}, {cname}, at latitude {r['lat']:.3f}, longitude {r['lng']:.3f}."),
            (f"Are the {r['name']} {y} dates confirmed?", "Yes. The date of an eclipse is calculated by astronomers years ahead and does not change." if sky else f"Yes. They are published on {site(r)}, checked on {CHECKED}." if conf(r) else "Not yet. They come from a listing or from previous editions, and we update them once an official page shows them.")]
     if r.get("capacity"): faq.append((f"How big is {r['name']}?", f"About {r['capacity']:,} people a day" + (f", which makes it number {rank} of the {len(bigger)} {NS} in this guide with a known capacity." if rank else ".")))
@@ -212,14 +215,14 @@ def page(r):
 <div class="meta"><span>{ic("calendar-blank", colour(r))}{span(r)}{"" if conf(r) or cancelled else " (estimated)"}</span><span>{ic("map-pin", colour(r))}{esc(r['city'])}, {esc(cname)} {c.get('flag', '')}</span></div></div></section>
 <section class="sec side"><div class="stack">
 <p class="lead">{esc(answer)}</p>
-<div class="wrap">{status_pill(r)} {' '.join(f'<span class="tag new">{esc(g)}</span>' for g in r.get('genres') or [])}</div>
+<div class="wrap">{status_pill(r)} {' '.join(f'<span class="tag new">{esc(g)}</span>' for g in r.get('genres') or [])}</div>{f'<a class="small" style="font-weight:500" href="{P}/">Every {N} still ahead →</a>' if over else ''}
 <div class="grid" style="--n:4;--g:24px">
 {fact('Length', f"{days(r)} day{'s' if days(r) != 1 else ''}")}
 {fact('People a day', f"{r['capacity']:,}") if r.get('capacity') else ''}{fact('First held', r['founded']) if r.get('founded') else ''}
-{fact('Starts in', '—' if cancelled else f'<span id="until">{until} days</span>', '' if cancelled else f'<span id="untilNote">as of {CHECKED.isoformat()}</span>')}
+{fact('Starts in', 'Ended' if over else '—' if cancelled else f'<span id="until">{until} days</span>', '' if stop else f'<span id="untilNote">as of {CHECKED.isoformat()}</span>')}
 </div>
-{'' if cancelled else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">{"NASA eclipse page" if sky else "Official site and tickets"} ↗</a>""" if r.get("website") else ""}<button class="btn alt big" type="button" id="share">Share</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
-{'' if conf(r) or cancelled else '<div class="note">We have not found these dates on an official page yet. They come from a listing or from past editions. If you add this event, your calendar updates when the date is confirmed.</div>'}
+{'' if stop else f'''<div class="cal-box"><button class="btn big" data-event="{esc(r["slug"])}">Add to calendar</button>{f"""<a class="btn alt big" href="{esc(r["website"])}" rel="noopener nofollow">{"NASA eclipse page" if sky else "Official site and tickets"} ↗</a>""" if r.get("website") else ""}<button class="btn alt big" type="button" id="share">Share</button><div class="cal-slot"></div><p class="cal-note" role="status" aria-live="polite"></p></div>'''}
+{'' if conf(r) or stop else '<div class="note">We have not found these dates on an official page yet. They come from a listing or from past editions. If you add this event, your calendar updates when the date is confirmed.</div>'}
 {race_table(r)}
 <h2>Key facts</h2>
 <table class="kv">
@@ -245,9 +248,9 @@ def page(r):
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script src="/sun.js"></script><script src="/map.js"></script><script src="/events/visa.js" defer></script>
 <script>
-{'' if cancelled else f"""{{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("{r['start']}") - Date.parse(day)) / 864e5);
+{'' if stop else f"""{{ const day = new Date().toLocaleDateString("en-CA"), n = Math.round((Date.parse("{r['start']}") - Date.parse(day)) / 864e5);
   document.getElementById("until").textContent = n > 0 ? n + (n === 1 ? " day" : " days") : day <= "{r['end']}" ? "On now" : "Ended"; document.getElementById("untilNote").textContent = ""; }}"""}
-{'' if cancelled else """// phones hide the address bar, so a friend who might come along gets the guide through a button
+{'' if stop else """// phones hide the address bar, so a friend who might come along gets the guide through a button
 document.getElementById("share").onclick = async (e) => {
   const b = e.currentTarget, url = location.href.split("#")[0];
   if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
@@ -267,7 +270,7 @@ m.on("load", async () => {{
     os.makedirs(os.path.join(HERE, r["slug"]), exist_ok=True)
     open(os.path.join(HERE, r["slug"], "index.html"), "w").write(h)
 
-for r in live + [x for x in off if x.get("status") == "cancelled"]:
+for r in live + [x for x in off if x.get("status") == "cancelled"] + ended:
     page(r)
 
 # ---------- hub ----------
@@ -337,7 +340,7 @@ hub = HEAD.format(title=esc(title), desc=esc(desc), url=SITE + P + "/", ld="\n".
 </section>
 <section class="sec soft stack"><div class="between"><h2>Every {N}</h2><div class="wrap" style="align-items:center"><span class="small muted" id="count"></span><button class="chip" id="fNear" type="button" aria-pressed="false" aria-controls="cards">Nearest first</button><button class="chip" id="fVisa" type="button" aria-controls="cards">Visa for your passport</button></div></div>
 <div class="cards" id="cards">{cards}</div>
-{('<h3>Cancelled or not announced yet</h3><ul class="prose">' + ''.join(f'<li>{f"""<a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>""" if x.get("status") == "cancelled" else esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain")) + '</ul>') if any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
+{('<h3>Cancelled or not announced yet</h3><ul class="prose">' + ''.join(f'<li>{f"""<a href="{P}/{x["slug"]}/">{esc(x["name"])}</a>""" if x.get("status") == "cancelled" or x in ended else esc(x["name"])} ({esc(x["city"])}, {esc(x["country"])}): {esc(f"the {named(x)} edition has ended, and the next dates are not in this guide yet" if x in ended else x.get("note") or x.get("status") or "")}</li>' for x in off if x.get("status") in ("cancelled", "uncertain") or x in ended) + '</ul>') if ended or any(x.get("status") in ("cancelled", "uncertain") for x in off) else ''}
 </section>
 {series}<section class="sec stack"><h2>{"About this list" if series else "Questions"}</h2>
 <div class="faq">
@@ -482,7 +485,7 @@ json.dump([{"category": CAT, "subcategory": SUB, "slug": r["slug"], "name": r["n
             "website": r.get("website"), "note": r.get("note"), "source": r.get("source"), "founded": r.get("founded"), "color": colour(r), "icon": icon(r)} for r in live], open(os.path.join(HERE, "data.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     f"  <url><loc>{SITE}{P}/</loc><lastmod>{CHECKED}</lastmod></url>\n" +
-    "".join(f"  <url><loc>{SITE}{P}/{r['slug']}/</loc><lastmod>{CHECKED}</lastmod></url>\n" for r in live + [x for x in off if x.get("status") == "cancelled"]) + "</urlset>\n")
+    "".join(f"  <url><loc>{SITE}{P}/{r['slug']}/</loc><lastmod>{CHECKED}</lastmod></url>\n" for r in live + [x for x in off if x.get("status") == "cancelled"] + ended) + "</urlset>\n")
 print(f"{PATH}: {len(live)} live ({n_conf} confirmed), {len(off)} outside the window or off, {countries} countries")
 
 # Old addresses keep working: a page that points browsers and search engines at the new one.
