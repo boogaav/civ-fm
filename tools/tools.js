@@ -14,6 +14,8 @@
       if (!chips.some((b) => b.dataset.way === way)) way = "";
       chips.forEach((b) => b.setAttribute("aria-pressed", b.dataset.way === way));
       routes.forEach((r) => { r.hidden = !!way && r.dataset.way !== way; });
+      // on a country page, a picked reason links to every country that offers it
+      document.querySelectorAll("#wayMore [data-way]").forEach((a) => { a.hidden = a.dataset.way !== way; });
       let n = 0;
       rows.forEach((r) => {
         const all = JSON.parse(r.dataset.routes), mine = way ? all[way] || [] : Object.values(all).flat();

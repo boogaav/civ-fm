@@ -73,6 +73,8 @@ ${regions.map((r) => `<section class="sec stack" data-region><h2>${r}</h2><div c
   }));
   const movers = list.filter((c) => MOVE[c.cca3]), moveUrl = (c) => `/immigration/${c.slug}/`, wayChips = (used, all) => `<div class="wrap" role="group" aria-label="Reason for moving" id="ways"><button class="chip" data-way="" aria-pressed="true">All <b>${all}</b></button>${order.filter((k) => used[k]).map((k) => `<button class="chip" data-way="${k}" aria-pressed="false">${WAYS[k]} <b>${used[k]}</b></button>`).join("")}<button class="chip" id="waysShare" type="button">Share this view</button></div>`;
   const tally = (a) => a.reduce((n, k) => ({ ...n, [k]: (n[k] || 0) + 1 }), {});
+  // how many countries have an open route of each kind, for the link from one country to the rest
+  const wayN = tally(movers.flatMap((c) => [...new Set(MOVE[c.cca3].routes.filter((r) => r.status === "open").map((r) => r.type))]));
   const NOTE = "This is a guide, not legal advice, and a country can have more routes than we list. Rules, fees and quotas change: the government page is always right.";
   for (const c of movers) {
     const { routes, authority } = MOVE[c.cca3], open = routes.filter((r) => r.status === "open"), kinds = [...new Set(open.map((r) => WAYS[r.type].toLowerCase()))];
@@ -82,7 +84,7 @@ ${regions.map((r) => `<section class="sec stack" data-region><h2>${r}</h2><div c
       ld: { "@context": "https://schema.org", "@type": "ItemList", name: `Ways to immigrate to ${c.n}`, description: desc, url: SITE + moveUrl(c), numberOfItems: routes.length, itemListElement: routes.map((r, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "GovernmentService", name: r.name, description: r.who, serviceType: WAYS[r.type], areaServed: c.n, provider: { "@type": "GovernmentOrganization", name: authority.name, url: authority.url }, url: r.url } })) },
       body: `<section class="sec stack">${crumbs(["CIV FM", "/"], ["Tools", "/tools/"], ["Moving abroad", "/immigration/"], [c.n])}<h1>${c.flag} Move to ${esc(c.n)}</h1><p class="lead">${open.length} legal ways in, each linked to the government page that proves it.${routes.length > open.length ? ` ${routes.length - open.length} more ${routes.length - open.length > 1 ? "are" : "is"} paused or closed.` : ""}</p>
 <div class="wrap"><a class="btn big" href="${esc(authority.url)}" target="_blank" rel="noopener">Official immigration site ↗</a><a class="btn alt big" href="${url(c)}">Travel brief</a></div>${wayChips(tally(routes.map((r) => r.type)), routes.length)}</section>
-<section class="sec"><div class="grid" style="--n:3" id="routes">${routes.map(card).join("\n")}</div></section>
+<section class="sec"><div class="grid" style="--n:3" id="routes">${routes.map(card).join("\n")}</div><div class="wrap" id="wayMore" style="margin-top:16px">${order.filter((k) => open.some((r) => r.type === k) && wayN[k] > 1).map((k) => `<a class="pill" data-way="${k}" href="/immigration/#${k}" hidden>${WAYS[k]}: compare all ${wayN[k]} countries →</a>`).join("")}</div></section>
 <section class="sec">${src(`Authority: ${esc(authority.name)}. ${NOTE} Something wrong or missing? <a href="/feedback/" style="text-decoration:underline">Tell us</a>.`)}</section>` });
   }
   const names = (c) => esc(JSON.stringify(MOVE[c.cca3].routes.filter((r) => r.status === "open").reduce((o, r) => ({ ...o, [r.type]: [...(o[r.type] || []), r.name] }), {}))), openOf = (c) => MOVE[c.cca3].routes.filter((r) => r.status === "open");
