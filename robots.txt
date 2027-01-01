@@ -43,4 +43,5 @@ Sitemap: https://civ.fm/gatherings/parties/sitemap.xml
 Sitemap: https://civ.fm/gatherings/youth/sitemap.xml
 Sitemap: https://civ.fm/gatherings/history/sitemap.xml
 Sitemap: https://civ.fm/gatherings/animals/sitemap.xml
+Sitemap: https://civ.fm/vietnam/sitemap.xml
 Sitemap: https://civ.fm/events/sitemap.xml

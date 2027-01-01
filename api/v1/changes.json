@@ -20687,6 +20687,1945 @@
    "slug": "london-open-go",
    "name": "London Open Go Tournament",
    "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b1e6372f-0273-5e06-8ca2-246e13145131",
+   "slug": "accidentally-wes-anderson",
+   "name": "Accidentally Wes Anderson: The Exhibition",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "430f2ed1-eb89-55db-8569-0597f2560372",
+   "slug": "toa-vi-vcca",
+   "name": "TOA VI: From Experiment to Reality",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d7930c65-c707-5d85-89c9-e1104028864b",
+   "slug": "nhu-y-exhibition",
+   "name": "Nhu Y Group Exhibition",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d5d07679-8647-50fd-8ce0-324afce4a873",
+   "slug": "gustav-klimt-hanoi",
+   "name": "Gustav Klimt Exhibition",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "32486428-a1c8-5b49-8eb6-a9208895acf7",
+   "slug": "zt-nguyen-corner-of-his-eye",
+   "name": "Z.T. Nguyen: From the Corner of His Eye",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "ee25e5e9-bc56-5227-80ae-5239d2f6e663",
+   "slug": "da-lat-flower-festival",
+   "name": "Da Lat Flower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "21d9174c-b2f5-5e43-8379-14c02d3d742d",
+   "slug": "temple-of-literature-art",
+   "name": "Dau Xua Van Hien 5 at the Temple of Literature",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b5ed19b8-39a3-5426-84af-2a224d733f87",
+   "slug": "tran-van-can-exhibition",
+   "name": "Tran Van Can at the Vietnam Fine Arts Museum",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "18f4c68d-55e5-53f9-88c7-7a130f20f962",
+   "slug": "can-tho-river-culture-festival",
+   "name": "Can Tho River Culture Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "8f073682-4861-5bb7-8e3c-49d555ccade9",
+   "slug": "bach-thuan-spring-plants",
+   "name": "Bach Thuan Spring Plant Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d57a211b-f78f-59a3-8e8c-9d3e929ad82e",
+   "slug": "da-nang-new-year-festival",
+   "name": "Da Nang New Year Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4a381f72-8d21-5a1b-840b-188fea6b4ca4",
+   "slug": "tides-festival",
+   "name": "TIDES Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "84cb2045-628e-5242-8b3a-8150aeb9ca66",
+   "slug": "phu-quoc-mega-countdown",
+   "name": "Phu Quoc Mega Countdown",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "e90d8309-84a0-5dc1-87ce-4b89a26a7fc5",
+   "slug": "vung-tau-coastal-countdown",
+   "name": "Coastal Countdown",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "31c32b25-0583-5a57-8ca8-0c5618f527d9",
+   "slug": "mang-den-cherry-blossom-week",
+   "name": "Mang Den Cherry Blossom and Culture Week",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "474d3214-a0ad-5fed-80c5-3b2247b01f84",
+   "slug": "dien-bien-cherry-blossom",
+   "name": "Dien Bien Cherry Blossom Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4d2a4195-2bb9-52c8-8f5d-c1b21cf3ed4d",
+   "slug": "sao-nhap-ngu-concert-hanoi",
+   "name": "Sao Nhap Ngu Festival and Concert",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "997a7c08-29a6-5eb4-8773-f6d809a1a6d4",
+   "slug": "new-years-day",
+   "name": "New Year's Day",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b7d1a7a1-790f-51c7-8c42-76c9ff2a8c9e",
+   "slug": "david-larible-circus-hanoi",
+   "name": "Circus Stars with David Larible",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3b841ffb-daec-53f8-83a2-a85b6fa7aa85",
+   "slug": "ba-ra-mountain-run",
+   "name": "Ba Ra Mountain Run",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b575f1fb-5718-5fb5-8afd-c2d01a9ebb3f",
+   "slug": "vung-tau-sunrise-run",
+   "name": "Khoi Song Binh Minh Sunrise Run",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "acd02f36-9b92-51e7-85b6-0838901afa1d",
+   "slug": "phuoc-long-cycling-race",
+   "name": "Return to Phuoc Long Cycling Race",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "096ff759-a9bc-5f28-85a0-9dd35820b1b5",
+   "slug": "vietnamese-essence-piano-festival",
+   "name": "Vietnamese Essence Piano Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d98ff0cc-5192-5568-8d93-9ad9da1da8f1",
+   "slug": "japanese-film-fest-hcmc",
+   "name": "Japanese Film Fest",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2aab2586-5793-5542-80ab-c4f1bb2adead",
+   "slug": "golden-disc-awards-hanoi",
+   "name": "41st Golden Disc Awards",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "54b9c682-6710-550d-8fd0-84986da093f5",
+   "slug": "pullman-ninh-binh-symphony",
+   "name": "Pullman Ninh Binh Symphony",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bd242b03-f96f-5e30-8622-6d024a48596e",
+   "slug": "quang-hung-masterd-fancon",
+   "name": "Quang Hung MasterD Fancon: Ban Tam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "f235980a-b84c-556c-8270-5d10c1dec1b3",
+   "slug": "mang-den-gong-festival",
+   "name": "Mang Den Gong and Xoang Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "1889be16-a21b-5c01-85f3-d65b9dc5689d",
+   "slug": "bac-ninh-legacy-marathon",
+   "name": "Bac Ninh Legacy Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "c88fd30d-2e2f-5e8f-8680-b8cda7aca43e",
+   "slug": "legendary-landscape-painting-hanoi",
+   "name": "The Journey of a Legendary Landscape Painting",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a7b4dc40-36ef-5af7-886e-5d28692d7d7e",
+   "slug": "mang-den-ultra-trail",
+   "name": "Mang Den Ultra Trail",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "c1099ac4-5156-5637-8a8f-a1922d02fd01",
+   "slug": "uyen-linh-da-lat",
+   "name": "Uyen Linh at May Lang Thang",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "1eaea905-8cbd-559d-8aef-ea12d616acd9",
+   "slug": "jack-odyssey-concert",
+   "name": "Jack: The Jack Odyssey",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6bf8c778-4ff4-5260-8bed-d522b7c40ced",
+   "slug": "thang-nam-ruc-ro-hanoi",
+   "name": "Thang Nam Ruc Ro",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "7fde4d0e-6483-502a-8798-8b3eeeb1f481",
+   "slug": "miss-cosmo-final",
+   "name": "Miss Cosmo Grand Finale",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "c493b120-03e7-5455-8b36-ec1850d58765",
+   "slug": "song-concert-hanoi",
+   "name": "SONG Concert",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "dba00685-2140-5047-88a4-bb49a89ce94e",
+   "slug": "cam-ha-kumquat-festival",
+   "name": "Cam Ha Kumquat Tree Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "f8e943f2-9001-5826-8523-e1de7d26277f",
+   "slug": "vietnam-trail-marathon",
+   "name": "Vietnam Trail Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2db2fa24-53d5-55c6-87dd-d96ba536244d",
+   "slug": "hcmc-marathon",
+   "name": "HCMC Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2e2c6342-dbdf-538d-83a6-ff9d3cf9fd97",
+   "slug": "nhung-thanh-pho-mo-mang-hanoi",
+   "name": "Nhung Thanh Pho Mo Mang Year End",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "69d4454b-c0e8-5fcd-82a2-d552561c4af8",
+   "slug": "lua-tuoi-20-concert",
+   "name": "Lua Tuoi 20: 30 Years Concert",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fd1ea93f-1029-509f-89c0-659699148e09",
+   "slug": "beethoven-concert-ho-guom-opera",
+   "name": "Beethoven 200th Anniversary Concert",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "810a66be-8318-5ef4-875b-b98cf14fe8ef",
+   "slug": "hoi-an-lantern-night-2027-01",
+   "name": "Hoi An Lantern Night, January",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "cdee0c0c-e03e-5913-86ce-fc344b6406a9",
+   "slug": "da-nang-spring-fair",
+   "name": "Da Nang Spring Fair",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "59850299-36c8-55c4-86db-eeb7916d46d6",
+   "slug": "binh-dong-wharf-flower-market",
+   "name": "On the Wharf, Under the Boats Flower Market",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "7287a7f6-3188-56ae-89c8-2dc3b90b9a96",
+   "slug": "ca-mau-spring-flower-market",
+   "name": "Ca Mau Spring Flower Market",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "8281a23d-b949-54d4-8dc4-a3c857e1ba7b",
+   "slug": "viet-tet-festival",
+   "name": "Viet Tet Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "47501f53-bf73-5df9-8f8a-8f20b2bc7d97",
+   "slug": "lang-son-peach-blossom-festival",
+   "name": "Lang Son Peach Blossom Festival: Opening Night",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "7a6b0216-0bfa-5381-8d41-8a1a5857c121",
+   "slug": "dat-thep-city-trail",
+   "name": "Dat Thep City Trail",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "05aba32a-218b-57ce-88bc-804817404bea",
+   "slug": "phu-my-hung-spring-flower-festival",
+   "name": "Phu My Hung Spring Flower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "47484b09-ea96-56cf-8394-96a634e163f0",
+   "slug": "hanoi-spring-fair",
+   "name": "Hanoi Spring Fair",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b5a5133f-72d2-54ca-8118-bc16a438c33a",
+   "slug": "lao-cai-spring-flower-fair",
+   "name": "Lao Cai Spring Flower Fair",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d0ef63d9-cc6a-5a38-80f7-e05b0bfe0b04",
+   "slug": "vnso-concert-189",
+   "name": "VNSO Subscription Concert 189: Bruch and Tchaikovsky",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "08baa617-e5d6-559d-839f-c552d240e067",
+   "slug": "binh-dien-flower-market",
+   "name": "Binh Dien Spring Flower Market",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "0bcf993c-1bc7-575c-8af1-22d6f2b4bec9",
+   "slug": "banh-tet-festival",
+   "name": "Banh Tet Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "00733e01-ca5d-54a7-8c75-549f8233dc37",
+   "slug": "hanoi-spring-flower-festival",
+   "name": "Hanoi Spring Flower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "49ef99fd-60dc-5695-831b-ccd5f2fb6aeb",
+   "slug": "kitchen-gods-day",
+   "name": "Kitchen Gods' Day (Ong Cong Ong Tao)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "7f4381d8-e477-5f06-8811-b239aae020d5",
+   "slug": "tao-dan-spring-flower-festival",
+   "name": "Ho Chi Minh City Spring Flower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2f266d4a-29d0-5f11-8b2f-8319c571ec6f",
+   "slug": "mui-ne-banh-chung-festival",
+   "name": "Mui Ne Banh Chung Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6e0c0dcf-737b-506d-813b-1202dadd9733",
+   "slug": "tet-book-street-festival",
+   "name": "Tet Book Street Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "730a3f14-e43d-54bb-872e-f88b177ebaf5",
+   "slug": "nguyen-hue-flower-street",
+   "name": "Nguyen Hue Flower Street",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "7c09dbeb-6cb8-5aac-881d-be8e55323463",
+   "slug": "can-tho-flower-street",
+   "name": "Can Tho Flower Street",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d4cabd26-82db-5987-8a0a-993e072ace37",
+   "slug": "ha-long-tet-flower-streets",
+   "name": "Ha Long Tet Flower Streets and Lights",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "58e3a55c-d973-552b-8edf-758b5c760644",
+   "slug": "tet",
+   "name": "Tet (Lunar New Year)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4d0717a8-fdcf-5f28-87ae-0f40c792984c",
+   "slug": "perfume-pagoda-festival",
+   "name": "Perfume Pagoda Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "5f464286-9be0-5765-8f33-2af7d9f9f82a",
+   "slug": "cham-xuan-yen-bai",
+   "name": "Cham Xuan Music Nights",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "99c6add9-1d15-5c6b-8b6e-fb5c716af253",
+   "slug": "quoc-thien-da-nang",
+   "name": "Quoc Thien at Veranda Da Nang",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "456d4915-5627-53aa-85c0-672386703159",
+   "slug": "tay-son-dong-da-festival",
+   "name": "Tay Son - Dong Da Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "46bbe823-f49b-59d7-81c8-ede22f5aa9c9",
+   "slug": "tien-cong-festival",
+   "name": "Tien Cong Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "66362351-95ac-5a44-82a6-411e10593e7f",
+   "slug": "vung-tau-spring-food-festival",
+   "name": "Vung Tau Spring Food Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b48b3b86-ccf9-56a4-8a25-ef569acab121",
+   "slug": "doi-son-ploughing-festival",
+   "name": "Doi Son Ploughing Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d9dd9b76-539b-5e9a-8a53-fdeace6dbafd",
+   "slug": "dong-da-festival",
+   "name": "Dong Da Mound Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "5e7de9c6-9683-5941-8dd3-22829d01e9fa",
+   "slug": "huong-tich-pagoda-festival",
+   "name": "Huong Tich Pagoda Festival Opening",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "608f729f-6eeb-5f2b-82df-8532b231484a",
+   "slug": "giong-festival-soc-temple",
+   "name": "Giong Festival at Soc Temple",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b0bc56ea-c772-5134-8aec-4dd76a0a3526",
+   "slug": "muong-bi-khai-ha",
+   "name": "Muong Bi Khai Ha Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "ba9b1fa9-dbc6-51d8-8469-b21ef8057510",
+   "slug": "co-loa-festival",
+   "name": "Co Loa Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "27b57b1b-4053-5088-8819-7ecaabbfe944",
+   "slug": "gau-tao-hanh-phuc",
+   "name": "Gau Tao Hmong Festival, Hanh Phuc",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6739fd3d-f652-569a-8102-dd0663419ee3",
+   "slug": "loi-yeu-de-danh-concert",
+   "name": "Loi Yeu De Danh Mini Concert",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6c2ba034-6dbc-5577-8235-174e5c872620",
+   "slug": "long-tong-chiem-hoa",
+   "name": "Long Tong Festival, Chiem Hoa",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a5adbeec-e694-5245-8878-c7f0fde1b4f4",
+   "slug": "valentines-concert-da-lat",
+   "name": "Valentine's Day Concert Da Lat",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "f04e74bc-7a81-50fc-8c65-af8a01c43ec7",
+   "slug": "valentine-in-love-hai-phong",
+   "name": "Valentine in Love Hai Phong",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d532764e-4b9f-514d-8bb5-fc529e310181",
+   "slug": "yen-tu-spring-festival",
+   "name": "Yen Tu Spring Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3a53544d-f969-502d-8f2e-d288f0779afa",
+   "slug": "tran-temple-seal-opening",
+   "name": "Tran Temple Seal Opening Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "09fde62d-9741-5022-84bd-bc2006f1e4db",
+   "slug": "lim-festival",
+   "name": "Lim Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "1d0e402a-9605-5f3a-8f85-63843be6244f",
+   "slug": "cho-lon-lantern-festival",
+   "name": "Cho Lon Lantern Festival (Nguyen Tieu)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "852d3d5e-4e23-57fa-8a2e-7f919c7545a9",
+   "slug": "hoi-an-lantern-night-2027-02",
+   "name": "Hoi An Lantern Night, February",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b0cb1990-0b61-58c3-8d96-27cd1194d4dd",
+   "slug": "thien-hau-procession-thu-dau-mot",
+   "name": "Thien Hau Temple Procession, Thu Dau Mot",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a2014472-a317-5dfd-8b25-ddcd08cc48b3",
+   "slug": "bac-son-marathon",
+   "name": "Bac Son Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fdd3b7e1-a438-51d7-83c3-2163e862fa51",
+   "slug": "viatt-textile-fair",
+   "name": "VIATT",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "0eb987ff-ce60-5f5b-86d6-36d3d8714571",
+   "slug": "vifa-expo",
+   "name": "VIFA Expo",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b9613f14-a872-5da5-8cc7-65e56e86adb4",
+   "slug": "japan-vietnam-festival",
+   "name": "Japan Vietnam Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "ca74d7e8-0191-576b-8c97-806c317fda41",
+   "slug": "ky-cung-ta-phu-festival",
+   "name": "Ky Cung - Ta Phu Temple Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "dedcf779-37a9-5747-8c22-94b4a281a0ea",
+   "slug": "dinh-harvest-spring",
+   "name": "Dinh Harvest Spring",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a8749b9b-9026-56d5-8d51-1b79114ad5e3",
+   "slug": "biwase-tour-of-vietnam",
+   "name": "BIWASE Tour of Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bdc455b3-5273-5e15-8390-95f00c08529f",
+   "slug": "hawaexpo",
+   "name": "HawaExpo",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "0a4430e9-9a28-532d-8c24-bae009c4dc93",
+   "slug": "mang-den-lala-trail",
+   "name": "Mang Den LaLa Trail",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3c9209ed-ccfd-5941-80a9-2c98cda34054",
+   "slug": "ao-dai-festival",
+   "name": "Ho Chi Minh City Ao Dai Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "42016ccc-fa90-5239-8de1-53de77f1763e",
+   "slug": "world-ballet-superstars-hanoi",
+   "name": "World Ballet Superstars Vietnam Gala",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "52a3e57d-f000-5bfa-824b-446b41d3afb0",
+   "slug": "lacquer-on-form-hanoi",
+   "name": "Lacquer on Form: Hanoi",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2e9dfc28-da70-5efa-8c84-fa260306fc45",
+   "slug": "buon-ma-thuot-coffee-festival",
+   "name": "Buon Ma Thuot Coffee Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "407cdc83-17e2-51e6-8dd7-b6ebb1c62d62",
+   "slug": "long-house-show",
+   "name": "Long House Show",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "69c003b1-4bbb-597a-8316-93c5ebeeb48f",
+   "slug": "dien-bien-ban-flower-festival",
+   "name": "Dien Bien Ban Flower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "f36cf9a6-8aa5-55be-8183-749235549878",
+   "slug": "ky-uc-ha-noi-2",
+   "name": "Hanoi Memories 2 Concert",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "616e0469-123a-50b3-824f-7fa7a54927cc",
+   "slug": "nguoi-tinh-duyen-concert",
+   "name": "Nguoi Tinh 10: Duyen",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "da788b90-3204-51ff-8a32-e7fa06844e3c",
+   "slug": "den-hung-marathon",
+   "name": "Den Hung Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3e25a1e9-dceb-5268-8ea3-60c8445de5c1",
+   "slug": "ultra-asia-race",
+   "name": "Ultra ASIA Race",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "5bbc3f65-18e7-52b8-8606-e97ee43ba0ec",
+   "slug": "central-highlands-food-week",
+   "name": "Central Highlands Food Week",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "7974e7ad-842a-5422-88c3-8cff53fe268d",
+   "slug": "robusta-rockfest",
+   "name": "Robusta Rockfest",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b81a5962-f313-50ce-878b-67b1bdbc0316",
+   "slug": "biwase-cup",
+   "name": "BIWASE Cup",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "77e303c4-ba77-50d8-8023-8388dd4a4f8c",
+   "slug": "propak-vietnam",
+   "name": "ProPak Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b139d731-158e-5982-88c2-571b014e697a",
+   "slug": "lak-lake-jar-wine-festival",
+   "name": "Lak Lake Jar Wine Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "cc9d2519-5dc4-51cd-8b26-b0e596cdd77a",
+   "slug": "ultra-trail-ha-giang",
+   "name": "Ultra Trail Ha Giang",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a533d26c-2cfe-5a19-8600-ff712e44cf2f",
+   "slug": "vietnam-international-challenge-badminton",
+   "name": "Vietnam International Challenge",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "5b17d2c5-3956-50f5-87e0-fa7eab6e31fd",
+   "slug": "hortex-vietnam",
+   "name": "HortEx Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "93721c62-e39e-5f33-8429-226fb4119ddf",
+   "slug": "agritechnica-asia",
+   "name": "Agritechnica Asia",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "9b5e482f-f5dc-5505-83ea-491cbc1633b9",
+   "slug": "thu-bon-festival",
+   "name": "Lady Thu Bon Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3f3c2a8b-7f4c-5930-81f2-4685a801b1c1",
+   "slug": "da-nang-international-marathon",
+   "name": "Da Nang International Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "c6b2011a-efed-56b9-88a6-e5c3746b745a",
+   "slug": "dalat-ultra-trail",
+   "name": "Dalat Ultra Trail",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "56fc746b-2b8e-55dc-851c-de65198aa21a",
+   "slug": "buon-don-elephant-festival",
+   "name": "Buon Don Elephant Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6f955c83-3416-54f4-8e90-3d4d33fbe81e",
+   "slug": "cam-nam-corn-festival",
+   "name": "Cam Nam Sweet Corn Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "723122be-f46e-5c5d-84f8-3dec264ab7cf",
+   "slug": "ironman-70-3-ha-long-bay",
+   "name": "Ironman 70.3 Ha Long Bay",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bc545aca-915b-5f2c-8508-1b800fef3459",
+   "slug": "ha-anh-tuan-nuoc-non-hanoi",
+   "name": "Ha Anh Tuan: Nuoc Non Live Concert",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4cd7a7b4-0559-53a9-8dec-e2e39ee277c3",
+   "slug": "vietnam-festrival",
+   "name": "Vietnam FesTRIval",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "63748fcf-3fae-5fff-87d4-2bd8f298a798",
+   "slug": "tien-phong-marathon",
+   "name": "Tien Phong Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "9c27d938-dcb8-5470-87c5-01d6a2ea7c3a",
+   "slug": "hoi-an-lantern-night-2027-03",
+   "name": "Hoi An Lantern Night, March",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "228e4df0-d3b2-5705-8a8c-af4bf333699c",
+   "slug": "vietbuild-hanoi-march",
+   "name": "Vietbuild Hanoi (March)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b78ee9ff-176e-5993-8689-b7882c26c7ad",
+   "slug": "quan-the-am-festival",
+   "name": "Quan The Am Festival, Marble Mountains",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b7acfef1-f391-5695-89cf-b2366d1b115d",
+   "slug": "food-hospitality-vietnam",
+   "name": "Food & Hospitality Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fca04abc-d74b-57bc-8625-45b6b5a53e1c",
+   "slug": "tuy-hoa-free-coffee-week",
+   "name": "Free Coffee Week in Tuy Hoa",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "9deca346-79d4-5a1b-888f-ad507d8f4959",
+   "slug": "phu-quang-night-hanoi",
+   "name": "Phu Quang Night: Dieu Gian Di",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bd204a72-6779-5abb-8ea1-b1f90237e23d",
+   "slug": "buon-ma-thuot-light-fest",
+   "name": "Buon Ma Thuot Light Fest",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3c238ebb-8c7f-5f8d-8235-3a0e51ef56da",
+   "slug": "analytica-vietnam",
+   "name": "analytica Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d591f000-88e3-53fe-8108-79bd9856cfb4",
+   "slug": "ppa-ho-chi-minh-city-open",
+   "name": "PPA Tour Asia Ho Chi Minh City Open",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b1a761e5-50af-5769-88a9-6348625e72f7",
+   "slug": "coffee-festival-closing-concert",
+   "name": "Coffee Festival Closing Concert",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "ca8fbae8-7e5b-5de8-8f7a-2723a659fcbb",
+   "slug": "hcmc-music-half-marathon",
+   "name": "Ho Chi Minh City Music Half Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "7534fa76-fef0-5c2a-851e-b23dfa6d5116",
+   "slug": "aqua-warriors-halong-bay",
+   "name": "Aqua Warriors Halong Bay",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "9448eb10-f024-541f-831c-f6ca1719cf6f",
+   "slug": "htv-cup-cycling",
+   "name": "Ho Chi Minh City Television Cup Cycling Race",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fe427297-901b-55c8-8410-2fe583a5d0ff",
+   "slug": "ha-tinh-marathon",
+   "name": "Ha Tinh Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "9228c886-326c-500d-81c5-22f814d72b8a",
+   "slug": "saigontex",
+   "name": "SaigonTex",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "93f9398a-2c57-5bfc-8814-5ad1b8a8e0e5",
+   "slug": "hung-temple-festival",
+   "name": "Hung Temple Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2f289564-a67b-5552-8689-0a5ebef685f6",
+   "slug": "hon-chen-temple-festival",
+   "name": "Hon Chen (Hue Nam) Temple Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "98e6d3d2-d1ae-5e46-860b-907115c8c673",
+   "slug": "vitm-hanoi-travel-fair",
+   "name": "VITM Hanoi Travel Fair",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a4f86658-36f8-5ae5-8fa8-976bd7ccf532",
+   "slug": "phu-day-festival",
+   "name": "Phu Day Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "eef7790c-6a81-51fa-8263-eb8bc0106886",
+   "slug": "vietnam-sea-sportival",
+   "name": "Vietnam Sea Sportival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "1406e694-da47-5735-8bfc-b7a273540902",
+   "slug": "trung-quan-da-lat",
+   "name": "Trung Quan at May Lang Thang",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "916b91af-5347-5f0c-81bd-a809ce04bef1",
+   "slug": "hcmc-film-festival",
+   "name": "Ho Chi Minh City International Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "0586044c-24cb-59d0-8ee0-0a40e18beb5a",
+   "slug": "run-to-live",
+   "name": "Run To Live",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4e0d2cfe-7d21-5f05-8064-ff04171b98f4",
+   "slug": "tay-ho-half-marathon",
+   "name": "Tay Ho Half Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "38746bd1-bfb9-5c75-83c1-81c4e6d1da26",
+   "slug": "khmer-new-year",
+   "name": "Khmer New Year (Chol Chnam Thmay)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "ad84f529-a5f0-5c48-8a48-a9c41ead92f1",
+   "slug": "hcmc-foodex",
+   "name": "HCMC Foodex",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "5e1364fd-e421-594e-8298-c26bca16e540",
+   "slug": "southern-folk-cake-festival",
+   "name": "Southern Folk Cake Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "5b70d12c-5b6d-5e79-8c40-320c0e3b1698",
+   "slug": "interpetfest-hanoi",
+   "name": "InterPetFest Hanoi",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "81884a1f-6127-569f-8306-420573baa68c",
+   "slug": "hung-kings-day",
+   "name": "Hung Kings' Commemoration Day",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "f416363f-b078-5be7-8408-85a6aa60a44a",
+   "slug": "huong-tra-sua-flower-festival",
+   "name": "Huong Tra Sua Flower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "db397a54-03c2-5949-8d2e-224904f0968c",
+   "slug": "explorer-trail-nui-dinh",
+   "name": "The Explorer Trail",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fd8a441a-e466-5850-886c-97a898081b39",
+   "slug": "lifestyle-vietnam",
+   "name": "Lifestyle Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fdc26fda-b141-5490-851e-c1e2fd83de91",
+   "slug": "dak-lak-gong-festival",
+   "name": "Dak Lak Gong Culture Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "64cfce75-3431-51ab-8021-0adc3882380e",
+   "slug": "hoi-an-lantern-night-2027-04",
+   "name": "Hoi An Lantern Night, April",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "cc044fe7-905b-55d6-8827-cdfbc13c62e3",
+   "slug": "hoang-sa-soldiers-ceremony",
+   "name": "Hoang Sa Soldiers' Ceremony, Ly Son",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "feb09c18-dcfd-5b98-8bb4-1f71055540f7",
+   "slug": "brah-yang-trail-summit",
+   "name": "Brah Yang Trail Summit",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "235fafba-de16-51d1-860c-4fd3eb25657b",
+   "slug": "fansipan-rose-festival",
+   "name": "Fansipan Rose Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "af3640bb-6025-52bb-8120-53111643f2a9",
+   "slug": "improv-festival-hanoi",
+   "name": "Vietnam Improv Festival: Coming Home",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "e6ec3f19-9373-5678-8e8d-920ef6921244",
+   "slug": "da-nang-ao-dai-festival",
+   "name": "Da Nang Ao Dai Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "16608d6e-9e08-58c2-86d6-829f9b19167e",
+   "slug": "ponagar-tower-festival",
+   "name": "Po Nagar Tower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "cc906de2-cdbd-543d-8dab-5a5f7d1c185d",
+   "slug": "hue-royal-palace-night",
+   "name": "Hue Royal Palace by Night",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "980bf5f4-9c6a-5d1e-8fc6-090f23dc5960",
+   "slug": "reunification-and-labour-day",
+   "name": "Reunification Day and Labour Day",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a44c061a-8ec8-5e29-8694-b2a537e8e5e4",
+   "slug": "orchid-festival",
+   "name": "Ho Chi Minh City Orchid Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "be035fad-d220-5e1e-8e16-2329a5a71a9c",
+   "slug": "carnaval-ha-long",
+   "name": "Carnaval Ha Long",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2d18f81d-5e68-5ed2-8c60-0b11677e65fb",
+   "slug": "khau-vai-love-market",
+   "name": "Khau Vai Love Market",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6b50d57c-75ea-5482-8074-57c8d0d6ab87",
+   "slug": "cafe-show-ho-chi-minh-city",
+   "name": "Cafe Show Vietnam – Ho Chi Minh City",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "be32d929-176a-55b3-8cd4-57f3ca6359bb",
+   "slug": "hai-phong-red-flamboyant-festival",
+   "name": "Hai Phong Red Flamboyant Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "26bc69d3-a829-56ec-8cc4-bb02345431d7",
+   "slug": "giong-festival-phu-dong",
+   "name": "Giong Festival at Phu Dong Temple",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "848d7915-2fee-52f6-8833-2c1a54687619",
+   "slug": "hardware-fair-vietnam",
+   "name": "Hardware Fair Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "eacd3c65-bd08-5764-83f1-1f1c69718b67",
+   "slug": "vietbuild-da-nang",
+   "name": "Vietbuild Da Nang",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "561df2dd-37e2-5548-8466-88c61f0310bf",
+   "slug": "national-pickleball-championships",
+   "name": "National Pickleball Championships",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "f53cdd43-1524-50d5-8bcf-d509cf26b21b",
+   "slug": "vietnam-expo-hanoi",
+   "name": "Vietnam Expo Hanoi",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "68af7231-8512-5c6e-89dd-ab5d3268ed47",
+   "slug": "asian-u17-u23-wrestling",
+   "name": "Asian U17 and U23 Wrestling Championships",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fc55180f-3cb8-52f6-8be4-5b4e557cca69",
+   "slug": "peter-hook-and-the-light",
+   "name": "Peter Hook & The Light",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3e6bdcc0-9344-5fc6-8de4-fc88f6a84311",
+   "slug": "hai-phong-legacy-marathon",
+   "name": "Hai Phong Legacy Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "7dedcbe7-2544-5d9b-8561-3bdded6a7fa2",
+   "slug": "three-cushion-world-cup",
+   "name": "Three-Cushion Billiards World Cup",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bad400a7-fdc0-504f-839d-ac2706e17c3f",
+   "slug": "hoi-an-lantern-night-2027-05",
+   "name": "Hoi An Lantern Night, May",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "743fe4cc-70a9-5c27-8273-73687d83c06f",
+   "slug": "vesak",
+   "name": "Vesak (Buddha's Birthday)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "77c840c6-a6f5-5e87-81da-a599828d2b9d",
+   "slug": "tam-coc-golden-rice",
+   "name": "Ninh Binh Tourism Week: Tam Coc Golden Rice",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "76d1243e-98e3-5255-8894-7e0dae70d4f6",
+   "slug": "ba-chua-xu-festival",
+   "name": "Ba Chua Xu Festival, Sam Mountain",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2f48e646-783c-5cd1-8103-6a1c8782e831",
+   "slug": "hoi-an-japan-cultural-exchange",
+   "name": "Hoi An - Japan Cultural Exchange",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "45edff89-0045-5aa9-8bec-51c005721c2d",
+   "slug": "da-nang-fireworks-festival",
+   "name": "Da Nang International Fireworks Festival (DIFF)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a88c8065-87af-5d28-89c2-e5e53b80be69",
+   "slug": "southern-fruit-festival",
+   "name": "Southern Fruit Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "f3322641-52d1-509a-8971-988429d5de95",
+   "slug": "vietbaby-fair-ho-chi-minh-city",
+   "name": "Vietbaby Fair – Ho Chi Minh City",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bf5ef116-1ea1-548f-8bbd-e45728f083c2",
+   "slug": "hue-international-festival-week",
+   "name": "Hue International Festival Week",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "eebb2aa5-cc20-5929-84e7-2e7c39d78a76",
+   "slug": "ba-den-mountain-lady-festival",
+   "name": "Lady of Ba Den Mountain Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "227994a5-a504-5c6d-8b5c-80e9b47eaf55",
+   "slug": "doan-ngo",
+   "name": "Doan Ngo Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "873fc764-a7be-52af-868b-3eac8a963a9d",
+   "slug": "asian-canoeing-cup",
+   "name": "Asian Canoeing Cup",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "707334da-f49a-57e9-849a-ffddb36af8aa",
+   "slug": "hue-international-light-festival",
+   "name": "Hue International Light Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3d34fd57-bae7-5a63-8db7-c0b55e232bfd",
+   "slug": "vietnam-open-badminton",
+   "name": "Vietnam Open Badminton",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "5ebbbe77-a34f-56e6-89eb-f47ef251898a",
+   "slug": "vietbuild-hcmc-june",
+   "name": "Vietbuild Ho Chi Minh City (June)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "1576509e-b82f-5878-89f6-0e8eaec78127",
+   "slug": "hoi-an-lantern-night-2027-06",
+   "name": "Hoi An Lantern Night, June",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "267dff94-a85d-5624-8f45-fe32d42325e9",
+   "slug": "hanoi-lotus-festival",
+   "name": "Hanoi Lotus Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "50662cd9-907f-5f1e-85b6-2cbd4a32658d",
+   "slug": "hcmc-circus-festival",
+   "name": "Ho Chi Minh City International Circus Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "ccfa235a-9a01-5e6e-8ad8-e092fd260c00",
+   "slug": "da-nang-asian-film-festival",
+   "name": "Da Nang Asian Film Festival (DANAFF)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "0ce46d22-e5b4-5585-8f91-2758a7ee85b3",
+   "slug": "vietnam-ictcomm",
+   "name": "Vietnam ICTCOMM",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6a5cb678-7dad-554e-8a1b-34e7f027e82b",
+   "slug": "telefilm-vietnam",
+   "name": "Telefilm Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "04738b3c-6f7b-5dc0-803d-05415fd17f56",
+   "slug": "solar-storage-live-vietnam",
+   "name": "Solar & Storage Live Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a4a99a68-4d45-56ca-894f-c6d64cf46956",
+   "slug": "mta-vietnam",
+   "name": "MTA Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fcfabaf8-425f-57a2-8d25-02f4ad186aef",
+   "slug": "asian-dancesport-championships",
+   "name": "Asian DanceSport Championships",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "e157c4ae-7d80-53fc-87d8-fb825508e575",
+   "slug": "cham-islands-red-flower-festival",
+   "name": "Cham Islands Red Parasol Flower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a480f544-590f-5f7d-8890-a86a5f10f293",
+   "slug": "da-nang-vietnam-japan-festival",
+   "name": "Vietnam - Japan Festival Da Nang",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "04f1fe82-9129-5179-8a54-4a6664bc735a",
+   "slug": "secutech-vietnam",
+   "name": "Secutech+ Vietnam",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "51dfe24b-eb0b-543a-8b17-53d256fa988c",
+   "slug": "da-nang-highland-peoples-festival",
+   "name": "Da Nang Highland Peoples Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b3d3bad9-1ee4-5804-8371-3fafb37fa5fd",
+   "slug": "hoi-an-lantern-night-2027-07",
+   "name": "Hoi An Lantern Night, July",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "1c91619d-c314-5f82-8241-b676272f7e1a",
+   "slug": "kiss-the-rain-trail",
+   "name": "Kiss The Rain Trail",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2a7d0179-b285-5a3f-8b94-5ce43b0895c5",
+   "slug": "southeast-asian-open-water-swimming",
+   "name": "Southeast Asian Open Water Swimming Championships",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4a8cad70-2d10-507f-890f-aeb2ebf179ac",
+   "slug": "war-invalids-and-martyrs-day",
+   "name": "War Invalids and Martyrs Day",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "d06d518a-0837-5036-8c16-2c43f22a3835",
+   "slug": "southeast-asian-age-group-swimming",
+   "name": "Southeast Asian Age Group Swimming Championships",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "10b2bc6f-67ca-54dc-8ccd-c2fdc7a8444b",
+   "slug": "co-co-river-festival",
+   "name": "Co Co River Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4c58b314-a7a5-5189-88c6-e3d905c8ff2d",
+   "slug": "vilog",
+   "name": "VILOG Logistics Exhibition",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "9f46b836-0d7d-5585-846f-c9ca6251af72",
+   "slug": "medi-pharm-expo",
+   "name": "Vietnam Medi-Pharm Expo",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "72100dc2-c982-5517-8f71-ef5b5e8e6cb9",
+   "slug": "da-nang-vietnam-korea-festival",
+   "name": "Vietnam - Korea Festival Da Nang",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4b0f7529-9839-59b0-8df5-fee8487a2eed",
+   "slug": "thanh-ha-pottery-festival",
+   "name": "Thanh Ha Pottery Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "560c0b2f-86f2-5e2d-8293-80f11fbd1778",
+   "slug": "vietfood-beverage",
+   "name": "Vietfood & Beverage – ProPack",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4b1e0bf3-31c0-5783-8c5a-20ba5685e5d4",
+   "slug": "hoi-an-lantern-night-2027-08",
+   "name": "Hoi An Lantern Night, August",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "8cffbe1d-614c-5d66-85bc-25fc939b587f",
+   "slug": "vu-lan",
+   "name": "Vu Lan Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "44817a74-be61-58dd-8bb7-5c706c698aaf",
+   "slug": "vietnam-sport-show",
+   "name": "Vietnam Sport Show",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6dcd8837-b700-518f-85b6-ae6d4090bf9e",
+   "slug": "vietnam-cycle-expo",
+   "name": "Vietnam Cycle Expo",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "8c102521-6275-592c-8fb4-9e357078975f",
+   "slug": "southeast-asian-u18-athletics",
+   "name": "Southeast Asian U18 Athletics Championships",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "ba49e6ba-24d5-5f13-82d5-a11ef44fccff",
+   "slug": "southeast-asian-rowing",
+   "name": "Southeast Asian Rowing Championships",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b08a17cb-47ea-52db-8fda-f89e5ecc470c",
+   "slug": "vietbuild-hcmc-august",
+   "name": "Vietbuild Ho Chi Minh City (August)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fa2b1d70-81df-5c1d-878c-fe4adf7f8bfa",
+   "slug": "vietfish",
+   "name": "Vietfish",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "8eb18c3c-03c9-59fb-8880-9b0ecdf06a09",
+   "slug": "hoi-an-german-culture-festival",
+   "name": "German Culture Festival in Hoi An",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a40561b7-8f6e-5c29-8c1b-2eaba3230ce8",
+   "slug": "hue-wonderverse-music-fest",
+   "name": "Hue Wonderverse Music Fest",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bd11d332-4441-5138-8105-fef7520e4a77",
+   "slug": "harvest-moon-breaking-trail",
+   "name": "Harvest Moon Breaking Trail",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "c98ac64e-64c5-5eef-8e75-3fa33135c15e",
+   "slug": "national-day",
+   "name": "National Day",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bc5b86a0-5e3d-56de-83d5-cd4251df0d17",
+   "slug": "vietnam-world-masters-golf",
+   "name": "Vietnam World Masters Golf Championship",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "0154968f-3803-5b50-8634-2687bb64a293",
+   "slug": "ite-hcmc-travel-expo",
+   "name": "ITE HCMC Travel Expo",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "8896ef38-66d7-58dd-8209-8e9c0d21eedd",
+   "slug": "do-son-buffalo-fighting",
+   "name": "Do Son Buffalo Fighting Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "7341a805-0632-5338-8899-d2758693f363",
+   "slug": "can-gio-whale-festival",
+   "name": "Nghinh Ong Whale Festival, Can Gio",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "e64b3128-b376-5806-8145-d9613a3bf2a7",
+   "slug": "hoi-an-lantern-night-2027-09",
+   "name": "Hoi An Lantern Night, September",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2f5376b8-2def-5674-8714-4530131438bb",
+   "slug": "vietbuild-hanoi-september",
+   "name": "Vietbuild Hanoi (September)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4b676157-0e65-5f00-86c9-60008ce34b92",
+   "slug": "mu-cang-chai-rice-season",
+   "name": "Mu Cang Chai Golden Rice Season",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "f1f869e0-1e74-5e4d-856a-b19fb5a0c1c9",
+   "slug": "food-hospitality-hanoi",
+   "name": "Food & Hospitality Hanoi",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fbed2dc9-a278-5186-8c80-6eae623ff18c",
+   "slug": "mid-autumn",
+   "name": "Mid-Autumn Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "1bac7405-0616-5387-8d00-358e186852a6",
+   "slug": "world-ten-ball-championship",
+   "name": "World Ten-Ball Championship",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2b6ffe2a-0a6d-586e-82bb-8f4449eeca4c",
+   "slug": "vietnam-mountain-marathon",
+   "name": "Vietnam Mountain Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "01eae45a-63bd-54f7-8727-3ba145a7580a",
+   "slug": "interpetfest-ho-chi-minh-city",
+   "name": "InterPetFest Ho Chi Minh City",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4875e998-f2b5-5338-82a5-2e697028d215",
+   "slug": "hanoi-autumn-festival",
+   "name": "Hanoi Autumn Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6393e5a2-5169-56fe-847e-c9afb8cdf230",
+   "slug": "nguyen-trung-truc-festival",
+   "name": "Nguyen Trung Truc Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "e3ac1b25-c7e0-54cc-84fd-54d900659ff7",
+   "slug": "kate-festival",
+   "name": "Kate Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "f0678eea-74e9-5a2b-8cb0-c51e68ce83ec",
+   "slug": "bay-nui-ox-racing",
+   "name": "Bay Nui Ox Racing Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3a0ac97e-92bf-5fdb-8ce3-5b44b27f2cbc",
+   "slug": "world-culture-festival-hanoi",
+   "name": "World Culture Festival in Hanoi",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "33ceacf9-0885-5e68-82fc-af26b8d5606a",
+   "slug": "cafe-show-hanoi",
+   "name": "Cafe Show Vietnam – Hanoi",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "28d9e049-63fb-5f76-8b32-a114362427eb",
+   "slug": "hoi-an-lantern-night-2027-10",
+   "name": "Hoi An Lantern Night, October",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6f45a732-8d72-556a-8b77-c8bde18710ea",
+   "slug": "mta-hanoi",
+   "name": "MTA Hanoi",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "fcdfa0ad-f788-5918-8371-5640243c9e0e",
+   "slug": "vietbaby-fair-hanoi",
+   "name": "Vietbaby Fair – Hanoi",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "9573f1b0-23fc-52c6-8ce1-5ae76ea588a0",
+   "slug": "ha-giang-buckwheat-flower-festival",
+   "name": "Ha Giang Buckwheat Flower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "89909bbc-bebd-5529-8620-8094e58aec19",
+   "slug": "chu-dang-ya-wild-sunflower-week",
+   "name": "Chu Dang Ya Wild Sunflower Week",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a57d5f18-1c80-5202-8aae-f7a4edede3cc",
+   "slug": "vietnam-golf-championship",
+   "name": "Vietnam Golf Championship",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "35d20a84-28ec-5fbe-8cbc-5d6e7b02e0ac",
+   "slug": "vietnam-foodexpo",
+   "name": "Vietnam Foodexpo",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "82dcacec-422c-5227-8f38-1f8344cb7580",
+   "slug": "ok-om-bok",
+   "name": "Ok Om Bok Moon Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "e24c03df-20b6-5e34-814b-997e062074bc",
+   "slug": "hoi-an-lantern-night-2027-11",
+   "name": "Hoi An Lantern Night, November",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "323bbbbf-eb64-582c-830a-8680368fc068",
+   "slug": "saigon-burger-festival",
+   "name": "Saigon Burger Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "6f22abef-76bc-5b16-8ad5-8a1d16c918bb",
+   "slug": "pa-then-fire-dance",
+   "name": "Pa Then Fire Dance",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "e5a535d7-8ae1-569d-847a-6abdc07deffa",
+   "slug": "national-pickleball-masters",
+   "name": "National Pickleball Masters",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "5c6f5962-c235-56a5-81bb-09082f66cf68",
+   "slug": "hanoi-heritage-marathon",
+   "name": "Hanoi Marathon Heritage Race",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "82abbee1-0f88-51a5-858b-bb909f255d57",
+   "slug": "da-lat-pink-grass-season",
+   "name": "Da Lat Pink Grass Season",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "ffacc416-4516-5cb1-8ec1-fbb38fcaf334",
+   "slug": "nam-ky-khoi-nghia-cycling",
+   "name": "Nam Ky Khoi Nghia Cycling Race",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "26374fb0-84ec-56bf-8520-24b13bfc2f9c",
+   "slug": "hoi-an-vietnam-culture-week",
+   "name": "Vietnam Culture Week in Hoi An",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "0f31e937-3113-5f55-89f0-6152b8f1c9d1",
+   "slug": "hanoi-ao-dai-festival",
+   "name": "Hanoi Ao Dai Tourism Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "280d4422-f3fb-5966-8242-03187b5df21f",
+   "slug": "film-festival-bac-ninh",
+   "name": "25th Vietnam Film Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "b51d0dbd-a4ca-5204-8841-6352066017e7",
+   "slug": "halong-bay-heritage-marathon",
+   "name": "Halong Bay Heritage Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "3b249433-7e5f-576e-86e1-3e2fd29f732a",
+   "slug": "vietnam-culture-day",
+   "name": "Vietnam Culture Day",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "a11084e4-4cab-5676-8e45-1e08ce960a8e",
+   "slug": "vietbuild-hanoi-november",
+   "name": "Vietbuild Hanoi (November)",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bfa3c97c-fd68-5021-8e67-1dccbfe36a07",
+   "slug": "hcmc-international-marathon",
+   "name": "Ho Chi Minh City International Marathon",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "efcff361-839b-540d-82d2-2fd285454b8d",
+   "slug": "hoi-an-lantern-night-2027-12",
+   "name": "Hoi An Lantern Night, December",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "e077dc42-4fd3-53c5-820c-19390d30bd67",
+   "slug": "asian-short-course-swimming",
+   "name": "Asian Short Course Swimming Championships",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "4074347b-f1dd-5bea-8315-767be287964f",
+   "slug": "sa-dec-flower-festival",
+   "name": "Sa Dec Flower Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "95b4c0ed-1358-5e23-8c8a-e160d72d4a63",
+   "slug": "dinh-harvest-final",
+   "name": "Dinh Harvest Final",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "9efb2f3b-4edc-5c5e-8587-700f57555ff1",
+   "slug": "hozo-music-festival",
+   "name": "HOZO International Music Festival",
+   "type": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "171b5733-7454-5df7-89d6-103a329b75ab",
+   "slug": "hue-countdown",
+   "name": "Hue New Year Countdown 2028",
+   "type": "added"
   }
  ]
 }

@@ -1,0 +1,689 @@
+[
+ {
+  "name": "Dragon Bridge Fire and Water Show",
+  "local": "Cầu Rồng phun lửa, phun nước",
+  "city": "Da Nang",
+  "lat": 16.061,
+  "lng": 108.227,
+  "days": [
+   5,
+   6,
+   7
+  ],
+  "time": "21:00",
+  "topic": "lights",
+  "note": "Free. The bridge breathes fire, then water, so stand back. Extra shows on holidays; the city plans to add Tuesday and Wednesday, so check first.",
+  "source": "https://intour.com.vn/cam-nang-du-lich/cau-rong-da-nang.html"
+ },
+ {
+  "name": "Bai Choi Singing by the Dragon Bridge",
+  "local": "Hô hát bài chòi",
+  "city": "Da Nang",
+  "lat": 16.061,
+  "lng": 108.229,
+  "days": [
+   6,
+   7
+  ],
+  "time": null,
+  "topic": "music",
+  "note": "Folk singing game on the east bank, south of the bridge. Weekends from January to October 2027; the city has not published the hours.",
+  "source": "https://baodanang.vn/to-chuc-nhieu-hoat-dong-van-hoa-le-hoi-hai-ben-bo-song-han-nam-2027-3362605.html"
+ },
+ {
+  "name": "Son Tra Night Market",
+  "local": "Chợ đêm Sơn Trà",
+  "city": "Da Nang",
+  "lat": 16.061,
+  "lng": 108.23,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "18:00-23:00",
+  "topic": "food",
+  "note": "Food stalls near the east end of the Dragon Bridge. Very busy around the 21:00 weekend show.",
+  "source": "https://danangbest.com/cho-dem-son-tra-hanh-trinh-mua-sam-va-trai-nghiem-am-thuc-doc-dao.html"
+ },
+ {
+  "name": "Hoi An Night Market",
+  "local": "Chợ đêm Hội An",
+  "city": "Hoi An",
+  "lat": 15.883,
+  "lng": 108.333,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "17:00-23:00",
+  "topic": "food",
+  "note": "Lanterns and souvenirs on Nguyen Hoang street, food on Cong Nu Ngoc Hoa. Heavy rain in October and November can close stalls.",
+  "source": "https://danangbest.com/cho-dem-hoi-an-khong-gian-am-thuc-dac-sac-tai-pho-co.html"
+ },
+ {
+  "name": "Hoi An Memories Show",
+  "local": "Ký Ức Hội An",
+  "city": "Hoi An",
+  "lat": 15.883,
+  "lng": 108.333,
+  "days": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "20:00-21:00",
+  "topic": "arts",
+  "note": "Large outdoor show about the old port. Ticketed, closed on Tuesdays; hours may change at Tet.",
+  "source": "https://vsidetravel.com/hoi-an-memories-show.html"
+ },
+ {
+  "name": "Hue Imperial City Night Street",
+  "local": "Phố đêm Hoàng thành Huế",
+  "city": "Hue",
+  "lat": 16.47,
+  "lng": 107.578,
+  "days": [
+   5,
+   6
+  ],
+  "time": "19:00-23:00",
+  "topic": "arts",
+  "note": "Streets beside the Imperial City walls close to traffic for food, crafts and performances.",
+  "source": "https://visithue.vn/pho-dem-hoang-thanh-hue/?pid=MjI1MTN8Y3NkbGRs0"
+ },
+ {
+  "name": "Hai Ba Trung Walking Street",
+  "local": "Phố đi bộ Hai Bà Trưng",
+  "city": "Hue",
+  "lat": 16.464,
+  "lng": 107.587,
+  "days": [
+   5,
+   6,
+   7
+  ],
+  "time": "18:00-24:00",
+  "topic": "arts",
+  "note": "Shops, stalls and street performers on an 850 m street south of the river. Hours can change with events or weather.",
+  "source": "https://travel.com.vn/tin-tuc-du-lich/pho-di-bo-hue-v18711.aspx"
+ },
+ {
+  "name": "Hoa Binh Walking Street",
+  "local": "Phố đi bộ khu Hòa Bình",
+  "city": "Da Lat",
+  "lat": 11.94,
+  "lng": 108.438,
+  "days": [
+   6,
+   7
+  ],
+  "time": null,
+  "topic": "arts",
+  "note": "The centre by the market closes to cars on weekend evenings, next to the night market. Evenings are cold, so bring a jacket.",
+  "source": "https://suntravel247.com/cho-dem-da-lat-khu-hoa-binh/"
+ },
+ {
+  "name": "Le Duc Tho Walking Street",
+  "local": "Phố đi bộ Lê Đức Thọ",
+  "city": "Quy Nhon",
+  "lat": 13.767,
+  "lng": 109.233,
+  "days": [
+   5,
+   6
+  ],
+  "time": "20:00-22:00",
+  "topic": "arts",
+  "note": "Two open-air stages with bai choi, Cham dance and modern music. The source is undated, so check locally.",
+  "source": "https://baoquangninh.vn/4-khu-pho-hut-khach-ve-dem-o-quy-nhon-2487780.html"
+ },
+ {
+  "name": "Bac Ha Sunday Market",
+  "local": "Chợ phiên Bắc Hà",
+  "city": "Bac Ha",
+  "lat": 22.536,
+  "lng": 104.292,
+  "days": [
+   7
+  ],
+  "time": null,
+  "topic": "tradition",
+  "note": "Large highland market for textiles, farm goods and thang co stew. Busiest from about 07:00 to 09:00 and thins out after noon.",
+  "source": "https://vietmaptravel.vn/cho-phien-bac-ha.html"
+ },
+ {
+  "name": "Can Cau Saturday Market",
+  "local": "Chợ phiên Cán Cấu",
+  "city": "Si Ma Cai",
+  "lat": 22.617,
+  "lng": 104.301,
+  "days": [
+   6
+  ],
+  "time": "06:30-10:00",
+  "topic": "tradition",
+  "note": "Hillside market with a buffalo trading area, on the road north of Bac Ha.",
+  "source": "https://vietmaptravel.vn/cho-phien-can-cau.html"
+ },
+ {
+  "name": "Coc Ly Tuesday Market",
+  "local": "Chợ phiên Cốc Ly",
+  "city": "Bac Ha",
+  "lat": 22.501,
+  "lng": 104.198,
+  "days": [
+   2
+  ],
+  "time": null,
+  "topic": "tradition",
+  "note": "Flower Hmong market by the Chay River with livestock and cloth. Best around 08:00 to 09:00; it thins out after noon.",
+  "source": "https://vietmaptravel.vn/cho-phien-coc-ly.html"
+ },
+ {
+  "name": "Sin Cheng Wednesday Market",
+  "local": "Chợ phiên Sín Chéng",
+  "city": "Si Ma Cai",
+  "lat": 22.661,
+  "lng": 104.228,
+  "days": [
+   3
+  ],
+  "time": null,
+  "topic": "tradition",
+  "note": "Morning market near the Chinese border where local families sell what they grow and sew.",
+  "source": "https://danviet.vn/lao-cai-co-nhung-cho-phien-nao-noi-tieng-hap-dan-du-khach-trong-nuoc-va-quoc-te-d1436551.html"
+ },
+ {
+  "name": "Y Ty Saturday Market",
+  "local": "Chợ phiên Y Tý",
+  "city": "Y Ty",
+  "lat": 22.661,
+  "lng": 103.619,
+  "days": [
+   6
+  ],
+  "time": null,
+  "topic": "tradition",
+  "note": "Ha Nhi, Hmong and Dao people trade at Ngai Tro village in a cloud-hunting area.",
+  "source": "https://baolaocai.vn/du-lich-lao-cai-dip-tet-duong-lich-2027-co-the-di-nhung-cho-phien-nao-post918640.html"
+ },
+ {
+  "name": "Muong Hum Sunday Market",
+  "local": "Chợ phiên Mường Hum",
+  "city": "Muong Hum",
+  "lat": 22.47,
+  "lng": 103.651,
+  "days": [
+   7
+  ],
+  "time": null,
+  "topic": "tradition",
+  "note": "Small valley market by a stream, about 44 km from Sa Pa, used mostly by local people.",
+  "source": "https://vietmaptravel.vn/cho-phien-muong-hum.html"
+ },
+ {
+  "name": "Dong Van Sunday Market",
+  "local": "Chợ phiên Đồng Văn",
+  "city": "Dong Van",
+  "lat": 23.28,
+  "lng": 105.361,
+  "days": [
+   7
+  ],
+  "time": null,
+  "topic": "tradition",
+  "note": "Morning market in Dong Van old quarter. Arrive between 06:00 and 08:00.",
+  "source": "https://vietmaptravel.vn/cho-phien-dong-van.html"
+ },
+ {
+  "name": "Meo Vac Sunday Market",
+  "local": "Chợ phiên Mèo Vạc",
+  "city": "Meo Vac",
+  "lat": 23.164,
+  "lng": 105.409,
+  "days": [
+   7
+  ],
+  "time": null,
+  "topic": "tradition",
+  "note": "One of the largest markets in former Ha Giang. Stay overnight in town to be there early.",
+  "source": "https://vietmaptravel.vn/cho-phien-meo-vac.html"
+ },
+ {
+  "name": "San Thang Market",
+  "local": "Chợ phiên San Thàng",
+  "city": "Lai Chau",
+  "lat": 22.394,
+  "lng": 103.501,
+  "days": [
+   4,
+   7
+  ],
+  "time": null,
+  "topic": "tradition",
+  "note": "Morning market about 5 km from Lai Chau centre. Thursday is calmer and Sunday is the big day.",
+  "source": "https://vietmaptravel.vn/cho-phien-san-thang.html"
+ },
+ {
+  "name": "Lung Phinh Friday Market",
+  "local": "Chợ phiên Lùng Phình",
+  "city": "Bac Ha",
+  "lat": 22.621,
+  "lng": 104.338,
+  "days": [
+   5
+  ],
+  "time": null,
+  "topic": "tradition",
+  "note": "Morning market about 10 km from Bac Ha with livestock and textiles. Some English guides still say Sunday.",
+  "source": "https://baolaocai.vn/du-lich-lao-cai-dip-tet-duong-lich-2027-co-the-di-nhung-cho-phien-nao-post918640.html"
+ },
+ {
+  "name": "Hoan Kiem Lake walking street",
+  "local": "Phố đi bộ hồ Hoàn Kiếm",
+  "city": "Hanoi",
+  "lat": 21.029,
+  "lng": 105.852,
+  "days": [
+   5,
+   6,
+   7
+  ],
+  "time": null,
+  "topic": "arts",
+  "note": "Streets around the lake close to traffic from Friday 19:00 to Sunday 24:00, with street music and games. It pauses on some weekends.",
+  "source": "https://vietmaptravel.vn/pho-di-bo-ho-guom.html"
+ },
+ {
+  "name": "Old Quarter night market",
+  "local": "Chợ đêm phố cổ Hà Nội",
+  "city": "Hanoi",
+  "lat": 21.035,
+  "lng": 105.85,
+  "days": [
+   5,
+   6,
+   7
+  ],
+  "time": "19:00-23:00",
+  "topic": "food",
+  "note": "Stalls with snacks, clothes and souvenirs along Hang Dao street to Dong Xuan market.",
+  "source": "https://myhanoi.vn/vi/chodemhangdao"
+ },
+ {
+  "name": "Tran Nhan Tong walking street",
+  "local": "Phố đi bộ Trần Nhân Tông",
+  "city": "Hanoi",
+  "lat": 21.018,
+  "lng": 105.845,
+  "days": [
+   6,
+   7
+  ],
+  "time": null,
+  "topic": "arts",
+  "note": "Car-free area around Thien Quang Lake from Saturday 07:30 (08:00 in winter) to Sunday 24:00.",
+  "source": "https://www.vietnamplus.vn/pho-di-bo-pho-tran-nhan-tong-va-phu-can-chinh-thuc-di-vao-hoat-dong-post838791.vnp"
+ },
+ {
+  "name": "Thang Long Water Puppet Theatre",
+  "local": "Nhà hát Múa rối Thăng Long",
+  "city": "Hanoi",
+  "lat": 21.032,
+  "lng": 105.853,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "16:10-20:00",
+  "topic": "arts",
+  "note": "Several 50-minute water puppet shows a day at 57B Dinh Tien Hoang. Extra shows are added at busy times.",
+  "source": "https://hanoigo.hanoi.gov.vn/event/nha-hat-mua-roi-thang-long-1-phuong-hoan-kiem"
+ },
+ {
+  "name": "Ha Long night market",
+  "local": "Chợ đêm Hạ Long",
+  "city": "Ha Long",
+  "lat": 20.95,
+  "lng": 107.04,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "17:00-23:30",
+  "topic": "food",
+  "note": "Souvenirs and seafood snacks in Bai Chay. It is busiest from 19:00 to 22:30.",
+  "source": "https://lalago.vn/cho-dem-ha-long/"
+ },
+ {
+  "name": "Ninh Binh walking street",
+  "local": "Phố đi bộ Ninh Bình",
+  "city": "Ninh Binh",
+  "lat": 20.25,
+  "lng": 105.975,
+  "days": [
+   6,
+   7
+  ],
+  "time": "18:30-23:00",
+  "topic": "arts",
+  "note": "Weekend evenings with street food and small performances. Another site says it opens daily, so check locally.",
+  "source": "https://bamozo.vn/pho-di-bo-ninh-binh"
+ },
+ {
+  "name": "Nguyen Hue Walking Street",
+  "local": "Phố đi bộ Nguyễn Huệ",
+  "city": "Ho Chi Minh City",
+  "lat": 10.775,
+  "lng": 106.7,
+  "days": [
+   6,
+   7
+  ],
+  "time": "18:00-22:00",
+  "topic": "music",
+  "note": "Central boulevard closed to traffic, with street performers. Hours come from a business blog, not the city.",
+  "source": "https://drforhair.com.vn/pho-di-bo-nguyen-hue-o-dau.html"
+ },
+ {
+  "name": "Bui Vien Walking Street",
+  "local": "Phố đi bộ Bùi Viện",
+  "city": "Ho Chi Minh City",
+  "lat": 10.767,
+  "lng": 106.694,
+  "days": [
+   6,
+   7
+  ],
+  "time": "19:00-02:00",
+  "topic": "music",
+  "note": "Bar street in the backpacker area, closed to traffic on weekend nights. Hours come from a travel company page.",
+  "source": "https://thuexelimousines.com.vn/pho-di-bo-bui-vien/"
+ },
+ {
+  "name": "Golden Dragon Water Puppet Show",
+  "local": "Múa rối nước Rồng Vàng",
+  "city": "Ho Chi Minh City",
+  "lat": 10.776,
+  "lng": 106.702,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "18:30-19:20",
+  "topic": "arts",
+  "note": "Water puppet show of 45 to 50 minutes at 55B Nguyen Thi Minh Khai.",
+  "source": "https://saigontourist.net/services/ve-xem-show-mua-roi-nuoc-rong-vang"
+ },
+ {
+  "name": "Ninh Kieu Walking Street",
+  "local": "Phố đi bộ Bến Ninh Kiều",
+  "city": "Can Tho",
+  "lat": 10.033,
+  "lng": 105.783,
+  "days": [
+   6,
+   7
+  ],
+  "time": "18:30-22:00",
+  "topic": "music",
+  "note": "Riverside street at Ninh Kieu wharf, closed to traffic on weekend evenings.",
+  "source": "https://vnexpress.net/can-tho-mo-lai-pho-di-bo-ben-ninh-kieu-4986345.html"
+ },
+ {
+  "name": "Kiss of the Sea",
+  "local": "Nụ hôn của biển cả",
+  "city": "Phu Quoc",
+  "lat": 10.233,
+  "lng": 103.95,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "21:00-21:30",
+  "topic": "lights",
+  "note": "Water, light and laser show in Sunset Town with fireworks at 21:30. The live performers are off on Tuesdays.",
+  "source": "https://www.kissoftheseashow.com/"
+ },
+ {
+  "name": "Symphony of the Sea",
+  "local": null,
+  "city": "Phu Quoc",
+  "lat": 10.233,
+  "lng": 103.95,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "19:45",
+  "topic": "lights",
+  "note": "Evening show on the sea in Sunset Town. An introduction starts at 19:30.",
+  "source": "https://www.kissoftheseashow.com/"
+ },
+ {
+  "name": "Vui-Fest Bazaar",
+  "local": "Chợ đêm Vui-Fest",
+  "city": "Phu Quoc",
+  "lat": 10.233,
+  "lng": 103.95,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "16:00-24:00",
+  "topic": "food",
+  "note": "Seaside night market in Sunset Town. Free entry.",
+  "source": "https://phuquocgo.vn/en/vui-fest-night-market/"
+ },
+ {
+  "name": "Phu Quoc Night Market",
+  "local": "Chợ đêm Phú Quốc",
+  "city": "Phu Quoc",
+  "lat": 10.233,
+  "lng": 103.95,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "17:00-23:30",
+  "topic": "food",
+  "note": "Seafood and snack stalls at 54 Nguyen Trai in the main town. Hours are approximate.",
+  "source": "https://vietadvisor.travel/phu-quoc/phu-quoc-night-market"
+ },
+ {
+  "name": "The Quintessence of Vietnam",
+  "local": "Tinh hoa Việt Nam",
+  "city": "Phu Quoc",
+  "lat": 10.233,
+  "lng": 103.95,
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "time": "20:15-21:00",
+  "topic": "arts",
+  "note": "Outdoor stage show about Vietnamese culture at Grand World, in the north of the island.",
+  "source": "https://vietnamwhatson.com/events/vn-031/"
+ },
+ {
+  "name": "Mui Ne Beach Club Sunset Music",
+  "local": null,
+  "city": "Mui Ne",
+  "lat": 10.933,
+  "lng": 108.283,
+  "days": [
+   5,
+   6
+  ],
+  "time": "16:30",
+  "topic": "music",
+  "note": "Sunset music at a beach club, from 16:30 on Fridays and Saturdays.",
+  "source": "https://www.hellomuine.vn/su-kien"
+ },
+ {
+  "name": "Saigon Hash House Harriers",
+  "local": "Saigon Hash House Harriers",
+  "city": "Ho Chi Minh City",
+  "lat": 10.776,
+  "lng": 106.704,
+  "days": [
+   7
+  ],
+  "time": "13:30",
+  "topic": "sport",
+  "note": "Run or walk in the countryside. The bus leaves the Caravelle Hotel most Sundays; be 15 minutes early. Fee 300,000 VND by bus, 150,000 for city runs.",
+  "source": "https://saigonhashers.com/"
+ },
+ {
+  "name": "Hanoi Hash House Harriers",
+  "local": "Hanoi Hash House Harriers",
+  "city": "Hanoi",
+  "lat": 21.024,
+  "lng": 105.855,
+  "days": [
+   6
+  ],
+  "time": "13:00",
+  "topic": "sport",
+  "note": "Run or walk outside the city. Bus from 36 Ngo Quyen at 13:00 in winter and 13:30 in summer. Check the pick-up point first.",
+  "source": "https://hanoihash.com/"
+ },
+ {
+  "name": "ASICS Running Club Hanoi",
+  "local": "ASICS Running Club Hà Nội",
+  "city": "Hanoi",
+  "lat": 21.026,
+  "lng": 105.854,
+  "days": [
+   7
+  ],
+  "time": "06:30",
+  "topic": "sport",
+  "note": "Free group run from Hanoi Post Office, 75 Dinh Tien Hoang, led by runners and coaches.",
+  "source": "https://runsea.run/clubs/hanoi/"
+ },
+ {
+  "name": "Chay365 Dawn Long Run",
+  "local": "Bình Minh Long Run – Chay365",
+  "city": "Hanoi",
+  "lat": 21.029,
+  "lng": 105.853,
+  "days": [
+   6
+  ],
+  "time": "05:00-07:30",
+  "topic": "sport",
+  "note": "Long run around Hoan Kiem Lake with pacers and a volunteer water station.",
+  "source": "https://runsea.run/clubs/hanoi/"
+ },
+ {
+  "name": "Garmin Run Club Hanoi",
+  "local": "Garmin Run Club Hà Nội",
+  "city": "Hanoi",
+  "lat": 21.029,
+  "lng": 105.853,
+  "days": [
+   6
+  ],
+  "time": "05:30",
+  "topic": "sport",
+  "note": "Free open run at Hoan Kiem Lake.",
+  "source": "https://runsea.run/clubs/hanoi/"
+ },
+ {
+  "name": "CrossFit Thao Dien Run Club",
+  "local": "CrossFit Thảo Điền Run Club",
+  "city": "Ho Chi Minh City",
+  "lat": 10.8,
+  "lng": 106.734,
+  "days": [
+   2,
+   5
+  ],
+  "time": "06:00",
+  "topic": "sport",
+  "note": "Free run club: coached intervals on Tuesday and an easy 5 km on Friday. No gym membership needed.",
+  "source": "https://runsea.run/clubs/ho-chi-minh-city/"
+ },
+ {
+  "name": "YourFit Social Run",
+  "local": "YourFit Social Run",
+  "city": "Ho Chi Minh City",
+  "lat": 10.775,
+  "lng": 106.722,
+  "days": [
+   7
+  ],
+  "time": "06:00",
+  "topic": "sport",
+  "note": "Free group run in Sala, usually 45 to 60 minutes, with pace groups. Time and place can change, so check on Saturday.",
+  "source": "https://www.yourfit.vn/en/blogs/news/yourfit-social-run"
+ },
+ {
+  "name": "Garmin Run Club Da Nang",
+  "local": "Garmin Run Club Đà Nẵng",
+  "city": "Da Nang",
+  "lat": 16.093,
+  "lng": 108.217,
+  "days": [
+   6
+  ],
+  "time": "05:00",
+  "topic": "sport",
+  "note": "Free open run for all levels from Nhu Nguyet street by the Han River.",
+  "source": "https://runsea.run/clubs/da-nang/"
+ }
+]

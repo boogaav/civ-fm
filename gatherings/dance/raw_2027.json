@@ -1240,11 +1240,11 @@
  {
   "name": "Vietnam International Latin Festival",
   "slug": "vietnam-international-latin-festival",
-  "city": "Hanoi",
+  "city": "Hai Phong",
   "country": "Vietnam",
   "iso3": "VNM",
-  "lat": 21.03,
-  "lng": 105.85,
+  "lat": 20.71,
+  "lng": 106.79,
   "start": "2027-03-25",
   "end": "2027-03-28",
   "date_status": "confirmed",
@@ -1259,7 +1259,7 @@
   "founded": null,
   "website": "https://www.vietnamlatinfestival.com/",
   "source": "https://www.vietnamlatinfestival.com/",
-  "note": "Ninth edition; the page shows both 25-28 and 26-28 March."
+  "note": "Ninth edition, at Dream Dragon Resort in Do Son, Hai Phong. The page shows both 25-28 and 26-28 March."
  },
  {
   "name": "Amsterdam International Salsa Festival",

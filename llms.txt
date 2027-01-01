@@ -126,6 +126,7 @@ All of it is moving. The last layer asks where a place is heading this century. 
 - [Sport › World events you can enter](https://civ.fm/sport/masters/): World games, masters championships and team tournaments where amateurs take part. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/sport/masters/data.json
 - [Celebrations › Carnivals](https://civ.fm/celebrations/carnivals/): Carnivals, religious and seasonal celebrations worth travelling for, on a globe and a timeline. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/celebrations/carnivals/data.json
 - [Celebrations › Pride](https://civ.fm/celebrations/pride/): Pride marches and festivals in the world's cities, with dates and places. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/celebrations/pride/data.json
+- [Celebrations › Local traditions](https://civ.fm/vietnam/): Public holidays, temple festivals, lantern nights, fireworks and seasons, country by country. Vietnam is the first. Data at https://civ.fm/vietnam/data.json
 - [Arts › Art and design](https://civ.fm/arts/art-design/): Art fairs, biennials and design weeks around the world. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/arts/art-design/data.json
 - [Arts › Film festivals](https://civ.fm/arts/film/): The film festival circuit, from Sundance to Busan. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/arts/film/data.json
 - [Arts › Fashion weeks](https://civ.fm/arts/fashion/): The fashion calendar city by city and season by season. One page per event with dates (confirmed or estimated), place and travel context. Data at https://civ.fm/arts/fashion/data.json
@@ -166,6 +167,7 @@ All of it is moving. The last layer asks where a place is heading this century. 
 - Race series 2027, every race on one map: [HYROX](https://civ.fm/sport/hyrox/), [Spartan and obstacle races](https://civ.fm/sport/obstacle/), [Ironman and triathlon](https://civ.fm/sport/triathlon/), [Gran fondo cycling](https://civ.fm/sport/gran-fondo/), [Gravel and bikepacking](https://civ.fm/sport/gravel/)
 - [Events by month](https://civ.fm/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at https://civ.fm/events/2027/{month}/
 - [Events by country](https://civ.fm/events/in/japan/): every listed event in a country, at https://civ.fm/events/in/{country}/
+- [Everything on in Vietnam](https://civ.fm/vietnam/): local festivals, holidays, races, concerts and weekly markets on one map, with monthly weather; one page per month (https://civ.fm/vietnam/june/) and per city (https://civ.fm/vietnam/hanoi/, https://civ.fm/vietnam/da-nang/, https://civ.fm/vietnam/hoi-an/, https://civ.fm/vietnam/da-lat/, https://civ.fm/vietnam/ho-chi-minh-city/); all of it as data at https://civ.fm/vietnam/events.json
 - [All categories](https://civ.fm/events/): the index of every category, month and country page
 
 ## Optional

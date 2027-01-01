@@ -594,6 +594,20 @@
      "year": 2027,
      "icon": "rainbow",
      "scene": "party"
+    },
+    {
+     "id": "traditions",
+     "name": "Local traditions",
+     "kind": "local",
+     "path": "/vietnam/",
+     "data": "/vietnam/data.json",
+     "about": "Public holidays, temple festivals, lantern nights, fireworks and seasons, country by country. Vietnam is the first.",
+     "noun": "tradition",
+     "plural": "traditions",
+     "title": "Holidays and local traditions",
+     "icon": "sparkle",
+     "scene": "fields",
+     "year": 2027
     }
    ],
    "icon": "confetti"

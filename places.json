@@ -1,0 +1,439 @@
+{
+ "about": "Country sections (/vietnam/ and the next ones): which cities get a page, their monthly weather, and where each topic of a local record belongs in api/v1/taxonomy.json.",
+ "topics": [
+  {
+   "id": "holiday",
+   "name": "Public holiday",
+   "icon": "calendar-blank",
+   "color": "#c43c3c",
+   "to": "celebrations/traditions"
+  },
+  {
+   "id": "tradition",
+   "name": "Tradition",
+   "icon": "mask-happy",
+   "color": "#c43c3c",
+   "to": "celebrations/traditions"
+  },
+  {
+   "id": "lights",
+   "name": "Lights and fireworks",
+   "icon": "sparkle",
+   "color": "#c43c3c",
+   "to": "celebrations/traditions"
+  },
+  {
+   "id": "nature",
+   "name": "Season",
+   "icon": "flower",
+   "color": "#5aa02c",
+   "to": "celebrations/traditions"
+  },
+  {
+   "id": "music",
+   "name": "Music",
+   "icon": "microphone-stage",
+   "color": "#7a5cd6",
+   "to": "music/festivals"
+  },
+  {
+   "id": "arts",
+   "name": "Arts",
+   "icon": "palette",
+   "color": "#c2417a",
+   "to": "arts/art-design"
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "icon": "fork-knife",
+   "color": "#d9a21b",
+   "to": "food/festivals"
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "icon": "person-simple-run",
+   "color": "#e8590c",
+   "to": "sport/endurance",
+   "toByGenre": {
+    "triathlon": "sport/triathlon",
+    "swimming": "sport/swimming",
+    "badminton": "sport/championships",
+    "golf": "sport/championships",
+    "pickleball": "sport/championships",
+    "billiards": "sport/championships",
+    "cycling": "sport/championships",
+    "wrestling": "sport/championships",
+    "canoeing": "sport/championships",
+    "dancesport": "sport/championships",
+    "rowing": "sport/championships",
+    "athletics": "sport/championships"
+   }
+  },
+  {
+   "id": "business",
+   "name": "Fairs and conferences",
+   "icon": "presentation",
+   "color": "#2f6fdf",
+   "to": "tech/conferences"
+  }
+ ],
+ "countries": [
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "iso3": "VNM",
+   "cca2": "VN",
+   "scene": "fields",
+   "bounds": [
+    [
+     102.1,
+     8.3
+    ],
+    [
+     109.6,
+     23.4
+    ]
+   ],
+   "cities": [
+    {
+     "id": "hanoi",
+     "name": "Hanoi",
+     "local": "Hà Nội",
+     "lat": 21.03,
+     "lng": 105.85,
+     "climate": {
+      "high": [
+       20.0,
+       21.3,
+       23.5,
+       27.7,
+       31.7,
+       33.8,
+       33.3,
+       32.5,
+       31.6,
+       29.6,
+       26.3,
+       22.1
+      ],
+      "low": [
+       14.6,
+       16.2,
+       18.7,
+       21.9,
+       24.5,
+       26.3,
+       26.5,
+       25.8,
+       24.7,
+       22.4,
+       19.2,
+       15.4
+      ],
+      "rain": [
+       28,
+       19,
+       55,
+       79,
+       188,
+       231,
+       300,
+       335,
+       195,
+       126,
+       48,
+       24
+      ],
+      "days": [
+       11,
+       12,
+       18,
+       16,
+       17,
+       16,
+       18,
+       18,
+       14,
+       10,
+       7,
+       7
+      ],
+      "source": "World Meteorological Organization, 1991–2020 averages",
+      "url": "https://worldweather.wmo.int/en/city.html?cityId=308"
+     }
+    },
+    {
+     "id": "da-nang",
+     "name": "Da Nang",
+     "local": "Đà Nẵng",
+     "lat": 16.06,
+     "lng": 108.21,
+     "climate": {
+      "high": [
+       25.2,
+       26.3,
+       28.4,
+       30.9,
+       33.4,
+       34.9,
+       34.4,
+       34.0,
+       32.0,
+       29.6,
+       27.7,
+       25.3
+      ],
+      "low": [
+       19.7,
+       20.4,
+       22.1,
+       24.0,
+       25.4,
+       26.3,
+       26.0,
+       25.8,
+       24.8,
+       23.7,
+       22.5,
+       20.5
+      ],
+      "rain": [
+       83,
+       22,
+       36,
+       50,
+       71,
+       68,
+       92,
+       167,
+       394,
+       658,
+       486,
+       272
+      ],
+      "days": [
+       14,
+       7,
+       7,
+       7,
+       10,
+       9,
+       12,
+       14,
+       17,
+       21,
+       21,
+       21
+      ],
+      "source": "World Meteorological Organization, 1991–2020 averages",
+      "url": "https://worldweather.wmo.int/en/city.html?cityId=656"
+     }
+    },
+    {
+     "id": "hoi-an",
+     "name": "Hoi An",
+     "local": "Hội An",
+     "lat": 15.88,
+     "lng": 108.33,
+     "climate": {
+      "high": [
+       25.2,
+       26.3,
+       28.4,
+       30.9,
+       33.4,
+       34.9,
+       34.4,
+       34.0,
+       32.0,
+       29.6,
+       27.7,
+       25.3
+      ],
+      "low": [
+       19.7,
+       20.4,
+       22.1,
+       24.0,
+       25.4,
+       26.3,
+       26.0,
+       25.8,
+       24.8,
+       23.7,
+       22.5,
+       20.5
+      ],
+      "rain": [
+       83,
+       22,
+       36,
+       50,
+       71,
+       68,
+       92,
+       167,
+       394,
+       658,
+       486,
+       272
+      ],
+      "days": [
+       14,
+       7,
+       7,
+       7,
+       10,
+       9,
+       12,
+       14,
+       17,
+       21,
+       21,
+       21
+      ],
+      "source": "World Meteorological Organization, 1991–2020 averages",
+      "url": "https://worldweather.wmo.int/en/city.html?cityId=656",
+      "station": "Da Nang, about 25 km away"
+     }
+    },
+    {
+     "id": "da-lat",
+     "name": "Da Lat",
+     "local": "Đà Lạt",
+     "lat": 11.94,
+     "lng": 108.44,
+     "climate": {
+      "high": [
+       22.3,
+       23.9,
+       25.1,
+       25.3,
+       24.7,
+       23.6,
+       23.0,
+       22.7,
+       22.9,
+       22.8,
+       21.7,
+       21.4
+      ],
+      "low": [
+       11.7,
+       11.9,
+       13.0,
+       14.7,
+       16.2,
+       16.4,
+       16.2,
+       16.2,
+       16.0,
+       15.3,
+       14.6,
+       13.2
+      ],
+      "rain": [
+       9,
+       21,
+       64,
+       170,
+       212,
+       204,
+       233,
+       238,
+       283,
+       245,
+       94,
+       36
+      ],
+      "days": [
+       2,
+       3,
+       6,
+       13,
+       21,
+       21,
+       24,
+       23,
+       24,
+       20,
+       12,
+       6
+      ],
+      "source": "Vietnam Institute for Building Science and Technology, from Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Da_Lat#Climate"
+     }
+    },
+    {
+     "id": "ho-chi-minh-city",
+     "name": "Ho Chi Minh City",
+     "local": "Hồ Chí Minh",
+     "lat": 10.78,
+     "lng": 106.7,
+     "climate": {
+      "high": [
+       32.0,
+       32.7,
+       33.6,
+       34.5,
+       34.9,
+       33.5,
+       33.0,
+       32.9,
+       32.6,
+       32.3,
+       32.4,
+       31.6
+      ],
+      "low": [
+       23.4,
+       23.1,
+       24.9,
+       26.4,
+       26.4,
+       25.5,
+       25.2,
+       25.1,
+       25.0,
+       25.0,
+       24.9,
+       23.9
+      ],
+      "rain": [
+       12,
+       8,
+       18,
+       57,
+       202,
+       224,
+       231,
+       219,
+       273,
+       240,
+       128,
+       41
+      ],
+      "days": [
+       2,
+       1,
+       1,
+       4,
+       13,
+       16,
+       19,
+       17,
+       18,
+       16,
+       9,
+       5
+      ],
+      "source": "World Meteorological Organization, 1991–2020 averages",
+      "url": "https://worldweather.wmo.int/en/city.html?cityId=309"
+     }
+    }
+   ]
+  }
+ ]
+}
