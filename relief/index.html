@@ -79,6 +79,8 @@
     position: absolute; left: 50%; transform: translateX(-50%); bottom: 18px; z-index: 10;
     display: flex; gap: 3px; padding: 4px; max-width: calc(100% - 48px); overflow-x: auto;
   }
+  /* phones: end the strip before the Contact button (bottom right, about 130px wide) so no place hides under it */
+  @media (max-width: 900px) { #places { left: 24px; transform: none; max-width: calc(100% - 24px - 140px); } }
   #places button {
     appearance: none; background: none; border: none; cursor: pointer; white-space: nowrap;
     font: 600 13px var(--font); color: var(--muted); padding: 7px 14px; border-radius: 9px;
