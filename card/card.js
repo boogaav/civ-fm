@@ -91,6 +91,14 @@ async function loadVisa() {
   return counts;
 }
 
+// the /country/<slug>/ travel brief: build_tools.mjs writes one for every
+// passport in the visa table (Kosovo is XKX there), with this slug rule
+function briefHref(row, passports) {
+  if (!passports[row.cca3 === "UNK" ? "XKX" : row.cca3]) return null;
+  const slug = row.name.common.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return `country/${slug}/`;
+}
+
 /* ---------------- numbers ---------------- */
 
 const fmtBig = (n) => {
@@ -368,6 +376,7 @@ function draw() {
 async function render() {
   const iso3 = state.iso3;
   state.busy = true;
+  $("#brief").hidden = true;
   $("#status").textContent = "Loading data…";
   try {
     await Promise.all([loadFacts(), loadShapes(), loadPlace(), loadVisa(), ...Object.values(WB).map(wb)]);
@@ -382,6 +391,9 @@ async function render() {
     state.suggested === iso3 ? `${data.facts.by3[iso3].name.common} is where you seem to be. Pick any other country above.` : "",
     missing ? `${missing} of 12 metrics have no data for this country.` : "",
   ].filter(Boolean).join(" ");
+  const row = data.facts.by3[iso3], href = briefHref(row, data.visa || {});
+  if (href) { $("#brief").href = ROOT + href; $("#brief").textContent = `${row.name.common}: visa, safety and laws →`; }
+  $("#brief").hidden = !href;
   location.hash = iso3;
   document.title = `${data.facts.by3[iso3].name.common} — Country card — CIV FM`;
 }
