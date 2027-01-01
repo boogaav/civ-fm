@@ -1,0 +1,875 @@
+[
+ {
+  "slug": "oxalis-adventure",
+  "name": "Oxalis Adventure",
+  "legal": "Oxalis Company Limited",
+  "city": "Phong Nha",
+  "website": "https://oxalisadventure.com/",
+  "does": [
+   "son-doong-expedition",
+   "hang-en-cave-camp",
+   "tu-lan-cave-day-trek"
+  ],
+  "languages": [
+   "English",
+   "Vietnamese"
+  ],
+  "licence": {
+   "number": "44-002/2014/TCDL-GPLHQT",
+   "kind": "international",
+   "source": "https://oxalisadventure.com/",
+   "register": true
+  },
+  "booking": "https://oxalisadventure.com/",
+  "note": "Caving expeditions from Phong Nha.",
+  "source": "https://oxalisadventure.com/"
+ },
+ {
+  "slug": "jungle-boss",
+  "name": "Jungle Boss Tours",
+  "legal": "Jungle Boss Company Limited",
+  "city": "Phong Nha",
+  "website": "https://junglebosstours.com/",
+  "does": [
+   "tra-ang-cave-trek"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "44-011/2016/TCDL-GPLHQT",
+   "kind": "international",
+   "source": "https://junglebosstours.com/",
+   "register": true
+  },
+  "booking": "https://junglebosstours.com/tour",
+  "note": "Jungle and cave treks in Quang Tri (Phong Nha).",
+  "source": "https://junglebosstours.com/"
+ },
+ {
+  "slug": "ali-travel-ha-giang",
+  "name": "Ha Giang Ali Travel",
+  "legal": "Ha Giang 1 Tourism & Investment JSC",
+  "city": "Ha Giang",
+  "website": "https://hagiangalitravel.com/",
+  "does": [
+   "ha-giang-loop"
+  ],
+  "languages": [
+   "English",
+   "Vietnamese",
+   "German",
+   "French",
+   "Korean",
+   "Japanese",
+   "Chinese",
+   "Portuguese"
+  ],
+  "licence": {
+   "number": "08-0007/2025/CDLQGVN-GPLHQT",
+   "kind": "international",
+   "source": "https://hagiangalitravel.com/",
+   "register": true
+  },
+  "booking": "https://hagiangalitravel.com/",
+  "note": "Loop tours with a driver, by car or riding yourself.",
+  "source": "https://hagiangalitravel.com/"
+ },
+ {
+  "slug": "ha-giang-vision",
+  "name": "Ha Giang Vision",
+  "legal": "Ha Giang Vision Service & Tourism Co., Ltd.",
+  "city": "Ha Giang",
+  "website": "https://hagiangvision.com/",
+  "does": [
+   "ha-giang-loop",
+   "nho-que-river-boat",
+   "lung-cu-flag-tower"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "31-097/2023/CDLQGVN-GPLHQT",
+   "kind": "international",
+   "source": "https://hagiangvision.com/",
+   "register": true
+  },
+  "booking": "https://hagiangvision.com/",
+  "note": "Loop tours by motorbike or car.",
+  "source": "https://hagiangvision.com/"
+ },
+ {
+  "slug": "ha-giang-loopers",
+  "name": "Ha Giang Loopers",
+  "legal": "Ha Giang Loopers Ltd. Co",
+  "city": "Ha Giang",
+  "website": "https://hagianglooperstour.com/",
+  "does": [
+   "ha-giang-loop"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "08-0031/2026/CDLQGVN-GPLHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?tendn=Loopers",
+   "register": true
+  },
+  "booking": "https://hagianglooperstour.com/",
+  "note": "Small-group, private and car Loop tours.",
+  "source": "https://hagianglooperstour.com/"
+ },
+ {
+  "slug": "ethos-spirit",
+  "name": "ETHOS Spirit of the Community",
+  "legal": "Ethos - Spirit of the Community Company Limited",
+  "city": "Sa Pa",
+  "website": "https://www.ethosspirit.com/",
+  "does": [
+   "sapa-valley-trek",
+   "ha-giang-loop"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "01-799/2023/TCDL-GPLHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?tendn=Ethos",
+   "register": true
+  },
+  "booking": "https://www.ethosspirit.com/contact",
+  "note": "Private treks, homestays, motorbike trips and textile workshops.",
+  "source": "https://www.ethosspirit.com/"
+ },
+ {
+  "slug": "trekking-tour-sapa",
+  "name": "Trekking Tour Sapa",
+  "legal": "Trekking Tour Sapa Company Limited",
+  "city": "Sa Pa",
+  "website": "https://trekkingtoursapa.com/",
+  "does": [
+   "sapa-valley-trek",
+   "cat-cat-village"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "10-078/2023/CDLQGVN-GPLHQT",
+   "kind": "international",
+   "source": "https://trekkingtoursapa.com/",
+   "register": true
+  },
+  "booking": "https://trekkingtoursapa.com/",
+  "note": "Treks with Hmong guides, 1 to 4 days, plus Fansipan climbs.",
+  "source": "https://trekkingtoursapa.com/"
+ },
+ {
+  "slug": "indochina-junk",
+  "name": "Indochina Junk",
+  "legal": "Indochina Junk Joint Stock Company",
+  "city": "Ha Long",
+  "website": "https://www.indochina-junk.com/",
+  "does": [
+   "ha-long-bay-overnight-cruise",
+   "ha-long-bay-day-cruise"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "licence": {
+   "number": "22-005/2021/TCDL-GPLHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?tendn=Indochina+Junk",
+   "register": true
+  },
+  "booking": "https://www.indochina-junk.com/contact/",
+  "note": "Own cruise boats on Ha Long and Bai Tu Long bays, day and overnight.",
+  "source": "https://www.indochina-junk.com/halong-bay-bai-tu-long-bay-1-day-cruise/"
+ },
+ {
+  "slug": "tinny-travel",
+  "name": "Tinny Travel",
+  "legal": "Tinny Travel Company Limited",
+  "city": "Hanoi",
+  "website": "https://tinnytravel.com/",
+  "does": [
+   "ha-long-bay-overnight-cruise",
+   "trang-an-boat-ride",
+   "tam-coc-boat-ride",
+   "mua-cave-viewpoint",
+   "hoa-lu-ancient-capital",
+   "bai-dinh-pagoda"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "01-2579/2023/TCDL-GPLHQT",
+   "kind": "international",
+   "source": "https://tinnytravel.com/",
+   "register": true
+  },
+  "booking": "https://tinnytravel.com/",
+  "note": "Small Hanoi agency selling tours across Vietnam and Indochina.",
+  "source": "https://tinnytravel.com/"
+ },
+ {
+  "slug": "hanoi-cooking-class-tours",
+  "name": "Hanoi Cooking Class Tours",
+  "city": "Hanoi",
+  "website": "https://www.hanoicookingclasstours.com/",
+  "does": [
+   "hanoi-cooking-class"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://www.hanoicookingclasstours.com/",
+  "note": "Old Quarter cooking classes with market visit, private and vegetarian options.",
+  "source": "https://www.hanoicookingclasstours.com/"
+ },
+ {
+  "slug": "thang-long-puppet-theatre",
+  "name": "Thang Long Water Puppet Theatre",
+  "city": "Hanoi",
+  "website": "https://nhahatmuaroithanglong.vn/en/",
+  "does": [
+   "thang-long-water-puppets"
+  ],
+  "languages": [
+   "English",
+   "Vietnamese"
+  ],
+  "booking": "https://nhahatmuaroithanglong.vn/en/ticket-book/",
+  "note": "Theatre by Hoan Kiem Lake; no tour licence needed.",
+  "source": "https://nhahatmuaroithanglong.vn/en/"
+ },
+ {
+  "slug": "lune-production",
+  "name": "Lune Production",
+  "legal": "Lune Production Joint Stock Company",
+  "city": "Ho Chi Minh City",
+  "website": "https://www.luneproduction.com/",
+  "does": [
+   "lang-toi-bamboo-circus",
+   "a-o-show"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://www.luneproduction.com/",
+  "note": "Theatre company behind A O Show and My Village. No tour licence needed.",
+  "source": "https://www.luneproduction.com/"
+ },
+ {
+  "slug": "hoian-day-trip",
+  "name": "HoiAn Day Trip",
+  "legal": "HoiAn Day Trip Limited Company",
+  "city": "Hoi An",
+  "website": "https://hoiandaytrip.com/",
+  "does": [
+   "hai-van-pass-ride",
+   "hoi-an-countryside-cycling"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "49-136/2024/CDLQGVN-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=49-136",
+   "register": true
+  },
+  "booking": "https://hoiandaytrip.com/contact/",
+  "note": "Day tours from Hoi An and Da Nang, including Hai Van Pass rides and cycling.",
+  "source": "https://hoiandaytrip.com/about-us/"
+ },
+ {
+  "slug": "hoi-an-cycling-tour",
+  "name": "Hoi An Cycling Tour",
+  "legal": "The Wheels Company Limited",
+  "city": "Hoi An",
+  "website": "https://hoiancyclingtour.com/",
+  "does": [
+   "hoi-an-countryside-cycling"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "49-137/2024/CDLQGVN-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=49-137",
+   "register": true
+  },
+  "booking": "https://hoiancyclingtour.com/",
+  "note": "Guided bike tours around Hoi An's villages and fields.",
+  "source": "https://hoiancyclingtour.com/"
+ },
+ {
+  "slug": "cham-island-diving-center",
+  "name": "Cham Island Diving Center",
+  "legal": "Hai Ban Tourist Limited Company",
+  "city": "Hoi An",
+  "website": "https://vietnamscubadiving.com/",
+  "does": [
+   "cham-islands-snorkelling"
+  ],
+  "languages": [
+   "English",
+   "Korean"
+  ],
+  "licence": {
+   "number": "49-136/2023/CDLQGVN-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=49-136",
+   "register": true
+  },
+  "booking": "https://vietnamscubadiving.com/product/snorkeling-day-trip/",
+  "note": "Snorkelling and dive trips to the Cham Islands.",
+  "source": "https://vietnamscubadiving.com/product/snorkeling-day-trip/"
+ },
+ {
+  "slug": "hoi-an-cooking-class-school",
+  "name": "Hoi An Cooking Class",
+  "city": "Hoi An",
+  "website": "https://hoiancookingclass.com/",
+  "does": [
+   "hoi-an-cooking-class"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://hoiancookingclass.com/",
+  "note": "Cooking school with market visit. No tour licence needed for classes.",
+  "source": "https://hoiancookingclass.com/"
+ },
+ {
+  "slug": "hoi-an-basket-boat",
+  "name": "Hoi An Basket Boat",
+  "city": "Hoi An",
+  "website": "https://hoianbasketboats.com/",
+  "does": [
+   "cam-thanh-basket-boat",
+   "hoi-an-cooking-class"
+  ],
+  "languages": [
+   "English",
+   "Vietnamese"
+  ],
+  "booking": "https://hoianbasketboats.com/",
+  "note": "Basket boat rides and cooking in Cam Thanh.",
+  "source": "https://hoianbasketboats.com/"
+ },
+ {
+  "slug": "lantern-class-with-lynn",
+  "name": "Lantern Making Class with Lynn",
+  "city": "Hoi An",
+  "website": "https://lanternmakingclasswithlynn.com/",
+  "does": [
+   "hoi-an-lantern-making"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://lanternmakingclasswithlynn.com/",
+  "note": "Small lantern studio near the Japanese Bridge.",
+  "source": "https://lanternmakingclasswithlynn.com/"
+ },
+ {
+  "slug": "hoi-an-lantern-making-class",
+  "name": "Hoi An Lantern Making Class",
+  "city": "Hoi An",
+  "website": "https://hoianlanternmakingclass.com/",
+  "does": [
+   "hoi-an-lantern-making"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://hoianlanternmakingclass.com/",
+  "note": "Lantern and painting classes, 300,000 to 400,000 VND.",
+  "source": "https://hoianlanternmakingclass.com/"
+ },
+ {
+  "slug": "my-son-tours",
+  "name": "My Son Tours",
+  "legal": "My Son Tours Travel Service Company Limited",
+  "city": "Hoi An",
+  "website": "https://mysontours.com/",
+  "does": [
+   "my-son-sanctuary",
+   "ba-na-hills-golden-bridge"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "49-094/2018/TCDL-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=49-094",
+   "register": true
+  },
+  "booking": "https://mysontours.com/",
+  "note": "Private tours and jeep trips in Hoi An, Da Nang and My Son.",
+  "source": "https://mysontours.com/about-us/"
+ },
+ {
+  "slug": "yaly-couture",
+  "name": "Yaly Couture",
+  "city": "Hoi An",
+  "website": "https://www.yalycouture.com/",
+  "does": [
+   "hoi-an-tailor"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://www.yalycouture.com/pages/contact",
+  "note": "Tailor with made to measure clothing.",
+  "source": "https://www.yalycouture.com/"
+ },
+ {
+  "slug": "premium-travel-vietnam",
+  "name": "Premium Travel Vietnam",
+  "legal": "Premium Travel Vietnam Tourism Company Limited",
+  "city": "Da Nang",
+  "website": "https://premiumtravelvietnam.vn/",
+  "does": [
+   "my-son-sanctuary",
+   "ba-na-hills-golden-bridge",
+   "hue-imperial-city"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "48-281/2022/CDLQGVN-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=48-281",
+   "register": true
+  },
+  "booking": "https://premiumtravelvietnam.vn/",
+  "note": "Private tours in Da Nang, Hoi An and Hue.",
+  "source": "https://premiumtravelvietnam.vn/da-nang-tour-agency-premium-travel-vietnam/"
+ },
+ {
+  "slug": "vietnam-explore",
+  "name": "Vietnam Explore",
+  "legal": "Vietnam Explore Travel Co., Ltd",
+  "city": "Da Nang",
+  "website": "https://vietnamexplore.vn/en/",
+  "does": [
+   "da-nang-food-tour",
+   "my-son-sanctuary",
+   "nui-than-tai-hot-springs"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "48-0505/2025/CDLQGVN-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?tendn=VIETNAM+EXPLORE+TRADING",
+   "register": true
+  },
+  "booking": "https://vietnamexplore.vn/en/da-nang-local-food-and-culture-tour/",
+  "note": "Da Nang day tours and transfers.",
+  "source": "https://vietnamexplore.vn/en/contact/"
+ },
+ {
+  "slug": "adventure-journey",
+  "name": "Adventure Journey",
+  "legal": "Viet Adventure Journey Co., Ltd",
+  "city": "Hue",
+  "website": "https://adventure-journey.com/",
+  "does": [
+   "tu-duc-tomb",
+   "khai-dinh-tomb",
+   "minh-mang-tomb"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "46-064/2022/TCDL-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=46-064",
+   "register": true
+  },
+  "booking": "https://adventure-journey.com/",
+  "note": "Hue operator with private royal tomb tours by car or motorbike.",
+  "source": "https://adventure-journey.com/private-day-tours/hue-royal-tombs-tour.html"
+ },
+ {
+  "slug": "vietnam-active",
+  "name": "Vietnam Active",
+  "city": "Nha Trang",
+  "website": "https://www.vietnamactive.com/",
+  "does": [
+   "hon-mun-diving"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://www.vietnamactive.com/fun-diving",
+  "note": "Dive centre; states it is PADI 5 Star. Not checked with PADI.",
+  "source": "https://www.vietnamactive.com/"
+ },
+ {
+  "slug": "vietnam-dive-center",
+  "name": "Vietnam Dive Center",
+  "city": "Nha Trang",
+  "website": "https://vietnamdivecenter.com/",
+  "does": [
+   "hon-mun-diving"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://vietnamdivecenter.com/tour/fun-diving-hon-mun-nha-trang/",
+  "note": "Daily dive trips at Hon Mun with pickup and lunch.",
+  "source": "https://vietnamdivecenter.com/"
+ },
+ {
+  "slug": "dalat-trip",
+  "name": "Dalat Trip",
+  "legal": "Dalat Trip Joint Stock Company",
+  "city": "Da Lat",
+  "website": "https://www.dalattrip.com/",
+  "does": [
+   "da-lat-canyoning"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "68-039/2022/TCDL-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=68-039",
+   "register": true
+  },
+  "booking": "https://www.dalattrip.com/dalat-canyoning-tour/",
+  "note": "Da Lat tour company with canyoning and adventure trips.",
+  "source": "https://www.dalattrip.com/dalat-canyoning-tour/"
+ },
+ {
+  "slug": "highland-adventure-travel",
+  "name": "Highland Adventure Travel",
+  "legal": "Cao Nguyen DL Trading Tourism Company Limited",
+  "city": "Da Lat",
+  "website": "https://highlandadventuretravel.com/",
+  "does": [
+   "da-lat-canyoning"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "68-030/2020/TCDL-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=68-030",
+   "register": true
+  },
+  "booking": "https://highlandadventuretravel.com/",
+  "note": "Small Da Lat operator for adventure day tours.",
+  "source": "https://highlandadventuretravel.com/"
+ },
+ {
+  "slug": "quy-nhon-tourist",
+  "name": "Quy Nhon Tourist",
+  "legal": "Quy Nhon Tourist Joint Stock Company",
+  "city": "Quy Nhon",
+  "website": "https://quynhontourist.com/en/",
+  "does": [
+   "ky-co-eo-gio"
+  ],
+  "languages": [
+   "English",
+   "Vietnamese"
+  ],
+  "licence": {
+   "number": "52-009/2018/CDLQGVN-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=52-009",
+   "register": true
+  },
+  "booking": "https://quynhontourist.com/en/ky-co-tour-by-road-eo-gio-heaven-in-one-day/",
+  "note": "Local operator for Ky Co and Eo Gio trips.",
+  "source": "https://quynhontourist.com/en/"
+ },
+ {
+  "slug": "sun-world-ba-na-hills",
+  "name": "Sun World Ba Na Hills",
+  "city": "Da Nang",
+  "website": "https://sunworld.vn/en/banahills",
+  "does": [
+   "ba-na-hills-golden-bridge"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://sunworld.vn/en/banahills",
+  "note": "Runs the Ba Na Hills cable car and park.",
+  "source": "https://sunworld.vn/en/banahills/sunworld-news/price-list-tickets-services-sun-world-ba-na-hills-year-2026-19796"
+ },
+ {
+  "slug": "hoi-an-memories-land",
+  "name": "Hoi An Memories Land",
+  "city": "Hoi An",
+  "website": "https://hoianmemoriesland.com/en",
+  "does": [
+   "hoi-an-memories-show"
+  ],
+  "languages": [
+   "English"
+  ],
+  "booking": "https://booking.hoianmemoriesland.com/",
+  "note": "Theme park and stage show venue.",
+  "source": "https://hoianmemoriesland.com/en"
+ },
+ {
+  "slug": "xo-tours",
+  "name": "XO Tours",
+  "legal": "XO Tours Service Investment Company Limited",
+  "city": "Ho Chi Minh City",
+  "website": "https://xotours.vn/",
+  "does": [
+   "saigon-street-food-motorbike"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "79-531/2017/CDLQGVN-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=79-531%2F2017",
+   "register": true
+  },
+  "booking": "https://xotours.vn/booking.html",
+  "note": "Motorbike food and city tours with women guides.",
+  "source": "https://xotours.vn/tours/vietnam-food-tour.html"
+ },
+ {
+  "slug": "back-of-the-bike-tours",
+  "name": "Back of the Bike Tours",
+  "legal": "Back of the Bike Tours Company Limited",
+  "city": "Ho Chi Minh City",
+  "website": "https://backofthebiketours.com/",
+  "does": [
+   "saigon-street-food-motorbike"
+  ],
+  "licence": {
+   "number": "79-525/2019/CDLQGVN-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=79-525%2F2019",
+   "register": true
+  },
+  "booking": "https://backofthebiketours.com/booking/",
+  "note": "Saigon street food tours by motorbike and on foot.",
+  "source": "https://backofthebiketours.com/saigon-street-food-tours-vietnam/"
+ },
+ {
+  "slug": "anh-viet-hop-on-hop-off",
+  "name": "Hop On Hop Off Vietnam",
+  "legal": "Anh Viet Hop On - Hop Off Viet Nam Company Limited",
+  "city": "Ho Chi Minh City",
+  "website": "https://hopon-hopoff.vn/",
+  "does": [
+   "saigon-double-decker-bus"
+  ],
+  "licence": {
+   "number": "79-176/2021/TCDL-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=79-176%2F2021",
+   "register": true
+  },
+  "booking": "https://hopon-hopoff.vn/contact/",
+  "note": "Runs the open-top double-decker bus in Saigon and Hanoi.",
+  "source": "https://hopon-hopoff.vn/"
+ },
+ {
+  "slug": "saigon-cooking-class",
+  "name": "Saigon Cooking Class",
+  "city": "Ho Chi Minh City",
+  "website": "https://saigoncookingclass.com/",
+  "does": [
+   "saigon-cooking-class"
+  ],
+  "booking": "https://saigoncookingclass.com/booking/",
+  "note": "Cooking school, Tuesday to Sunday. No tour licence needed for classes.",
+  "source": "https://saigoncookingclass.com/our-services/cooking-class/"
+ },
+ {
+  "slug": "saigon-princess",
+  "name": "Saigon Princess",
+  "city": "Ho Chi Minh City",
+  "website": "https://www.saigonprincess.com.vn/",
+  "does": [
+   "saigon-river-dinner-cruise"
+  ],
+  "booking": "https://www.saigonprincess.com.vn/contact",
+  "note": "Dinner cruise boat on the Saigon River.",
+  "source": "https://www.saigonprincess.com.vn/menus/3-course-set-menu-t1s33307"
+ },
+ {
+  "slug": "saigon-waterbus",
+  "name": "Saigon Waterbus",
+  "legal": "Thuong Nhat Company Limited",
+  "city": "Ho Chi Minh City",
+  "website": "https://saigonwaterbus.com/",
+  "does": [
+   "saigon-waterbus"
+  ],
+  "booking": "https://saigonwaterbus.com/",
+  "note": "Public river bus and sightseeing boat trips.",
+  "source": "https://saigonwaterbus.com/"
+ },
+ {
+  "slug": "les-rives",
+  "name": "Les Rives",
+  "legal": "Les Rives Joint Stock Company",
+  "city": "Ho Chi Minh City",
+  "website": "https://lesrivesexperience.com/",
+  "does": [
+   "can-gio-mangrove",
+   "cu-chi-tunnels",
+   "mekong-delta-day-trip"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "79-0481/2018/TCDL-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=79-0481%2F2018",
+   "register": true
+  },
+  "booking": "https://lesrivesexperience.com/contact-us/",
+  "note": "Speedboat tours to Cu Chi, Can Gio and the Mekong Delta.",
+  "source": "https://lesrivesexperience.com/contact-us/"
+ },
+ {
+  "slug": "tnk-travel",
+  "name": "TNK Travel",
+  "legal": "Millenium Travel Co., Ltd",
+  "city": "Ho Chi Minh City",
+  "website": "https://www.tnktravel.com/",
+  "does": [
+   "mekong-delta-day-trip",
+   "vinh-trang-pagoda"
+  ],
+  "languages": [
+   "English",
+   "Chinese"
+  ],
+  "licence": {
+   "number": "79-102/2014/TCDL-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=79-102%2F2014",
+   "register": true
+  },
+  "booking": "https://www.tnktravel.com/contact-us/",
+  "note": "Daily Mekong Delta tours from the city.",
+  "source": "https://www.tnktravel.com/tours/vietnam-tours/mekong-delta-tours/mekong-delta-day-tour-from-ho-chi-minh-city/"
+ },
+ {
+  "slug": "daily-travel-vietnam",
+  "name": "Daily Travel Vietnam",
+  "legal": "Daily Travel Trading Service Company Limited",
+  "city": "Ho Chi Minh City",
+  "website": "https://mekongdeltatravel.info/",
+  "does": [
+   "mekong-delta-day-trip",
+   "mekong-delta-homestay",
+   "cai-rang-floating-market"
+  ],
+  "languages": [
+   "English"
+  ],
+  "licence": {
+   "number": "66-0020/2026/CDLQGVN-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?tendn=daily+travel",
+   "register": true
+  },
+  "booking": "https://mekongdeltatravel.info/contact/",
+  "note": "Mekong Delta private and small-group tours.",
+  "source": "https://mekongdeltatravel.info/"
+ },
+ {
+  "slug": "sinhbalo",
+  "name": "Sinhbalo Adventure Travel",
+  "legal": "Sinh Ba Lo Adventure Travel Co., Ltd",
+  "city": "Ho Chi Minh City",
+  "website": "https://www.sinhbalo.com/",
+  "does": [
+   "mekong-delta-cycling"
+  ],
+  "licence": {
+   "number": "79-0187/2015/TCDL-GP LHQT",
+   "kind": "international",
+   "source": "https://quanlyluhanh.vn/search?sogiayphep=79-0187%2F2015",
+   "register": true
+  },
+  "booking": "https://www.sinhbalo.com/",
+  "note": "Mekong Delta cycling tours, one day to several.",
+  "source": "https://www.sinhbalo.com/about"
+ },
+ {
+  "slug": "c2sky-kite-center",
+  "name": "C2Sky Kite and Wing Center",
+  "city": "Mui Ne",
+  "website": "https://c2skykitecenter.com/",
+  "does": [
+   "mui-ne-kitesurfing"
+  ],
+  "booking": "https://c2skykitecenter.com/book/",
+  "note": "Kitesurf and wing foil lessons and rental.",
+  "source": "https://c2skykitecenter.com/vietnam-kitesurf-lessons/"
+ },
+ {
+  "slug": "vietnam-active-phu-quoc",
+  "name": "Vietnam Active Phu Quoc",
+  "city": "Phu Quoc",
+  "website": "https://divephuquoc.com/",
+  "does": [
+   "phu-quoc-diving",
+   "phu-quoc-snorkelling"
+  ],
+  "booking": "https://divephuquoc.com/booking-form",
+  "note": "PADI dive centre; prices listed in US dollars.",
+  "source": "https://divephuquoc.com/"
+ },
+ {
+  "slug": "flipper-diving-club",
+  "name": "Flipper Diving Club",
+  "city": "Phu Quoc",
+  "website": "https://www.flipperdiving.com/",
+  "does": [
+   "phu-quoc-snorkelling",
+   "phu-quoc-diving"
+  ],
+  "booking": "https://www.flipperdiving.com/snorkeling-in-phu-quoc/",
+  "note": "Dive centre with snorkelling day trips.",
+  "source": "https://www.flipperdiving.com/snorkeling-in-phu-quoc/"
+ },
+ {
+  "slug": "con-dao-dive-center",
+  "name": "Con Dao Dive Center",
+  "city": "Con Dao",
+  "website": "https://divecondao.com/",
+  "does": [
+   "con-dao-diving",
+   "con-dao-turtle-watching"
+  ],
+  "booking": "https://divecondao.com/day-trip/",
+  "note": "Diving, snorkelling and turtle trips.",
+  "source": "https://divecondao.com/day-trip/"
+ }
+]

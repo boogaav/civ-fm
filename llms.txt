@@ -19,7 +19,7 @@ One call replaces opening pages. Free, no key, read only. Every answer names its
 - [Compare](https://civfm-api.boogaav.workers.dev/v1/compare?c=DEU,FRA,POL): two to six countries side by side
 - [Constitution search](https://civfm-api.boogaav.workers.dev/v1/constitution/USA?q=freedom%20of%20speech): matching clauses with article headings
 - [Constitutional topic](https://civfm-api.boogaav.workers.dev/v1/topic?q=right%20to%20health%20care): which constitutions cover it
-- MCP tools: get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, trip_brief, immigration_routes, get_coverage, get_changes
+- MCP tools: get_country_profile, rank_countries, compare_countries, get_links, search_constitution, constitutions_with_topic, list_festivals, get_festival, list_categories, search_events, get_occurrence, trip_brief, immigration_routes, get_coverage, get_changes, find_experiences, request_offers, get_offers, accept_offer, answer_request
 
 ## The globe
 
@@ -167,7 +167,8 @@ All of it is moving. The last layer asks where a place is heading this century. 
 - Race series 2027, every race on one map: [HYROX](https://civ.fm/sport/hyrox/), [Spartan and obstacle races](https://civ.fm/sport/obstacle/), [Ironman and triathlon](https://civ.fm/sport/triathlon/), [Gran fondo cycling](https://civ.fm/sport/gran-fondo/), [Gravel and bikepacking](https://civ.fm/sport/gravel/)
 - [Events by month](https://civ.fm/events/2027/july/): everything on worldwide in a given month of 2027, one page per month at https://civ.fm/events/2027/{month}/
 - [Events by country](https://civ.fm/events/in/japan/): every listed event in a country, at https://civ.fm/events/in/{country}/
-- [Everything on in Vietnam](https://civ.fm/vietnam/): local festivals, holidays, races, concerts and weekly markets on one map, with monthly weather; one page per month (https://civ.fm/vietnam/june/) and per city (https://civ.fm/vietnam/hanoi/, https://civ.fm/vietnam/da-nang/, https://civ.fm/vietnam/hoi-an/, https://civ.fm/vietnam/da-lat/, https://civ.fm/vietnam/ho-chi-minh-city/); all of it as data at https://civ.fm/vietnam/events.json
+- [Everything on in Vietnam](https://civ.fm/vietnam/): local festivals, holidays, races, concerts and weekly markets on one map, with monthly weather; one page per month (https://civ.fm/vietnam/june/) and per city (https://civ.fm/vietnam/hanoi/, https://civ.fm/vietnam/ha-long/, https://civ.fm/vietnam/ninh-binh/, https://civ.fm/vietnam/sa-pa/, https://civ.fm/vietnam/hue/, https://civ.fm/vietnam/da-nang/, https://civ.fm/vietnam/hoi-an/, https://civ.fm/vietnam/nha-trang/, https://civ.fm/vietnam/da-lat/, https://civ.fm/vietnam/ho-chi-minh-city/, https://civ.fm/vietnam/phu-quoc/); all of it as data at https://civ.fm/vietnam/events.json
+- [Things to do in Vietnam](https://civ.fm/vietnam/things-to-do/): tours, classes, shows, parks and food with prices, opening days and booking pages, and the [local companies](https://civ.fm/vietnam/providers/) that run them, tour licences checked; data at https://civ.fm/vietnam/experiences.json. To ask those companies for an offer: POST https://civfm-api.boogaav.workers.dev/v1/requests, or the request_offers tool
 - [All categories](https://civ.fm/events/): the index of every category, month and country page
 
 ## Optional

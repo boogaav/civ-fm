@@ -39,3 +39,19 @@ test("country sections: every event in the country is on the hub, in the data fi
     for (const r of d.regular) assert.ok(r.days.length && r.days.every(x => x >= 1 && x <= 7) && r.source.startsWith("https://"), r.name);
   }
 });
+
+test("things to do and companies: sourced, inside the country, and each with a page", () => {
+  for (const p of places.countries) {
+    if (!existsSync(`${p.id}/things.json`)) continue;
+    const d = read(`${p.id}/experiences.json`), cities = new Set([...p.cities, ...(p.spots ?? [])].map(c => c.name)), hub = readFileSync(`${p.id}/things-to-do/index.html`, "utf8"), slugs = new Set(d.experiences.map(x => x.slug));
+    for (const x of d.experiences) {
+      assert.ok(x.source.startsWith("http"), x.slug); assert.ok(cities.has(x.city) && d.types[x.type], x.slug);
+      if (x.price) assert.ok(x.price.from >= 0 && /^[A-Z]{3}$/.test(x.price.currency) && x.price.what && x.price.source.startsWith("http"), x.slug);
+      if (x.days) assert.ok(x.days.length && x.days.every(n => n >= 1 && n <= 7), x.slug);
+      assert.ok(hub.includes(`href="/${p.id}/things-to-do/${x.slug}/"`) && existsSync(`${p.id}/things-to-do/${x.slug}/index.html`), x.slug);
+    }
+    for (const f of d.providers) { assert.ok(f.website.startsWith("http") && f.does.length && f.does.every(s => slugs.has(s)), f.slug); if (f.licence) assert.ok(f.licence.number && typeof f.licence.register === "boolean", f.slug); }
+    // pages with a private link: not indexed, not in the sitemap, and nothing on them records the address
+    for (const s of ["ask", "offer"]) { const h = readFileSync(`${p.id}/${s}/index.html`, "utf8"); assert.match(h, /name="robots" content="noindex"/); assert.doesNotMatch(h, /track\.js|v1\.js|gtag|clarity|posthog/); assert.ok(!readFileSync(`${p.id}/sitemap.xml`, "utf8").includes(`/${s}/`)); }
+  }
+});
