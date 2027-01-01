@@ -63,7 +63,8 @@ def page(path, title, h1, answer, rows, faq, more, crumb, before=""):
 <h1>{esc(h1)}</h1>
 <p class="lead">{esc(answer)}</p>
 <p class="cap muted">Dates checked {data["retrieved"]}. Each event page links to the source of its dates. Dates marked "not confirmed" were not found on an official page: they come from a listing or from past editions.</p>{before}</section>
-<section class="sec line stack" style="--g:40px">{body}</section>
+<section class="sec line stack" id="calList" style="--g:40px"><div class="stack" style="--g:8px" role="search"><input class="search" id="calFind" style="width:100%;max-width:560px;height:48px;background:var(--bg);box-shadow:var(--lift);font-size:16px" type="search" placeholder="Find an event, city or country" aria-label="Find an event, city or country" aria-controls="calList" aria-describedby="calCount">
+<p class="small muted" id="calCount" aria-live="polite"></p><p class="small muted" id="calNone" role="status" hidden>No event matches. Try a city or country, or <button class="chip" id="calClear" type="button">Clear the search</button></p></div>{body}</section>
 <section class="sec soft stack"><h2>Questions</h2>
 <div class="faq">{"".join(f"<details name='faq'><summary><h3>{esc(q)}</h3></summary><p>{esc(a)}</p></details>" for q, a in faq)}</div></section>
 <section class="sec stack"><h2>More calendars</h2>
@@ -71,7 +72,7 @@ def page(path, title, h1, answer, rows, faq, more, crumb, before=""):
 <p class="small muted prose">The same list as data: <a href="https://civfm-api.boogaav.workers.dev/v1/occurrences">API</a> · <a href="/events/">All categories</a></p></section>
 </main>
 {on(CHROME["foot"])}
-<script src="/track.js" defer></script>{'<script src="/events/visa.js" defer></script>' if before else ''}
+<script src="/track.js" defer></script><script src="/events/find.js" defer></script>{'<script src="/events/visa.js" defer></script>' if before else ''}
 </body>
 </html>
 """)
