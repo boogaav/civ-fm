@@ -100,12 +100,15 @@
       if (from.value !== iso || !cat || a.querySelector(".vz")) return;
       a.insertAdjacentHTML("beforeend", `<b class="vz">${cat === "home" ? "" : dot(VISA[cat][1]) + " "}${VISA[cat][0]}</b>`);
     });
-    if (has(from, saved())) from.value = saved();
-    from.onchange = () => { save(from.value); show(); marks(); };
+    // a shared brief keeps the passport (#p=IND), and a link's passport comes before the one saved on this device
+    const linked = /^#p=([A-Z]{3})$/.exec(location.hash)?.[1], want = has(from, linked) ? linked : saved();
+    if (has(from, want)) from.value = want;
+    const keep = () => { if (!location.hash || /^#p=/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search + (from.value ? "#p=" + from.value : "")); };
+    from.onchange = () => { save(from.value); show(); marks(); keep(); };
     show(); marks();
     // a travel companion gets the brief through a button, since phones hide the address bar
     $("briefShare").onclick = async () => {
-      const b = $("briefShare"), url = location.href.split("#")[0];
+      const b = $("briefShare"), url = location.href.split("#")[0] + (from.value ? "#p=" + from.value : "");
       if (navigator.share) try { await navigator.share({ title: document.title, text: document.querySelector("h1").textContent, url }); return; } catch (err) { if (err.name === "AbortError") return; }
       try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; } catch (err) { prompt("Copy this link", url); }
       setTimeout(() => { b.textContent = "Share"; }, 2000);

@@ -128,8 +128,7 @@
      "reachable": true,
      "dateFound": false
     }
-   ],
-   "page": "https://civ.fm/music/festivals/rhythm-and-vines/"
+   ]
   },
   {
    "id": "3a9ec6ac-bf37-5ec6-8e15-1a3dddcc76cd",
@@ -127475,7 +127474,8 @@
      "reachable": true,
      "dateFound": false
     }
-   ]
+   ],
+   "page": "https://civ.fm/music/festivals/wonderfruit/"
   },
   {
    "id": "a55781ce-8135-57aa-8b9e-8b0ca2d79866",
@@ -127602,7 +127602,8 @@
      "reachable": false,
      "dateFound": false
     }
-   ]
+   ],
+   "page": "https://civ.fm/music/festivals/clockenflap/"
   },
   {
    "id": "a0394a25-0999-5feb-8b36-3459b295089a",
@@ -128701,7 +128702,8 @@
      "reachable": false,
      "dateFound": false
     }
-   ]
+   ],
+   "page": "https://civ.fm/music/festivals/djakarta-warehouse-project/"
   },
   {
    "id": "43229004-a6b2-5f59-8447-f1de7f4b35c8",
@@ -128784,7 +128786,8 @@
      "reachable": false,
      "dateFound": false
     }
-   ]
+   ],
+   "page": "https://civ.fm/music/festivals/tomorrowland-thailand/"
   },
   {
    "id": "fe5f0448-6c30-537b-8d39-5ead219bfdd5",
@@ -128866,7 +128869,8 @@
      "reachable": true,
      "dateFound": true
     }
-   ]
+   ],
+   "page": "https://civ.fm/music/festivals/rolling-loud-california/"
   },
   {
    "id": "3a066ab5-95cd-5a1c-8ea8-34804a2dc5fd",
@@ -129160,7 +129164,8 @@
      "reachable": false,
      "dateFound": false
     }
-   ]
+   ],
+   "page": "https://civ.fm/music/festivals/sunburn-festival/"
   },
   {
    "id": "468d35e3-c28a-5c07-8f2b-a5c43e78b07c",
