@@ -646,7 +646,8 @@ body.ch-future #here-panel { max-height: calc(100vh - 320px); overflow-y: auto; 
 #btn-restore:hover { background: rgba(10,132,255,.14); }
 @media (max-width: 720px) {
   #statusline { flex-wrap: wrap; justify-content: flex-end; max-width: 60%; gap: 6px; }
-  #status-text { max-width: 150px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* wrap long messages onto two lines so links like "Return to directory" stay visible and tappable */
+  #status-text { max-width: 150px; font-size: 10.5px; line-height: 1.2; text-align: right; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 }
 
 /* ---------- Mind › Radio: list filter inside the card ---------- */
