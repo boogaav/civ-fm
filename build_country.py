@@ -4,7 +4,7 @@
   /vietnam/<month>/    what that month is like: weather, holidays, events
   /vietnam/<city>/     a city: today, this weekend, the next 30 days
   /vietnam/things-to-do/ and one page per thing, /vietnam/providers/ (local companies), from <country>/things.json and providers.json
-  /vietnam/ask/ and /vietnam/offer/   ask companies for offers, and the company's answer page (docs/REQUESTS.md; not indexed)
+  /vietnam/ask/ and /vietnam/offer/   only when the country has "offers": true in places.json: ask companies for offers, and the company's answer page (docs/REQUESTS.md; not indexed)
 Event pages (/vietnam/<event>/) come from build_events.py. Registry: places.json. Weekly things: <country>/regular.json.
 Also writes <country>/events.json and experiences.json (the whole section as data, for the map and for agents) and <country>/sitemap.xml.
 Usage: python3 build_country.py   (after api/build_occurrences.mjs, before build_calendars.py; deterministic, uses the data date)"""
@@ -170,12 +170,13 @@ def build(P):
         return f"In or near {c['name']}; the exact place depends on the company" if x.get("area") else f"In {c['name']}" if d < 12 else f"About {round(d)} km from the centre of {c['name']} in a straight line; most people go from there"
     def firm(f, at=True):
         lic = f.get("licence"); ok = lic and lic.get("register")
-        return (f'<div class="li firm" id="{f["slug"]}"><div><div class="t"><a href="{esc(f["website"])}" rel="noopener nofollow">{esc(f["name"])} ↗</a>{"<span class=tag>Licence checked</span>" if ok else ""}</div>'
+        return (f'<div class="li firm" id="{f["slug"]}"><div><div class="t"><a href="{esc(f["website"])}" data-go="{f["slug"]}" rel="noopener nofollow">{esc(f["name"])} ↗</a>{"<span class=tag>Licence checked</span>" if ok else ""}</div>'
                 f'<div class="p">{esc(f["city"])}{" · " + esc(", ".join(f["languages"])) if f.get("languages") else ""}</div><div class="p">{esc(f["note"])}</div>'
                 + (f'<div class="wrap" style="margin-top:8px">{"".join(f"""<a class="pill" href="{todo}{x["slug"]}/">{esc(x["name"])}</a>""" for x in things if x["slug"] in f["does"])}</div>' if at else "")
                 + (f'<div class="cap muted" style="margin-top:6px">Tour licence {esc(lic["number"])}, {"found in the <a href=" + chr(34) + "https://quanlyluhanh.vn" + chr(34) + " rel=" + chr(34) + "noopener nofollow" + chr(34) + ">public register</a>" if ok else "as stated on its own site; we could not find it in the public register"}</div>' if lic else "")
                 + f'</div><a class="small muted" href="/feedback/?kind=company&amp;page={base}providers/{f["slug"]}" rel="nofollow">I run this company</a></div>')
-    doors = f"""<div class="wrap scroll"><a class="pill" href="{base}">{ic("calendar-blank", "var(--celebrations)")}Events</a><a class="pill" href="{todo}">{ic("backpack", "var(--sport)")}Things to do</a><a class="pill" href="{base}providers/">{ic("users-three", "var(--gatherings)")}Local companies</a><a class="pill" href="{base}ask/" rel="nofollow">{ic("chats-circle", "var(--tech)")}Ask for offers</a></div>""" if things else ""
+    ask_pill = f'<a class="pill" href="{base}ask/" rel="nofollow">{ic("chats-circle", "var(--tech)")}Ask for offers</a>' if P.get("offers") else ""
+    doors = f"""<div class="wrap scroll"><a class="pill" href="{base}">{ic("calendar-blank", "var(--celebrations)")}Events</a><a class="pill" href="{todo}">{ic("backpack", "var(--sport)")}Things to do</a><a class="pill" href="{base}providers/">{ic("users-three", "var(--gatherings)")}Local companies</a>{ask_pill}</div>""" if things else ""
     dates = '<div class="wrap" id="fDates"><label class="chip">From <input type="date" id="fFrom" aria-label="First day"></label><label class="chip">To <input type="date" id="fTo" aria-label="Last day"></label></div>'
 
     # ---- months: shared facts ----
@@ -287,7 +288,7 @@ __CRUMBS__
         tchips = '<div class="wrap scroll" id="fKind"><button class="chip on" type="button" data-k="">All</button>' + "".join(f'<button class="chip" type="button" data-k="{k}">{ic(TYPES[k][1], TCOL[k])}{TYPES[k][0]} <b>{n}</b></button>' for k, n in collections.Counter(x["type"] for x in things).most_common()) + "</div>"
         pick = '<label class="chip">Where <select id="fCity" aria-label="City"><option value="">Anywhere</option>' + "".join(f'<option value="{c["id"]}">{c["name"]}</option>' for c in spots if any(x["city"] == c["name"] for x in things)) + "</select></label>"
         qa = [(f"What can you do in {name}?", "By kind: " + "; ".join(f"{TYPES[k][0].lower()} ({', '.join(x['name'] for x in things if x['type'] == k)[:160].rsplit(',', 1)[0]})" for k, _ in collections.Counter(x["type"] for x in things).most_common(5)) + "."),
-              ("Does CIV FM sell tickets?", "No. Each page links to the official booking page where there is one. You can also ask local companies for an offer; you agree and pay with them directly."),
+              ("Does CIV FM sell tickets?", "No. Each page links to the official booking page where there is one. Otherwise we link to local companies. You book and pay with them directly."),
               ("How do you choose the companies?", "They run these things themselves or as a local operator, and have their own website. Where a tour licence is needed, we look for its number in Vietnam's public register. Nobody pays to be listed.")]
         page(todo, f"Things to do in {name}: prices, times and where to book", lead, "Things to do", f"""<section class="sec stack" style="--g:16px;padding-bottom:20px">
 __CRUMBS__
@@ -317,18 +318,22 @@ __CRUMBS__
                 (f"Where is {x['name']}?", f"{far(x, c)}.")]
             ld = {"@context": "https://schema.org", "@type": "TouristAttraction", "name": x["name"], **({"alternateName": x["local"]} if x.get("local") else {}), "description": x["note"], "url": x["page"], **({"sameAs": x["website"]} if x.get("website") else {}),
                   "geo": {"@type": "GeoCoordinates", "latitude": x["lat"], "longitude": x["lng"]}, "address": {"@type": "PostalAddress", "addressLocality": x["city"], "addressCountry": P["cca2"]}}
+            # the main button leaves for the place that takes the booking; track.js counts data-go links as "go_out"
+            out = lambda url, who, text: f'<a class="btn" href="{esc(url)}" data-go="{who}" rel="noopener nofollow">{text} ↗</a>'
+            go = (out(x["book"], x["slug"], "Official booking") if x.get("book") else out(x["website"], x["slug"], "Official site") if x.get("website")
+                  else out(by[0].get("booking") or by[0]["website"], by[0]["slug"], f"Go to {esc(by[0]['name'])}") if len(by) == 1 else '<a class="btn" href="#companies">Choose a company</a>' if by else "")
             title = next(a for a in (f"{x['name']}, {x['city']}: price, hours and how to book", f"{x['name']}: price, hours and how to book", f"{x['name']}: price and hours", x["name"]) if len(a) <= 62)
             page(f"{todo}{x['slug']}/", title, f"{x['name']} in {x['city']}, {name}. {lead}", x["name"], f"""<section class="sec stack" style="--g:16px;padding-bottom:20px">
 __CRUMBS__
 <div class="eyebrow">{ic(t[1], TCOL[x["type"]])}{t[0]} · {esc(x["city"])}</div>
 <h1>{esc(x["name"])} <span class="muted" style="font-weight:400">{esc(x["local"]) if x.get("local") and x["local"] != x["name"] else ""}</span></h1>
 <p class="lead">{esc(x["note"])}</p>
-<div class="wrap"><a class="btn" href="{base}ask/?x={x["slug"]}" rel="nofollow">Ask local companies</a>{f'<a class="btn alt" href="{esc(x["book"])}" rel="noopener nofollow">Official booking ↗</a>' if x.get("book") else f'<a class="btn alt" href="{esc(x["website"])}" rel="noopener nofollow">Official site ↗</a>' if x.get("website") else ""}</div>
+<div class="wrap">{go}{f'<a class="btn alt" href="{base}ask/?x={x["slug"]}" rel="nofollow">Ask local companies</a>' if P.get("offers") else ""}</div>
 </section>
 <section class="sec tight"><div class="cview"><div class="cmap"><div id="map" class="map wide" data-base="{base}" data-scope="x={x["slug"]}" data-kind="things" role="region" aria-label="Map"></div></div>
 <div class="stack"><dl class="facts2">{fact("Price", f"{cost(p)}<br><span class='small muted'>{esc(p['what'])}</span>" if p else "See the official page")}{fact("Time needed", length(x.get("hours")))}{fact("Open", opens)}{fact("Best months", spans(x["months"]) if x.get("months") else None)}</dl>
 <p class="cap muted">Checked {data["retrieved"]}: <a href="{esc(x["source"])}" rel="noopener nofollow">source ↗</a>{f' · <a href="{esc(p["source"])}" rel="noopener nofollow">price from {p["source"].split("/")[2].removeprefix("www.")} ↗</a>' if p else ""}</p>
-{f'<h2>Companies that run it</h2><div class="list">{"".join(firm(f, False) for f in by)}</div>' if by else ""}
+{f'<h2 id="companies">Companies that run it</h2><div class="list">{"".join(firm(f, False) for f in by)}</div>' if by else ""}
 <h2>Close by</h2><div class="list clist one">{"".join(map(thing, near))}</div></div></div></section>
 {f'<section class="sec soft stack"><h2>Weather in {c["name"]}</h2>{years[c["id"]]}<p class="cap muted prose">Usual daily high and rain in the month. {RULE}</p></section>' if c["id"] in years else ""}
 {f'<section class="sec stack"><div class="between"><h2>Also on in {c["name"]}</h2><a class="small muted" href="{base}{c["id"]}/">All events</a></div><div class="list clist">{"".join(map(row, soon))}</div></section>' if soon else ""}""", qa, [], (ld,), up=("Things to do", todo))
@@ -345,7 +350,9 @@ __CRUMBS__
               (f"What does “licence checked” mean?", f"Companies that sell package tours to foreign visitors in {name} need a licence. We looked the number up in the public register at quanlyluhanh.vn on {data['retrieved']}. Cooking schools, theatres and parks do not need one."),
               ("How do I add or correct my company?", "Press “I run this company” or write to us from the Contact page. It is free.")], [])
 
-        page(f"{base}ask/", f"Ask local companies in {name} for an offer", f"Say what you want to do in {name} and get offers from local companies.", "Ask for offers", f"""<section class="sec stack" style="max-width:800px;margin:0 auto" id="ask" data-base="{base}">
+        for d in ("ask", "offer"): shutil.rmtree(os.path.join(HERE, d), ignore_errors=True)
+        if P.get("offers"):
+          page(f"{base}ask/", f"Ask local companies in {name} for an offer", f"Say what you want to do in {name} and get offers from local companies.", "Ask for offers", f"""<section class="sec stack" style="max-width:800px;margin:0 auto" id="ask" data-base="{base}">
 __CRUMBS__
 <h1>Ask for offers</h1>
 <p class="lead">Say what you want. Local companies answer, you choose.</p>
@@ -359,7 +366,7 @@ __CRUMBS__
 <div class="acts"><button class="btn">Ask for offers</button><span class="small" id="a-s" role="status"></span></div>
 <p class="cap muted">This is a trial: a person passes your request on, so answers can take a day or two, and some companies may not answer. Nothing is booked or paid here. Please leave out names, passport and card details. Requests are deleted 30 days after your date.</p></form>
 <div id="askView" class="stack" hidden></div></section>""", [], [], scripts='<script src="/place/ask.js" defer></script>', index=False)
-        page(f"{base}offer/", "Answer a request", "For companies: read a traveller's request and answer it.", "Answer a request", f"""<section class="sec stack" style="max-width:800px;margin:0 auto" id="offer" data-base="{base}">
+          page(f"{base}offer/", "Answer a request", "For companies: read a traveller's request and answer it.", "Answer a request", f"""<section class="sec stack" style="max-width:800px;margin:0 auto" id="offer" data-base="{base}">
 __CRUMBS__
 <h1>A traveller is asking <span class="muted" style="font-weight:400">Khách đang hỏi</span></h1>
 <div id="offerView" class="stack"><p class="lead" role="status">Loading… / Đang tải…</p></div></section>""", [], [], scripts='<script src="/place/ask.js" defer></script>', index=False)

@@ -79,6 +79,7 @@
     if (el.tagName === "A" && el.getAttribute("href")) props.href = el.getAttribute("href").slice(0, 120);
     if (el.closest(".rlist")) props.kind = "station";
     t("click:" + l, props);
+    if (el.dataset.go) t("go_out", { to: el.dataset.go, site: el.hostname, page: location.pathname });   // sent on to a company or booking page
   }, true);
 
   // how long the page was really in use and how far it was read: running totals,

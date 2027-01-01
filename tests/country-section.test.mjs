@@ -51,7 +51,10 @@ test("things to do and companies: sourced, inside the country, and each with a p
       assert.ok(hub.includes(`href="/${p.id}/things-to-do/${x.slug}/"`) && existsSync(`${p.id}/things-to-do/${x.slug}/index.html`), x.slug);
     }
     for (const f of d.providers) { assert.ok(f.website.startsWith("http") && f.does.length && f.does.every(s => slugs.has(s)), f.slug); if (f.licence) assert.ok(f.licence.number && typeof f.licence.register === "boolean", f.slug); }
+    // every thing someone can book has a counted way out
+    for (const x of d.experiences) if (x.book || x.website || d.providers.some(f => f.does.includes(x.slug))) assert.match(readFileSync(`${p.id}/things-to-do/${x.slug}/index.html`, "utf8"), /data-go="/, x.slug);
     // pages with a private link: not indexed, not in the sitemap, and nothing on them records the address
-    for (const s of ["ask", "offer"]) { const h = readFileSync(`${p.id}/${s}/index.html`, "utf8"); assert.match(h, /name="robots" content="noindex"/); assert.doesNotMatch(h, /track\.js|v1\.js|gtag|clarity|posthog/); assert.ok(!readFileSync(`${p.id}/sitemap.xml`, "utf8").includes(`/${s}/`)); }
+    if (!p.offers) { assert.ok(!existsSync(`${p.id}/ask`)); assert.ok(!/\/ask\/|\/offer\//.test(hub)); }
+    else for (const s of ["ask", "offer"]) { const h = readFileSync(`${p.id}/${s}/index.html`, "utf8"); assert.match(h, /name="robots" content="noindex"/); assert.doesNotMatch(h, /track\.js|v1\.js|gtag|clarity|posthog/); assert.ok(!readFileSync(`${p.id}/sitemap.xml`, "utf8").includes(`/${s}/`)); }
   }
 });
