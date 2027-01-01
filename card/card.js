@@ -99,6 +99,13 @@ function briefHref(row, passports) {
   return `country/${slug}/`;
 }
 
+// the text that goes with a shared card: the card's own address, then the
+// country's travel brief when there is one, so the post leads somewhere useful
+function caption(row, passports) {
+  const brief = briefHref(row, passports);
+  return `${row.name.common} in numbers · civ.fm/card/#${row.cca3}${brief ? ` · Visa, safety and laws: civ.fm/${brief}` : ""}`;
+}
+
 /* ---------------- numbers ---------------- */
 
 const fmtBig = (n) => {
@@ -423,7 +430,7 @@ async function share() {
   const file = new File([b], fileName(), { type: "image/png" });
   const name = data.facts.by3[state.iso3].name.common;
   if (navigator.canShare && navigator.canShare({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: `${name} in numbers`, text: `${name} in numbers · civ.fm/card/#${state.iso3}` }); return; } catch (e) { if (e.name === "AbortError") return; }
+    try { await navigator.share({ files: [file], title: `${name} in numbers`, text: caption(data.facts.by3[state.iso3], data.visa || {}) }); return; } catch (e) { if (e.name === "AbortError") return; }
   }
   await download();
   $("#status").textContent = "Saved the image. Attach it to your post.";
@@ -440,8 +447,8 @@ async function copy() {
 }
 
 function postX() {
-  const name = data.facts.by3[state.iso3].name.common;
-  const text = `${data.facts.by3[state.iso3].flag || ""} ${name} in numbers · civ.fm/card/#${state.iso3}`;
+  const row = data.facts.by3[state.iso3];
+  const text = `${row.flag || ""} ${caption(row, data.visa || {})}`;
   window.open(`https://x.com/intent/post?text=${encodeURIComponent(text)}`, "_blank", "noopener");
   $("#status").textContent = "Download the image and attach it to the post.";
 }
