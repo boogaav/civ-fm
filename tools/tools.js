@@ -10,8 +10,11 @@
   /* ---------- /immigration/: filter by reason; the choice travels in the address, so a link opens filtered ---------- */
   if ($("ways")) {
     const routes = document.querySelectorAll(".route"), rows = document.querySelectorAll("#movers .erow"), chips = [...$("ways").querySelectorAll("[data-way]")];
+    // a picked reason also names the page, so a shared or bookmarked link says what it shows
+    const h1 = document.querySelector("h1"), title0 = document.title, head0 = h1.textContent;
     const pick = (way) => {
       if (!chips.some((b) => b.dataset.way === way)) way = "";
+      const label = way && chips.find((b) => b.dataset.way === way).firstChild.textContent.trim();
       chips.forEach((b) => b.setAttribute("aria-pressed", b.dataset.way === way));
       routes.forEach((r) => { r.hidden = !!way && r.dataset.way !== way; });
       // on a country page, a picked reason links to every country that offers it
@@ -23,7 +26,11 @@
         r.lastElementChild.lastElementChild.textContent = way ? mine.join(", ") : `${mine.length} ways`;
         r.href = r.href.split("#")[0] + (way && "#" + way);
       });
-      if (rows.length) $("wayLine").textContent = `${n} countries`;
+      if (rows.length) {
+        $("wayLine").textContent = `${n} countries`;
+        h1.textContent = label ? `${label}: where could you live?` : head0;
+        document.title = label ? `${label}: ${n} countries with a legal way in · CIV FM` : title0;
+      } else document.title = label ? `${label} · ${title0}` : title0;
     };
     $("ways").onclick = (e) => { const b = e.target.closest("[data-way]"); if (b) { history.replaceState(null, "", b.dataset.way ? "#" + b.dataset.way : location.pathname); pick(b.dataset.way); } };
     addEventListener("hashchange", () => pick(location.hash.slice(1)));
