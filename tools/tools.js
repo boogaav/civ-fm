@@ -250,6 +250,7 @@
     function show(iso) {
       const p = P[iso] || {};
       to.value = iso; history.replaceState(null, "", "#" + iso);
+      $("planBrief").href = to.selectedOptions[0]?.dataset.to || "/country/";
       $("safeTitle").textContent = `Stay safe in ${name(to)}`; document.title = `Stay safe in ${name(to)} · CIV FM`;
       $("sos").innerHTML = (p.n?.length ? p.n : ["112"]).map((n) => `<a class="sosbig" href="tel:${esc(n)}">${esc(n)}</a>`).join("");
       $("risk").innerHTML = `<span class="display">${p.risk?.toFixed(1) ?? "—"}</span><span class="muted">of 10</span>${p.cls ? `<span class="tag ${p.risk >= 5 ? "bad" : p.risk >= 3.5 ? "est" : ""}">${esc(p.cls)}</span>` : ""}`;
