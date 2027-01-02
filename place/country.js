@@ -11,7 +11,16 @@
   };
   const month = m => [`2027-${String(m).padStart(2, "0")}-01`, `2027-${String(m).padStart(2, "0")}-31`];
   const weekdays = ([a, b]) => { const s = new Set(); for (let d = new Date(a + "T12:00"); iso(d) <= b && s.size < 7; d = plus(d, 1)) s.add(String((d.getDay() + 6) % 7 + 1)); return s; };
-  if (typeof document === "undefined") { module.exports = { range, weekdays }; return; }
+  // a month, a quick time (Today, This weekend, Next 30 days) and your own dates each replace the other two, so only one time filter is ever on
+  const choose = (F, key, v) => {
+    F[key] = key === "m" ? (F.m === +v ? 0 : +v) : v;
+    if (key === "m" && F.m || key === "w" && v) F.a = F.b = "";
+    if (key === "w" && v) F.m = 0;
+    if ((key === "m" || key === "a" || key === "b") && F[key]) F.w = "";
+    if (key === "a" || key === "b") F.m = 0;
+    return F;
+  };
+  if (typeof document === "undefined") { module.exports = { range, weekdays, choose }; return; }
 
   const el = document.getElementById("map"); if (!el) return;
   const scope = new URLSearchParams(el.dataset.scope), base = el.dataset.base, city = scope.get("c"), all = (s, r = document) => [...r.querySelectorAll(s)];
@@ -36,7 +45,7 @@
         + (F.w && !n && document.getElementById("weekly") ? ". See what is on every week below." : "");
     }
     if (byId("events")) byId("events").hidden = !n;
-    const clear = byId("fClear"); if (clear) clear.hidden = !(F.k || F.m || F.c || mine);
+    const clear = byId("fClear"); if (clear) clear.hidden = !(F.k || F.m || F.w || F.c || mine);
     if (byId("also")) also(mine);
     draw(move);
   }
@@ -51,7 +60,7 @@
     box.hidden = false;
   }
   const press = (sel, key, attr, on) => all(sel).forEach(b => (b.onclick = () => {
-    const v = b.dataset[attr]; F[key] = attr === "m" && F.m === +v ? 0 : attr === "m" ? +v : v; on(); apply(true); keep();
+    choose(F, key, b.dataset[attr]); on(); apply(true); keep();
   }));
   const paint = () => {
     all("#fMonth button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.m === F.m)));
@@ -59,8 +68,8 @@
     for (const [id, k] of [["fCity", "c"], ["fFrom", "a"], ["fTo", "b"]]) if (byId(id)) byId(id).value = F[k];
   };
   press("#fMonth button", "m", "m", paint); press("#fKind button", "k", "k", paint); press("#fWhen button", "w", "w", paint);
-  const clear = document.getElementById("fClear"); if (clear) clear.onclick = () => { F.m = 0; F.k = F.c = F.a = F.b = ""; paint(); apply(true); keep(); };
-  for (const [id, k] of [["fCity", "c"], ["fFrom", "a"], ["fTo", "b"]]) if (byId(id)) byId(id).onchange = e => { F[k] = e.target.value; if (k !== "c") F.m = 0; paint(); apply(true); keep(); };
+  const clear = document.getElementById("fClear"); if (clear) clear.onclick = () => { F.m = 0; F.k = F.w = F.c = F.a = F.b = ""; paint(); apply(true); keep(); };
+  for (const [id, k] of [["fCity", "c"], ["fFrom", "a"], ["fTo", "b"]]) if (byId(id)) byId(id).onchange = e => { if (k === "c") F.c = e.target.value; else choose(F, k, e.target.value); paint(); apply(true); keep(); };
   // the address keeps the choice, so a filtered view can be shared
   function keep() {
     const p = new URLSearchParams(); if (F.m && !scope.get("m")) p.set("m", F.m); if (F.k) p.set("k", F.k); if (F.w) p.set("w", F.w); for (const k of "cab") if (F[k]) p.set(k, F[k]);

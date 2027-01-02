@@ -177,6 +177,7 @@ def build(P):
                 + f'</div><a class="small muted" href="/feedback/?kind=company&amp;page={base}providers/{f["slug"]}" rel="nofollow">I run this company</a></div>')
     ask_pill = f'<a class="pill" href="{base}ask/" rel="nofollow">{ic("chats-circle", "var(--tech)")}Ask for offers</a>' if P.get("offers") else ""
     doors = f"""<div class="wrap scroll"><a class="pill" href="{base}">{ic("calendar-blank", "var(--celebrations)")}Events</a><a class="pill" href="{todo}">{ic("backpack", "var(--sport)")}Things to do</a><a class="pill" href="{base}providers/">{ic("users-three", "var(--gatherings)")}Local companies</a>{ask_pill}</div>""" if things else ""
+    when_chips = f'<div class="wrap scroll" id="fWhen"><button class="chip" type="button" data-w="today">Today</button><button class="chip" type="button" data-w="weekend">This weekend</button><button class="chip" type="button" data-w="30">Next 30 days</button><button class="chip on" type="button" data-w="">All {YEAR}</button></div>'
     dates = '<div class="wrap" id="fDates"><label class="chip">From <input type="date" id="fFrom" aria-label="First day"></label><label class="chip">To <input type="date" id="fTo" aria-label="Last day"></label></div>'
 
     # ---- months: shared facts ----
@@ -211,7 +212,8 @@ __CRUMBS__
 </section>
 <section class="sec tight"><div class="cview">
 {themap("")}
-<div class="stack" style="--g:12px">{bars}
+<div class="stack" style="--g:12px">{when_chips}
+{bars}
 {dates}
 {chips(ev)}
 <div class="between" style="flex-direction:row;align-items:center"><p class="small muted" id="count" role="status">{n} events in {YEAR}</p><button class="chip" type="button" id="fClear" hidden>Show all</button></div>
@@ -266,7 +268,7 @@ __CRUMBS__
 __CRUMBS__
 <h1>What’s on in {c['name']} <span class="muted" style="font-weight:400">{c['local'] if c['local'] != c['name'] else ''}</span></h1>
 <p class="lead">{esc(lead)}</p>
-<div class="wrap scroll" id="fWhen"><button class="chip" type="button" data-w="today">Today</button><button class="chip" type="button" data-w="weekend">This weekend</button><button class="chip" type="button" data-w="30">Next 30 days</button><button class="chip on" type="button" data-w="">All {YEAR}</button></div>
+{when_chips}
 </section>
 <section class="sec tight"><div class="cview">
 {themap(f"c={c['id']}")}
