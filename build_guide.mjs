@@ -4,7 +4,7 @@
 //   node build_guide.mjs
 import fs from "node:fs";
 import {policy} from "./discover/index-policy.mjs";
-import {buildTools} from "./build_tools.mjs";
+import {buildTools, slug} from "./build_tools.mjs";
 import {build2027} from "./build_2027.mjs";
 
 const src = fs.readFileSync("explain.js", "utf8");
@@ -226,6 +226,10 @@ const banner = FEATURED.map((x) => `<section class="sec stack" id="${x.id}"><div
 const byMonth = {}, byCountry = {};
 for (const e of EV) { byMonth[e.start.slice(0, 7)] = (byMonth[e.start.slice(0, 7)] || 0) + 1; byCountry[e.place.countryName] = (byCountry[e.place.countryName] || 0) + 1; }
 const maxMonth = Math.max(1, ...CAL.months.map((p, i) => byMonth["2027-" + String(i + 1).padStart(2, "0")] || 0));
+// countries the search box can offer (events/places.js): the brief if build_tools wrote one, the calendar if build_calendars did
+const SEEK = new Map(), pkey = (n) => slug(n.normalize("NFKD").replace(/[̀-ͯ]/g, "")), briefs = new Set(COUNTRY_PAGES);
+for (const c of JSON.parse(fs.readFileSync("vendor/world-countries.json", "utf8"))) { const k = pkey(c.name.common); if (briefs.has(`country/${k}/`)) SEEK.set(k, [c.name.common, c.flag, "", `/country/${k}/`]); }
+for (const [n, p] of CAL.countries) { const e = SEEK.get(pkey(n)); if (e) e[2] = p; else SEEK.set(pkey(n), [n, "", p, ""]); }
 doc("/events/", { title: "World events calendar by category · CIV FM", on: "/events/",
   desc: "A world events calendar for 2027: music festivals, motorsport, marathons, carnivals, film and fashion weeks, tech conferences and more. Each on a globe and a timeline, with sourced dates.",
   ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "World events calendar", url: SITE + "/events/", hasPart: LIVE.flatMap((c) => c.subcategories.map((x) => ({ "@type": "WebPage", name: x.title || x.name, url: SITE + x.path }))) },
@@ -240,12 +244,13 @@ ${banner}
 ${CAL.months.length ? `<section class="sec stack"><div class="between"><h2>By month</h2></div><div class="bars">${CAL.months.map((p) => { const i = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"].indexOf(p.split("/")[3]), n = byMonth["2027-" + String(i + 1).padStart(2, "0")] || 0;
   return `<a href="${p}" title="${n} events start in ${MON[i]} 2027"><span>${n}</span><i style="height:${Math.round(n / maxMonth * 80)}%"></i>${MON[i]}</a>`; }).join("")}</div><p class="cap muted">Events starting each month of 2027. Each month has its own page.</p></section>
 <section class="sec line stack" id="countries"><div class="between"><h2>By country</h2></div><div class="wrap">${CAL.countries.map(([n, p]) => `<a class="pill" href="${p}">${esc(n)} <b>${byCountry[n] || ""}</b></a>`).join("")}</div></section>` : ""}`,
-  tail: `<script src="/week.js"></script><script src="/account.js" defer></script>
-<script>{ const ICONS = ${JSON.stringify(ICONS)}, q = document.getElementById("q"), hits = document.getElementById("hits"), esc = s => String(s).replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";"); let all;
+  tail: `<script src="/week.js"></script><script src="/events/places.js"></script><script src="/account.js" defer></script>
+<script>{ const ICONS = ${JSON.stringify(ICONS)}, PLACES = ${JSON.stringify([...SEEK.values()])}, q = document.getElementById("q"), hits = document.getElementById("hits"), esc = s => String(s).replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";"); let all;
 const show = async () => { const v = q.value.trim().toLowerCase(); hits.hidden = !v; if (!v) return;
   all ??= (await fetch("/api/v1/occurrences.json").then(r => r.json())).results.filter(e => e.status === "scheduled" && e.page).sort((a, b) => a.start.localeCompare(b.start));
   const r = all.filter(e => (e.name + " " + e.place.name + " " + e.place.countryName).toLowerCase().includes(v)).slice(0, 12);
-  hits.innerHTML = r.map(e => \`<div class="li"><time>\${civWeek.fmt(e.start, e.end)} \${e.end.slice(0, 4)}</time><div><div class="t">\${civWeek.ic(ICONS[e.category + "/" + e.subcategory], \`var(--\${e.category})\`)}<a href="\${e.page.replace("https://civ.fm", "")}">\${esc(e.name)}</a></div><div class="p">\${esc(e.place.name)}, \${esc(e.place.countryName)}</div></div><a class="btn alt" href="\${e.page.replace("https://civ.fm", "")}">Open</a></div>\`).join("") || '<p class="muted" style="padding:16px 0">No events match. Try a city or a country, or <a href="/feedback/?kind=missing" style="text-decoration:underline">tell us what is missing</a>.</p>'; };
+  const at = civPlaces.match(PLACES, v), pills = at.map(([n, f, c, b]) => (c ? \`<a class="pill" href="\${c}">\${f} \${esc(n)} events</a>\` : "") + (b ? \`<a class="pill" href="\${b}">\${c ? "" : f + " "}\${esc(n)} travel brief</a>\` : "")).join("");
+  hits.innerHTML = (pills ? \`<nav class="wrap" aria-label="Places" style="padding:12px 0">\${pills}</nav>\` : "") + (r.map(e => \`<div class="li"><time>\${civWeek.fmt(e.start, e.end)} \${e.end.slice(0, 4)}</time><div><div class="t">\${civWeek.ic(ICONS[e.category + "/" + e.subcategory], \`var(--\${e.category})\`)}<a href="\${e.page.replace("https://civ.fm", "")}">\${esc(e.name)}</a></div><div class="p">\${esc(e.place.name)}, \${esc(e.place.countryName)}</div></div><a class="btn alt" href="\${e.page.replace("https://civ.fm", "")}">Open</a></div>\`).join("") || '<p class="muted" style="padding:16px 0">No events match. Try a city or a country, or <a href="/feedback/?kind=missing" style="text-decoration:underline">tell us what is missing</a>.</p>'); };
 q.value = new URLSearchParams(location.search).get("q") || ""; q.addEventListener("input", show); show(); }</script>\n` });
 
 /* ---------- /calendar/: the visitor's saved events and account (drawn by account.js) ---------- */
