@@ -276,7 +276,7 @@ __CRUMBS__
 </section>
 <section class="sec tight"><div class="cview">
 {themap(f"c={c['id']}")}
-<div class="stack" style="--g:12px"><p class="small muted" id="count" role="status">{len(rows)} events in {YEAR}, with national holidays</p>
+<div class="stack" style="--g:12px">{chips(rows) if len({e["category"] for e in rows}) > 1 else ""}<p class="small muted" id="count" role="status">{len(rows)} events in {YEAR}, with national holidays</p>
 <div class="list clist" id="events">{"".join(map(row, rows))}</div>
 {f'<h2 id="weekly">On every week</h2><div class="list" id="regular">{"".join(map(weekly, reg))}</div>' if reg else ""}</div>
 </div></section>
