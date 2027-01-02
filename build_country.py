@@ -77,6 +77,9 @@ def build(P):
                    "city": o["place"]["name"], "page": o["page"], "lat": o["place"]["latitude"], "lng": o["place"]["longitude"], "category": o["category"], "kind": t.get("name") or CATS[o["category"]]["name"],
                    "icon": t.get("icon") or ICON[o["category"] + "/" + o["subcategory"]], "color": t.get("color") or COLOR[o["category"]], "confirmed": o["certainty"] == "confirmed",
                    **({"note": x["note"]} if x.get("note") else {}), **({"topic": x["topic"]} if x.get("topic") else {}), "in": "*" if o["place"]["name"] == "Nationwide" else city_of(o["place"]["name"], o["place"]["latitude"], o["place"]["longitude"])})
+    # a past edition keeps its page (build_events.py) until the next dates are added; it has no live page in occurrences.json; the hub links it, so it is not orphaned
+    kept = set(read(P["id"] + "/pages.json"))
+    gone = sorted((o for o in data["results"] if o["place"]["country"] == P["cca2"] and o["status"] == "scheduled" and not o.get("page") and o["slug"] in kept), key=lambda o: (o["end"], o["name"]), reverse=True)
     have = lambda f: read(f"{P['id']}/{f}") if os.path.exists(os.path.join(HERE, f)) else []
     things, firms = sorted(have("things.json"), key=lambda x: ([c["name"] for c in spots].index(x["city"]), x["name"])), sorted(have("providers.json"), key=lambda x: (x["city"], x["name"]))
     for r in regular: r["in"] = city_of(r["city"], r["lat"], r["lng"])
@@ -223,6 +226,7 @@ __CRUMBS__
 <section class="sec soft stack"><h2>Is it a good time to go?</h2>{weather()}</section>
 {f'<section class="sec stack"><h2>Days when {name} closes</h2><p class="small muted">Banks and offices shut on public holidays, and trains, flights and beach towns fill up.</p>{days_off(holidays)}</section>' if holidays else ""}
 <section class="sec soft stack"><h2>On every week</h2><div class="list">{"".join(map(weekly, regular))}</div></section>
+{f'<section class="sec stack"><h2>Recently ended</h2><p class="small muted">The next dates are not in this guide yet.</p><div class="list">' + "".join(f'<a class="li" href="{base}{o["slug"]}/"><time datetime="{o["end"]}">{when(o["start"], o["end"])}</time><div><div class="t">{esc(o["name"])}</div><div class="p">{esc("All of " + name if o["place"]["name"] == "Nationwide" else o["place"]["name"])}</div></div><span></span></a>' for o in gone) + "</div></section>" if gone else ""}
 <section class="sec stack"><div class="side"><div class="stack"><h2>Month by month</h2>{month_pills()}</div>{before}</div></section>""", qa, ev)
 
     # ---- months ----
