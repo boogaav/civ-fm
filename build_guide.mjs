@@ -230,6 +230,9 @@ const maxMonth = Math.max(1, ...CAL.months.map((p, i) => byMonth["2027-" + Strin
 const SEEK = new Map(), pkey = (n) => slug(n.normalize("NFKD").replace(/[̀-ͯ]/g, "")), briefs = new Set(COUNTRY_PAGES);
 for (const c of JSON.parse(fs.readFileSync("vendor/world-countries.json", "utf8"))) { const k = pkey(c.name.common); if (briefs.has(`country/${k}/`)) SEEK.set(k, [c.name.common, c.flag, "", `/country/${k}/`]); }
 for (const [n, p] of CAL.countries) { const e = SEEK.get(pkey(n)); if (e) e[2] = p; else SEEK.set(pkey(n), [n, "", p, ""]); }
+// a country hub with city pages (build_country.py's map-pin pills, e.g. /vietnam/hanoi/) offers each city too, with the country's flag
+for (const [n, p] of CAL.countries) { const f = fs.existsSync(`.${p}index.html`) ? fs.readFileSync(`.${p}index.html`, "utf8") : "";
+  for (const [, h, t] of f.matchAll(/<a class="pill" href="(\/[a-z-]+\/[a-z-]+\/)"><svg[^>]*><use href="\/icons\.svg#map-pin"\/><\/svg>([^<]+)<\/a>/g)) if (h.startsWith(p) && fs.existsSync(`.${h}index.html`)) SEEK.set(`${h}`, [t, SEEK.get(pkey(n))?.[1] || "", h, ""]); }
 doc("/events/", { title: "World events calendar by category · CIV FM", on: "/events/",
   desc: "A world events calendar for 2027: music festivals, motorsport, marathons, carnivals, film and fashion weeks, tech conferences and more. Each on a globe and a timeline, with sourced dates.",
   ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "World events calendar", url: SITE + "/events/", hasPart: LIVE.flatMap((c) => c.subcategories.map((x) => ({ "@type": "WebPage", name: x.title || x.name, url: SITE + x.path }))) },
