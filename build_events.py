@@ -64,6 +64,13 @@ def brief(c):   # the /country/<slug>/ page build_tools.mjs makes for this count
     n = (c.get("name") or {}).get("common") or ""
     p = "/country/" + re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()).strip("-") + "/"
     return p if n and os.path.isfile(os.path.join(ROOT, p.strip("/"), "index.html")) else ""
+PLACE = next((c for c in PLACES["countries"] if c["id"] == PATH), None) if "place" in CFG else None
+def more_here(r):   # a country section's city page and month page for the event: the city by name, else within 15 km (build_country.py's rule); links only to pages that exist
+    if not PLACE: return ""
+    city = None if r["city"] == "Nationwide" else next((c for c in PLACE["cities"] if c["name"] == r["city"]), None) or next((c for c in PLACE["cities"] if km(r, c) <= 15), None)
+    month = dt.date(CFG["year"], r["_s"].month, 1).strftime("%B") if r["_s"].year == CFG["year"] else ""
+    out = ([(f"/{PATH}/{city['id']}/", f"What else is on in {city['name']}")] if city else []) + ([(f"/{PATH}/{month.lower()}/", f"{CFG['name']} in {month}: weather and events")] if month else [])
+    return "".join(f'<a class="small" style="font-weight:500" href="{h}">{esc(t)} →</a>' for h, t in out if os.path.isfile(os.path.join(ROOT, h.strip("/"), "index.html")))
 PLAN = json.load(open(os.path.join(ROOT, "plan", "plan.json")))
 live = [r for r in rows if r.get("status") not in ("cancelled", "uncertain") and r["_e"] >= max(TODAY, WIN_START) and r["_s"] <= WIN_END]
 live.sort(key=lambda r: (r["_s"], r["name"]))
@@ -248,7 +255,7 @@ def page(r):
 </table>
 </div>
 <aside class="stack" style="--g:16px">
-<div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>{esc(r['city'])}, {esc(cname)}</h3><div id="map" class="map small"></div><p class="cap muted">Other {NS} in this guide are the small dots.</p><a class="btn alt" href="https://www.openstreetmap.org/?mlat={r['lat']:.4f}&amp;mlon={r['lng']:.4f}#map=12/{r['lat']:.4f}/{r['lng']:.4f}" rel="noopener nofollow" id="openmap">Open {esc(r['city'])} in a full map ↗</a></div>
+<div class="card" style="padding:16px;gap:12px"><div class="eyebrow">Where on Earth</div><h3>{esc(r['city'])}, {esc(cname)}</h3><div id="map" class="map small"></div><p class="cap muted">Other {NS} in this guide are the small dots.</p><a class="btn alt" href="https://www.openstreetmap.org/?mlat={r['lat']:.4f}&amp;mlon={r['lng']:.4f}#map=12/{r['lat']:.4f}/{r['lng']:.4f}" rel="noopener nofollow" id="openmap">Open {esc(r['city'])} in a full map ↗</a>{more_here(r)}</div>
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">See something wrong or missing?</div><a class="btn alt" href="/feedback/?kind=wrong&amp;page={P}/{r['slug']}/" rel="nofollow">Tell us</a></div>
 {f'<div class="card" style="padding:16px;gap:8px"><div class="eyebrow">On the same dates</div>' + ''.join(erow(x) for x in clash[:5]) + '</div>' if clash else ''}
 <div class="card" style="padding:16px;gap:8px"><div class="eyebrow">Before you travel to {esc(cname)}</div>{f'<div id="myVisa" class="stack" style="--g:8px" data-brief="{brief(c)}"><button class="btn alt" type="button">Check with your passport</button></div>' if brief(c) else ''}<div class="plain prose small golist">{f'<a href="{brief(c)}">Country guide: entry, safety, laws and money</a>' if brief(c) else ''}<a href="/passport/#{esc(r.get('iso3', ''))}">Do you need a visa?</a><a href="/plan/#{esc(r.get('iso3', ''))}">Safety and what to do in an emergency</a><a href="/gov/#{esc(r.get('iso3', ''))}">Who governs {esc(cname)}</a><a href="/globe/?ch=earth&c={esc(r.get('iso3', ''))}">Weather and air right now</a></div></div>
