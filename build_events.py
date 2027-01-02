@@ -66,7 +66,10 @@ def brief(c):   # the /country/<slug>/ page build_tools.mjs makes for this count
     return p if n and os.path.isfile(os.path.join(ROOT, p.strip("/"), "index.html")) else ""
 PLACE = next((c for c in PLACES["countries"] if c["id"] == PATH), None) if "place" in CFG else None
 def more_here(r):   # a country section's city page and month page for the event: the city by name, else within 15 km (build_country.py's rule); links only to pages that exist
-    if not PLACE: return ""
+    if not PLACE:   # other sections: the worldwide page for the event's month (build_guide.mjs writes /events/<year>/<month>/)
+        m = r["_s"].strftime("%B")
+        h = f"/events/{r['_s'].year}/{m.lower()}/"
+        return f'<a class="small" style="font-weight:500" href="{h}">More events worldwide in {m} {r["_s"].year} →</a>' if os.path.isfile(os.path.join(ROOT, h.strip("/"), "index.html")) else ""
     city = None if r["city"] == "Nationwide" else next((c for c in PLACE["cities"] if c["name"] == r["city"]), None) or next((c for c in PLACE["cities"] if km(r, c) <= 15), None)
     month = dt.date(CFG["year"], r["_s"].month, 1).strftime("%B") if r["_s"].year == CFG["year"] else ""
     out = ([(f"/{PATH}/{city['id']}/", f"What else is on in {city['name']}")] if city else []) + ([(f"/{PATH}/{month.lower()}/", f"{CFG['name']} in {month}: weather and events")] if month else [])
